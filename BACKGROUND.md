@@ -74,8 +74,8 @@ called for a new edition from more manuscripts.
 Each page of this reader was read from the scan of Kohut's edition, with the computer-read text of archive.org as a
 draft and the text of Sefaria as a second witness. Sefaria's text comes from a popular nineteenth-century print, with
 Mussafia's additions and a German gloss after each headword; its wording differs from Kohut's in many places (in the
-Vav, for example, "the river Vani" against Sefaria's "Vali"). Where Kohut corrects Nathan's words, marking a word to
-be deleted or added, this reader keeps Nathan's words as printed; an uncertain reading has a ⚠ note.
+Vav, for example, "the river Vani" against Sefaria's "Vali"). Where Kohut corrects Nathan's words, the Hebrew shows the
+correction as Kohut prints it (see below); an uncertain reading has a ⚠ note.
 
 ## 5. How to read this edition
 
@@ -84,6 +84,10 @@ be deleted or added, this reader keeps Nathan's words as printed; an uncertain r
 - **Gray brackets** give the place of a quotation: a Talmud folio ("Nedarim 8b"), a chapter and mishnah ("Mishnah
   Niddah 1:1"), a verse, or a Midrash. A click opens the passage from Sefaria. They are the editor's, following
   Kohut's references, each checked against the text.
+- **Kohut's corrections** stand in the Hebrew as he prints them: Nathan's words that Kohut would delete in gray
+  parentheses, the words he would add in green square brackets (hover for "Kohut: delete" or "Kohut: add"). The
+  English translates Nathan's words, unless only Kohut's reading makes sense; then a ⚠ note or a bracket says so. A
+  short addition of Kohut's is given in the English as [Kohut adds: …].
 - **Words in brackets in the English,** such as [Latin], are the translator's.
 - **⚠** marks an uncertain reading or rendering; the note is at the foot of the page.
 - **The page boxes** ("p. 254") show where a page of Kohut's volume begins; they open the scan.

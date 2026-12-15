@@ -23,8 +23,12 @@ and their numbers, Kohut's homograph numbers, his lists of parallels after ות�
 
 ## Kohut's corrections inside Nathan's text
 
-Kohut marks ( ) for "delete" and [ ] for "add". Nathan's words are kept as printed; Kohut's [ ] additions are left
-out:
+Kohut marks ( ) for "delete" and [ ] for "add". First version: Nathan's words kept as printed, Kohut's [ ] additions
+left out (table below). Since 15-Dec-2026 (decision 1) the Hebrew shows both as Kohut prints them, marked 「…」 and
+『…』 in the data (gray parentheses and green brackets on the page); the [ ] additions in ורד, ורידין, וורדיני, ותק
+(both) and ותר are now in the text. The English translates Nathan's words unless only Kohut's reading makes sense
+(⚠5; "among" in וורדיני, with a bracket); [Kohut adds: …] in ורד (Yerushalmi) and ותר (Esther 4:1).
+The first version:
 
 | Leaf | Entry | Kohut's print | In the reader |
 |---|---|---|---|
@@ -69,7 +73,7 @@ lost; on leaf 1088 the two columns are mixed line by line; Greek, German and Ara
 
 ## Open decisions for the owner
 
-1. Kohut's ( ) / [ ] corrections: Nathan's words as printed (now), or Kohut's corrected text?
+1. ~~Kohut's ( ) / [ ] corrections~~ DECIDED 15-Dec-2026 (owner left it to the editor): show both, as Kohut prints them.
 2. The closing rhyme (row 26): keep (now) or drop.
-3. "Latin" for Mussafia's לשון רומי (his glosses are Latin: valeo, vah, vae, velum); Nathan's בלע"ז = Italian.
+3. DECIDED 15-Dec-2026 (owner): "Latin" for Mussafia's לשון רומי (his glosses are Latin: valeo, vah, vae, velum); Nathan's בלע"ז = Italian.
 4. Kohut's entries (marked *) and notes: left out (now). Add later as a separate layer?

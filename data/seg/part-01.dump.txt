@@ -136,13 +136,13 @@ E1: *Ve'odot*: "Rabbi added surplus amounts (*ve'odot*) to them": at the beginni
 ======== u12  (11 H, 12 E)
 H1: <<וְרַד>> בפ"ז בשביעית ‹מ"ו› ובגמ' דפ"ק דנדה בגמרא ר"א אומר ד' נשים ‹נדה ח'.› והתנן הוורד והכופר והקטף והלוטם יש להם שביעית ולדמיהן שביעית ר' שמעון אומר אין לקטף שביעית מפני שאינו פרי.
 H2: ורד חדש שכבשו בשמן ישן ילקט את הוורד ישן בחדש חייב בביעור.
-H3: ירושי' ‹ספ"ז דל"ז סע"ג› ורד חדש ורד שביעית בשמן של שביעית וישן בחדש ורד שביעית בשמן של שמינית.
+H3: ירושי' ‹ספ"ז דל"ז סע"ג› ורד חדש 『שכבשו בשמן ישן』 ורד שביעית בשמן של שביעית וישן בחדש ורד שביעית בשמן של שמינית.
 H4: ובהיה עובר פ"ב במעשרות ‹מ"ה› אמר ר' יהודה מעשה בגינת ורדים שהיתה בירושלם וכו'.
 H5: ובפ' ח' שרצים ‹שבת פי"ד מ"ד דף קי"א.› בני מלכים סכין על גבי מכותיהן שמן ורד.
 H6: ובפ' אלו טרפות בגמ' הריאה ‹חולין מ"ו.› וסימנא כיתונא דורדא דמיתנח בה ריאה.
 H7: ובר"ג דפ' מי שאחזו ‹גיטין ס"ח:› ליתי ורדא חיורא דקאי בחד דרא.
 H8: ובר"ג דפ' השוכר את הפועלים ‹ב"מ פ"ד.› ונהדר ליה כלילא דורדא סומקא.
-H9: בתולת הורד ‹שבת צ'.› בטווה ורד ‹כתובות ע"ב:› כבר פירשנו בע' בתולה.
+H9: בתולת הורד ‹שבת צ'.› 「בטווה」 『וטווה』 ורד ‹כתובות ע"ב:› כבר פירשנו בע' בתולה.
 H10: שושנת העמקים ‹שה"ש ב', א'› תרג' ועובדי יאין כוורדא דבמישר גינניתא דעדן.
 H11: — (א"ב כן נקראת השושנה בלשון ישמעאל).
 
@@ -150,7 +150,7 @@ E1: *Vered*: In the seventh chapter of Shevi'it [Mishnah Shevi'it 7:6–7], and 
 E2: Rabbi Shimon says: Balsam is not subject to the Seventh Year, because it is not a fruit.
 E3: New roses that were preserved in old oil: he picks out the roses.
 E4: Old ones in new [oil]: it is liable to removal."
-E5: Yerushalmi [Yerushalmi Shevi'it 7:2]: "New roses: Seventh-Year roses in Seventh-Year oil; and old ones in new: Seventh-Year roses in oil of the eighth year."
+E5: Yerushalmi [Yerushalmi Shevi'it 7:2]: "New roses [Kohut adds: that were preserved in old oil]: Seventh-Year roses in Seventh-Year oil; and old ones in new: Seventh-Year roses in oil of the eighth year."
 E6: And in *Ha-yah over*, chapter 2 of Ma'aserot [Mishnah Ma'asrot 2:5]: "Rabbi Yehudah said: It happened with a rose garden that was in Jerusalem," etc. And in chapter *Shemonah sheratsim* [Mishnah Shabbat 14:4; Shabbat 111a]: "Princes anoint their wounds with rose oil."
 E7: And in chapter *Elu terefot*, in the Gemara on the lung [Ḥullin 46a]: "And the sign is a rose-colored shirt that the lung lies in."
 E8: And at the beginning of the Gemara of chapter *Mi she-aḥazo* [Gittin 68b]: "Let him bring a white rose that stands in one row."
@@ -161,7 +161,7 @@ E12: (Benjamin [Mussafia] adds: So the rose is called in Arabic.)
 
 ======== u13  (4 H, 4 E)
 H1: <<וָרִידִין>> בהשוחט בפ' ב' דחולין ‹כ"ז.› ר' יהודה אומר עד שישחוט את הוורידין.
-H2: ובברכו' בפרק תפלת השחר בגמ' ר' נחוניה בן הקנה ‹ברכות ח':› ובחלק בענין סנחריב ‹סנהד' צ"ו.› הזהרו בורידין כרבי יהודה.
+H2: ובברכו' בפרק 「תפלת השחר בגמ' ר' נחוניה בן הקנה」 『צ"ל אימתי בגמ' וחכ"א עד חצות』 ‹ברכות ח':› ובחלק בענין סנחריב ‹סנהד' צ"ו.› הזהרו בורידין כרבי יהודה.
 H3: ובפ' כל הזבחים בגמ' נשפך ‹זבחים כ"ה סע"א ורע"ב› צריך שיתן ורידין לתוך הכלי.
 H4: פי' חוטין דקין שהן מלאין דם וסמוכים לושט.
 
@@ -179,9 +179,9 @@ E2: And in chapter *Mi she-hotsi'uhu*, in the Gemara on "Rabbi Shimon said" [Eru
 E3: Explanation: Vardina is a place whose people are stingy and mean, and they are particular with one another between a large loaf and a small loaf.
 
 ======== u15  (1 H, 2 E)
-H1: ☞ <<וַורְדִינִי>> מסכתא ב"ק פ' מרובה ‹פ' סע"א› ורעיא בני וורדיני פירש"י סנה.
+H1: ☞ <<וַורְדִינִי>> מסכתא ב"ק פ' מרובה ‹פ' סע"א› ורעיא 「בני」 『ביני』 וורדיני פירש"י סנה.
 
-E1: (Mussafia's entry) *Vardini*: Tractate Bava Kamma, chapter *Merubbah* [Bava Kamma 80a]: "And they graze among the *vardinei*."
+E1: (Mussafia's entry) *Vardini*: Tractate Bava Kamma, chapter *Merubbah* [Bava Kamma 80a]: "And they graze among [so Kohut; Nathan's text: "the sons of"] the *vardinei*."
 E2: Rashi explained: a thorn-bush.
 
 ======== u16  (4 H, 4 E)
@@ -231,10 +231,11 @@ H2: ס"א אותיאוס וכבר פירשתיו במקומו.
 E1: *Vetas*: In chapter *Kol ha-yad* [Niddah 14a]: "If it was found on hers at once (*vetas*), they are impure."
 E2: Our Rabbis taught [Niddah 14b]: "What is the measure of *vetas*?" etc. Another version: *otiyos*; and I have already explained it in its place ⚠9.
 
-======== u22  (3 H, 4 E)
+======== u22  (4 H, 4 E)
 H1: <<וָתִק>> בפ"ק דברכות בגמ' מאימתי קורין את שמע בשחרין ‹ט': וכ"ה בדף כ"ה: כ"ו.› ותיקין היו גומרין אותה עם הנץ החמה.
 H2: ובפרק י"ט של ר"ה בגמרא מתחיל בתורה ‹ל"ב:› ותיקין היו משלימין בתורה.
-H3: פירוש תלמיד ותיק. — (א"ב פי' אותיק בלשון יוני איש בעל מדות ומעלות טובות).
+H3: 「פירוש」 『בירושלמי』 תלמיד ותיק.
+H4: — (א"ב פי' אותיק בלשון יוני 『εὐθικός』 איש בעל מדות ומעלות טובות).
 
 E1: *Vatik*: In the first chapter of Berakhot, in the Gemara on "From when does one recite the Shema in the morning" [Berakhot 9b; so also 25b, 26a]: "The *vatikin* would finish it at sunrise."
 E2: And in chapter *Yom tov shel Rosh ha-Shanah*, in the Gemara on "He begins with the Torah" [Rosh Hashanah 32b]: "The *vatikin* would complete it with the Torah."
@@ -259,7 +260,7 @@ E3: Explanation: weakness. (Benjamin [Mussafia] adds: Explanation: *phthisikin* 
 ======== u25  (9 H, 18 E)
 H1: <<וָותַר>> בפ' שור שנגח את הפרה בגמ' החופר בור ‹ב"ק נ'.› א"ר חנינא כל האומר הקב"ה וותרן הוא יִתְוַתְּרוּן מעיו וחייו.
 H2: ובב"ר פס"ח ‹ס"ז.› כשמוע עשו וגו' אמר ר' חנינא כל האומר הקב"ה וותרן הוא יתותרון מעוהי אלא מוריך רוחיה וגבי דידיה.
-H3: זעקה אחת הזעיק יעקב לעשו והיכן נפרע לו בשושן הבירה שנאמ' ‹אסתר ד', א'› ויזעק זעקה גדולה.
+H3: זעקה אחת הזעיק יעקב לעשו והיכן נפרע לו בשושן הבירה שנאמ' ‹אסתר ד', א'› ויזעק זעקה גדולה 『ומרה』.
 H4: אפי' ויתור אסור במודר הנאה בפ"ק דמגלה בגמ' אין בין המודר הנאה מחבירו ‹מגילה ח' רע"א›.
 H5: פי' אפי' דברי' שדרך בני אדם לותר עליהם כגון דריסת הרגל בחצרם שאם יכנס אדם ויהלך בה אין מקפידין עליו וכיוצא בו אפי' כגון זה אסור.
 H6: איתמר ג' אחין שחלקו ובא בעל חוב ונטל חלקו של אחד מהן רב אמר בטלה מחלוקת ושמואל אמר ויתר ורב אסי אמר נוטל רביע בקרקע ורביע במעות וכו', בפ"ק דב"ק ‹ט'.› ובב"ב בס"ג דפ' האומר לחברו ‹ב"ב ק"ז.›.
@@ -270,7 +271,7 @@ H9: — (א"ב תרג' לא יועילו אוצרות רשע ‹משלי י', ב
 E1: *Vatar*: In chapter *Shor she-nagaḥ et ha-parah*, in the Gemara on "One who digs a pit" [Bava Kamma 50a]: "Rabbi Ḥanina said: Whoever says that the Holy One, blessed be He, is lax (*vatran*), his innards and his life will be given up."
 E2: And in Genesis Rabbah, section 68 [Genesis Rabbah 67:4]: "When Esau heard," etc. "Rabbi Ḥanina said: Whoever says that the Holy One, blessed be He, is lax, his innards will be given up; rather, He is long-suffering, but He collects His own.
 E3: Jacob made Esau cry out one cry, and where was he paid back for it?
-E4: In Shushan the capital, as it is said: 'And he cried out a great cry'" [Esth 4:1].
+E4: In Shushan the capital, as it is said: 'And he cried out a great [Kohut adds: and bitter] cry'" [Esth 4:1].
 E5: "Even waiving (*vittur*) is forbidden to one under a vow not to benefit": in the first chapter of Megillah, in the Gemara on "There is no difference between one under a vow not to benefit from his fellow" [Megillah 8a].
 E6: Explanation: even things that people usually waive, such as walking through their courtyard, so that if a man enters and walks in it they are not particular with him, and the like: even such a thing is forbidden.
 E7: "It was stated: Three brothers divided [an estate], and a creditor came and took the share of one of them.

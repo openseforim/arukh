@@ -68,6 +68,9 @@ def fmt_he(text):
     out = e(text, quote=False)
     out = re.sub(r"&lt;&lt;(.+?)&gt;&gt;", r'<b class="hw">\1</b>', out)
     out = out.replace("‹", '<span class="kref">(').replace("›", ")</span>")
+    # Kohut's corrections of Nathan's words, as he prints them: 「…」 = ( ) to delete, 『…』 = [ ] to add
+    out = re.sub(r"「(.+?)」", r'<span class="kdel" title="Kohut: delete">(\1)</span>', out)
+    out = re.sub(r"『(.+?)』", r'<span class="kadd" title="Kohut: add"><bdi>[\1]</bdi></span>', out)
     out = balanced_musaf(out)
     out = re.sub(r"^☞\s*", '<span class="hand" title="An entry of Mussafia">☞</span> ', out)
     return TOK.sub(scan_box, out)
