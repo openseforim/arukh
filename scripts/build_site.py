@@ -161,8 +161,10 @@ def part_page(num):
             ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
         if i in sef_map:
             ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
-            en_html += (f' <a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
-                        f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a>')
+            badge = (f' <a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
+                     f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a>')
+            # in a sentence row the reader rebuilds the row from the pieces: the badge goes inside the last piece
+            en_html = en_html[:-len("</span>")] + badge + "</span>" if sg else en_html + badge
         rows.append(f'{anchor}<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
