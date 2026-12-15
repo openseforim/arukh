@@ -53,7 +53,7 @@ edition has three layers.
 - **Nathan's text,** in large type. This is the main text of the reader.
 - **Benjamin Mussafia's additions.** Mussafia, a physician, added his *Musaf he-Arukh* ("Addition to the *Arukh*") to
   the Amsterdam edition of 1655, mostly to explain the Greek and Latin words. His additions stand in parentheses
-  that begin *amar Binyamin* ("Benjamin says", abbreviated א"ב). They are shown here in their own colour; the
+  that begin *amar Binyamin* ("Benjamin says", abbreviated <span lang="he" dir="rtl">א"ב</span>). They are shown here in their own colour; the
   English begins them "Benjamin [Mussafia] adds". When Mussafia speaks of "the language of Rome", he means Latin,
   and the English says so. A pointing hand (☞) marks an entry that is Mussafia's own.
 - **Kohut's apparatus.** Kohut (1842–1894), a rabbi in Hungary and from 1885 in New York, where he helped to found

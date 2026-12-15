@@ -6,3 +6,6 @@ __pycache__/
 # built by GitHub Actions (.github/workflows/build.yml), not committed
 docs/*.html
 docs/work.json
+
+# blog drafts and their screenshots
+blog/
