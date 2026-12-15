@@ -1,0 +1,5 @@
+/* Rules of the Arukh reader only; the shared rules are in /assets/reader.css. */
+.he b.hw { font-weight: 600; }
+.he .kref { font-size: 0.78em; color: #777; }
+.musaf { color: #5a4a8a; }
+.he .hand { color: #5a4a8a; }

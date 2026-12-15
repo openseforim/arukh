@@ -1,0 +1,13 @@
+{
+  "1": {"he": "פי' לא אריך", "note": "Kohut prints אריך (Aramaic 'fitting, proper'); Sefaria's print has ארוך. Rendered 'it is not fitting'; the gloss may also be read 'not long'."},
+  "2": {"he": "בל\"ר", "note": "Mussafia (17th c.) uses לשון רומי for Latin (valeo, vah, vae, velum), not Italian; so rendered '[Latin]' in all his additions in this part. Nathan's own vernacular glosses (בלעז) are Italian."},
+  "3": {"he": "אוי להבל", "note": "Kohut reads להבל (his note 5: so MS and first print; the later prints have לחבל, as Sefaria). With להבל: 'woe for the futility'; with לחבל: 'woe for the loss/destruction', which fits the Talmud's לחבולא better."},
+  "4": {"he": "פי' בלע' כן שם האבר להפך", "note": "Nathan says that in the vernacular the name of the member is the same word read backwards (or 'in reverse'); the Italian word is not identified. Kohut's note discusses readings (בל\"ע 'in Arabic' in one print; one MS adds כמו בוטה)."},
+  "5": {"he": "בטווה ורד", "note": "Kohut prints (בטווה) [וטווה]: Nathan's text בטווה, corrected by Kohut to וטווה (as in b. Ket 72b and Sefaria's print). The Hebrew keeps בטווה; the English follows the phrase of the Talmud."},
+  "6": {"he": "בפרק תפלת השחר בגמ' ר' נחוניה בן הקנה", "note": "Kohut prints these words in parentheses (to be deleted) and adds [צ\"ל אימתי בגמ' וחכ\"א עד חצות]: the passage is in b. Ber 8b, in chapter Me-eimatai, not in Tefillat ha-shaḥar. The Hebrew keeps Nathan's words; the bracket reference gives the right place."},
+  "7": {"he": "רושכי בל\"י רמוני זהב", "note": "Greek ῥοΐσκοι, 'small pomegranates'; Kohut's note calls Mussafia's gloss an error and derives the word from Persian (a girdle)."},
+  "8": {"he": "כפיטורי בפי ושט", "note": "Nathan refers to his entry פיטורי for the sense; the phrase (death by askara) compares it to a rope or thorny tangle drawn through the opening of the gullet. Kohut's etymology (Greek ἱστός, a mast) is left out."},
+  "9": {"he": "ס\"א אותיאוס", "note": "Another version reads אותיאוס (b. Nid 14a in Sefaria: אותיום, 'at once, the same day'). Kohut's note: the entry is in Kohut's order here; in Mussafia's print it is ותש at the end of the letter (Sefaria has ותש)."},
+  "10": {"he": "פירוש תלמיד ותיק", "note": "Kohut prints (פירוש) [בירושלמי]: he holds that Nathan wrote 'in the Yerushalmi: a vatik student' (y. Ber 2:3 and elsewhere) and that פירוש is a corruption. The Hebrew keeps פירוש; read with Kohut: 'In the Yerushalmi: a vatik student.'"},
+  "11": {"he": "וִתק, וִיתָּק", "note": "The points of these two headwords are hard to read even on the 600-dpi image (no vowel visible under the first ת). Two headwords as printed by Kohut; Sefaria has one, ותק."}
+}

@@ -1,0 +1,75 @@
+# Review notes: part 1 (the letter ו), 15-Dec-2026
+
+From the report of the agent that read and translated the part (Opus, about 274,000 tokens, 22 minutes), with
+the editor's checks. Open decisions are at the end.
+
+## What the part has
+
+26 rows: the heading; 24 entries in Kohut's order (ואלי, ואני, וה, ו"ו, וטיב, ויל[ון], ולס, ווס, וסת, ועודות, ורד,
+ורידין, ורדינא, ☞וורדיני, ורשכי, ושט, ושט (2), ☞וותא, וותן, וותס, ותק, ותקא, ותק/ויתק, ותר); the closing rhyme
+on p. 261 ("ערך וו נשלם…", large type, no asterisk). Kohut's pointing hand ☞ marks וורדיני (p. 258) and וותא
+(p. 259) as Mussafia's entries; Sefaria agrees.
+
+Kohut's order is not the old order: he moved ועודות, וותן, ותס and ותר. The old prints and Sefaria have ותש at the
+end of the letter.
+
+## Left out (Kohut's material)
+
+Entries marked with an asterisk, by leaf: 1086 ו (on the letter), ואו, ווא/ווה, ואי, ואקניתא, ודי (to 1087); 1087
+ודע/וודע; 1088 ו (= והוא), וי/ווי/ויי, וויאדן, ווידה; 1089 וכח, ולד/וולד; 1090 וסתוניא, ועד, ורדימס/וורדימס/
+אבירודימוס (to 1091); 1091 ורדינא (2), וורדינון, וריר; 1092 ות (= ואת, ותייא), ווְתנייה/ותוניא (Bithynia); 1094
+וותר (2), ויתרון, ותושין. Also left out: the etymology after each headword, the `*[אחי"ה …]` notes, the footnotes
+and their numbers, Kohut's homograph numbers, his lists of parallels after ותר and the cross-references in ושט (2).
+
+## Kohut's corrections inside Nathan's text
+
+Kohut marks ( ) for "delete" and [ ] for "add". Nathan's words are kept as printed; Kohut's [ ] additions are left
+out:
+
+| Leaf | Entry | Kohut's print | In the reader |
+|---|---|---|---|
+| 1088 | headword | וִיל[וֹן] | as printed, with the bracket |
+| 1089 | וילון | תרג' [ירו' א'] | as a reference ‹ירו' א'› |
+| 1090 | ורד | [שכבשו בשמן ישן] | left out |
+| 1090 | ורד | (בטווה) [וטווה] | בטווה (⚠5) |
+| 1090 | ורידין | (תפלת השחר … הקנה) [צ"ל אימתי …] | Nathan's words, with ‹ברכות ח':› (⚠6) |
+| 1091 | וורדיני | (בני) [ביני], and a stray "(" | בני; the stray "(" dropped |
+| 1092 | ותק | (פירוש) [בירושלמי] | פירוש (⚠10) |
+| 1092 | ותק | Mussafia's [εὐθικός] | left out |
+| 1093 | ותר | [ומרה] | left out |
+
+## References
+
+Every Bavli and Mishnah reference was checked against the texts on disk. Kohut's references are right, with these
+remarks: in ותר Nathan's "ב"ר פס"ח" is Genesis Rabbah 67:4 (Kohut ‹ס"ז›); in ורידין Nathan names the wrong chapter,
+the passage is b. Ber 8b; in ו"ו the 600-dpi scan and the corpus give זבחים י"ט: (b. Zev 19b); in וילון the folio is
+unclear on both scans, קל"ח from the corpus (b. Shab 138a); in ואני Kohut's קידושין ע"א = folio 71, the passage at
+71b; in וסת נדה ב' = b. Nid 2a = m. Nid 1:1. Lamentations Rabbah in Sefaria's numbering (1:31). Not checked (not on
+disk): Pesikta de-Rav Kahana, Tanhuma, Yalkut, the Targums.
+
+## Kohut and Sefaria (the Lublin print): main differences in Nathan's words (Kohut kept)
+
+ואני נהר ואני (Sefaria ואלי); וה ר' יוחנן … ואי (רבן יוחנן … ווי), להבל (לחבל); וו אין בדבריו (מדבריו); וילון של
+צורות (של מצודות); ורדינא ובי בארי (וביבארי); ותק two headwords ותוקין / ויתק (one, ותיקין, ותק); ותקא adds "אמרי דבי
+ר' שילא"; ותר פס"ח, מוריך (פרשה סז, אוריך); ותס (Sefaria ותש, at the end of the letter); וורדיני (Sefaria adds "ועיין
+עוד (שם עב)").
+
+## Readings
+
+- Headword points (small, worn on archive.org): all 24 checked again on the 600-dpi HebrewBooks scan; 7 corrected (ואלֵי, וורדינִי (medium: broken type), ורשכֵּי, וותָּא, וותָּן, וָתִק, וַותִקָא (a vav was missing)).
+- וותס: samekh and final mem are alike in this type; compared with Kohut's own note "ותם וצ"ל ותס": samekh.
+- ותק: "בשחרין" kept as printed (probably for בשחרית).
+- Editor's check, row 2: the print has אריך (⚠1; Sefaria ארוך), confirmed on the 600-dpi scan; the headword is
+  וָאלֵי, not וָאלִי.
+
+## OCR errors of the archive.org text
+
+ב/כ, ד/ר, ס/ם, ה/ח, ג/נ; small-type references garbled; footnote numbers read as letters; the hand ☞ read as ₪ or
+lost; on leaf 1088 the two columns are mixed line by line; Greek, German and Arabic are noise.
+
+## Open decisions for the owner
+
+1. Kohut's ( ) / [ ] corrections: Nathan's words as printed (now), or Kohut's corrected text?
+2. The closing rhyme (row 26): keep (now) or drop.
+3. "Latin" for Mussafia's לשון רומי (his glosses are Latin: valeo, vah, vae, velum); Nathan's בלע"ז = Italian.
+4. Kohut's entries (marked *) and notes: left out (now). Add later as a separate layer?
