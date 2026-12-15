@@ -16,12 +16,14 @@ import html
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
+import seg_refs  # noqa: E402
 from oskit import cite, oslib  # noqa: E402  (the shared build kit, openseforim/kit)
 
 DOCS = ROOT / "docs"
@@ -83,6 +85,29 @@ def fmt_en(text):
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
 
 
+def slugify(text):
+    """A short ASCII address for an entry from its transliterated headword: "Ḥelek" -> "helek"."""
+    s = unicodedata.normalize("NFKD", text)
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", s.replace("'", "").replace("’", "")).strip("-")
+
+
+SEG_REPORT = {}   # row -> lines on the Bavli segment matches (printed with --seg-report)
+ENTRIES = []   # (part, slug, Hebrew headword, transliteration) for the list on the index page
+
+
+def entry_slug(en_block, used):
+    m = re.match(r"(?:\(Mussafia's entry\)\s*)?\*([^*]+)\*", en_block)
+    if not m:
+        return None, None
+    base = slugify(m.group(1))
+    slug, k = base, 2
+    while slug in used:
+        slug, k = f"{base}-{k}", k + 1
+    used.add(slug)
+    return slug, m.group(1)
+
+
 def part_page(num):
     title, subtitle, vol, leaves = PARTS[num]
     he = oslib.read_blocks(ROOT / "data" / "he" / f"part-{num:02d}.he.txt")
@@ -100,8 +125,9 @@ def part_page(num):
     marks = set(re.findall(r"⚠(\d+)", " ".join(en)))
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
-    rows, cur = [], None
+    rows, cur, used = [], None, set()
     segs = oslib.seg_rows(ROOT, num)
+    sef_sec, sef_map = getattr(C, "SEFARIA", {}).get(num, (None, {}))
     for i, (h, x) in enumerate(zip(he, en), 1):
         raw = h
         head = h.startswith("#")
@@ -126,7 +152,18 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h), fmt_en(x)
-        rows.append(f'<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
+        if not head:  # Bavli links to the segment of Nathan's quotation (scripts/seg_refs.py)
+            en_html = seg_refs.point(ROOT, en_html, raw, SEG_REPORT.setdefault(i, []), f"{num}|{i}")
+        slug, translit = (None, None) if head else entry_slug(x, used)
+        anchor = ""
+        if slug:
+            anchor = f'<a class="anc" id="{slug}" aria-hidden="true"></a>'
+            ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
+        if i in sef_map:
+            ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
+            en_html += (f' <a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
+                        f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a>')
+        rows.append(f'{anchor}<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {cite.link(oslib.italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
@@ -163,11 +200,22 @@ spelling and abbreviations are as printed.</p>
 
 def main():
     DOCS.mkdir(exist_ok=True)
+    seg_refs.load(ROOT)
     for k in sorted(PARTS):
         part_page(k)
-    oslib.index_page(ROOT, DOCS, C, oslib.toc_parts(PARTS, C.REST))
+    items = "\n".join(f'<li><a href="part-{p:02d}.html#{s}"><span lang="he" dir="rtl">{e(h)}</span> '
+                        f'<i>{e(t)}</i></a></li>' for p, s, h, t in ENTRIES)
+    entries = f'<h2 id="entries">Entries</h2>\n<ul class="entries">\n{items}\n</ul>' if ENTRIES else ""
+    oslib.index_page(ROOT, DOCS, C, oslib.toc_parts(PARTS, C.REST) + entries)
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
+    seg_refs.save(ROOT)
+    s = seg_refs.STATS
+    print(f"Bavli links: {s['links']}, to a segment {s['segment']}, to the page side {s['page']}")
+    if "--seg-report" in sys.argv:
+        for row, lines in SEG_REPORT.items():
+            for ln in lines:
+                print(f"  row {row}: {ln}")
 
 
 if __name__ == "__main__":

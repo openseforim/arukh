@@ -49,7 +49,31 @@ remarks: in ותר Nathan's "ב"ר פס"ח" is Genesis Rabbah 67:4 (Kohut ‹ס"
 the passage is b. Ber 8b; in ו"ו the 600-dpi scan and the corpus give זבחים י"ט: (b. Zev 19b); in וילון the folio is
 unclear on both scans, קל"ח from the corpus (b. Shab 138a); in ואני Kohut's קידושין ע"א = folio 71, the passage at
 71b; in וסת נדה ב' = b. Nid 2a = m. Nid 1:1. Lamentations Rabbah in Sefaria's numbering (1:31). Not checked (not on
-disk): Pesikta de-Rav Kahana, Tanhuma, Yalkut, the Targums.
+disk then): Pesikta de-Rav Kahana, Tanhuma, Yalkut, the Targums; checked since, see the second review below.
+
+## Second review and reference check (15-Dec-2026)
+
+Two subagents that had not made the part read it again.
+
+- **Independent review** of all 26 rows, Hebrew against English, with every Bavli and Mishnah quotation compared in
+  the corpus (about 160,000 tokens, 8 minutes). Faults: 9 of sense (5 high confidence: short Aramaic phrases
+  translated without their Talmud context: נהדר ליה, דמאוס בלישה, ועודות דרבי, בא לו בארוכה, א"ל), 7 of quotation
+  bounds or missing verse references, 3 wrong references (Nedarim 66b → 66a = m. Ned 9:9; Exod 27:19 → 27:9;
+  Sanhedrin 89b → 89a–b), 6 term inconsistencies, no omissions, no new transcription errors. The editor checked the
+  high-confidence points in the corpus; all applied, with the term fixes (ordinal chapter numbers, *Vashet* twice,
+  *varshekei*, *varidin*, *vittak*, Beitzah, Ma'asrot). Verdict: each part needs such a review pass after
+  translation. The term list is now in `BRIEF.md`.
+- **Midrash, Targum, Yerushalmi and Bible references** (27, against texts fetched for this: Pesikta de-Rav Kahana,
+  both Tanhumas, all Targums; about 116,000 tokens, 3 minutes): 26 right. Exod 27:19 is Kohut's own slip (the print
+  has י"ט, checked on the 600-dpi scan; the Hebrew keeps it, the English gives 27:9). Nathan's "Yelamdenu at the end
+  of Bereshit" is confirmed by Tanhuma ed. Buber, Bereshit 33 (Kohut had sent it to Tanhuma, Re'eh 13). Pesikta =
+  piska 10:4; Leviticus Rabbah 4:2; Kohut's "Targum Yerushalmi" in וילון is Pseudo-Jonathan, in ותא the Fragment
+  Targum. Not checkable on disk: Buber's page 97b; the Yalkut's source note "Yelamdenu".
+- **Left open:** the transliteration of ווס (*Vavas* now; the reviewer proposes *Vas*) and of וְרַד (*Vered* now; the
+  points give *Verad*).
+- **Bavli segments:** a Bavli link of one page side now goes to the segment of Nathan's quotation where the match is
+  clear (`scripts/seg_refs.py`; 42 of 59 links; 15 of the weakest matches checked by hand, all right); the text of
+  the link stays "Nedarim 8b".
 
 ## Kohut and Sefaria (the Lublin print): main differences in Nathan's words (Kohut kept)
 

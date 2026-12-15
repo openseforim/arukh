@@ -5,3 +5,7 @@
 .he .hand { color: #5a4a8a; }
 .he .kdel { color: #888; }
 .he .kadd { color: #3d6b4a; }
+.anc { position: relative; top: -4rem; display: block; height: 0; }
+.sef-entry { font-size: 0.75em; color: #888; margin-left: 0.4em; text-decoration: none; border: 1px solid #ccc; border-radius: 3px; padding: 0 0.3em; }
+.sef-entry:hover { color: #444; border-color: #888; }
+ul.entries { columns: 3 12rem; padding-left: 1.2rem; }

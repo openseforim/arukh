@@ -22,9 +22,16 @@ def scan_url(stem):
 # number: (title, subtitle, volume of Kohut, leaves)
 PARTS = {
     1: ("The letter Vav",
-        "Nathan's entries of the letter ו, from ואלי to ותש, with the additions of Benjamin Mussafia",
+        "Nathan's entries of the letter ו, from ואלי to ותר, with the additions of Benjamin Mussafia",
         3, list(range(1086, 1095))),
 }
+
+# The same entry in Sefaria's text (the Lublin print): part -> (Sefaria section, {row: entry number}).
+# Checked 15-Dec-2026 by headword: Sefaria has Kohut's order, but for ותס, which it has as ותש at the end.
+SEFARIA = {
+    1: ("Letter Vav", {**{r: r for r in range(2, 21)}, 21: 25, 22: 21, 23: 22, 24: 23, 25: 24}),
+}
+SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 ABOUT = """Nathan ben Jehiel of Rome (c. 1035–1106) finished his <i>Arukh</i> in 1101: a dictionary of the words
 of the Babylonian and Jerusalem Talmuds, the Targums and the Midrash, in the order of the alphabet. Its entries quote the
@@ -49,15 +56,18 @@ edition), his etymologies and his long notes. They are on the scan of each page.
 The text of <a href="https://www.sefaria.org/Sefer_HeArukh">Sefaria</a> (a 19th-century popular print with
 Mussafia's additions and a German gloss) was compared as a second witness. Spelling and abbreviations are as
 printed; a reading that looks wrong is kept and has a ⚠ note.</li>
-<li><b>Rows:</b> one row for each entry.</li>
+<li><b>Rows:</b> one row for each entry. Each entry has its own address (for example
+<a href="part-01.html#valei">part-01.html#valei</a>) and a link to the same entry in Sefaria's text.</li>
+<li><b>Kohut's corrections</b> of Nathan's words stand in the Hebrew as he prints them: the words he would delete
+in gray parentheses, the words he would add in green square brackets.</li>
 </ul>
 
 <h2>Method</h2>
 <ul>
 <li><b>English.</b> Close to the Hebrew and the Aramaic, and literal. The passages that Nathan quotes are
 identified in gray brackets, each compared with the text of the Talmud or Midrash; a reference opens the passage
-from Sefaria. The names of languages are given in their plain modern form ("Italian" for Nathan's "language of
-Rome").</li>
+from Sefaria. The names of languages are given in their plain modern form: "Latin" for Mussafia's "language of
+Rome", "Italian" for Nathan's <i>la'az</i>.</li>
 <li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
 </ul>
