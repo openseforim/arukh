@@ -72,7 +72,7 @@ Two subagents that had not made the part read it again.
 - **Left open:** the transliteration of ווס (*Vavas* now; the reviewer proposes *Vas*) and of וְרַד (*Vered* now; the
   points give *Verad*).
 - **Bavli segments:** a Bavli link of one page side now goes to the segment of Nathan's quotation where the match is
-  clear (`scripts/seg_refs.py`; 42 of 59 links; 15 of the weakest matches checked by hand, all right); the text of
+  clear (since 15-Dec-2026 the build kit's `oskit.talmud_seg`, for all readers; 42 of 59 links; 15 of the weakest matches checked by hand, all right); the text of
   the link stays "Nedarim 8b".
 
 ## Kohut and Sefaria (the Lublin print): main differences in Nathan's words (Kohut kept)
