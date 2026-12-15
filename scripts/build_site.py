@@ -23,8 +23,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
-import seg_refs  # noqa: E402
-from oskit import cite, oslib  # noqa: E402  (the shared build kit, openseforim/kit)
+from oskit import cite, oslib, talmud_seg  # noqa: E402  (the shared build kit, openseforim/kit)
 
 DOCS = ROOT / "docs"
 e = html.escape
@@ -92,7 +91,8 @@ def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", s.replace("'", "").replace("’", "")).strip("-")
 
 
-SEG_REPORT = {}   # row -> lines on the Bavli segment matches (printed with --seg-report)
+SEG_REPORT = {}   # row -> the Talmud segment matches (printed with --seg-report)
+SEG_STATS = {}
 ENTRIES = []   # (part, slug, Hebrew headword, transliteration) for the list on the index page
 
 
@@ -152,8 +152,9 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h), fmt_en(x)
-        if not head:  # Bavli links to the segment of Nathan's quotation (scripts/seg_refs.py)
-            en_html = seg_refs.point(ROOT, en_html, raw, SEG_REPORT.setdefault(i, []), f"{num}|{i}")
+        if not head:  # Talmud links to the segment of Nathan's quotation (oskit.talmud_seg); here, and not only in
+            # the post-build pass, because the raw text has Kohut's references apart (‹…›), and they must not match
+            en_html = talmud_seg.point(en_html, raw, SEG_STATS, SEG_REPORT.setdefault(f"{num}|{i}", []))
         slug, translit = (None, None) if head else entry_slug(x, used)
         anchor = ""
         if slug:
@@ -202,7 +203,6 @@ spelling and abbreviations are as printed.</p>
 
 def main():
     DOCS.mkdir(exist_ok=True)
-    seg_refs.load(ROOT)
     for k in sorted(PARTS):
         part_page(k)
     items = "\n".join(f'<li><a href="part-{p:02d}.html#{s}"><span lang="he" dir="rtl">{e(h)}</span> '
@@ -211,9 +211,9 @@ def main():
     oslib.index_page(ROOT, DOCS, C, oslib.toc_parts(PARTS, C.REST) + entries)
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
-    seg_refs.save(ROOT)
-    s = seg_refs.STATS
-    print(f"Bavli links: {s['links']}, to a segment {s['segment']}, to the page side {s['page']}")
+    g = SEG_STATS.get
+    print(f"Talmud links: Bavli {g('bt links', 0)}, to a segment {g('bt segment', 0)}; "
+          f"Yerushalmi {g('jt links', 0)}, to a segment {g('jt segment', 0)}")
     if "--seg-report" in sys.argv:
         for row, lines in SEG_REPORT.items():
             for ln in lines:
