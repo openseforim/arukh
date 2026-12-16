@@ -1,0 +1,252 @@
+# Part 8: the letter ז
+# Write the alignment to part-08.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 3 E)
+H1: <<זָרַד>> בסוף כלאים ‹פ"ט מ"ז› ומנעל של זרד.
+H2: פי' מנעלים של עור שמגיעין עד הירך.
+H3: — (א"ב פי' זרד כמו צרדא אשר פירושו בגד עב של קנבוס עיי"ע צרדא).
+
+E1: *Zarad*: At the end of Kilayim [Mishnah Kilayim 9:7]: "And a shoe of *zarad*."
+E2: Explanation: shoes of leather that reach up to the thigh.
+E3: (Benjamin [Mussafia] adds: Explanation: *zarad* is like *tsarda*, which means a thick cloth of hemp; see the entry *tsarda*.)
+
+======== u2  (1 H, 3 E)
+H1: ☞ <<זריד>> מסכת בכורות פ' מומין אלו ‹דף מ"ד.› תנא הזריד והלופין והתמיר זויר דמזור עיניה בעל הערוך גריס 「ויזור」 『צ"ל זיוור』 בע' לפן.
+
+E1: (Mussafia's entry) *Zarid*: Tractate Bekhorot, chapter *Mumin elu* [Bekhorot 44a]: "It was taught: the *zarid*, the *lufin* and the *tamir*.
+E2: *Zavir*: one whose eyes are round."
+E3: The author of the Arukh reads *veyazor* [Kohut: read *zivvur*] in the entry *lafan*.
+
+======== u3  (2 H, 3 E)
+H1: <<זַרְדָּא>> בפ' במה אשה ולא בשריון ‹שבת ס"ב.› גמר':
+H2: שריון זרדא פי' שריון העשויין מן טבעות קטנות קורין בלשון ישמעאל זרד.
+
+E1: *Zarda*: In chapter *Ba-meh ishah*: "And not with armor (*shiryon*)" [Mishnah Shabbat 6:2].
+E2: The Gemara [Shabbat 62a]: "*Shiryon* is *zarda*."
+E3: Explanation: armor that is made of small rings; in Arabic they call it *zard*.
+
+======== u4  (3 H, 4 E)
+H1: <<זַרְדְּתָא>> בפ' ערבי פסחי' בגמ' ולא יפחתו ‹פסחי' קי"א:› דבי זרדתא שידי האי זרדתא דסמיכה למתא לא פחתא משיתין שידי.
+H2: ובר"ג דפ' האשה שנפלו לה ‹כתובו' ע"ט.› אבא זרדתא ופירא דכוורי.
+H3: פי' ייזבא. — (א"ב רש"י פי' יער של אילנות עוזרדין).
+
+E1: *Zardeta*: In chapter *Arvei pesaḥim*, in the Gemara on "And they shall not give him less" [Pesaḥim 111b]: "Those of the *zardeta* are demons; the *zardeta* that is near a town has not fewer than sixty demons."
+E2: And at the beginning of the Gemara of chapter *Ha-ishah she-naflu lah* [Ketubbot 79a]: "A grove of *zardeta* and a fish pond."
+E3: Explanation: *yizba* ⚠2.
+E4: (Benjamin [Mussafia] adds: Rashi explained: a wood of hawthorn trees (*uzradin*).)
+
+======== u5  (3 H, 3 E)
+H1: <<זרז>> בפ' אלו הן הלוקין בגמ' והמכה בידו אחת ‹מכות כ"ג.› ובריש וישלחו ‹ספרי פ' א'› אין מזרזין אלא למזורזין.
+H2: ובפ"ק בקידוש' בגמ' וללמדו תורה ‹כ"ט:› אם היה בנו זריז וממולא בתלמוד.
+H3: למהר לשלחם ‹שמות י"ב, ל"ג› תרג' למזרזא.
+
+E1: *Zaraz*: In chapter *Elu hen ha-lokin*, in the Gemara on "And one who strikes with one hand" [Makkot 23a], and at the beginning of *Va-yeshalleḥu* [Sifrei Bamidbar 1]: "One urges (*mezarzin*) only those who are already zealous (*mezorazin*)."
+E2: And in the first chapter of Kiddushin, in the Gemara on "And to teach him Torah" [Kiddushin 29b]: "If his son was quick (*zariz*) and full of learning."
+E3: "To send them out in haste" [Exod 12:33]: the Targum renders *le-mizrezaʾ* ⚠3.
+
+======== u6  (5 H, 6 E)
+H1: <<זָרָז>> בהכדור פכ"ג בכלים ‹מ"ב› אלו טמאין משום מרכב הזרז האשקלוני.
+H2: פי' דבר שבו חובשין החמור דכתיב ‹בראשי' כ"ב, ג'› ויחבוש את חמורו ומתרגמינן וזריז ית חמריה ובלע"ז סינגל"א 「והיא ארוכה של עץ」 ואינה מצויה אלא באשקלון.
+H3: בר"ג דפ' עושין פסין לביראות ‹עירובי' י"ח:› והעלה זרזי תאנים על בשרו.
+H4: בר"ג דשבת ‹ח':› אמר רב יהודה האי זירזא דקני רמא וזקפא אפי' כל היום כולו פטור.
+H5: ובר"ג דפ' מצות חליצה ‹יבמו' ק"א:› אמר רב כהנא הוה קאימנא קמיה דרב יהודה וא"ל סק תיב לזירזא דקני למלויי לפרסומי מילתא פי' משוי של קנים 「או」 חבילה של קנים.
+
+E1: *Zaraz*: In *Ha-kadur*, the twenty-third chapter of Kelim [Mishnah Kelim 23:2]: "These are impure as a seat: the Ashkelonite *zaraz*."
+E2: Explanation: a thing with which one saddles the donkey, as it is written: "and he saddled his donkey" [Gen 22:3], and we translate *ve-zariz yat ḥamareih*; and in the vernacular [Italian] *singla* ⚠4 [Kohut deletes: and it is a long one of wood], and it is found only in Ashkelon.
+E3: At the beginning of the Gemara of chapter *Osin passin la-bira'ot* [Eruvin 18b]: "And he put bundles (*zarzei*) of figs on his flesh."
+E4: At the beginning of the Gemara of Shabbat [Shabbat 8b]: "Rav Yehudah said: A bundle (*zirza*) of reeds that one threw down and it stood upright: even if all day long, he is exempt."
+E5: And at the beginning of the Gemara of chapter *Mitsvat ḥalitsah* [Yevamot 101b]: "Rav Kahana said: I was standing before Rav Yehudah, and he said to me: Go up, sit on the bundle of reeds, to complete [the court of five], to publicize the matter."
+E6: Explanation: a load of reeds, [Kohut deletes: or] a bundle of reeds.
+
+======== u7  (1 H, 1 E)
+H1: ☞ <<זָרִיז>> סלת זריז וערסן בעל הערוך גרס זריד.
+
+E1: (Mussafia's entry) *Zariz*: "Fine flour, *zariz* and grits": the author of the Arukh reads *zarid*.
+
+======== u8  (4 H, 3 E)
+H1: <<זַרְזִיר>> בס"ג דפ' החובל בחברו ‹ב"ק צ"ב: וכ"ה בחולי' ס"ה. ילק' תולדו' רמז קי"ז. ילק' שופטי' רמז ס"ז. וילקוט תהלי' רמז תשצ"ד ועיין ב"ר ר"פ ס"ה› לא לחנם הלך זרזיר אצל עורב אלא מפני שהוא מינו.
+H2: ובפ' אלו טרפות בגמ' סימני העוף ‹חולי' ס"ב.› עורב זה עורב .
+H3: . . למינו ‹ויק' י"א, ט"ו› להביא את הזרזירין.
+H4: — (א"ב מין עורב קטן ובנו"ג עורב העמקי).
+
+E1: *Zarzir*: At the end of the Gemara of chapter *Ha-ḥovel ba-ḥavero* [Bava Kamma 92b; Kohut also gives Ḥullin 65a, Yalkut Shimoni, Toledot 117 (on Sefaria remez 116), Judges 67 and Psalms 794, and Genesis Rabbah, beginning of section 65 (65:3)]: "Not for nothing did the starling (*zarzir*) go to the raven, but because it is of its kind."
+E2: And in chapter *Elu terefot*, in the Gemara on the signs of the bird [Ḥullin 62a]: "'Every raven … after its kind' [Lev 11:15]: to include the starlings."
+E3: (Benjamin [Mussafia] adds: a kind of small raven; and in the versions the reading is "the raven of the valley.")
+
+======== u9  (1 H, 2 E)
+H1: ☞ <<זַרְזִיר>> תענית 『ר"ה』 ירו' פ"ק ‹דנ"ז סע"א› בנוהג שבעולם זה מבקש לנצח זרזירו וזה מבקש לנצח זרזירו פי' המפרש המתאבק עמו.
+
+E1: (Mussafia's entry) *Zarzir*: Ta'anit [Kohut: read Rosh Hashanah], Yerushalmi, first chapter [Yerushalmi Rosh Hashanah 1:3]: "In the way of the world, this one seeks to make his *zarzir* win and that one seeks to make his *zarzir* win."
+E2: The commentator explained: the one who wrestles with him.
+
+======== u10  (6 H, 9 E)
+H1: <<זָרַח>> בפ"ד בשביעית ‹מ"ז› הפגים משהזריחו אוכל בהן פתו.
+H2: פי' הן התאנים שהתחילו לבשל מלשון ‹בראשי' ל"ב, ל"ב› ויזרח לו השמש.
+H3: 『בפ' גיד הנשה בגמ' ונוהג בבהמה』 ‹חולי' צ"א רע"ב ועיי' ירו' סוף פ"ח דסנהדר' דכ"ו ע"ג› וכי השמש לו לבדו זורחת והלא לכל העולם כולו זרחה וכו'.
+H4: ובפ' אלו הן הגולין בגמ' להיכן גולין ‹מכות י'.› מאי דכתיב ‹דברי' ד' מ"א› אז יבדיל משה שלש ערים בעבר הירדן מזרחה שמש א"ל הקב"ה למשה הזרח השמש לרוצחנין.
+H5: פי' עשה להם תקנה שיחיו וינצלו מיד גואל הדם.
+H6: א"ד הזרחת השמש לרוצחנין פי' התקנת להם שיחיו ויוצלו מיד גואל הדם.
+
+E1: *Zaraḥ*: In the fourth chapter of Shevi'it [Mishnah Shevi'it 4:7]: "Unripe figs, once they have begun to ripen (*mi-she-hizriḥu*), one eats them with his bread."
+E2: Explanation: these are the figs that have begun to ripen, from the term "and the sun rose (*va-yizraḥ*) for him" [Gen 32:32].
+E3: [Kohut adds: In chapter *Gid ha-nasheh*, in the Gemara on "And it applies to cattle" (Ḥullin 91b; see also Yerushalmi Sanhedrin, end of chapter 8 (8:8)):] "Did the sun shine for him alone?
+E4: Did it not shine for the whole world?" etc. And in chapter *Elu hen ha-golin*, in the Gemara on "Where do they go into exile?"
+E5: [Makkot 10a]: "What is it that is written: 'Then Moses set apart three cities across the Jordan, toward the sunrise' [Deut 4:41]?
+E6: The Holy One, blessed be He, said to Moses: Make the sun shine for the manslayers."
+E7: Explanation: make a provision for them that they may live and be saved from the blood avenger.
+E8: Some say: "You have made the sun shine for the manslayers."
+E9: Explanation: you have provided for them that they may live and be saved from the blood avenger.
+
+======== u11  (3 H, 3 E)
+H1: <<זַרְנִיךְ>> בס"ג דפ' כסוי הדם ‹חולין פ"ח סע"ב› וי"א אף הזרניך.
+H2: פי' בלע"ז אוריפימינטו ובל' ישמעאל זרניך.
+H3: — (א"ב כן שמו בל' ישמעאל והוא מין אשר בו צובעי' והוא סם המות).
+
+E1: *Zarnikh*: At the end of the Gemara of chapter *Kisui ha-dam* [Ḥullin 88b]: "And some say: also orpiment (*zarnikh*)."
+E2: Explanation: in the vernacular [Italian] *oripimento*, and in Arabic *zarnikh*.
+E3: (Benjamin [Mussafia] adds: So it is called in Arabic; it is a kind [of substance] with which dyers work, and it is a deadly poison.)
+
+======== u12  (6 H, 6 E)
+H1: <<זַרְנָק>> בר"ג דפ' המקבל שדה ‹ב"מ ק"ג:› מרא וזבילא דולא וזרנוקא דבעל הבית.
+H2: ובס"ג דפ' חזקת הבתים ‹ב"ב נ"ח.› א"ל זרנוקא אמר לנו.
+H3: ובפ' גט פשוט בגמ' כתוב בו מלמעלה מנה ‹שם קס"ז.› ואמרי לה קם אזרנוקא וכתב.
+H4: פי' חמת עשוייה מעור למלאות בו מים מן הבור.
+H5: כאובות חדשים ‹איוב ל"ב, י"ט› תרג' היך לגינין, לקינין, זרנוקין.
+H6: כי הייתי כנאד בקיטור ‹תהלי' קי"ט, פ"ג› תרג' הויתי היך זרניקא דתלי בקוטרא.
+
+E1: *Zarnak*: At the beginning of the Gemara of chapter *Ha-mekabbel sadeh* [Bava Metzia 103b]: "The hoe, the basket, the bucket and the water-skin (*zarnuka*) belong to the owner."
+E2: And at the end of the Gemara of chapter *Ḥezkat ha-battim* [Bava Batra 58a]: "He said to them: [It is] a water-skin (*zarnuka*) [that] she told us [of]" ⚠5.
+E3: And in chapter *Get pashut*, in the Gemara on "If above was written a *maneh*" [Bava Batra 167a]: "And some say: he stood on a water-skin and wrote."
+E4: Explanation: a skin bottle made of leather, to fill with water from the pit.
+E5: "Like new wineskins" [Job 32:19]: the Targum renders "like flasks, like bottles, like water-skins (*zarnukin*)."
+E6: "For I have become like a wineskin in the smoke" [Ps 119:83]: the Targum renders "I have become like a water-skin (*zarnika*) that hangs in the smoke."
+
+======== u13  (1 H, 1 E)
+H1: <<זָרַע>> דבר שזרעו כלה ‹נדרי' נ"ח:› כבר פירשנו בע' דבר.
+
+E1: *Zara'*: "A thing whose seed (*zar'o*) perishes" [Nedarim 58b]: we have already explained it in the entry *davar*.
+
+======== u14  (6 H, 10 E)
+H1: <<זְרוֹעַ>> בס"ג דפ' הזרוע והלחיים ‹חולי' קל"ד:› 『הזרוע כנגד היד』.
+H2: בתוספת דשבת בפ' הגוזז ‹פ"ט› מניין לזרוע שהוא יד שנאמ' ‹שופטי' ט"ו י"ד› ותהיינה העבותים אשר על זרועותיו, וכתיב ‹שם› 『וימסו』 אסוריו מעל ידיו.
+H3: ובילמדנו ריש פנחס ‹בתנחו' לי'› אתה למדת סניגורא על בני בלשונך טול את הלחי אתה כיוונת לנקיבת האשה והאיש טול את הקיבה, אתה ינעת בזרועך טול את הזרוע, אתה היית מטיל שלום בין אדם לחבירו אתה הוי מברך את בני בשלום שנא' ‹במדבי ו', כ"ו› ישא ה' פניו אליך וישם לך שלום.
+H4: אמר ר"ל הוא פנחס הוא אליהו א"ל הקב"ה אתה נתת שלום ביני ובין בני ישראל בעוה"ז אף לעתיד לבוא אתה הוא שעתיד ליתן שלום ביני ובין בני ישראל שנאמ' ‹מלאכי ג', כ"ג› הנה אנכי שולח לכם את אליהו הנביא וגו' ‹הובא בילק' ריש פינחס בשם מדרש, ועיי' רש"י לב"מ קי"ד: ד"ה לאו כהן מר›.
+H5: בר"ג דפרק אין דורשין בעריות ‹חגיג' י"ב:› וסערה תלויה בזרועו.
+H6: פי' הכל תלויה בגבורתו של הקב"ה והגבורה היא זרועו כדכתי' ‹תהלי' פ"ט, י"ד› לך זרוע עם גבורה.
+
+E1: *Zero'a*: At the end of the Gemara of chapter *Ha-zero'a ve-ha-leḥayayim* [Ḥullin 134b]: [Kohut adds: "The shoulder (*zero'a*) corresponds to the hand."] In the Tosefta of Shabbat, in chapter *Ha-gozez* [Tosefta Shabbat 9:15]: "Whence that the arm (*zero'a*) is the hand?
+E2: For it is said: 'And the ropes that were on his arms' [Judg 15:14], and it is written: 'and his bonds [Kohut adds: melted] from off his hands' [Judg 15:14]."
+E3: And in Yelamdenu, at the beginning of Pinḥas [not in the Tanhuma (so Kohut); Kohut: cited in the Yalkut, beginning of Pinḥas, in the name of a Midrash (the part from "Resh Lakish said" is in Yalkut Shimoni on the Torah 771), and see Rashi on Bava Metzia 114b]: "You taught advocacy for My children with your tongue: take the cheek.
+E4: You aimed at the belly of the woman and of the man: take the maw.
+E5: You toiled with your arm: take the shoulder (*zero'a*).
+E6: You used to put peace between a man and his fellow: you, bless My children with peace, as it is said: 'The Lord lift up His countenance to you and give you peace' [Num 6:26].
+E7: Resh Lakish said: Pinḥas is Elijah.
+E8: The Holy One, blessed be He, said to him: You gave peace between Me and the children of Israel in this world; also in the time to come you are the one who will give peace between Me and the children of Israel, as it is said: 'Behold, I send you Elijah the prophet,' etc. [Mal 3:23]."
+E9: At the beginning of the Gemara of chapter *Ein dorshin ba-arayot* [Ḥagigah 12b]: "And the storm-wind hangs on His arm."
+E10: Explanation: everything hangs on the might of the Holy One, blessed be He, and the might is His arm, as it is written: "Yours is an arm with might" [Ps 89:14].
+
+======== u15  (5 H, 5 E)
+H1: <<זֶרֶף>> בס"ג דפ' במה אשה ‹שבת ס"ז.› ובמסמר הצלוב דעבדי ליה לזרפא.
+H2: פי' צער שבא מחמת דם ואותו מקום שאוחז בו נעשה תפוח ודומה כדמות הדרוקין ולא כג' הדרוקנין ‹שבת ל"ג.› שג' הדרוקנין ישנן בכל גופו וזה אינו אלא במקום שאוחז בלבד ואותן ג' עושין להן דברים חמין לרפאותו.
+H3: ירוש' ‹שבת פ"ו ד"ח ע"ג› ובמסמר הצלוב טב לעבביתא.
+H4: בב"ר ‹פל"ד› קור וחום חמה ועבבית.
+H5: יש מפרשים זרפא יבלת ובלעז בירוק"א.
+
+E1: *Zeref*: At the end of the Gemara of chapter *Ba-meh ishah* [Shabbat 67a]: "And with a nail from the crucified, which they use for a *zirpa*."
+E2: Explanation: a pain that comes because of blood; the place that it seizes becomes swollen and is like the look of dropsy, but not like the three [kinds of] dropsy [Shabbat 33a], for the three dropsies are in the whole body, and this is only in the place that it seizes; and for those three one makes hot things to heal him.
+E3: Yerushalmi [Yerushalmi Shabbat 6:9]: "And a nail of the crucified is good for a blister (*avvavita*)."
+E4: In Genesis Rabbah [Genesis Rabbah 34:11]: "Cold and heat: the heat of the sun and blisters (*avvavit*)."
+E5: Some explain *zirpa* as a wart, and in the vernacular [Italian] *biruka*.
+
+======== u16  (5 H, 9 E)
+H1: <<זַרף>> בפ' ר"א אומר בגמ' אין עושין לה חלוק ‹שבת קל"ד.› ליקרעיה בשערתא .
+H2: . אבל בפרזלא לא משום דזריף.
+H3: ובס"ג דפ' בהמה המקשה ‹חולין ע"ז.› ומסרטו בעצם ומעלה ארוכה ודוקא עצם אבל פרזלא זריף ובפ' הערל בגמ' איזהו פצוע דכא מייתינן שערתא ומסרטינן ליה דוקא שערתא אבל פרזלא מיזרף זריף.
+H4: ובפ' אין מעמידין בגמ' מתרפאין ‹ע"ז כ"ח:› אבל ביד לא מ"ט דיד מיזרף זריף פי' מכביד החולי.
+H5: פ"א נגיעת היד קשה והיא שורפת.
+
+E1: *Zaraf*: In chapter *Rabbi Eli'ezer omer*, in the Gemara on "One may not make a sleeve for it" [Shabbat 134a]: "Let one tear it with a hair … but with iron not, because it aggravates (*zarif*)."
+E2: And at the end of the Gemara of chapter *Behemah ha-makshah* [Ḥullin 77a]: "He scratches it with a bone and it heals; and only a bone, but iron aggravates."
+E3: And in chapter *Ha-arel*, in the Gemara on "Who is one crushed?"
+E4: [Yevamot 76a]: "We bring a hair and scratch him with it; only a hair, but iron surely aggravates."
+E5: And in chapter *Ein ma'amidin*, in the Gemara on "One may be healed" [Avodah Zarah 28b]: "But not with the hand.
+E6: What is the reason?
+E7: The hand surely aggravates."
+E8: Explanation: it makes the illness heavier.
+E9: Another explanation: the touch of the hand is harsh, and it burns.
+
+======== u17  (2 H, 3 E)
+H1: <<זַרַף>> בפ"ק דע"ז בגמ' אין בונין ‹ע"ז י"ח רע"ב› חקקוה לדמותיה דר"מ בפיתחא דרומי אמרי כל דחזי ליה נזרפיה.
+H2: פי' יתפשנו ס"א נטרפיה.
+
+E1: *Zaraf*: In the first chapter of Avodah Zarah, in the Gemara on "One may not build" [Avodah Zarah 18b]: "They engraved the likeness of Rabbi Meir on the gate of Rome; they said: Whoever sees him, let him seize him (*nizrefeih*)."
+E2: Explanation: let him seize him.
+E3: Another version: *nitrefeih*.
+
+======== u18  (2 H, 3 E)
+H1: <<זָרַק>> בכתובות בס"ג דפ' הנושא את האשה ‹כתובו' ק"ג:› זרוק מרה בתלמידים כלומ' הטל אימתך עליהן.
+H2: בב"ר פ' פ"ז ‹ס"פ פ"ו וכ"ה בפ' נ"ג ובמד"ר פ"ב ובתנחומא בלק סי' י"ז וילק' וירא רמז צ"ה וילק' וישב רמז קמ"ה ילק' בלק רמז תשע"א› זרוק חוטרא לאוירא ועל עיקריה קאים כך לפי שכתוב ‹בראשי' כ"ט, י"ז› ורחל היתה יפת תואר ויפת מראה לפיכך ויהי יוסף יפה תואר ‹שם ל"ט, ו'›.
+
+E1: *Zarak*: In Ketubbot, at the end of the Gemara of chapter *Ha-nose et ha-ishah* [Ketubbot 103b]: "Cast (*zeruk*) bile among the students," that is to say: put your fear upon them.
+E2: In Genesis Rabbah, section 87 [Genesis Rabbah 86:6; Kohut: end of section 86; also Genesis Rabbah 53:15, "Midrash Rabbah, section 2" (not identified), Tanhuma, Balak 17, and Yalkut Shimoni on the Torah 95, 145 and 771]: "Throw a stick into the air, and it stands on its root.
+E3: So: because it is written 'And Rachel was of beautiful form and beautiful appearance' [Gen 29:17], therefore 'And Joseph was of beautiful form' [Gen 39:6]."
+
+======== u19  (2 H, 2 E)
+H1: <<זרק>> כמשק גבים שוקק בו ‹ישעי' ל"ג, ד'› תרג' ואזן במאני זיינא כמא דאזן בזירקתא.
+H2: — (א"ב פי' כלי מלחמה הנזרק נגד האויב כמו חץ חנית ואבן).
+
+E1: *Zarak*: "As the running to and fro of locusts he runs upon it" [Isa 33:4]: the Targum renders "and they arm themselves with weapons as one arms oneself with a *zirkata*."
+E2: (Benjamin [Mussafia] adds: Explanation: a weapon of war that is thrown at the enemy, such as an arrow, a spear or a stone.)
+
+======== u20  (3 H, 3 E)
+H1: <<זֶרֶת>> זו זרת ‹כתובו' ח': מנחו' י"א.› כבר פירשנו בע' אצבע.
+H2: בב"ר פ' ס"ד ‹ס"ג› ויתרוצצו הבנים, ובפסיקתא דזכור ‹בפסיקת' דר"כ צד כ"ג: חסר אבל הובא בשם הפסיקתא בילק' סוף תצא רמז תתקל"ח דף ש' ע"ב› זרתא מתיחא לקיבליה.
+H3: פירוש זרתו ואגרופו מתוח לנגדו.
+
+E1: *Zeret*: "This is the little finger (*zeret*)" [Ketubbot 5b; Menaḥot 11a]: we have already explained it in the entry *etsba*.
+E2: In Genesis Rabbah, section 64 [Genesis Rabbah 63:6; Kohut: section 63], on "And the children struggled" [Gen 25:22], and in the Pesikta of *Zakhor* [not in Pesikta de-Rav Kahana (so Kohut); cited in the name of the Pesikta in the Yalkut, end of Ki Tetse, 938]: "His little finger (*zarta*) was stretched out against him."
+E3: Explanation: his little finger and his fist were stretched out against him.
+
+======== u21  (7 H, 9 E)
+H1: <<זת>> בפ' האיש מקדש בו ובשלוחו בגמ' האומ' לאשה התקדשי לי בתמרה ‹קידושי' מ"ז.› בס"ג דפ' שבועת הפקדון ‹שבועו' ל"ח.› לא שנא כזית ולא שני כזית וכזית פרטא הוי ובס"ג דפ' שני בזבחי' ‹ל':› כזית כזית תנן או כזית וכזית תנן וכו'.
+H2: בפ' מי שמתו בגמ' העומדין בשורה ‹ברכו' כ'.› ובס"ג דפ' סדר תעניות האלו ‹כ"ד.› ובחלק בגמ' ד' הדיוטות ‹סנהד' ק"ו:› זתים שכבשן בטרפיהן.
+H3: פי' זו המשנה בעוקצין וראש הפרק הוא זתים שכבשן בטרפיהן טהורים לפי שלא כבשן אלא למראה ‹עוקצין פ"ב מ"א› והיה אומר לתלמידיו הויות דרב ושמואל קחזינא הכא כלומ' הלכה קשה היא וצריכה יגיעה כמו הויות דרב ושמואל כולהו תנויי בנזיקין הוה.
+H4: פי' באותן הדורות לא היו יגעים אלא בדברים הקשים אבל השאר פשוטים היו להם ולא היו צריכין לטרוח בהן.
+H5: פי' אחר זתים שכבשן בטרפיהן ונגע שרץ לטרפיהן שהן חוץ לקדירה לא טימא למה שבקדירה האשה שכובשת ירק בקדירה ותולה ממנה ירק חוץ לקדירה ונגע בה שרץ אין מטמא למה שבקדירה ‹עיי' טהרות פ"ב מ"א›.
+H6: מתנינן בעוקצין י"ג מתיבתא פי' י"ג אפי, ס"א מתיכתין ומפרשין עניינים.
+H7: — (א"ב ערך זית הוא נכון).
+
+E1: *Zat*: In chapter *Ha-ish mekaddesh bo u-vi-shluḥo*, in the Gemara on "One who says to a woman: Be betrothed to me with this date" [Kiddushin 47a], [and] at the end of the Gemara of chapter *Shevu'at ha-pikkadon* [Shevu'ot 38a]: "It makes no difference [whether he said] 'an olive's bulk (*ke-zayit*), an olive's bulk' or 'an olive's bulk and an olive's bulk': it is a specification."
+E2: And at the end of the Gemara of the second chapter of Zevaḥim [Zevaḥim 30b]: "Did we learn 'an olive's bulk, an olive's bulk', or did we learn 'an olive's bulk and an olive's bulk'?" etc. In chapter *Mi she-meto*, in the Gemara on "Those who stand in the row" [Berakhot 20a], and at the end of the Gemara of chapter *Seder ta'aniyyot elu* [Ta'anit 24a–b], and in *Ḥelek*, in the Gemara on "Four commoners" [Sanhedrin 106b]: "Olives (*zetim*) that one pickled with their leaves."
+E3: Explanation: this is the Mishnah in Uktsin, and the head of the chapter is: "Olives that one pickled with their leaves are clean, for he pickled them only for the look" [Mishnah Uktsin 2:1]; and he used to say to his students: "The discussions of Rav and Shemuel I see here," that is to say: it is a hard halakhah and needs toil like the discussions of Rav and Shemuel.
+E4: "All their learning was in Nezikin."
+E5: Explanation: in those generations they toiled only over the hard matters, but the rest was plain to them and they did not need to labor over it.
+E6: Another explanation: olives that one pickled with their leaves, and a creeping thing touched their leaves, which are outside the pot: it did not make what is in the pot impure; a woman who pickles vegetables in a pot, and a vegetable hangs from it outside the pot, and a creeping thing touched it: it does not make impure what is in the pot [see Mishnah Tohorot 2:1].
+E7: "We learn in Uktsin thirteen *metivta*."
+E8: Explanation: thirteen ways; another version: *metikhtin* ⚠6, and they explain it as topics.
+E9: (Benjamin [Mussafia] adds: The entry *zayit* is the correct one.)
+
+======== u22  (2 H, 2 E)
+H1: <<זתא>> בנדה בפ' האשה ‹ס"א:› מי רגלים נתר ובורית.
+H2: גמרא ‹שם ס"ב.› מאי בורית זיתא.
+
+E1: *Zata*: In Niddah, in chapter *Ha-ishah* [Niddah 61b]: "Urine, natron and *borit*" [Mishnah Niddah 9:6].
+E2: The Gemara [Niddah 62a]: "What is *borit*? *Zita*."
+
+======== u23  (4 H, 5 E)
+H1: <<זִיתוּם>> בפ' כיצד מברכין בגמ' חוץ מן היין ‹ברכו' ל"ח.› ובפ' אחרון דשבת בגמ' מהלקטין ‹שבת קנ"ו.› ושוין שבוחשין את השתות בשבת ושותין זיתום המצרי.
+H2: ובפ' אלו עוברין בפסח ‹פסחי' פ"ג מ"א דף מ"ב.› חומץ האדומי וזיתום המצרי.
+H3: גמרא ‹שם:› מאי זיתום המצרי תני רב יוסף תילתא שערי תילתא קורטמי ותילתא מלחא.
+H4: — (א"ב פי' בל"י ורו' מן שכר שעורים).
+
+E1: *Zitum*: In chapter *Keitsad mevarekhin*, in the Gemara on "Except for wine" [Berakhot 38a], and in the last chapter of Shabbat, in the Gemara on "One may cut up" [Shabbat 156a]: "And they agree that one may stir the *shetitah* on the Sabbath and drink Egyptian *zitum*."
+E2: And in chapter *Elu overin ba-pesaḥ* [Mishnah Pesaḥim 3:1; Pesaḥim 42a]: "*Ḥomets ha-adomi* [Idumaean vinegar] and Egyptian *zitum*."
+E3: The Gemara [Pesaḥim 42b]: "What is Egyptian *zitum*?
+E4: Rav Yosef taught: a third barley, a third safflower and a third salt."
+E5: (Benjamin [Mussafia] adds: Explanation: in Greek and in Latin; [a drink] of barley beer.)
+
+======== u24  (1 H, 2 E)
+H1: נסדר ערך שביעי, תהלה לצור ישעי, נחוץ ינחצני במהירות, שמיני לערוך בזהירות.
+
+E1: The seventh entry is arranged; praise to the Rock of my salvation.
+E2: May the Urgent One urge me on with speed, to arrange the eighth with care.

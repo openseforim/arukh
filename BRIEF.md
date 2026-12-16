@@ -1,36 +1,44 @@
-# Brief: the *Arukh* reader, one letter (or part of a letter) per part
+# Brief: the *Arukh* reader, one part (a letter, or a run of pages of a letter)
 
-Written for the pilot (part 1, the letter ו, 15-Dec-2026) and revised after it the same day. For a new part, replace
-the leaves, the part number and the letter below; the rules stay. Paths for part 1 are kept as the example.
+First written for part 1 (the letter ו, 15-Dec-2026); made general on 16-Dec-2026, when the work went on to the
+other letters. The rules are the same for every part. **The task message gives the values of this part:** the part
+number `NN`, the letter and its key in Sefaria's file, the leaves `FIRST`–`LAST`, and where the part begins and ends.
+The plan of the parts and the state of each: `README.md`. Lessons of the earlier parts: `data\REVIEW.md`.
 
 Work: Nathan ben Jehiel of Rome, *Sefer he-Arukh* (finished 1101), the first great dictionary of the Talmud and
-Midrash. Base: Alexander Kohut's critical edition, *Aruch Completum* (*Arukh ha-Shalem*), vol. 3, Vienna 1882
-(scan: archive.org `arukh-hashalem-vienna-1892-images`, all 8 volumes in one item, public domain).
+Midrash. Base: Alexander Kohut's critical edition, *Aruch Completum* (*Arukh ha-Shalem*), 8 vols., Vienna 1878–92,
+public domain. Root of the reader: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\` (all paths below are from it,
+if they do not start with a drive letter).
 
 ## The scan and the pages
 
-- **Read from the 600-dpi HebrewBooks pages first** (lesson of the pilot: on the archive.org images the vowel points
-  of 7 of 24 headwords were misread, one with a missing letter). HebrewBooks has Kohut's volumes as 1-bit PDFs; the
-  table of which PDF has which letters is in `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\RESEARCH.md`
-  (PDFs in `C:\Users\ezrab\Downloads\Hebrewbooks_org_<id>.pdf`). Render the pages of the part with pymupdf at their
-  native resolution into `D:\Claude\judaica\openseforim-scans\scans\arukh\hb\leaf_<leaf>_hb.png` (part 1: leaves
-  1086–1094 = PDF 51750, page index 255–263). Read the headwords, their points, Kohut's references and every small or
-  worn letter from these pages. Before you start, check one page: the printed page number must match the leaf.
-- archive.org page images (1171 × 1940; colour; the scan panel of the reader uses them; good for layout):
-  `D:\Claude\judaica\openseforim-scans\scans\arukh\img\leaf_1086.jpg` … `leaf_1094.jpg` (part 1). The letter ו is leaves
-  1086 (title box "אות הוי"ו", top of page) to 1094 (the ז starts on 1095). Leaves 1085 and 1095 are there for the
-  ends.
-- Raw OCR of archive.org (Tesseract, Hebrew only), as a draft: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\work\ia_ocr_1084-1095.json`
-  (key = leaf). About 95% of Hebrew words right; foreign words are noise; columns are in the right order (right
-  column first). Never trust it without the image.
-- To enlarge: `py -3.13 -I -c` with PIL (`Image.open(...).crop((x0,y0,x1,y1)).resize(...)`), write crops to
-  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\work\crops\`. Read at most ~8 images per turn.
-- Second witness: Sefaria's text (a 19th-century popular print, Lublin, with Mussafia's additions inline and a
-  German gloss in Hebrew letters after each headword), `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria\Reference\Sefer HeArukh.json`,
-  key `text["Letter Vav"]` (26 items). Use it to check a doubtful reading of Nathan's words; the scan decides.
-  In the report, give for each row the number of the same entry in Sefaria's list (`text["Letter …"][n-1]`, so entry
-  n), or "none"; the build links each entry to Sefaria from that list (`SEFARIA` in `scripts\config.py`). Kohut's
-  order differs from Sefaria's in places (part 1: ותס = Sefaria's ותש, at the end of the letter).
+- A **leaf** is the leaf number of the archive.org item (`arukh-hashalem-vienna-1892-images`); the reader's page
+  marks use it (`{page:l1095}`). The printed page number of each leaf is in `data\pages.json`.
+- **Read from the 600-dpi HebrewBooks pages** (lesson of part 1: on the archive.org images the vowel points of 7 of
+  24 headwords were misread). They are rendered already (`scripts\prep_part.py`):
+  `D:\Claude\judaica\openseforim-scans\scans\arukh\hb\leaf_<leaf>_hb.png` (about 4450 × 6800 px, grey; too large to
+  read whole). Cut pieces with
+  `py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\scripts\crop.py" <leaf> <left> <top> <right> <bottom> [name]`
+  (percent of the page; writes `data\work\crops\<name>.png`). A page has two columns; a good piece is one column,
+  a quarter of the page high (`50 0 100 27` is the top of the right column; let the pieces overlap by a few lines).
+  Read at most ~8 images per turn. Begin each name with `pNN_`, because other agents write crops in the same folder.
+  Read the headwords, their points, Kohut's references and every small or worn letter from these pieces. Before
+  you start, look at the top of one page: the printed page number must match `data\pages.json`.
+- **Draft:** the text layer of the PDF, `data\work\hb_text\l<leaf>.txt` (one word per line; right column first, but
+  check; about 90% of the Hebrew words right; points lost; it also has Kohut's notes and entries, which you leave
+  out). Never trust it without the image.
+- **Second witness:** Sefaria's text (a 19th-century popular print, Lublin, with Mussafia's additions inline and a
+  German gloss in Hebrew letters after each headword),
+  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria\Reference\Sefer HeArukh.json`, key
+  `text["Letter …"]` (the task message gives the key; item 1 of each letter is only the letter's title). Use it to
+  find the entries, to type Nathan's words faster, and to check a doubtful reading; **the scan decides**, word by
+  word: Kohut's text differs from Sefaria's in wording, in the order of the entries and in the spelling.
+- **Where a part begins and ends**, when a letter has more than one part: the part begins with the first entry
+  **of Nathan or Mussafia that starts** on leaf `FIRST` (the end of an entry that began on the leaf before belongs
+  to the part before), and it ends with the entry that starts last on leaf `LAST`, **followed to its end** on the
+  next leaf or leaves (their pages are rendered too). The task message says if the part is the first of the letter
+  (then it begins with the heading block) or the last (then it ends with the closing rhyme of the letter, if Kohut
+  prints one in Nathan's type).
 
 ## The layers on Kohut's page, and what goes into the reader
 
@@ -50,29 +58,42 @@ The test is the type size and the marks, not the content.
 
 ## Files to write (only these)
 
-1. `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\he\part-01.he.txt`, UTF-8. One block per row, a blank line between blocks:
-   - first block: `# אות הוי"ו` (the heading, as in the title box).
+`NN` is the part number in two digits.
+
+1. `data\he\part-NN.he.txt`, UTF-8. One block per row, a blank line between blocks:
+   - only in the first part of a letter, the first block: the heading, as in the title box, e.g. `# אות הוי"ו`.
    - then one block per entry, in the order of the print. The block starts with the headword between `<<` and
      `>>`, with the points as printed (if the headword has none, none). Then Nathan's text as printed: spelling,
      abbreviations, gershayim (use `"` and `'`), the print's punctuation (`:` `.` `,`). Mussafia's `(א"ב …)` in
      place. Kohut's references as `‹נדרים ח' רע"ב›` in place (no parentheses inside the ‹ ›).
-   - A page start: `{page:l1087}` at the exact place where leaf 1087 begins (it can fall inside an entry). The first
-     entry block of the letter starts with `{page:l1086} `. Do not mark column changes.
+   - A page start: `{page:l1087}` at the exact place where leaf 1087 begins (it can fall inside an entry). If the
+     first entry of the part starts at the top of leaf `FIRST`, or the part is the first of its letter, the first
+     entry block starts with `{page:lFIRST} `; if leaf `FIRST` starts with the end of an older entry (or with
+     Kohut's material that belongs to it), the part has no mark for leaf `FIRST`. A leaf on which only Kohut's
+     material stands still gets its mark, at the start of the next entry block. If your last entry runs on to the
+     next leaf, mark that leaf too. Do not mark column changes.
    - Lines can be broken anywhere inside a block (they are joined with a space).
    - A word cut by a line end in the print: join it.
-2. `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\en\part-01.en.txt`: the English, one block per Hebrew block, same
-   order, same count (the heading too: `The Letter Vav`).
-3. `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\en\part-01.notes.json`: `{"1": {"he": "<the Hebrew words>", "note": "<why uncertain>"}, ...}`
+2. `data\en\part-NN.en.txt`: the English, one block per Hebrew block, same order, same count (the heading too:
+   `The Letter Vav`).
+3. `data\en\part-NN.notes.json`: `{"1": {"he": "<the Hebrew words>", "note": "<why uncertain>"}, ...}`
    for each ⚠n in the English. `{}` if none.
-4. `C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\data\work\pages.json`: `{"l1086": "<printed page number as printed, e.g. 'קפ\"ט' or '189'>", ...}`
-   for leaves 1086–1094, read from the top of each page; `""` where the page shows none. Note also the volume
-   ("חלק שלישי") if the page shows it.
-5. The report, as your **final message** (a subagent cannot write report files here): what you did; the Kohut entries and notes left out
-   (headword, leaf); the places where Kohut's text and Sefaria's differ in Nathan's words (only real differences of
-   wording, not spelling), with your reading; doubtful readings; Kohut's ( ) and [ ] corrections (leaf, words);
-   the Sefaria entry number of each row; typical OCR errors you met.
+4. `data\sefaria\part-NN.json`: `{"section": "Letter Zayin", "rows": {"2": 2, "3": 3, …}}`: for each entry row
+   (row = number of the block in the file, from 1), the number of the same entry in Sefaria's list
+   (`text["Letter …"][n-1]` is entry n). Leave a row out if Sefaria has no such entry. Match by the headword **and**
+   the first words, not by position.
+5. The report, as your **final message** (a subagent cannot write report files here): what you did; the first and
+   the last headword of the part, and the leaf and the words where it stops; the Kohut entries left out (headword,
+   leaf; one line per leaf is enough); the places where Kohut's text and Sefaria's differ in Nathan's words (only
+   real differences of wording, not spelling), with your reading; doubtful readings; Kohut's ( ) and [ ]
+   corrections (leaf, words); references of Kohut that did not match and what you gave; references not checked;
+   typical errors of the draft text. **A list of every work cited (by Nathan, Mussafia or Kohut's reference) whose
+   text you did not find in `corpora\sefaria\`**, with the headword that cites it and the reference as printed: the
+   editor keeps the running list `data\MISSING-SOURCES.md` (works not on Sefaria, or not yet on the disk).
 
-Do not run git, do not build the site, do not write other files (crops in `data\work\crops\` are fine).
+Do not run git, do not build the site, do not write other files (crops in `data\work\crops\` and small scripts in
+`data\work\` with a name that begins `pNN_` are fine). Other agents work on other parts at the same time: do not
+touch their files.
 
 ## The English
 
@@ -144,9 +165,13 @@ Do not run git, do not build the site, do not write other files (crops in `data\
 
 ## Check before you finish
 
-- Count: the number of blocks in the two text files is the same (`py -3.13 -I -c` with a split on blank lines).
-- Each `{page:l…}` from l1086 to l1094 appears once, in order.
-- Every ⚠n has a note.
-- Search the English for "Ishmael", "Edom", "holy tongue": none should remain unless the text asks what the name means.
-- Every block of an entry starts with `*Transliteration*:` (or `(Mussafia's entry) *…*:`).
-- No short reference forms remain: search the English for `[b. `, `[m. `, `[y. `.
+Run `py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\scripts\check_part.py" NN` and read all of its
+output. It must show:
+
+- the same number of blocks in the two text files, and each headword beside the start of its English block;
+- the page marks in order, with no leaf missing between the first and the last;
+- every ⚠n with a note;
+- no "Ishmael", "Edom", "Hagar", "holy tongue" (unless the text asks what the name means);
+- every entry block starting with `*Transliteration*:` (or `(Mussafia's entry) *…*:`);
+- no short reference forms (`[b. `, `[m. `, `[y. `), and balanced `‹ ›` and parentheses;
+- the Sefaria rows pointing at entries that exist, each headword beside Sefaria's.

@@ -1,4 +1,9 @@
-# Review notes: part 1 (the letter ו), 15-Dec-2026
+# Review notes
+
+The letter ו (part 1) is first; the letter ז (parts 2–8) follows at the end. Works that Nathan cites and that are
+not in our texts: `MISSING-SOURCES.md`.
+
+# Part 1 (the letter ו), 15-Dec-2026
 
 From the report of the agent that read and translated the part (Opus, about 274,000 tokens, 22 minutes), with
 the editor's checks. Open decisions are at the end.
@@ -101,3 +106,74 @@ lost; on leaf 1088 the two columns are mixed line by line; Greek, German and Ara
 2. The closing rhyme (row 26): keep (now) or drop.
 3. DECIDED 15-Dec-2026 (owner): "Latin" for Mussafia's לשון רומי (his glosses are Latin: valeo, vah, vae, velum); Nathan's בלע"ז = Italian.
 4. Kohut's entries (marked *) and notes: left out (now). Add later as a separate layer?
+
+
+# Parts 2–8 (the letter ז), 16-Dec-2026
+
+## What the parts have
+
+| Part | Leaves | Kohut pp. | Rows | Entries |
+|---|---|---|---|---|
+| 2 | 1095–1104 | 262–271 | 26 | the heading; זאזא … זגדוס |
+| 3 | 1105–1114 | 272–281 | 37 | זגתא … זט |
+| 4 | 1115–1124 | 282–291 | 22 | זיטא … זכר |
+| 5 | 1125–1134 | 292–301 | 32 | זכורו … זמית |
+| 6 | 1135–1143 | 302–310 | 24 | זן … זף |
+| 7 | 1144–1154 | 311–321 | 25 | זיף … זריד |
+| 8 | 1154–1160 | 321–327 | 24 | זרד … זיתום; the closing rhyme (it spells נתן) |
+
+188 entries. `scripts/check_joins.py ז`: every entry of Sefaria's list of the letter (2–190) has a row, but for 153
+(Kohut prints זקן as one entry; Sefaria cuts it in two). Kohut's order differs from Sefaria's in a few places
+(זיינקי / זייפן, זנם / זונין, זהיין / זהב, זוו). Mussafia's own entries (☞): 23.
+
+## Method, and what it cost
+
+One agent per part read the pages and translated (Opus; 370,000–570,000 tokens and 14–20 minutes each); a second
+agent that had not made the part reviewed it, compared the quotations with the corpus, corrected the faults and
+wrote the sentence alignment (185,000–240,000 tokens, 5–11 minutes each). All agents of a kind ran at the same time.
+The whole letter: about 4.6 million subagent tokens.
+
+Faults that the reviewers corrected, by type:
+
+| Type | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|
+| Sense | 4 | 4 | 6 | 2 | 6 | 8 | 3 |
+| Quotation bounds, missing verse reference | 1 | 1 | 5 | 1 | 2 | 0 | 1 |
+| Wrong or incomplete reference | 0 | 3 | 1 | 1 | 0 | 1 | 7 |
+| Term, transliteration | 0 | 5 | 2 | 1 | 0 | 2 | 0 |
+| Omission | 1 | 0 | 1 | 0 | 0 | 0 | 1 |
+| Hebrew transcription | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
+
+So the review pass is needed (2 to 8 faults of sense in each part, most of them short Aramaic phrases read without
+their context in the Talmud, as in part 1), and the transcription from the 600-dpi pages is sound (4 corrections
+in 188 entries; in part 7 the reviewer looked at 8 doubtful places on the archive.org images and found the
+Hebrew right each time).
+
+**Nathan and Rabbenu Ḥananel.** With Rabbenu Ḥananel's commentary on the disk (fetched 16-Dec-2026), the reviewer of
+part 7 found Nathan's explanations word for word, or nearly, in Rabbenu Ḥananel on Sanhedrin 42a and 30b, Yoma 47a
+and 72b and Rosh Hashanah 18a, and in part 6 on Sanhedrin 49a; Rabbenu Gershom on Menaḥot 41a and Bekhorot 44a is
+close. Two readings of Kohut's text differ from Rabbenu Ḥananel's in one letter (השבטים / עשבים, רבתי / דבתי):
+places to look at again. Every later part: compare Nathan's "פי'" with these two commentaries.
+
+## The gap in the HebrewBooks PDF
+
+The PDF of vol. 3 (51750) has no pp. 313–320. The agent of the last part found it from the printed page numbers:
+the planned leaves 1146–1152 were pp. 321–327. The eight pages were saved from archive.org (leaves 1146–1153,
+2342 px wide) and read from those images (part 7, rows 8–25); their vowel points are less sure than the others.
+The last part was cut in two (7 and 8), and the leaf numbers after the gap were corrected. Lesson, now in the README:
+compare the printed page numbers with the leaves before the parts of a letter are planned.
+
+## Open points for the editor
+
+- **זגדוס / זגדום.** Part 2 has the headword זָגְדּוֹס (Kohut's print, as the maker read it); the reviewer of part 3
+  read a final mem in the same word inside the entry זוו and changed it there to זגדום (the Bavli has זגדום).
+  Samekh and final mem are alike in this type; one of the two places is misread. Look at both on the scan.
+- **Names:** "Rabbi Yishma'el" in part 5, "Ishmael ben Piabi" in part 4; "Samuel" in part 4, "Shemuel" in part 1.
+  Choose one form for each and add it to the term list of the brief.
+- **The two entries ז** (part 3, rows 31–32): the print has the letter ז and Kohut's "(זז)"; the headword is `<<ז>>`
+  and the English *Zaz*.
+- **ב and כ** are alike in the small type of leaves 1154–1160: read by the sense (ובריש, ובס"ג).
+- The notes ⚠ of each part: 55 in the letter; the readings that only a better scan or a manuscript can settle are
+  marked there.
+- Kohut's quotation marks „…" around the words that Nathan takes from Rabbenu Ḥananel and Rabbenu Gershom are not
+  kept (they clash with the gershayim). They are Kohut's source criticism: a later layer could show them.

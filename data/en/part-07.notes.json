@@ -1,0 +1,46 @@
+{
+ "1": {
+  "he": "וכזיקות בערתם",
+  "note": "The print reads וכזיקות (kaf), checked on the 600-dpi scan; the verse (Isa 50:11) and Sefaria's text have ובזיקות. Rendered by the verse ('and among the firebrands')."
+ },
+ "2": {
+  "he": "כמו נד תר\"י 『א'』 זיקא … 『תר\"י א'』 זיקין דמיא",
+  "note": "Kohut's תר\"י א' = Targum Yerushalmi I (Pseudo-Jonathan). In the text on disk Pseudo-Jonathan has כזיקין (plural) at Exod 15:8, and at Gen 21:14 קרווא דמיא; זיקין דמיא is in neither Pseudo-Jonathan nor the Fragment Targum on disk (Sefaria's Fragment Targum lacks both verses)."
+ },
+ "3": {
+  "he": "בפ' ד' דנדרים",
+  "note": "Nedarim 28b stands in the third chapter, Arba'ah nedarim; the print's ד' is read as the chapter's name ('Four'), not as its number."
+ },
+ "4": {
+  "he": "בס\"ג דפ' דיני ממונות בג' זה בורר",
+  "note": "The words זה בורר are in spaced type with Kohut's footnote 5: 'so in the manuscripts of the Arukh' (checked on the archive.org image). 'Dinei mamonot bi-sheloshah' is the name of the first chapter of Sanhedrin, but the passage is Sanhedrin 30b, in the third chapter, Zeh borer; rendered 'in the third, Zeh borer'. The explanation that follows is R. Ḥananel's (Rabbeinu Chananel on Sanhedrin 30b on disk: מסכתא נזיקין משנה חיצונה שהיה שונה אותה קרנא שם חכם ידוע ומפורש בשני דייני…)."
+ },
+ "5": {
+  "he": "עד שנעשה זקן דיי",
+  "note": "The print reads דיי (checked on the archive.org image); Sefaria's text has זקן דין. R. Ḥananel on Sanhedrin 42a (on disk), Nathan's source here word for word, also has זקן דיי: read as דיי 'enough!'. R. Ḥananel has 'כמו זקן גדול'; Kohut prints only כמו זקן (checked)."
+ },
+ "6": {
+  "he": "עד שנתברר כאור",
+  "note": "The print reads כאור; Sefaria's Arukh and, by Kohut's footnote, the manuscript of R. Ḥananel read לאור ('to the light'). R. Ḥananel on Sanhedrin 42a on disk (Sefaria's text) has כאור, as the print."
+ },
+ "7": {
+  "he": "בפ\"ב בעדיות ‹מ\"י›",
+  "note": "The print reads בפ\"ב (checked); the mishnah is Eduyot 3:10 in Sefaria's numbering (Sefaria's Arukh: עדיות פ\"ג). Kohut's מ\"י gives only the mishnah."
+ },
+ "8": {
+  "he": "「בפ\"ק דר\"ה … 『המבין לכל מעשיהם』」",
+  "note": "Kohut prints the whole Rosh Hashanah passage in parentheses in Nathan's type; his note says it is not in place and was added by a copyist. Kept and translated as printed."
+ },
+ "9": {
+  "he": "「כאן וכאן」 『צ\"ל כך וכך』",
+  "note": "Kohut deletes כאן וכאן and adds 'read: כך וכך'; the Bavli (Bava Metzia 94a) has כך וכך … זוקתא. The English follows Kohut's reading."
+ },
+ "10": {
+  "he": "<<זֶר>>",
+  "note": "The points of the headword are worn on the archive.org image (the HebrewBooks PDF lacks this page); read as segol, uncertain. Kohut's etymology: זור, 'to be loathsome'. Numbers Rabbah: Kohut's פ\"ז = Sefaria's 7:4."
+ },
+ "11": {
+  "he": "「טרגים」 『וצריך להיות טרגוס』",
+  "note": "Kohut's correction in Nathan's type: delete טרגים, 'it should be טרגוס'. The Bavli on disk (Berakhot 37a) has טרגיס."
+ }
+}

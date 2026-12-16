@@ -1,0 +1,330 @@
+# Part 7: the letter ז
+# Write the alignment to part-07.align.txt (see scripts/seg_align.py)
+
+======== u1  (1 H, 1 E)
+H1: ☞ <<זִיף>> תרגום ויצר אותו בחרט ‹שמות ל"ב, ד'› וצר יתיה בזיפא.
+
+E1: (Mussafia's entry) *Zif*: The Targum renders "and he fashioned it with a graving tool" [Exod 32:4] as *ve-tsar yateih be-zifa*.
+
+======== u2  (1 H, 2 E)
+H1: ☞ <<זִיף>> מסכת בכורות פרק מומין אלו ‹מ"ד.› לופין דנפישי זיפיה עיי"ע לפן.
+
+E1: (Mussafia's entry) *Zif*: Tractate Bekhorot, chapter *Mumin elu* [Bekhorot 44a]: "*Lufin*: one whose eyelashes (*zifeih*) are many."
+E2: See the entry *lafan*.
+
+======== u3  (1 H, 2 E)
+H1: ☞ <<זַפְלָא>> תרגום בפסוק והשתיה כדת ‹אסתר שני א', ח'› זיפלן זוזין. פירוש מטבע.
+
+E1: (Mussafia's entry) *Zafla*: The Targum on the verse "And the drinking was according to the law" [Esth 1:8; Targum Sheni]: *zifelan zuzin*.
+E2: Explanation: a coin.
+
+======== u4  (3 H, 6 E)
+H1: <<זָפָק>> בפרק אלו טרפות ‹חולין נ"ו:› ניקב הזפק.
+H2: ובס"ג דפ' קדשי קדשים בזבחים ‹ס"ה.› ת"ר בספרא בפרשת העוף ‹פרק ח' ס"פ ז'› והסיר את מראתו ‹ויקרא א', ט"ז› זה הזפק יכול יקוב בסכין ויטלנו ת"ל בנוצתה נוטלה ונוטל את הנוצה אבא יוסי אומר נוטלה ונוטל את הקרקבן עמה דבי ר' ישמעאל תנא בנוצתה בנוץ שלה קודרה בסכין כמין ארובה.
+H3: — (א"ב תרג' מראתו בנצתה ‹ויקרא שם› זפקיה באוכליה).
+
+E1: *Zafak*: In chapter *Elu terefot* [Ḥullin 56b]: "If the crop (*zefek*) is pierced."
+E2: And at the end of the Gemara of chapter *Kodshei kodashim*, in Zevaḥim [Zevaḥim 65a]: "Our Rabbis taught in the Sifra, in the section on the bird [Sifra, Vayikra Dibbura de-Nedavah 7:9]: 'And he shall remove its crop' [Lev 1:16]: this is the crop.
+E3: One might think that he pierces it with a knife and takes it out; Scripture says: 'with its feathers': he takes it and takes the feathers [with it].
+E4: Abba Yose says: he takes it and takes the gizzard with it.
+E5: The school of Rabbi Yishma'el taught: 'with its feathers', with its plumage: he cuts it out with a knife like a kind of window."
+E6: (Benjamin [Mussafia] adds: The Targum renders "its crop with its feathers" [Lev 1:16] as *zefkeih be-ukhleih*, "its crop with its food.")
+
+======== u5  (4 H, 4 E)
+H1: <<זָפֶת>> בפ' במה מדליקין ‹שבת כ':› לא בזפת ולא בשעוה.
+H2: ובס"ג דפ"ק דשבת ‹ט"ו:› אלמא תנן באלו חוצצין פ"ט במקואות ‹מ"ח› אלו חוצצין בכלים הזפת והמור בכלי זכוכית, מטפחת של זפתין ושל יוצרין ושל מפסלי אילנות אין חוצצין ר' יהודה אומר אף של קייצין.
+H3: פי' סודר שמשימין על בגדיהן הזפתין כדי לשמרן ושל קייצים לוקטי קוצין.
+H4: ויש מפרשין קייצין מקייצי פירות.
+
+E1: *Zafet*: In chapter *Ba-meh madlikin* [Shabbat 20b]: "Not with pitch (*zefet*) and not with wax."
+E2: And at the end of the Gemara of the first chapter of Shabbat [Shabbat 15b]: "Why then have we learned in *Elu ḥotsetsin*, the ninth chapter of Mikva'ot: These interpose in vessels: pitch and myrrh in glass vessels" [Mishnah Mikva'ot 9:5]; "the cloth of the pitch-workers (*zappatin*), of the potters and of the tree-pruners does not interpose; Rabbi Yehudah says: also that of the *kayyatsin*" [Mishnah Mikva'ot 9:7].
+E3: Explanation: a cloth that the pitch-workers put on their garments to protect them; and that of the *kayyatsim*: the gatherers of thorns (*kotsin*).
+E4: And some explain *kayyatsin* from those who dry summer fruit (*mekayytsei perot*).
+
+======== u6  (6 H, 8 E)
+H1: <<זִק>> בפרק הרואה ‹ברכות נ"ד.› על הזיקין ועל הזועות.
+H2: גמרא ‹שם נ"ח:› מאי זיקין כוכבא דשביט ובל' ארמית ניצוצי אש זיקוקין דנור.
+H3: פי' רב האי ז"ל אש שמקדחת למעלה ונראה לה אור כענין שנאמ' ‹ישעיה נ', י"א› קודחי אש מאזרי זיקות 『וגו'』 וכזיקות בערתם.
+H4: והעמודין של אש שנראה מלמעלה חיבין לברך עליהן ברוך שכחו וגבורתו מלא עולם.
+H5: ושביט שהוא עומד כשבט כדכתיב ‹במדבר כ"ד, י"ז› דרך כוכב מיעקב וקם שבט מישראל.
+H6: — ובגמ' דפ' ראשית הגז ‹חולין קל"ז:› ונפקין זיקוקין דנור מפומיה דרב לפומיה דר'.
+
+E1: *Zik*: In chapter *Ha-ro'eh* [Mishnah Berakhot 9:2; Berakhot 54a]: "Over shooting stars (*zikin*) and over earthquakes."
+E2: The Gemara [Berakhot 58b]: "What are *zikin*?
+E3: A comet (*kokhva de-shavit*)."
+E4: And in Aramaic, sparks of fire are *zikukin di-nur*.
+E5: Rav Hai, of blessed memory, explained: a fire that flares up above, and light is seen from it, as in the matter of which it is said: "who kindle a fire, who gird themselves with firebrands (*zikot*) [Kohut adds: etc.]; and among ⚠1 the firebrands you have kindled" [Isa 50:11].
+E6: And over the pillars of fire that are seen above one must bless: "Blessed is He whose strength and might fill the world."
+E7: And *shavit* is one that stands like a rod (*shevet*), as it is written: "A star shall step forth out of Jacob, and a rod shall rise out of Israel" [Num 24:17].
+E8: And in the Gemara of chapter *Reshit ha-gez* [Ḥullin 137b]: "And sparks of fire (*zikukin di-nur*) went out from the mouth of Rav to the mouth of Rabbi."
+
+======== u7  (6 H, 6 E)
+H1: <<זַק>> בפ"ק דקידושין ‹כ"ז.› ושאין להן אחריות זוקקין את הנכסין שיש להן אחריות לישבע עליהן.
+H2: ובעד כמה פ"ד בבכורות ‹כ"ט סע"ב› כל שיש בו זיקת תרומה ומעשרות אין לוקחין ממנו.
+H3: ובר"ג דפ' כיצד אשת אחיו ‹יבמות י"ז:› אלמא קא סבר אין זיקה.
+H4: ובפ' הקומץ רבה בגמ' שני מינין שבנזיר ‹מנחות כ"ז.› ד' מינין שבלולב ב' מהן עושין פירות ושנים מהן אין עושין פירות העושין פירות יהו זקוקין לשאינן עושין פירות.
+H5: פי' ענין קשירה מלשון 『ו』אם אסורים בזיקים ‹איוב ל"ו, ח'›.
+H6: ומלכיהם נהוגים ‹ישעי' ס', י"א› תרגום ומלכיהון זקוקין.
+
+E1: *Zak*: In the first chapter of Kiddushin [Mishnah Kiddushin 1:5; Kiddushin 26a]: "And those that carry no security bind (*zokekin*) the property that carries security, to take an oath on them."
+E2: And in *Ad kammah*, the fourth chapter of Bekhorot [Bekhorot 29b]: "Anyone who is under the obligation (*zikat*) of heave-offering and tithes, one does not buy from him."
+E3: And at the beginning of the Gemara of chapter *Keitsad eshet aḥiv* [Yevamot 17b]: "Hence he holds that there is no levirate bond (*zikah*)."
+E4: And in chapter *Ha-kometz rabbah*, in the Gemara on "The two kinds in the Nazirite" [Menaḥot 27a]: "Of the four kinds in the lulav, two bear fruit and two do not bear fruit; those that bear fruit shall be bound (*zekukin*) to those that do not bear fruit."
+E5: Explanation: a term of binding, from "[Kohut adds: and] if they are bound in fetters (*zikkim*)" [Job 36:8].
+E6: "And their kings led" [Isa 60:11]: the Targum renders "and their kings bound (*zekukin*)."
+
+======== u8  (5 H, 5 E)
+H1: <<זֵק>> בס"ג דפ' ר' ישמעאל בע"ז ‹ס'.› רב אשי אמר זיקא בין מליא בין חסירה שרי.
+H2: ובויקרא ויהי ביום השמיני ‹ר"פ י"ב› נפרוק אילין זִיקָא בהדין משכבא.
+H3: ובפ"ט במקואות ‹מ"ה› ועל של זיקין אינו חוצץ.
+H4: פי' נודות. כמו נד ‹שמות ט"ו, ח'› תר"י 『א'』 זיקא.
+H5: וחמת מים ‹בראשי' כ"א, י"ד› 『תר"י א'』 זיקין דמיא.
+
+E1: *Zek*: At the end of the Gemara of chapter *Rabbi Yishma'el*, in Avodah Zarah [Avodah Zarah 60a]: "Rav Ashi said: A wineskin (*zika*), whether full or empty, is permitted."
+E2: And in Leviticus [Rabbah], on "And it came to pass on the eighth day" [Leviticus Rabbah 12:1]: "Let us unload these wineskins (*zikaya*) on this couch."
+E3: And in the ninth chapter of Mikva'ot [Mishnah Mikva'ot 9:5]: "And on that of the *zikin* it does not interpose."
+E4: Explanation: skins (*nodot*).
+E5: As "a heap (*ned*)" [Exod 15:8]: the Targum Yerushalmi [Kohut adds: I] renders *zika* ⚠2 [Targum Pseudo-Jonathan Exod 15:8]; and "a skin of water" [Gen 21:14]: [Kohut adds: the Targum Yerushalmi I renders] *zikin de-maya*.
+
+======== u9  (2 H, 2 E)
+H1: <<זִק>> בפ' ד' דנדרים בגמ' הרי נטיעות ‹נדרים כ"ח:› לא צריכא כגון דאיכא זיקא נפישא פי' רוח.
+H2: — (א"ב תרגום לדברי רוח ‹איוב ט"ז, ג'› למילי זיקא).
+
+E1: *Zik*: In chapter *Arba'ah* ⚠3 of Nedarim, in the Gemara on "Behold, saplings" [Nedarim 28b]: "It is needed only where there is a strong wind (*zika*)."
+E2: Explanation: wind. (Benjamin [Mussafia] adds: The Targum renders "words of wind" [Job 16:3] as *le-millei zika*.)
+
+======== u10  (4 H, 4 E)
+H1: <<זק>> בפ' יוה"כ בגמ' כל האוכלין ‹יומא פ' סע"ב› ואיש כי יאכל קדש ‹ויקרא כ"ב, י"ד› פרט למזיק.
+H2: פי' כגון הכוסס שעורים של תרומה וכן האוכל תרומה אכילה גסה שמזיק ולא נהנה.
+H3: ובס"ג דפ' דיני ממונות בג' זה בורר ‹סנהד' ל':› והא תני רב אידי בר אבין בנזיקין דבי קרנא.
+H4: פי' מסכתא דנזיקין משנה חיצונה שהיה שונה אותה קרנא שם חכם ידוע ומפורש בשני דייני גזלות ‹כתובות ק"ה.› קרנא שקיל אסתירא ממר ואסתירא ממר.
+
+E1: *Zak*: In chapter *Yom ha-kippurim*, in the Gemara on "Whoever eats" [Yoma 80b]: "'And if a man eat of the holy thing' [Lev 22:14]: this excludes one who damages (*mazzik*)."
+E2: Explanation: for instance one who chews barley of heave-offering, and likewise one who eats heave-offering in gluttonous eating, which damages and he has no benefit.
+E3: And at the end of the Gemara of chapter *Dinei mamonot*, in the third, *Zeh borer* ⚠4 [Sanhedrin 30b]: "But Rav Idi bar Avin taught in the *Nezikin* of the school of Karna."
+E4: Explanation: the tractate of *Nezikin*, an external Mishnah that Karna used to teach; Karna is the name of a known sage, and it is explained in *Shenei dayyanei gezelot* [Ketubot 105a]: "Karna took an *istira* from this one and an *istira* from that one."
+
+======== u11  (18 H, 26 E)
+H1: <<זָקָן>> בפ"ק דברכות בגמ' דסמוך בשחר מברך ‹י"א.› לאחד שאמרו לו זקנך מגודל אמר להן יהא כנגד המשחיתים.
+H2: פי' המשחיתים המגלחים ומשחיתים זקנם כנגדם זה מגדל זקנו כלו' זה חלוף מעשיהן ונמצא זה חולק עליהן כך זה הטה וזה זקף.
+H3: בס"ג דפרק היו בודקין ‹סנהדר' מ"ב.› אומרין בדיני ממונות נזדקין הדין ואין אומרין בדיני נפשות נזדקין הדין אילימא קש דינא אלמא קש דינא כלומ' כחש כמו זקן נשאנו ונתננו בדין כמה ימים עד שנעשה זקן דיי כיון שלא נתברר לנו זכות נחתכהו אומרים כך בדיני ממונות ואין אומרין כך בדיני נפשות אלא כל זמן שמאחרין בדיני נפשות הרי זה משובח.
+H4: מאי נזדקן הדין חכם דינא כלומ' נשאנו ונתננו בו עד שנתברר כאור כדכתיב ‹איוב י"ב, י"ב› בישישים חכמה.
+H5: בפ' מצות חליצה בגמ' חלצה בסנדל ‹יבמות ק"ד.› ושל זקן העשוי לכבודו לא תחלוץ בו ואם חלצה חליצתה פסולה.
+H6: פי' לתכריכים שהיה מנהגם לקבור בסנדלים.
+H7: וכן במנחות בר"ג דפ' התכלת ‹מ"א.› ומודה שמואל בזקן שעשאה לכבודו שפטורה מן הציצית מ"ט אשר תכסה בה ‹דברים כ"ב, י"ב› והאי לא משום לאיכסויי עבידה בההיא שעתא ודאי רמינן ליה משום לועג לרש חרף עושהו.
+H8: בר"ג דפ' בן סורר ומורה ‹סנהד' ס"ח:› עד שיקיף זקן התחתון ולא העליון אלא שדברו חכמים בל' נקיה.
+H9: ובפ' בא סימן התחתון ‹נדה נ"ב.› ובפ' הערל בגמ' ר"א אומר לא כי ‹יבמות פ'›.
+H10: פי' זקן התחתון אותו מקום.
+H11: בר"ג דפ' האשה שהיא עושה צרכיה ‹נדה ס':› לילד ולזקן שהיו מהלכין.
+H12: פי' זקן הוא השמש ילד הוא הדם ניטלה אצבע מן העין דמעה ממהרת לבוא.
+H13: פי' אצבע הוא השמש דמע הוא הדם.
+H14: זקן זה שקנה חכמה בספרא בסוף קדושים תהיו ‹ספרא סוף פרק ז' פרשה ג' וכן בקידושין ל"ב:›.
+H15: ובב"ר ‹פפ"ד› ובילמדנו כי בן זקונים הוא לו:
+H16: שהיה זיו איקונין שלו דומה לו.
+H17: בב"ר פ"נ ‹מ"ט› זקנינו וכל יושבי ארצנו ‹יהושע ט', י"א› זקננו כתיב זקני אשמאי סבין דקלון, כל צדיקים שנאמר בסדום צדיקים חסר כתיב ‹בראשית י"ח, כ"ד והלאה› שלא היו צדיקים גמורים.
+H18: בויק"ר בפ' טוב מלא כף נחת ‹פ"ג› על הזקן זקן אהרן ‹תהלים קל"ג, ב'› וכי שני זקנים היו לו אלא כיון שראה משה שמן המשחה שירד על זקנו של אהרן שמח כאילו על זקנו הוא יורד.
+
+E1: *Zakan*: In the first chapter of Berakhot, in the Gemara near [the mishnah] "In the morning one blesses" [Berakhot 11a]: "[It is like] one to whom they said: Your beard (*zekanekha*) is grown long; he said to them: Let it be against the destroyers."
+E2: Explanation: the destroyers are those who shave and destroy their beards; against them this one grows his beard; that is to say, this is the reverse of their deeds, and so this one differs from them, just as this one reclined and that one stood upright.
+E3: At the end of the Gemara of chapter *Hayu bodkin* [Sanhedrin 42a]: "In monetary cases they say: The case has grown old (*nizdaken*); and in capital cases they do not say: The case has grown old."
+E4: "If you say: the case is old (*kash dina*)" — hence "the case is old (*kash dina*)": that is to say, weakened, like an old man: we have discussed and debated the case for some days, until it has become old ("enough!" ⚠5); since no merit has become clear to us, let us decide it.
+E5: They say so in monetary cases and do not say so in capital cases; rather, as long as one delays in capital cases, this is praiseworthy.
+E6: "What is 'the case has grown old'?
+E7: The case has become wise": that is to say, we have discussed and debated it until it has become clear as light ⚠6, as it is written: "With the aged is wisdom" [Job 12:12].
+E8: In chapter *Mitsvat ḥalitsah*, in the Gemara on "If she performed *ḥalitsah* with a sandal" [Yevamot 104a]: "And with that of an old man, which is made for his honour, she shall not perform *ḥalitsah*; and if she performed *ḥalitsah*, her *ḥalitsah* is invalid."
+E9: Explanation: for shrouds, for it was their custom to bury in sandals.
+E10: And likewise in Menaḥot, at the beginning of the Gemara of chapter *Ha-tekhelet* [Menaḥot 41a]: "And Shemu'el agrees concerning [the garment] of an old man, which was made for his honour, that it is exempt from fringes.
+E11: What is the reason?
+E12: 'With which you cover yourself' [Deut 22:12], and this one was not made for covering.
+E13: At that time we certainly put them on it, because of 'Whoever mocks the poor blasphemes his Maker' [Prov 17:5]."
+E14: At the beginning of the Gemara of chapter *Ben sorer u-moreh* [Sanhedrin 68b]: "Until the lower beard (*zakan*) surrounds [it], and not the upper; but the Sages spoke in clean language."
+E15: And in chapter *Ba siman ha-taḥton* [Niddah 52a], and in chapter *He-arel*, in the Gemara on "Rabbi Eli'ezer says: Not so" [Yevamot 80a].
+E16: Explanation: the lower beard is that place.
+E17: At the beginning of the Gemara of chapter *Ha-ishah she-hi osah tserakheha* [Niddah 60b]: "To a child and an old man who were walking."
+E18: Explanation: the old man is the attendant [the membrum], the child is the blood.
+E19: "If a finger is removed from the eye, the tear hastens to come."
+E20: Explanation: the finger is the attendant, the tear is the blood.
+E21: *Zaken* ("old man"): this is one who has acquired wisdom, in the Sifra, at the end of *Kedoshim tihyu* [Sifra, Kedoshim 7:12; and likewise in Kiddushin 32b].
+E22: And in Genesis Rabbah [Genesis Rabbah 84:8] and in the Yelamdenu [Tanḥuma, ed. Buber, Vayeshev 5], on "Because he was the son of his old age (*zekunim*)" [Gen 37:3]: that the radiance of his likeness was like his.
+E23: In Genesis Rabbah, section 50 [Genesis Rabbah 49:9]: "'Our elders (*zekeineinu*) and all the inhabitants of our land' [Josh 9:11]: *zekenenu* is written: the elders of guilt, old men of shame (*savin de-kalon*).
+E24: All the 'righteous' that are said of Sodom are written defectively [Gen 18:24 ff.], for they were not wholly righteous."
+E25: In Leviticus Rabbah, in the section *Tov melo khaf naḥat* [Leviticus Rabbah 3:6]: "'Upon the beard, the beard of Aaron' [Ps 133:2]: Did he then have two beards?
+E26: Rather, when Moses saw the oil of anointing that went down upon the beard of Aaron, he rejoiced as if it went down upon his own beard."
+
+======== u12  (11 H, 16 E)
+H1: <<זְקַף>> בפ"ב בעדיות ‹מ"י› אין זוקפין את המנורה ביו"ט, ובביצה פ' יו"ט ‹פ"ב מ"ו› גמרא ‹שם כ"ב.› הכא במנורה של חליות עסקינן דמחזי כבונה.
+H2: ובמשוח מלחמה פ"ח בסוטה ‹מ"ו דף מ"ד סע"א› ובעקיבו של עם היו מעמידין זקיפין לפניהן ואחרים מאחוריהן.
+H3: פי' עקיבו לסוף החיל זקיפין גבורין עומדין לפניהם ואחרים מאחוריהן כלומר שתי שורות היו אותן זקיפין לפני זקיפין שאם נמלט מן הפנימיים יבוא לאחרונים.
+H4: ובס"ג דפרק כל שעה ‹פסחים מ'.› זיקפא אסיר.
+H5: פי' שמתקבצין לתוכה המים ומחמיצין.
+H6: — בר"ג דפ' הרואה ‹ברכות נ"ה:› ובערבי פסחים בגמ' לא יפחתו לו ‹פסחים ק"י.› נינקוט זיקפא דידא דימיניה בידיה דשמאליה וזיקפא דידא דשמאליה בידא דימיניה.
+H7: פי' יתפוש בוהן ידו הימנית בתוך ידו השמאלית ובוהן ידו השמאלית בתוך ידו הימנית 「ונדוי」 『ולדוי』 לטריף נחירא דימיניה.
+H8: פי' ויביט בחוטמו בצד ימינו ואי דחיל מעינא בישא דיליה לדוי אטרפא דנחיריה דשמאליה.
+H9: פי' ואם מתירא מעין של עצמו יביט בצד חוטמו השמאלית — ובפ' המביא גט שני בגמ' נכתב ביום ‹גיטין י"ח.› מאימתי כתובה משמטת רב אמר משתפגום ותזקוף ושמואל אמ' פגמה אעפ"י שלא זקפה זקפה אעפ"י שלא פגמה.
+H10: בפ' איזה נשך בגמ' מלוה ישראל ‹ב"מ ע"ב.› אם משנתגייר זקפן עליו במלוה.
+H11: — (א"ב פי' נתן להם קיום והעמדה בדין מלוה לעשותו בעל חוב שיגבה ממשעבדי).
+
+E1: *Zekaf*: In the second chapter ⚠7 of Eduyot [Mishnah Eduyot 3:10]: "One does not set upright (*zokfin*) the candlestick on a festival."
+E2: And in Beitzah, chapter *Yom tov* [Mishnah Beitzah 2:6], the Gemara [Beitzah 22a]: "Here we deal with a candlestick of joints, for it looks like building."
+E3: And in *Meshuaḥ milḥamah*, the eighth chapter of Sotah [Mishnah Sotah 8:6; Sotah 44a]: "And at the rear of the people they would station guards (*zekifin*) before them and others behind them."
+E4: Explanation: "the rear", the end of the army; *zekifin*, mighty men standing before them and others behind them; that is to say, there were two rows: those guards before guards, so that if one escaped from the inner ones he would come to the outer ones.
+E5: And at the end of the Gemara of chapter *Kol sha'ah* [Pesaḥim 40a]: "An upright [pot] (*zikpa*) is forbidden."
+E6: Explanation: for the water gathers into it and they become leavened.
+E7: — At the beginning of the Gemara of chapter *Ha-ro'eh* [Berakhot 55b], and in *Arvei pesaḥim*, in the Gemara on "They shall not give him less" [Pesaḥim 110a]: "Let him take the thumb (*zikpa*) of his right hand in his left hand and the thumb of his left hand in his right hand."
+E8: Explanation: he should grasp the thumb of his right hand within his left hand and the thumb of his left hand within his right hand.
+E9: [Kohut deletes: *ve-nadvei*; Kohut adds: *ve-ladvei*] "and let him look at the side of his right nostril."
+E10: Explanation: and he should look at his nose on its right side.
+E11: "And if he fears his own evil eye, let him look at the side of his left nostril."
+E12: Explanation: and if he fears his own eye, he should look at the left side of his nose.
+E13: — And in chapter *Ha-mevi get sheni*, in the Gemara on "It was written by day" [Gittin 18a]: "From when does a marriage settlement release [by the Sabbatical year]?
+E14: Rav said: From when she has drawn part of it and set it up (*tizkof*) [as a loan]; and Shemu'el said: If she drew part of it, even though she did not set it up; if she set it up, even though she did not draw part of it."
+E15: In chapter *Eizehu neshekh*, in the Gemara on "One who lends to an Israelite" [Bava Metzia 72a]: "If [he did so] after he converted, he set them up (*zekafan*) against him as a loan."
+E16: (Benjamin [Mussafia] adds: Explanation: he gave them validity and established them as a loan by law, to make him a creditor who collects from mortgaged property.)
+
+======== u13  (12 H, 10 E)
+H1: <<זְקַר>> בפ"ק דעירובין בגמ' שיירא ‹עירובין ט"ז רע"א› 『כדי』 שלא יזדקר הגדי בבת ראש.
+H2: ובס"ג דפ' שני שעירי ‹יומא ס"ז:› ר' שמעון אומר המשלח את השעיר 『לעזאזל』 יכבס בגדיו ‹ויקרא ט"ז, כ"ו› זוקרו בבת ראש מטמא בגדיו.
+H3: ובפ' אמר להן הממונה בגמ' הוגדם בן לוי ‹יומא ל"ח:› עד שיהיו אחיו נזקרין בבת ראש לאחוריהן.
+H4: ובפ"ק דסוכה ‹י"ד:› מסככין בנסרין כדי שיזדקר הגדי בבת ראש.
+H5: ובפ' כל היד בגמ' משל משלו ‹נדה י"ז:› אימא איזדקרא ומעלייה אתאי.
+H6: פי' נפלה לאחוריה ובא הדם מן העלייה.
+H7: ובויק"ר אם הכהן המשיח ‹פ"ה› טלטלה גבר ‹ישעי' כ"ב, י"ז› אמר ר' שמואל בר נחמני כהדין תרנגולא דיגלי מאתר לאתר מזדקר.
+H8: ובס"ג דפ' מי שהוציאוהו ‹עירובין נ"ב:› אחרים אומרים למקום שרובו נזקר.
+H9: פי' הואיל וגופו בתוך התחום ורגלו אחת חוץ לתחום הוי ליה רגלו לגבי שאר גופו מיעוטא והיא טפלה לגבי גופו כי האדם למקום שהוא רובו לשם הוא נזקר.
+H10: 「בפ"ק דר"ה ‹י"ח.› כל באי העולם עוברין לפניו כבני מרון א"ר יוחנן כולן נזקרין בזקירה אחת.
+H11: ס"א כולן נסקרין בסקירה אחת.
+H12: פי' מביט כל באי העולם בהבטה אחת ונראין הדברים שכן מפרש רב נחמן היוצר יחד לבם 『המבין לכל מעשיהם』」 ‹תהלים ל"ג, ט"ו›.
+
+E1: *Zekar*: In the first chapter of Eruvin, in the Gemara on "A caravan" [Eruvin 16a]: "[Kohut adds: So] that a kid cannot leap (*yizdaker*) through it headlong."
+E2: And at the end of the Gemara of chapter *Shenei se'irei* [Yoma 67b]: "Rabbi Shim'on says: 'And he that lets go the goat [Kohut adds: for Azazel] shall wash his clothes' [Lev 16:26]: he who hurls it (*zokro*) headlong makes his clothes unclean."
+E3: And in chapter *Amar lahen ha-memunneh*, in the Gemara on "Hugdas ben Levi" [Yoma 38b]: "Until his brothers fell (*nizkarin*) headlong backwards."
+E4: And in the first chapter of Sukkah [Sukkah 14a–b]: "One may roof with boards, so that a kid cannot leap through it headlong."
+E5: And in chapter *Kol ha-yad*, in the Gemara on "The Sages spoke a parable" [Niddah 17b]: "Say: she fell backwards (*izdakra*) and it came from the upper chamber."
+E6: Explanation: she fell backwards and the blood came from the upper chamber.
+E7: And in Leviticus Rabbah, on "If the anointed priest" [Leviticus Rabbah 5:5]: "'A man's hurling' [Isa 22:17]: Rabbi Shemu'el bar Naḥmani said: Like this cock that is exiled and leaps (*mizdaker*) from place to place."
+E8: And at the end of the Gemara of chapter *Mi she-hotsi'uhu* [Eruvin 52b]: "Others say: [he goes] to the place toward which most of him leaps (*nizkar*)."
+E9: Explanation: since his body is within the boundary and one foot outside the boundary, his foot is the minority in relation to the rest of his body, and it is subordinate to his body; for a man, the place where most of him is, there he leaps.
+E10: [Kohut puts in parentheses as not Nathan's: ⚠8 In the first chapter of Rosh Hashanah [Rosh Hashanah 18a]: "All who come into the world pass before Him like *benei maron*. Rabbi Yoḥanan said: All of them leap (*nizkarin*) in one leap." Another version: "All of them are viewed (*niskarin*) in one view." Explanation: He looks at all who come into the world in one look; and the words appear to be so, for Rav Naḥman explains: "He that fashions their hearts alike [Kohut adds: that considers all their works]" [Ps 33:15].]
+
+======== u14  (2 H, 4 E)
+H1: <<זְקִיתָא>> בחלק בגמ' אנשי דור המבול ‹סנהד' ק"ח:› הך זקיתא לא הוה ידע אבא מאי אכלה חד יומא תבר רומנא ונפלת תולעתא ואכלתה לסוף הוינא גבלין לה פירי ומתלעא ואכלה.
+H2: — (א"ב לי נראה שהוא מין חיה שואפת רוח ויש כותבים שהיא נזונת מרוח. תרג' רוח זיקא. ובטנה מלא רוח כנוד תרג' נוד זיקא).
+
+E1: *Zekita*: In *Ḥelek*, in the Gemara on "The men of the generation of the Flood" [Sanhedrin 108b]: "This chameleon (*zekita*): Father did not know what it eats.
+E2: One day he broke open a pomegranate and a worm fell out, and it ate it.
+E3: Afterwards we would knead fruit for it, and it would become wormy, and it ate it."
+E4: (Benjamin [Mussafia] adds: It seems to me that it is a kind of animal that pants after the wind, and some write that it feeds on wind. The Targum renders "wind" as *zika*. And its belly is full of wind like a skin; the Targum renders "skin" as *zika* [Targum Ps 33:7].)
+
+======== u15  (3 H, 3 E)
+H1: <<זֶקְתָא>> בס"ג דהשוכר את הפועלים ‹ב"מ צ"ד רע"א› 「כאן וכאן」 『צ"ל כך וכך』 זקתא איכא בהדן.
+H2: ולהציב הדרבן ‹ש"א י"ג, כ"א› תרג' ולאנצא זקת.
+H3: דברי חכמים כדרבונות ‹קהלת י"ב, י"א› תרג' פתגמי חכימין מתילין לזקתין ולקלשנין דאנצין לאלפא חכמתא לסריקי ומנדעא היכמא דמאלף זקת לתורתא.
+
+E1: *Zekta*: At the end of the Gemara of *Ha-sokher et ha-po'alim* [Bava Metzia 94a]: "[Kohut deletes: here and here; Kohut adds: read: so and so many] ⚠9 goads (*zekta*) are with us."
+E2: "And to set the goad" [1 Sam 13:21]: the Targum renders *u-le-antsa zekat*.
+E3: "The words of the wise are as goads" [Eccl 12:11]: the Targum renders: "The words of the wise are like goads (*zektin*) and prods that prick, to teach wisdom to the empty-headed, and knowledge, as the goad (*zekat*) teaches the ox" [Targum Eccl 12:11].
+
+======== u16  (6 H, 7 E)
+H1: <<זִר>> בסוף שבת ‹קנ"ה.› אבל לא את הזירין.
+H2: גמרא ‹שם› זירין דארזי.
+H3: פי' כשמתגדלין ומתקשין נקראין דארזי והן אחד אחד ואינן נאגדין באגודה ואם אגדן בחזקתן עומדין.
+H4: הזירין שלש באגודה. אבל לא את הזירין 『פי'』 אגודה של עשבים הן גדולות בשלשה וכגון זה פי' רבינו האי ז"ל.
+H5: ובהכובש פרק ד' במעשרות ‹מ"ה עיין ירו' מעשרות פ"ד דנ"א סע"ב› ובפ"ק דע"ז בגמ' ר' ישמעאל אומר ‹ז':› השבת 『מתעשרת』 זרע וירק וזירין.
+H6: ובס"ג דמרובה ‹ב"ק פ"א.› לא קשיא כאן לזרע כאן לזירין.
+
+E1: *Zir*: At the end of Shabbat [Mishnah Shabbat 24:2; Shabbat 155a]: "But not the *zirin*."
+E2: The Gemara [Shabbat 155a]: "*Zirin* of cedars."
+E3: Explanation: when they grow and harden they are called "of cedars", and they are one by one and not tied in a bundle; and if he tied them, they keep their status.
+E4: The *zirin* are three in a bundle.
+E5: "But not the *zirin*": [Kohut adds: Explanation:] a bundle of herbs; they are large in threes; and in this way Rabbenu Hai, of blessed memory, explained it.
+E6: And in *Ha-kovesh*, the fourth chapter of Ma'asrot [Mishnah Ma'asrot 4:5; see Yerushalmi Ma'asrot 4:4], and in the first chapter of Avodah Zarah, in the Gemara on "Rabbi Yishma'el says" [Avodah Zarah 7b]: "Dill (*ha-shevet*) [Kohut adds: is tithed]: seed, greens and *zirin*."
+E7: And at the end of the Gemara of *Merubbeh* [Bava Kamma 81a]: "There is no difficulty: here for seed, there for *zirin*."
+
+======== u17  (3 H, 9 E)
+H1: <<זָר>> בפ' כלל גדול אמרו בשבת ‹ע"ג סע"ב› הזורה והבורר והמרקד.
+H2: פי' כולן מלאכה אחת שכולם העברת פסולת שהיא מעורבת באוכל ואינה מחוברת ואינה דומה לקליפה שצריכה פירוק או עפרורית שצריכה ניפוץ אלא כל אחת מהן יש לה דרך כל דבר שהוא משלימו להפרחת הרוח הוא חייב עליו משום זורה ואלו נטל בידו אוכל שיש בו פסולת או עפר ונפח בפיו זה זורה והבורר הוא שנוטל הפסולת מבין האוכל ומשליכו או שנוטל האוכל מבין הפסולת, והמרקד שהוא מניח האוכל והפסולת בכלי כגון נפה וכיוצא בה כדי שיוצא זה מזה אם האוכל דק יצא האוכל למטה ותשאר הפסולת למעלה ואם האוכל גס יפול הפסולת למטה וישאר האוכל.
+H3: בס"ג דהמפלת ‹נדה ל"א.› ארחי ורבעי זרית ‹תהלים קל"ט, ג'› מלמד שלא מכל הטיפה אדם נוצר אלא מהברור שבה משל לאדם שזורה תבואה בבית הגרנות נוטל את האוכל ומניח את הפסולת 『כדר' אבהו』 「ר'」 『דר'』 אבהו רמי כתיב ‹תהלים י"ח, מ'› ותאזרני חיל וכתיב ‹ש"ב כ"ב, מ'› ותזרני אמר דוד לפני הקדוש ב"ה זיריתני וזירזתני.
+
+E1: *Zar*: In chapter *Kelal gadol amru* in Shabbat [Mishnah Shabbat 7:2; Shabbat 73b]: "One who winnows (*zoreh*), one who selects, and one who sifts."
+E2: Explanation: all of them are one labour, for all of them are the removal of refuse that is mixed in the food and is not attached, and is not like a husk that needs separating or dust that needs shaking out; rather each one of them has its own way.
+E3: Anything that he completes by the blowing of the wind, he is liable for it because of winnowing; and if he took food in his hand that has refuse or dust in it and blew with his mouth, this is winnowing.
+E4: And one who selects is he who takes the refuse from among the food and throws it away, or who takes the food from among the refuse.
+E5: And one who sifts is he who puts the food and the refuse in a vessel, such as a sieve and the like, so that the one goes out from the other: if the food is fine, the food goes out below and the refuse remains above; and if the food is coarse, the refuse falls below and the food remains.
+E6: At the end of the Gemara of *Ha-mappelet* [Niddah 31a]: "'My going about and my lying down You winnow (*zerita*)' [Ps 139:3]: this teaches that man is not formed from all of the drop but from its choice part.
+E7: A parable of a man who winnows grain on the threshing floor: he takes the food and leaves the refuse.
+E8: [Kohut adds: As Rabbi Abbahu;] [Kohut deletes: Rabbi;] [Kohut adds: of Rabbi] Abbahu raised a contradiction: It is written: 'You have girded me (*va-te'azreni*) with strength' [Ps 18:40], and it is written: 'You have girded me (*va-tazreni*)' [2 Sam 22:40].
+E9: David said before the Holy One, blessed be He: You have winnowed me (*zeritani*) and You have made me quick (*zeriztani*)."
+
+======== u18  (2 H, 2 E)
+H1: <<זֶר>> והיה לכם לזרא ‹במדבר י"א, כ'› לזרנא ולבוטנא ‹ויק"ר ספי"ח, במד"ר פ"ז› וכבר פירשנו אותו בע' בטן.
+H2: סורה אדני סורה אלי אל תירא ‹שופטים ד', י"ח› תרגום זור רבוני זור לותי.
+
+E1: *Zer*: ⚠10 "And it shall be loathsome (*le-zara*) to you" [Num 11:20]: "to loathing (*le-zarna*) and to bloating (*le-vutna*)" [Leviticus Rabbah 18:4; Numbers Rabbah 7:4]; and I have already explained it in the entry *batan*.
+E2: "Turn in, my lord, turn in to me; do not fear" [Judg 4:18]: the Targum renders: "Turn (*zur*), my master, turn to me."
+
+======== u19  (2 H, 2 E)
+H1: <<זר>> בפ"ק דב"מ בגמ' מצא שטרי חוב ‹ט"ז:› אפשיטי דספרי זֵייר ליה.
+H2: פי' בשביל שכירות הסופר מעכבו.
+
+E1: *Zar*: In the first chapter of Bava Metzia, in the Gemara on "One who found bonds of debt" [Bava Metzia 16b]: "For the scribe's fee he holds it back (*zeyyar*) from him."
+E2: Explanation: on account of the scribe's wages he withholds it.
+
+======== u20  (1 H, 1 E)
+H1: <<זִר>> בס"ג דפ' בא לו כה"ג ‹יומא ע"ב:› שלשה זירין הן של מזבח זכה אהרן ונטלו, כלומר לקח אהרן הכהונה, ושל שלחן זכה דוד ונטלו, כלומ' זכה למלכות ונטלו, ושל ארון היא התורה והוא הגדול כל הרוצה ליטול יבא ויטול.
+
+E1: *Zir*: At the end of the Gemara of chapter *Ba lo kohen gadol* [Yoma 72b]: "There are three crowns (*zirin*): that of the altar, Aaron merited it and took it", that is to say, Aaron took the priesthood; "and that of the table, David merited it and took it", that is to say, he merited the kingship and took it; "and that of the ark", that is the Torah, and it is the greatest: "whoever wishes to take it, let him come and take it."
+
+======== u21  (2 H, 2 E)
+H1: <<זר>> בס"ג דר' ישמעאל ‹ע"ז ס'.› מצרא זירא רב פפא שרי ורב אסי אסר.
+H2: פי' גוי שעוצר חרצנים של ישראל.
+
+E1: *Zar*: At the end of the Gemara of *Rabbi Yishma'el* [Avodah Zarah 60a]: "A press of a presser (*metsara zira*): Rav Pappa permitted it and Rav Assi forbade it."
+E2: Explanation: a gentile who presses the grape-skins of an Israelite.
+
+======== u22  (2 H, 2 E)
+H1: <<זְרֵבוּב>> בויק"ר פ' והוא ישקיט ‹פ"ה וכן במד"ר פ"י› השותים במזרקי יין ‹עמוס ו', ו'› רבנן אמרי בכוסות שיש להן זרבוביות.
+H2: — (א"ב פי' מרזב, והאותיות הפוכות, וכן לדעת רבים פי' הפסוק ‹איוב ו', י"ז› בעת יזרבו נצמתו: מים נגרים במרזב).
+
+E1: *Zerevuv*: In Leviticus Rabbah, section *Ve-hu yashkit* [Leviticus Rabbah 5:3; and likewise in Numbers Rabbah 10:3]: "'That drink wine in bowls' [Amos 6:6]: the Rabbis say: in cups that have spouts (*zarbuviyyot*)."
+E2: (Benjamin [Mussafia] adds: Explanation: a gutter (*marzev*), and the letters are reversed; and likewise, in the opinion of many, the explanation of the verse "What time they wax warm (*yezorvu*) they vanish" [Job 6:17]: waters that flow in a gutter.)
+
+======== u23  (1 H, 2 E)
+H1: ☞ <<זַרְגּוּן>> כלאי' דירו' פ"ק ‹דכ"ז.› זרגון ולפת מאי נפק מנהון פטרוסלינון פי' בעל הערוך שריג גפן בע' שזף.
+
+E1: (Mussafia's entry) *Zargun*: Kilayim of the Yerushalmi, the first chapter [Yerushalmi Kilayim 1:4]: "*Zargun* and turnip: what comes forth from them?
+E2: Parsley (*petroselinon*)." The author of the Arukh explained [*zargun* as] a vine-branch, in the entry *shazaf*.
+
+======== u24  (10 H, 11 E)
+H1: <<זֶרֶד>> בפ' שני בשביעית ‹מ"ג› ר' יהושע אומ' כזירודה וכפיסולה של חמישית כן 『של』 ששית ר' שמעון אומ' כל זמן שאני רשאי בעבודת האילן רשאי אני בפיסולו.
+H2: פי' לפי שיש לאילן ענפין לחין יותר מדאי חותך מקצת ומניח מקצת וזהו זירוד.
+H3: ירוש' ‹שביעי' פ"ב דל"ג ע"ד› כזירודה.
+H4: כפיסולה של חמישית כן של ששית שהוא ערב שביעית ואפי' יותר מכן, ר' שמעון אומ' כל זמן שאני רשאי בעבודת האילן רשאי אני בפיסולו עד העצרת.
+H5: ובפ' הבונה ‹שבת ק"ג. ירו' שבת פ"ז י"ד.› המקרסם והמזרד.
+H6: ובר"ג דמשקין ‹מ"ק ג'.› מנין שאין מקרסמין ואין מזרדין ואין מפסגין באילן וכו'.
+H7: ובס"פ כל הצלמין ‹ע"ז מ"ט:› כיצד מבטלה קירסמה וזירדה.
+H8: בפ' מפנין ‹שבת קכ"ו:› ובפ"ק דסוכה ‹י"ב.› חבילי קש וחבילי עצים וחבילי זרדין.
+H9: בר"ג דפ' הוציאו לו ‹יומא מ"ז.› כל הנשים זרד זרדו וזרד אמי עלתה לגג.
+H10: פי' זרד הוא ענין השבטים כגון חבילי זרדין, כלומ' רבתי חבילת קמחית ועלתה לגג דת"ר בגמ' דפ' הבונה ‹שבת ק"ג. וכן בתוספ' פ"י› התולש עשבים והמזרד זרדים אם לאכילה כגרוגרת ואם לבהמה כמלא פי גדי.
+
+E1: *Zered*: In the second chapter of Shevi'it [Mishnah Shevi'it 2:3]: "Rabbi Yehoshu'a says: As the trimming (*zirudah*) and pruning of the fifth year, so [Kohut adds: that] of the sixth.
+E2: Rabbi Shim'on says: As long as I am permitted to work the tree, I am permitted to prune it."
+E3: Explanation: because the tree has moist branches beyond measure, one cuts some and leaves some, and this is trimming (*zirud*).
+E4: The Yerushalmi [Yerushalmi Shevi'it 2:2]: "'As its trimming': 'As the pruning of the fifth year, so that of the sixth', which is the eve of the Sabbatical year, and even more than that.
+E5: Rabbi Shim'on says: As long as I am permitted to work the tree, I am permitted to prune it, until Pentecost."
+E6: And in chapter *Ha-boneh* [Mishnah Shabbat 12:2; Shabbat 103a; Yerushalmi Shabbat 7:2]: "One who cuts off [branches] and one who trims (*ha-mezared*)."
+E7: And at the beginning of the Gemara of *Mashkin* [Mo'ed Katan 3a]: "From where [do we learn] that one may not cut off, may not trim (*mezardin*) and may not prune a tree, etc." And at the end of chapter *Kol ha-tselamim* [Avodah Zarah 49b]: "How does one annul it?
+E8: If he cut it off or trimmed it (*zirdah*)."
+E9: In chapter *Mefannin* [Shabbat 126b] and in the first chapter of Sukkah [Mishnah Sukkah 1:5; Sukkah 12a]: "Bundles of straw, bundles of wood and bundles of twigs (*zeradin*)."
+E10: At the beginning of the Gemara of chapter *Hotsi'u lo* [Yoma 47a]: "All women are twigs (*zered*), the twigs of [their] twig; and the twig of my mother went up to the roof."
+E11: Explanation: *zered* means rods (*shevatim*), as in "bundles of twigs"; that is to say, the bundle of Kimḥit grew big and went up to the roof; for Our Rabbis taught, in the Gemara of chapter *Ha-boneh* [Shabbat 103a; and likewise in Tosefta Shabbat 10:12]: "One who plucks herbs and one who trims twigs (*zeradim*): if for food, the size of a dried fig; and if for cattle, the fill of a kid's mouth."
+
+======== u25  (2 H, 6 E)
+H1: <<זְרִיד>> בפ' כיצד מברכין בגמ' חוץ מן היין ‹ברכו' ל"ז.› חילקא טרגים סולת זריד (א"ב בנוסחאות דידן זריז כתוב) וערסן ומפרש בגמרא ‹ברכות שם› חילקא חיטי דמתברי באסיתא ב' ב' 「טרגים」 『וצריך להיות טרגוס』 ג' ג', זריד ד' ד', ערסן ה' ה' ועבדינהו בקדירה מברך עלייהו בורא מיני מזונות אבל היכא דשליק ליה חיטי בעינייהו דלא תברינהו כלל בורא פרי האדמה מ"ט בעינייהו קיימי כדמעיקרא.
+H2: ובס"ג דפ' מי שהפך ‹מ"ק י"ג:› מפרש חילקא א' לב', טרגים א' לג', טיסני א' לד'.
+
+E1: *Zerid*: In chapter *Keitsad mevarekhin*, in the Gemara on "Except for wine" [Berakhot 37a]: "*Ḥilka*, *targis*, fine flour, *zerid* (Benjamin [Mussafia] adds: in our versions *zeriz* is written) and *arsan*."
+E2: And it is explained in the Gemara [Berakhot 37a]: "*Ḥilka* is wheat that is broken in a mortar into two; [Kohut deletes: *targis*; Kohut adds: and it should be *targos*] ⚠11 into three; *zerid* into four; *arsan* into five."
+E3: If one made them in a pot, one blesses over them "Who creates kinds of food"; but where one boiled the wheat whole, without breaking it at all, "Who creates the fruit of the earth".
+E4: What is the reason?
+E5: They stand whole as at first.
+E6: And at the end of the Gemara of chapter *Mi she-hafakh* [Mo'ed Katan 13b] it explains: *ḥilka* one into two, *targis* one into three, *tisnei* one into four.

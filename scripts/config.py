@@ -1,4 +1,4 @@
-"""Settings of the Arukh reader, used by build_site.py and make_scans.py."""
+"""Settings of the Arukh reader, used by build_site.py, prep_part.py and the checks."""
 
 SHORT = "Nathan of Rome, Arukh"
 TITLE_HE = "ספר הערוך"
@@ -7,11 +7,10 @@ SUBTITLE = ("The first great dictionary of the Talmud and the Midrash (1101), in
             "edition, with an English translation")
 EDITION = "Kohut, Aruch Completum"
 SCAN_NAME = "the scan of Kohut's edition (archive.org)"
-REST = "The letters א–ה and ז–ת"
 
 IA = "https://archive.org/details/arukh-hashalem-vienna-1892-images"
 # Page images: the item's leaves (archive.org counts from 0; file Arukh_Hashalem_Vienna_1892_NNNN.jp2 = leaf NNNN).
-# docs/scans/lNNNN.jpg are reduced copies for the Scan panel (scripts/make_scans.py).
+# The Scan panel of the site makes the image address from the link below (archive.org .../page/nNNNN_w900.jpg).
 
 
 def scan_url(stem):
@@ -19,19 +18,69 @@ def scan_url(stem):
     return f"{IA}/page/n{int(stem[1:])}/mode/1up"
 
 
-# number: (title, subtitle, volume of Kohut, leaves)
-PARTS = {
-    1: ("The letter Vav",
-        "Nathan's entries of the letter ו, from ואלי to ותר, with the additions of Benjamin Mussafia",
-        3, list(range(1086, 1095))),
-}
+# Kohut's volumes on HebrewBooks (600 dpi; scripts/prep_part.py renders the pages from them). A leaf is the leaf of
+# the archive.org item. PDF page index = leaf - index_offset; printed page = leaf - page_offset. Add a volume when its
+# first part is started, and check one page: the printed number must match (RESEARCH.md has the list of the PDFs).
+VOLUMES = [
+    # ו and ז, checked. The PDF lacks pp. 313-320 (leaves 1146-1153): these are read from the archive.org images
+    # (<scans>/img/leaf_NNNN.jpg). After the gap the PDF page index is 8 lower. The PDF also has ד, ה and ח: not
+    # checked there (ח starts on p. 328, leaf 1161).
+    {"vol": 3, "pdf": 51750, "leaves": (1084, 1145), "index_offset": 831, "page_offset": 833},
+    {"vol": 3, "pdf": 51750, "leaves": (1154, 1161), "index_offset": 839, "page_offset": 833},
+]
 
-# The same entry in Sefaria's text (the Lublin print): part -> (Sefaria section, {row: entry number}).
-# Checked 15-Dec-2026 by headword: Sefaria has Kohut's order, but for ותס, which it has as ותש at the end.
-SEFARIA = {
-    1: ("Letter Vav", {**{r: r for r in range(2, 21)}, 21: 25, 22: 21, 23: 22, 24: 23, 25: 24}),
+
+def volume_of(leaf):
+    return next((v for v in VOLUMES if v["leaves"][0] <= leaf <= v["leaves"][1]), None)
+
+
+# The 22 letters: (letter, name in the titles, key of the letter in Sefaria's file)
+LETTERS = [("א", "Alef", "Letter Alef"), ("ב", "Bet", "Letter Bet"), ("ג", "Gimel", "Letter Gimel"),
+           ("ד", "Dalet", "Letter Daled"), ("ה", "He", "Letter Heh"), ("ו", "Vav", "Letter Vav"),
+           ("ז", "Zayin", "Letter Zayin"), ("ח", "Ḥet", "Letter Chet"), ("ט", "Tet", "Letter Tet"),
+           ("י", "Yod", "Letter Yod"), ("כ", "Kaf", "Letter Kaf"), ("ל", "Lamed", "Letter Lamed"),
+           ("מ", "Mem", "Letter Mem"), ("נ", "Nun", "Letter Nun"), ("ס", "Samekh", "Letter Samekh"),
+           ("ע", "Ayin", "Letter Ayin"), ("פ", "Pe", "Letter Peh"), ("צ", "Tsadi", "Letter Tzadi"),
+           ("ק", "Kof", "Letter Kof"), ("ר", "Resh", "Letter Resh"), ("ש", "Shin", "Letter Shin"),
+           ("ת", "Tav", "Letter Tav")]
+LETTER_NAME = {h: n for h, n, _ in LETTERS}
+
+# The parts, in the order in which they were made (the number is the address, part-NN.html, and does not change).
+# A part is a letter, or a run of pages of a long letter: number: (letter, volume of Kohut, first leaf).
+# The build reads the rest from the text of the part: its leaves (the {page:…} marks), its first and last entry
+# (the title), and data/sefaria/part-NN.json (the same entries in Sefaria's text). The contents list of the reader
+# is in the order of the alphabet, by letter. A new part: BRIEF.md and the README ("A new part").
+PARTS = {
+    1: ("ו", 3, 1086),
+    2: ("ז", 3, 1095), 3: ("ז", 3, 1105), 4: ("ז", 3, 1115), 5: ("ז", 3, 1125), 6: ("ז", 3, 1135), 7: ("ז", 3, 1144), 8: ("ז", 3, 1154),
 }
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
+
+
+def letters_done():
+    """The letters that have a part, in the order of the alphabet."""
+    have = {v[0] for v in PARTS.values()}
+    return [h for h, _, _ in LETTERS if h in have]
+
+
+def letter_runs(letters):
+    """'ו–ז' for a run of letters, 'א–ה, ח–ת' for more runs."""
+    order = [h for h, _, _ in LETTERS]
+    runs, cur = [], []
+    for h in order:
+        if h in letters:
+            cur.append(h)
+        elif cur:
+            runs.append(cur); cur = []
+    if cur:
+        runs.append(cur)
+    return ", ".join(r[0] if len(r) == 1 else f"{r[0]}–{r[-1]}" for r in runs)
+
+
+_done = letters_done()
+_rest = [h for h, _, _ in LETTERS if h not in _done]
+REST = ("The letters " + letter_runs(_rest)) if _rest else ""
+_first = min(k for k, v in PARTS.items() if v[0] == _done[0])   # where "Start reading" goes
 
 ABOUT = """Nathan ben Jehiel of Rome (c. 1035–1106) finished his <i>Arukh</i> in 1101: a dictionary of the words
 of the Babylonian and Jerusalem Talmuds, the Targums and the Midrash, in the order of the alphabet. Its entries quote the
@@ -52,7 +101,8 @@ boxes in the Hebrew link to the page of that scan.</li>
 parentheses that begin <span lang="he" dir="rtl">א"ב</span> ("Benjamin says"); and Kohut's short references to the
 sources (in small type in the Hebrew). <b>Not given:</b> the entries that Kohut added (marked with an asterisk in his
 edition), his etymologies and his long notes. They are on the scan of each page.</li>
-<li><b>Checked against the scan:</b> every page was read from the scan; the OCR of archive.org was only a draft.
+<li><b>Checked against the scan:</b> every page was read from the scan (the 600-dpi pages of HebrewBooks for the
+small type and the vowel points); the OCR text was only a draft.
 The text of <a href="https://www.sefaria.org/Sefer_HeArukh">Sefaria</a> (a 19th-century popular print with
 Mussafia's additions and a German gloss) was compared as a second witness. Spelling and abbreviations are as
 printed; a reading that looks wrong is kept and has a ⚠ note.</li>
@@ -69,6 +119,10 @@ identified in gray brackets, each compared with the text of the Talmud or Midras
 from Sefaria. The names of languages are given in their plain modern form: "Latin" for Mussafia's "language of
 Rome", "Italian" for Nathan's <i>la'az</i>.</li>
 <li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Order of the work.</b> The reader grows letter by letter; a long letter is in several parts. The
+contents list shows what is there. The first part made was the short letter <span lang="he" dir="rtl">ו</span>
+(December 2026); the work then goes on from <span lang="he" dir="rtl">ז</span> to the end of the alphabet, and
+<span lang="he" dir="rtl">א–ה</span> come last.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
 </ul>
 
@@ -85,15 +139,15 @@ WORK = {"schema": 1, "slug": "arukh", "order": 40, "kind": "translation",
         "title": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*", "short_title": "*Arukh*", "title_he": TITLE_HE,
         "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
         "source_lang": "Hebrew and Aramaic",
-        "status_label": "Pilot · the letter Vav (Kohut, vol. 3)",
-        "start": "part-01.html", "start_label": "The letter Vav",
+        "status_label": (f"In progress · {len(_done)} of 22 letters ({letter_runs(_done)})" if _rest else "Complete"),
+        "start": f"part-{_first:02d}.html", "start_label": f"The letter {LETTER_NAME[_done[0]]}",
         "summary": "The first great dictionary of the Talmud and the Midrash, in the text of Kohut's critical "
                    "edition, with an English translation.",
         "base_edition": {"label": "Kohut, Aruch Completum, Vienna 1878–92; scan on archive.org",
                          "scan_url": IA,
                          "scan_rights": {"name": "public domain"}},
         "method": "Hebrew and English in aligned rows, one row for each entry; Hebrew read from the scan, with the "
-                  "archive.org OCR as a draft and Sefaria's text as a second witness.",
+                  "OCR text as a draft and Sefaria's text as a second witness. Published letter by letter.",
         "cite": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
         "url": "https://openseforim.org/arukh/", "repo": "https://github.com/openseforim/arukh",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}

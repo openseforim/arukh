@@ -1,0 +1,20 @@
+# Part 8: the letter Zayin (end). Rows left as one paragraph: u2, u7, u9, u13, u24 (one Hebrew piece).
+u1: H1=E1 | H2=E2 | H3=E3
+u3: H1=E1 | H2=E2-3
+u4: H1=E1 | H2=E2 | H3=E3-4
+u5: H1=E1 | H2=E2 | H3=E3
+u6: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5-6
+u8: H1=E1 | H2-3=E2 | H4=E3
+u10: H1=E1 | H2=E2 | H3-4=E3-6 | H5=E7 | H6=E8-9
+u11: H1=E1 | H2=E2 | H3=E3
+u12: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6
+u14: H1-2=E1-2 | H3=E3-6 | H4=E7-8 | H5=E9 | H6=E10
+u15: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5
+u16: H1-2=E1 | H3=E2-4 | H4=E5-8 | H5=E9
+u17: H1=E1 | H2=E2-3
+u18: H1=E1 | H2=E2-3
+u19: H1=E1 | H2=E2
+u20: H1=E1 | H2=E2 | H3=E3
+u21: H1-2=E1-2 | H3=E3-4 | H4=E5 | H5=E6 | H6=E7-8 | H7=E9
+u22: H1=E1 | H2=E2
+u23: H1=E1 | H2=E2 | H3=E3-4 | H4=E5

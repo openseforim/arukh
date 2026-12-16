@@ -1,0 +1,335 @@
+# Part 5: the letter ז
+# Write the alignment to part-05.align.txt (see scripts/seg_align.py)
+
+======== u1  (4 H, 10 E)
+H1: <<זַכוּרוֹ>> בפ' ארבע מיתות 「בגמ' בעל אוב ת"ר בתוספת סנהדרין ובספרי פ' שופטים בעל אוב זה המדבר מבין הפרקים וכו'」 『צ"ל בגמ' ת"ר בעל אוב זה המדבר מבין הפרקים וכו' ‹סנהד' ס"ה:›, בתוספת סנהד' ‹פ"י› ובספרי פ' שופטי'』 ‹פ' קע"ב› ואיתא נמי בספרא בסוף קדושים תהיו ‹לפנינו לי'› ודורש אל המתים ‹דברי' י"ח י"א› ת"ר אחד המעלה בזכורו ואחד המעלה בגולגולת מה בין מעלה בזכורו לנשאל בגולגולת מעלה בזכורו אין בא כדרכו ואינו עולה בשבת נשאל בגולגולת עולה כדרכו ועולה בשבת להיכא סליק הא קמיה מנח אלא אימא עונה כדרכו ועונה בשבת.
+H2: בתוספת שבת ‹פ"ח› ובספרי פ' שפטים ‹פ' קע"א› ת"ר מעונן זה המעביר ז' מיני זמר זכורו על העין וחכמים אומרים זה האוחז את העינים ור"ע אומ' זה מחשב עתים ושעות ואומר היום יפה לצאת למחר יפה ליקח ‹תוספתי' שבת שם›.
+H3: ובויק"ר בראש אמור אל הכהנים ‹פכ"ו› ג' דברים נאמרו במעלה בזכורו המעלה רואהו ולא שומעו, שצריך לו שומעו ואינו רואהו, שאינו צריך לו לא שומעו ולא רואהו כך שמואל אשה שהעלתהו ראתה ולא שמעתו שאול שצריך לו שמע קולו ולא ראהו אבנר ועמשא שלא היו צריכין לו לא שמעוהו ולא ראוהו.
+H4: (א"ב תרג' אוב או ידעוני ‹ויקר' כ', כ"ז ועוד עיי"ע בידין וש"נ› בידין או זכורו).
+
+E1: *Zakhuro*: In chapter *Arba mitot*, in the Gemara on "a necromancer": "Our Rabbis taught," in the Tosefta of Sanhedrin and in the Sifre, *Shofetim*: "a necromancer (*ba'al ov*) is one who speaks from between the joints," etc. ⚠1 [Sanhedrin 65b; Tosefta Sanhedrin 10:3; Sifrei Devarim 172:2]; and it is found also in the Sifra, at the end of *Kedoshim tihyu* [Kohut: not in our texts], on "or one who inquires of the dead" [Deut 18:11]: "Our Rabbis taught: Both one who raises [the dead] by his *zakhur* and one who inquires of a skull.
+E2: What is the difference between one who raises by his *zakhur* and one who inquires of a skull?
+E3: One who raises by his *zakhur*: [the dead] does not come in his normal way and does not come up on the Sabbath; one who inquires of a skull: it comes up in its normal way and comes up on the Sabbath.
+E4: Comes up — to where?
+E5: It lies before him!
+E6: Rather say: it answers in its normal way and answers on the Sabbath" [Sanhedrin 65b].
+E7: In the Tosefta of Shabbat [Tosefta Shabbat 8:6] and in the Sifre, *Shofetim* [Sifrei Devarim 171:7]: "Our Rabbis taught: A *me'onen* is one who passes seven kinds of *zemer zakhuro* over the eye ⚠2; and the Sages say: it is one who deceives the eyes; and Rabbi Akiva says: it is one who calculates times and hours and says: Today is good for going out, tomorrow is good for buying" [Tosefta Shabbat 8:6].
+E8: And in Leviticus Rabbah, at the beginning of "Speak to the priests" [Leviticus Rabbah 26:7]: "Three things were said of one who raises [the dead] by his *zakhur*: the one who raises him sees him and does not hear him; the one who needs him hears him and does not see him; the one who does not need him neither hears him nor sees him.
+E9: So with Samuel: the woman who raised him saw him and did not hear him; Saul, who needed him, heard his voice and did not see him; Abner and Amasa, who did not need him, neither heard him nor saw him."
+E10: (Benjamin [Mussafia] adds: The Targum renders "a medium or a wizard" [Lev 20:27] as *bidin o zakhuro* [Pseudo-Jonathan].)
+
+======== u2  (1 H, 2 E)
+H1: <<זָל>> בס"ג דפ' כל שעה ‹פסחי' מ' רע"א› דכל אגב מזלייהו לא מחמעין. פי' אגב הילוכייהו.
+
+E1: *Zal*: At the end of the Gemara of chapter *Kol sha'ah* [Pesaḥim 40a]: "for whatever is in its going (*mazlayhu*) does not become leavened."
+E2: Explanation: in its going (*hilukhayhu*).
+
+======== u3  (6 H, 6 E)
+H1: <<זַל>> בפ"ב בכתובו' בגמ' דסמך האשה שנחבשה ‹כתובו' כ"ו:› ת"ק סבר כיון דאחתיניה לא מסקינן ליה חיישינן לזילותא דבי דינא.
+H2: ובס"ג דברכות ‹ס"ג.› דרש בר קפרא זלת קפוץ קני מניה.
+H3: פי' סחורה שהיא בזול קפוץ קנה מינה שסופה להתעלות.
+H4: ובפ"ק 「דקידושין」 『צ"ל דגיטין』 בסוף הלכה האומר לחברו תן גט זה לאשתי ‹גיטי' י"ג.› עבדא בהפקירא ניחא ליה זילא ליה שכיחא ליה פריצא ליה.
+H5: בפ' אעפ"י בגמ' ומניקה ‹כתובו' ס' סע"ב› דאכלה חרדלא הוו לה בני זלזלני.
+H6: — (א"ב תרג' טוב נקלה ועבד לו ‹משלי י"ב, ט'› טב הוא זלילא. הן קלותי ‹איוב מ', ד'› הא איזדלדלית).
+
+E1: *Zal*: In the second chapter of Ketubbot, in the Gemara on [the Mishnah] next to "The woman who was imprisoned" [Ketubbot 26b]: "The first Tanna holds: since we have brought him down, we do not raise him up again; we are concerned for the disrepute (*ziluta*) of the court."
+E2: And at the end of the Gemara of Berakhot [Berakhot 63a]: "Bar Kappara expounded: When it is cheap (*zelat*), jump and buy of it."
+E3: Explanation: merchandise that is cheap — jump, buy of it, for in the end it will rise in price.
+E4: And in the first chapter of Kiddushin [Kohut: read "of Gittin"], at the end of the halakhah "One who says to his fellow: Give this bill of divorce to my wife" [Gittin 13a]: "A slave is content with ownerlessness: it is light (*zila*) for him, common for him, unrestrained for him."
+E5: In chapter *Af al pi*, in the Gemara on "and nurses" [Ketubbot 60b]: "[A woman] who eats mustard will have gluttonous (*zalzelani*) children."
+E6: (Benjamin [Mussafia] adds: The Targum renders "Better is one who is lightly esteemed and has a servant" [Prov 12:9] as *tav hu zelila*; and "Behold, I am of small account" [Job 40:4] as *ha izdaldelit*.)
+
+======== u4  (3 H, 3 E)
+H1: <<זְלַג>> בפ' ערבי פסחי' בגמ' רביעי גומר עליו את ההלל ‹פסחי' קי"ח.› בשעה שאמר לו הקב"ה לאד"ה ואכלת את עשב השדה ‹בראשי' ג', י"ח› זלגו עיניו דמעות.
+H2: ודמעתה על לחייה ‹איכ' א', ב'› ודמעתה זְלָגָן על ליסתהא.
+H3: עיני עיני יורדה מים ‹שם א', ט"ז› תרג' תרתי עיני זלגן דמען.
+
+E1: *Zelag*: In chapter *Arvei Pesaḥim*, in the Gemara on "[Over] the fourth he completes the Hallel" [Pesaḥim 118a]: "When the Holy One, blessed be He, said to Adam: 'and you shall eat the herb of the field' [Gen 3:18], his eyes shed (*zalgu*) tears."
+E2: "And her tears are on her cheeks" [Lam 1:2]: [the Targum renders] *ve-dim'atah zelagan al listaha*.
+E3: "My eye, my eye runs down with water" [Lam 1:16]: the Targum renders *tarten einai zalgan dim'an*.
+
+======== u5  (4 H, 3 E)
+H1: <<זַלְדְּקַן>> בחלק בגמ' ר"ע אומ' ‹סנהד' ק':› זלדקן קורטמן עבדקן סכים.
+H2: פי' מי שאין שער זקנו עב אלא מפוזר רחוקין אלו מאלו הוא קורטמן כלומ' ערום.
+H3: מי שהוא עבדקן שזקנו עבה הוא סכים.
+H4: פי' שוטה כדאמר 『בר"ג דפ' המוכר את הספינה』 ‹ב"ב ע"ד.› כל בר בר חנה סכסא.
+
+E1: *Zaldekan*: In *Ḥelek*, in the Gemara on "Rabbi Akiva says" [Sanhedrin 100b]: "*Zaldekan* — *kurtman*; *avdekan* — *sakhim*."
+E2: Explanation: one whose beard hair is not thick but scattered, far from one another, is *kurtman*, that is to say, cunning ⚠3; one who is *avdekan*, whose beard is thick, is *sakhim*.
+E3: Explanation: a fool, as it says [Kohut adds: at the beginning of the Gemara of chapter *Ha-mokher et ha-sefinah*] [Bava Batra 74a]: "Every Bar bar Ḥana is a fool (*sakhsa*)."
+
+======== u6  (6 H, 9 E)
+H1: <<זְלַח>> בפ' אלו טרפות בגמ' סימני חיה ‹חולי' ס' רע"א› הני כנושאי וזלוּחָאֵי דאתו קמי הקב"ה.
+H2: פי' זיקא המכבד את המקום זילחא היינו מטר שמרביץ.
+H3: ובס"ג דפ' המצניע ‹שבת צ"ה.› אמימר שרא זילחא במחוזא אמר מ"ט אמרי רבנן דלמא אתי לאשוויי גומות הכא ליכא גומות.
+H4: פי' אמימר התיר לזלף לרבץ במחוזא משום דאיכא טפקי בדראתא כגון רצפה של אבנים וליכא חששא לאשוויי גומות.
+H5: בסוף תוספת שבת ‹פי"ז› אין מזלחין את הבית בכל מיני זלחין.
+H6: (תרג' יזלו מים ‹תהלי' קמ"ז, י"ח› זלחין מיא).
+
+E1: *Zelaḥ*: In chapter *Elu terefot*, in the Gemara on "The signs of a wild animal" [Ḥullin 60a]: "These are the *kenushai* and the *zeluḥai* who came before the Holy One, blessed be He."
+E2: Explanation: [*kenusha* is] the wind that sweeps the place; *zilḥa* is rain that sprinkles.
+E3: And at the end of the Gemara of chapter *Ha-matsni'a* [Shabbat 95a]: "Amemar permitted sprinkling (*zilḥa*) in Meḥoza.
+E4: He said: What is the reason that the Rabbis said [it is forbidden]?
+E5: Lest one come to level holes.
+E6: Here there are no holes."
+E7: Explanation: Amemar permitted sprinkling, to lay the dust, in Meḥoza, because there are *ṭafkei* in the courtyards ⚠4, such as a pavement of stones, and there is no concern about leveling holes.
+E8: At the end of the Tosefta of Shabbat [Tosefta Shabbat 17:2]: "One may not sprinkle the house with any kind of sprinkling."
+E9: (The Targum renders "the waters flow" [Ps 147:18] as *zalḥin maya*.)
+
+======== u7  (1 H, 1 E)
+H1: ☞ <<זולטא>> בעל הערוך גורס זלתא עיי' למטה.
+
+E1: (Mussafia's entry) *Zulta*: The author of the *Arukh* reads *zalta*; see below.
+
+======== u8  (1 H, 2 E)
+H1: <<זָלוּעַ>> דדבש. פי' בקבוק דבש ‹מ"א י"ד, ג'› דאשת ירבעם, הלוך וקנית בקבוק ‹ירמי' י"ט, א'›.
+
+E1: *Zalua'*: *Zalua' de-devash*.
+E2: Explanation: "a flask of honey" [1 Kgs 14:3] of Jeroboam's wife [Targum Jonathan: *u-zelua' de-devash*]; "Go and buy a flask" [Jer 19:1].
+
+======== u9  (5 H, 8 E)
+H1: <<זְלַף>> מזלפין מלוג בשתיים בס"ג דפ"ק דפסחי' ‹כ':›, ובפ' מי שהפך ‹מ"ק י"א: י"ב.› זולף וגומר וגף כדרכו.
+H2: פי' נותנו ע"ג בית הבד וסוחטו לגמרי כל מידי דשפיך קרי זילוף ובפ' ר' אליעזר אמ' ‹שבת קל"ד:› מזלפין עליו ביד אבל לא בכלי.
+H3: ובהמקדש פ"ו בפרה ‹מ"ב› זלף את המים.
+H4: כיצד יעשה זולף עד שהוא מגיע לספוג.
+H5: — (א"ב תרג' יזקו מטר ‹איוב ל"ו, כ"ז› יזלפון מטרא).
+
+E1: *Zelaf*: "One may sprinkle (*mezalfin*) from a log [costing] two" ⚠5: at the end of the Gemara of the first chapter of Pesaḥim [Pesaḥim 20b].
+E2: And in chapter *Mi she-hafakh* [Mo'ed Katan 11b–12a]: "He pours off (*zolef*), completes, and seals in his usual way."
+E3: Explanation: he puts it on the olive press and presses it out completely; anything that is poured out is called *zilluf*.
+E4: And in chapter *Rabbi Eli'ezer omer* [Shabbat 134b]: "One may sprinkle (*mezalfin*) on him by hand, but not with a vessel."
+E5: And in *Ha-mekaddesh*, the sixth chapter of Parah [Mishnah Parah 6:2–3]: "He poured off (*zalaf*) the water."
+E6: "What should he do?
+E7: He pours off (*zolef*) until he reaches the sponge."
+E8: (Benjamin [Mussafia] adds: The Targum renders "they pour down rain" [Job 36:27] as *yezalfun miṭra*.)
+
+======== u10  (1 H, 1 E)
+H1: ☞ <<זְלִיקָא>> תרג' ועל שפתיו כאש צרבת ‹משלי ט"ז, כ"ז› ועל ספוותיה יהבא זליקין.
+
+E1: (Mussafia's entry) *Zelika*: "And on his lips there is as a scorching fire" [Prov 16:27]: the Targum renders *ve-al sifvateih yahva zelikin* ("and on his lips it gives sparks").
+
+======== u11  (1 H, 1 E)
+H1: ☞ <<זלוקפא>> תר"י ‹ויקר' ט"ז א'› מראתו בנוצתה: זלוקפא בלקטה.
+
+E1: (Mussafia's entry) *Zelukpa*: The Targum Yerushalmi [Lev 1:16; Kohut prints the reference as 16:1] renders "its crop with its feathers" as *zelukpa be-likṭah* [Pseudo-Jonathan has *zerokfeih bilkaṭeih*].
+
+======== u12  (1 H, 1 E)
+H1: ☞ <<זולשפט>> עיי"ע לולשפט כי כן גרס בעל הערוך.
+
+E1: (Mussafia's entry) *Zulshaft*: See the entry *Lulshaft*, for so the author of the *Arukh* reads.
+
+======== u13  (3 H, 3 E)
+H1: <<זַלְתָּא>> בפ' החולץ ליבמתו בגמ' המחזיר גרושתו ‹יבמו' מ"ו.› בהדי דדלייה לרישיה ממיא אנחו ליה זלתא דטינא ארישיה ואמרי ליה זיל אמטי לבי מרך.
+H2: פי' קופה מליאה טינא.
+H3: — (א"ב בנוסח' דידן כתוב זולטא).
+
+E1: *Zalta*: In chapter *Ha-ḥolets li-yvimto*, in the Gemara on "One who takes back his divorced wife" [Yevamot 46a]: "As he raised his head out of the water, they placed a basket (*zalta*) of clay on his head and said to him: Go, carry it to your master's house."
+E2: Explanation: a basket full of clay.
+E3: (Benjamin [Mussafia] adds: In our versions *zulta* is written.)
+
+======== u14  (1 H, 1 E)
+H1: <<זם>> אבדו עשתונותיו ‹תהלי' קמ"ו ג'› הובדו זמיונוי.
+
+E1: *Zam*: "His thoughts perish" [Ps 146:4; Kohut: 146:3]: [the Targum renders] *huvdu zimyonohi*.
+
+======== u15  (4 H, 9 E)
+H1: <<זָמַם>> בפ' אין דורשין בגמ' יוסי בן יועזר אומ' שלא לסמוך ‹חגיג' ט"ז:› אין עדים זוממין נהרגין עד שֶׁיָּזוֹמּוּ שניהם.
+H2: בפ' כיצד העדים נעשים זוממין ‹מכו' ה'.› אין העדים נעשין זוממין עד שיזומו את עצמן.
+H3: פי' עד שיזומו העדים עצמן ויאמרו להם אתם הייתם עמנו במקום פלוני באותו יום שהעדתם שהרג פלוני את פלוני במקום פלוני ואז העדים חייבים מיתה אבל אם יאמרו ההורג היה עמנו או הנהרג מוכחשין הן ובטלה עדותן והרוצח פטור והן פטורין וכך מפורש במשנה ‹שם› כיצד מעידנו באיש פלוני שהרג את הנפש אמרו לו היאך אתם מעידים וכו'.
+H4: גמרא ‹שם› מנא הני מילי אמ' רבא דאמ' קרא ‹דברי' י"ט, י"ח› והנה עד שקר העד עד שתשקר גופה של עדות דבי ר' ישמעאל תנא לענות בו סרה ‹שם ט"ז› עד שתוסר גופה של עדות.
+
+E1: *Zamam*: In chapter *Ein dorshin*, in the Gemara on "Yose ben Yo'ezer says: Not to lay hands" [Ḥagigah 16b]: "Plotting witnesses (*zomemin*) are not executed until both of them are proven plotters."
+E2: In chapter "How do the witnesses become *zomemin*" [Mishnah Makkot 1:4; Makkot 5a]: "The witnesses do not become *zomemin* until they are proven plotters in their own persons."
+E3: Explanation: until the witnesses themselves are proven plotters, and [others] say to them: You were with us in such-and-such a place on that same day on which you testified that so-and-so killed so-and-so in such-and-such a place; and then the witnesses are liable to death.
+E4: But if they say: the killer was with us, or the one killed, they are contradicted, and their testimony is void, and the killer is exempt, and they are exempt.
+E5: And so it is explained in the Mishnah [Mishnah Makkot 1:4]: "How?
+E6: 'We testify about so-and-so that he killed a person.'
+E7: They said to them: How can you testify," etc. The Gemara [Makkot 5a]: "Whence are these words?
+E8: Rava said: For Scripture says: 'and behold, the witness is a false witness' [Deut 19:18] — until the body of the testimony is false.
+E9: The school of Rabbi Yishma'el taught: 'to testify against him falsely (*sarah*)' [Deut 19:16] — until the body of the testimony is removed (*tusar*)."
+
+======== u16  (7 H, 9 E)
+H1: <<זָמַם>> בחלק בגמ' ד' הדיוטות ‹סנהדרין ק"ז.› מאי זמותי בל יעבר פי ‹תהלי' י"ז, ג'› אמר דוד לפני הקב"ה זממא נפלה בפומא דמאן דסני לי ולא אמרית כי האי מילתא בחנני ה' ונסני.
+H2: ובר"ג דפ' אלו קשרים ‹שבת קי"א:› אלא קטרא דזממא גופיה.
+H3: פי' נוקבין ליה לחוטמיה דגמלא ומביאין יתד.
+H4: וקטרין ביה אפסרא זוטא והיינו זממא וקשר של קיימא הוא ובתר הכין קטרין בההוא אפסר חבלא אריכא דמשכין ליה לגמלא ביה והוא קטרא דקטרין בזממא ‹שבת קי"א: קי"ב.› ויפתח את הגמלים ‹בראשי' כ"ד, ל"ב› תר"י 『א'』 ושרא זממי גמליא.
+H5: ומתגי בשפתיך ‹מ"ב י"ט, כ"ח; ישעי' ל"ז, כ"ט› תרג' וזמם בשפוותך.
+H6: ורסן מתעה ‹שם ל', כ"ז› תרג' וזמם דטעו.
+H7: ובתרומו' פ' 「הזרוע」 『צ"ל הזורע』 ‹פ"ט מ"ג› תולה כפיפות בצוארי בהמה ונותן לתוכן מאותו המין נמצא לא זומם את הבהמה ולא מאכיל את התרומה. פי' לא חוסם.
+
+E1: *Zamam*: In *Ḥelek*, in the Gemara on "Four commoners" [Sanhedrin 107a]: "What is 'my purpose (*zammoti*) shall not pass my mouth' [Ps 17:3]?
+E2: David said before the Holy One, blessed be He: Would that a bridle (*zimama*) had fallen into the mouth of the one who hates me ⚠6, and I had not said such a thing: 'Examine me, O Lord, and try me' [Ps 26:2]."
+E3: And at the beginning of the Gemara of chapter *Elu kesharim* [Shabbat 111b]: "Rather, the knot of the nose-ring (*zimama*) itself."
+E4: Explanation: they pierce the camel's nose and bring a peg, and they tie to it a small halter, and that is the *zimama*, and it is a permanent knot; and after that they tie to that halter a long rope by which they lead the camel; and that is the knot that they tie to the *zimama* [Shabbat 111b–112a].
+E5: "And he ungirded the camels" [Gen 24:32]: the Targum Yerushalmi [Kohut adds: I; it is Pseudo-Jonathan] renders *u-shera zimmei gamlaya* ("and he loosed the camels' nose-rings").
+E6: "And my bridle in your lips" [2 Kgs 19:28; Isa 37:29]: the Targum renders *ve-zimam be-sifvatakh*.
+E7: "And a bridle that causes to err" [Isa 30:28; Kohut: 30:27]: the Targum renders *ve-zimam de-ṭa'u*.
+E8: And in Terumot, chapter *Ha-zarua'* [Kohut: read *Ha-zore'a*] [Mishnah Terumot 9:3]: "He hangs baskets on the necks of the cattle and puts into them of the same kind; it turns out that he does not muzzle (*zomem*) the animal and does not feed it terumah."
+E9: Explanation: he does not muzzle.
+
+======== u17  (1 H, 1 E)
+H1: <<זמבליגא>> כבר פירשנו בע' אדר.
+
+E1: *Zambeliga*: We have already explained it in the entry *Adar*.
+
+======== u18  (4 H, 7 E)
+H1: <<זִמָּה>> בפ' החולץ בגמ' ספק בן ט' ‹יבמו' ל"ז:› ר' אליעזר בן יעקב אומ' הרי שבעל נשים הרבה ואינו יודע על איזו מהן בא וכן היא שבאו עליה אנשים הרבה ואינה יודעת איזה מהן בא עליה נמצא אב נושא בתו ואח נושא אחותו ונתמלא כל העולם ממזרות ועל זה נאמ' ‹ויק' י"ט, כ"ט› ומלאה הארץ זמה ורבא אמר לך הכי קאמר זו מה היא.
+H2: ובס"ג דפ' הנודר מן המבושל ‹נדרי' נ"א.› א"ל ומאי זמה א"ל עיביד כענינא קמא דאימא לך עבד א"ל זו מה היא.
+H3: כלומ' אין אדם יודע אותה שנושא אם מותרת אם אסורה היא לו.
+H4: ובספרא בסוף קדושים תהיו ‹פרק ז' פרש' ג'› זמה זו מה היא.
+
+E1: *Zimmah*: In chapter *Ha-ḥolets*, in the Gemara on "A doubtful nine-month child" [Yevamot 37b]: "Rabbi Eli'ezer ben Ya'akov says: Behold one who had intercourse with many women and does not know with which of them he had intercourse; and so a woman with whom many men had intercourse, and she does not know which of them had intercourse with her: it turns out that a father marries his daughter and a brother marries his sister, and the whole world is filled with *mamzerim*; and of this it is said: 'and the land become full of lewdness (*zimmah*)' [Lev 19:29].
+E2: And Rava would say to you: This is what it means: *zo mah hi* ('this one — what is she?')."
+E3: And at the end of the Gemara of chapter *Ha-noder min ha-mevushal* [Nedarim 51a]: "He said to him: And what is *zimmah*?
+E4: He said to him: Do as in the first matter that I told you.
+E5: He did. He said to him: *Zo mah hi*."
+E6: That is to say, a man does not know of the woman whom he marries whether she is permitted or forbidden to him.
+E7: And in the Sifra, at the end of *Kedoshim tihyu* [Sifra, Kedoshim 7:5]: "*Zimmah*: *zo mah hi*."
+
+======== u19  (1 H, 1 E)
+H1: <<זַמְזְמֵי>> בס"ג דעירובין ‹ק"ד.› פי' חלילין.
+
+E1: *Zamzemei*: At the end of the Gemara of Eruvin [Eruvin 104a]. Explanation: flutes.
+
+======== u20  (2 H, 2 E)
+H1: <<זמיה>> בר"ג דפ' המוכר את הספינה ‹ב"ב ע"ד.› ונפוץ מיא מתרתי זימיה כתרי סכרי דסורא.
+H2: פי' יצא מים משני נחיריו כשני נהרות של סורה.
+
+E1: *Zimyah*: At the beginning of the Gemara of chapter *Ha-mokher et ha-sefinah* [Bava Batra 74a]: "And water spurted from its two nostrils (*zimyeih*) like the two dams (*sikhrei*) of Sura."
+E2: Explanation: water came out of its two nostrils like two rivers of Sura.
+
+======== u21  (5 H, 5 E)
+H1: <<זְמִיוֹן>> בפסיקת' דר"ה ‹קנ"א:› בפסין בגלגליות ובזמיות.
+H2: ובילמדנו בסוף אחרי מות ‹הובא בלי מקור בילק' שה"ש ס' רמז תתקפ"ה› אלו אומרין תנו זימין ואלו אומרין תנו פסין.
+H3: ואלו מבקשין ארנונות ואלו מבקשין גולגליות ובויק"ר אל תונו פרש' מות וחיים ‹ס"פ ל"ג› אם לפסין ולארנוניות ולגולגוליות ולזמיות ולדימוסיות את מלכא.
+H4: ובסוף פרש' אשרי משכיל ‹פל"ד› רבן יוחנן בן זכאי חזא בחילמיה בריש שתא דבני אחתיה מזדמיין ת"ש דינרין.
+H5: — (א"ב פי' בל"י מס ועונש).
+
+E1: *Zemiyon*: In the Pesikta of Rosh ha-Shanah [Pesikta de-Rav Kahana 23:2; ed. Buber 151b]: "with *passin*, with *gulgoliyot* and with *zemiyot* [taxes, poll-taxes and fines]."
+E2: And in Yelamdenu, at the end of *Aḥarei mot* [Kohut: cited without source in the Yalkut on the Song of Songs, remez 985]: "These say: Give *zimin*, and these say: Give *passin*; these demand *arnonot*, and these demand *gulgoliyot*."
+E3: And in Leviticus Rabbah, *Al tonu*, the section "Death and life" [Leviticus Rabbah 33:6]: "whether for *passin* or for *arnoniyot* or for *gulgoliyot* or for *zemiyot* or for *dimosiyot*, you are the king."
+E4: And at the end of the section *Ashrei maskil* [Leviticus Rabbah 34:12]: "Rabban Yoḥanan ben Zakkai saw in his dream at the beginning of the year that his sister's sons would be fined (*mizdamyin*) seven hundred denarii."
+E5: (Benjamin [Mussafia] adds: Explanation: in Greek, tax and penalty.)
+
+======== u22  (11 H, 11 E)
+H1: <<זְמַלְסְטַר>> בר"ג דפ' כל הכלים ‹שבת קכ"ג:› ג' כלים ניטלין בשבת מקצוע של דבילה וזומאלסטרון של קדירה וסכין קטנה שע"ג השלחן.
+H2: ובס"פ אלו מציאות ‹ב"מ ל"ג.› כגון ר' סחורה דאסברן זומליסטרון.
+H3: ובסוף גמרא דהוריות ‹י"ג:› והאוכל מזומליסטרון.
+H4: בהסייף וסכין פי"ג בכלים ‹מ"ב› זומליסטרון שניטלה כפה טמאה מפני המזלג ניטל המזלג טמאה מפני כפה.
+H5: ובפכ"ה בכלים ‹מ"ג› 「נודות」 『צ"ל מדות』 יין ושמן וזומליסטרון.
+H6: ס"א זומניסטרה פי' כלי של מתכת ראשו אחד מזלג וראשו אחד כף מזלג מעלין לו בשר מן היורה וכף מעלין בו מרק.
+H7: פ"א כעין תרווד כפה דפרזלא דמסקין ביה כוורדיקא ושחלין ביה בשר.
+H8: פי' זומליסתרין עשה תרין כלומ' דין עביד תרין עבידתא.
+H9: כדתנן ניטל כפה טמאה מפני המזלג.
+H10: פ"א שמעביר הזוהמא לסטר.
+H11: — (א"ב פי' בל"י כף המקבל את המרק).
+
+E1: *Zemalseṭar*: At the beginning of the Gemara of chapter *Kol ha-kelim* [Shabbat 123b]: "Three implements may be carried on the Sabbath: a cutter for pressed figs, the *zuma'alsṭron* of a pot, and a small knife that is on the table."
+E2: And at the end of chapter *Elu metsi'ot* [Bava Metzia 33a]: "Such as Rav Seḥorah, who explained *zumlisṭron* to us."
+E3: And at the end of the Gemara of Horayot [Horayot 13b]: "And one who eats from a *zumlisṭron*."
+E4: In *Ha-sayif ve-ha-sakkin*, the thirteenth chapter of Kelim [Mishnah Kelim 13:2]: "A *zumlisṭron* whose spoon was removed is susceptible to impurity because of the fork; if the fork was removed, it is susceptible because of the spoon."
+E5: And in the twenty-fifth chapter of Kelim [Mishnah Kelim 25:3]: "Skins [Kohut: read "measures"] of wine and oil, and a *zumlisṭron*."
+E6: Another version: *zumanisṭrah*.
+E7: Explanation: an implement of metal, one end of it a fork and one end a spoon; with the fork they bring up meat from the pot, and with the spoon they bring up broth.
+E8: Another explanation: like a ladle, a spoon of iron with which they bring up *kevardika* ⚠7 and pull out meat.
+E9: Explanation: *zumlistrin* "does two," that is to say, "this does two jobs" ⚠8, as we have learned: "if its spoon was removed, it is susceptible because of the fork."
+E10: Another explanation: that it removes the scum (*zohama*) to the side (*le-seṭar*).
+E11: (Benjamin [Mussafia] adds: Explanation: in Greek, a spoon that receives the broth.)
+
+======== u23  (3 H, 3 E)
+H1: <<זוֹמָן>> של צבעים בפ' אלו עוברין ‹פסחי' מ"ב.› הכא תרגימו מיא דחיזרא.
+H2: פי' מים של סובין.
+H3: (א"ב פי' בל"י מרק והיה מוכן אצל היונים מרק לבן ומרק שחור לטבול בהם בשר ודגים ולבשל מיני מאכלים. ואולי של צבעים פירושו של גוונים. גם בל"י נקרא השאור זומי והיו הצבעים נותנים שאור וסובין במי הצבע וזהו לפי דעתי פי' הגמ' מיא דחוורא).
+
+E1: *Zoman*: "*Zoman* of dyers": in chapter *Elu overin* [Mishnah Pesaḥim 3:1; Pesaḥim 42b]: "Here they translated it: water of bran (*ḥizra*)."
+E2: Explanation: water of bran.
+E3: (Benjamin [Mussafia] adds: Explanation: in Greek, broth; and the Greeks had ready white broth and black broth, to dip meat and fish in them and to cook kinds of food. And perhaps "of dyers" means "of colors." Also in Greek leaven is called *zumi*, and the dyers would put leaven and bran into the dye water; and this, in my opinion, is the explanation of the Gemara's "white water.")
+
+======== u24  (3 H, 2 E)
+H1: ☞ <<זְמַן>> תרג' והיו נכונים ‹שמות י"ט, י"א› היו זמינין, ובפרט מלה זו מורגלת בהכנת קרואים לסעודה.
+H2: תרג' בראש הקרואים ‹ש"א ט', כ"ב› בריש זמיניא.
+H3: וזה טעם ברכת הזמון.
+
+E1: (Mussafia's entry) *Zeman*: "And be ready" [Exod 19:11]: the Targum renders *havu zeminin*; and this word is used especially of preparing the invited guests for a meal: "at the head of those who were invited" [1 Sam 9:22]: the Targum renders *be-reish zeminaya*.
+E2: And this is the reason for the blessing of the *zimmun*.
+
+======== u25  (6 H, 10 E)
+H1: <<זָמַר>> בסוף סוטה בגמ' משבטלה סנהדרין ‹סוטה מ"ח סע"א› אמר רב הונא זמרא דנגדי ודבקרי שרי דגלדאי אסיר.
+H2: פי' נגדי מושכי הספינות, בקרי מושכי המשואות עם הבקר והן מזמרים כדי שיהא עוזר למושכין ועיין בהו רב הונא ולא היה בהן גידופין.
+H3: ובסוף הלכה קמא דגיטין ‹ז'.› שלחו למר עוקבא זמרא מנא לן דאסיר שרטט וכתב להו אל תשמח ישראל אל גיל כעמים ‹הושע ט', א'› ולישלח להו בשיר לא ישתו יין ‹ישעי' כ"ד, ט'› אי מההיא הוה אמינא הני מילי זמרא דמנא אסיר אבל זמרא דפומא שרי קא משמע לן.
+H4: בגמרא דפרק אין דורשין בעריות ‹חגיגה ט"ו סע"ב› אחר מאי אמר ליה זמר יוני לא פסק מביתו.
+H5: בחלק בגמ' האומר אין תורה מן השמים ‹סנהדרין צ"ט סע"א ורע"ב› ר"ע אומר זמר בכל יום זמר.
+H6: פי' הזמר שמזמר כל היום הזמירות אינן יוצאין מפיו אף מי שמחזיר תלמודו אינו שוכחו.
+
+E1: *Zamar*: At the end of Sotah, in the Gemara on "When the Sanhedrin ceased" [Sotah 48a]: "Rav Huna said: The song of the haulers (*nagdei*) and of the cattlemen is permitted; that of the tanners (*galdai*) is forbidden."
+E2: Explanation: *nagdei* are those who haul the ships; *bakkarei* are those who drag the loads with the cattle; and they sing so that it will help those who haul; and Rav Huna examined them, and there were no blasphemies in them.
+E3: And at the end of the first halakhah of Gittin [Gittin 7a]: "They sent to Mar Ukba: Whence do we know that song is forbidden?
+E4: He ruled lines and wrote to them: 'Rejoice not, O Israel, unto exultation, like the peoples' [Hos 9:1].
+E5: But let him send them: 'They shall not drink wine with song' [Isa 24:9]!
+E6: If from that one, I would have said: these words apply to song with instruments, but song of the mouth is permitted; [so] it teaches us."
+E7: In the Gemara of the chapter *Ein dorshin ba-arayot* [Ḥagigah 15b]: "Aḥer — what [was his fault]?
+E8: He said to him: Greek song did not cease from his house."
+E9: In *Ḥelek*, in the Gemara on "One who says there is no Torah from Heaven" [Sanhedrin 99a–b]: "Rabbi Akiva says: Sing every day, sing."
+E10: Explanation: the singer who sings all day — the songs do not leave his mouth; so also one who reviews his learning does not forget it.
+
+======== u26  (2 H, 4 E)
+H1: <<זָמַר>> בפ' כלל גדול בגמרא אבות מלאכות ‹שבת ע"ג:› אמר רב כהנא זמר וצריך לעצים חייב שתים.
+H2: פי' זומר חייב משום נוטע שהרי המטעת מתגדלת במקום מה שזימר ומתיפה בזמירה ולפיכך זומר כנוטע ונוטע עצמו אינו אב אלא חייב משום זורע כי הנוטע הוא הקובע ייחור או שרביט בארץ להתגדל והזורע הוא הבוזר זרעים בארץ להצמיח שיש תולדה לתולדה וכולן חוזרין על עיקר האב ועיקר הזימור מחתך ענפים של גפן.
+
+E1: *Zamar*: In chapter *Kelal gadol*, in the Gemara on "The primary categories of labor" [Shabbat 73b]: "Rav Kahana said: One who prunes and needs the wood is liable twice."
+E2: Explanation: one who prunes is liable on account of planting, for the plant grows in the place where he pruned and improves through the pruning; and therefore one who prunes is like one who plants.
+E3: And planting itself is not a primary category, but he is liable on account of sowing; for the one who plants is the one who fixes a shoot or a twig in the ground to grow, and the one who sows is the one who scatters seeds in the ground to make them sprout; for there is a derivative of a derivative, and all of them go back to the root of the primary category.
+E4: And the essence of pruning is cutting the branches of the vine.
+
+======== u27  (3 H, 4 E)
+H1: <<זמר>> בפרק כל הכלים ‹שבת קכ"ה רע"ב› זמורה שהיא קשורה בטפיח ממלאין בה בשבת.
+H2: גמרא ‹שם› הכא במאי עסקינן במחוברת באביה.
+H3: פי' זמורה אמיר של כרם באביה בקרקע.
+
+E1: *Zamar*: In chapter *Kol ha-kelim* [Shabbat 125b]: "A vine branch (*zemorah*) that is tied to a pitcher — one may draw water with it on the Sabbath."
+E2: The Gemara [Shabbat 125b]: "With what are we dealing here?
+E3: With one that is attached to its stock (*be-aviah*)."
+E4: Explanation: *zemorah* is a branch of the vineyard; *be-aviah*: in the ground.
+
+======== u28  (2 H, 6 E)
+H1: <<זמר>> בפסיקתא דזכור ‹כ"ז:› לפי שלא היו ישראל יודעין מה טיבה של זמורה אלא והנם שלחים את הזמורה אל אפם ‹יחזקאל ח', י"ז› וכיון שבא עמלק התחיל לזמרה להן.
+H2: ספר אחר כיון שבא עמלק לימדה להן וממי למדה מעשו זקנו שנאמר ‹בראשית כ"ז, ל"ו› הכי קרא שמו יעקב חיכחך בגרונו והוציא הזמורה. פי' כיחו וניעו.
+
+E1: *Zamar*: In the Pesikta of *Zakhor* [Pesikta de-Rav Kahana 3:11; ed. Buber 27b]: "Because Israel did not know what the nature of the *zemorah* was, but 'and lo, they put the branch (*zemorah*) to their nose' [Ezek 8:17]; and when Amalek came, he began to make the *zemorah* for them ⚠9.
+E2: Another book: When Amalek came, he taught it to them.
+E3: And from whom did he learn it?
+E4: From Esau his grandfather, as it is said: 'Is he not rightly named Jacob?'
+E5: [Gen 27:36]: he cleared his throat and brought out the *zemorah*."
+E6: Explanation: his phlegm and his spittle.
+
+======== u29  (2 H, 4 E)
+H1: <<זמר>> בס"ג דפ' אלו הן הנשרפין ‹סנהד' פ"ב:› זמרי בן סלוא ‹במדבר כ"ה, י"ד› זמרי על שנעשה כביצה מוזרת.
+H2: ובילמדנו למה נקרא שמו זמרי אמר ר' יצחק על שבעל אותה רשעה כמה פעמים עד שהזמיר בשרו כביצה מוזרת פי' שנעשו מראיו משונים ורעים כביצה מוזרת.
+
+E1: *Zamar*: At the end of the Gemara of chapter *Elu hen ha-nisrafin* [Sanhedrin 82b]: "'Zimri the son of Salu' [Num 25:14]: Zimri, because he became like a spoiled (*muzeret*) egg."
+E2: And in Yelamdenu [cf. Tanhuma, Pinḥas 2; Numbers Rabbah 21:3]: "Why was he called Zimri?
+E3: Rabbi Yitzḥak said: Because he had intercourse with that wicked woman many times, until his flesh became spoiled (*hizmir*) like a spoiled egg."
+E4: Explanation: his appearance became changed and bad, like a spoiled egg.
+
+======== u30  (3 H, 3 E)
+H1: <<זְמַרַגְד>> כומז ‹במדב' ל"א, נ'› תר"י 『א'』 זמרגדין.
+H2: וחלי כתם ‹משלי כ"ה, י"ב› תרג' ומני דזמרגדי.
+H3: — (א"ב פי' בל"י ורו' מין אבן יקרה ירוקה ככרתי ואולי נמצאת במדינת זמרגד).
+
+E1: *Zemaragd*: "*Kumaz*" [Num 31:50]: the Targum Yerushalmi [Kohut adds: I] renders *zumargedin*.
+E2: "And an ornament of fine gold" [Prov 25:12]: the Targum renders *u-manei de-zumargedei*.
+E3: (Benjamin [Mussafia] adds: Explanation: in Greek and in the language of Rome [Latin], a kind of green precious stone, like a leek; and perhaps it is found in the country of Zemaragd.)
+
+======== u31  (2 H, 2 E)
+H1: <<זְמַרַגְד>> ותפל שבא ותקחם ‹איוב א', ט"ו› ונפלת בתכף לילית מלכת זמרגד.
+H2: הליכות שבא 『קוו למו』 ‹שם ו', י"ט› מלכותא דזמרגד סברו להון.
+
+E1: *Zemaragd*: "And Sheba fell upon them and took them" [Job 1:15]: [the Targum renders] "and Lilith, the queen of Zemaragd, fell upon them suddenly."
+E2: "The caravans of Sheba [Kohut adds: waited for them]" [Job 6:19]: "the kingdom of Zemaragd hoped for them."
+
+======== u32  (2 H, 2 E)
+H1: <<זָמִית>> בפ' כיצד מברכין בגמ' חוץ מן היין ‹ברכות ל"ו.› ובגמ' שאין גידוליו מן הארץ ‹שם מ':› ובגמ' הנודר מן הירק בגמ' ר"מ אומ' הנודר מן התבואה ‹נדרים נ"ה:› על המליח ועל הזמית ועל הכמהין ועל הפטריות.
+H2: פי' זמית מרק שכן בל"י קורין למרק זומין ויש מפרשים 「שליימא」 『שַׁלְמַיָּא』.
+
+E1: *Zamit*: In chapter *Keitsad mevarekhin*, in the Gemara on "except for wine" [Berakhot 36a], and in the Gemara on "whose growth is not from the earth" [Berakhot 40b], and in the Gemara of [chapter] *Ha-noder min ha-yerek*, in the Gemara on "Rabbi Meir says: One who vows from grain" [Nedarim 55b]: "Over salted [food], over *zamit*, over truffles and over mushrooms."
+E2: Explanation: *zamit* is broth, for in Greek they call broth *zomin*; and some explain it as *shelimma* [Kohut reads: *shalmayya*] ⚠10.

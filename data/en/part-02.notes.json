@@ -1,0 +1,46 @@
+{
+  "1": {
+    "he": "ופרישים ודורמסקנין",
+    "note": "Identified as quinces (פרישים) and damask plums (דורמסקין, from 'Damascene'); Sefaria's print has ודורמסקין. Kohut gives no identification here."
+  },
+  "2": {
+    "he": "עץ ששמו רידא",
+    "note": "Unidentified tree name; Sefaria's print adds בלע\"ז (a vernacular word). Kohut's note 3 gives variants (דירא in the first print)."
+  },
+  "3": {
+    "he": "זב ע\"י חיתוי בענין",
+    "note": "Kohut prints בענין ('in the matter of'); the Talmud (Ḥullin 27a) and Sefaria's print have בעינן ('we require'), which is rendered."
+  },
+  "4": {
+    "he": "קרב המתיר כמצותו",
+    "note": "Kohut prints המתיר ('the permitting part'; his note: so the first print, later prints המותיר). Mussafia's addition says the Arukh read מותיר; rendered by Kohut's text."
+  },
+  "5": {
+    "he": "שעל קיניהן נבדקין",
+    "note": "Nathan explains אזבזגי as 'at their nests' (קיניהן); the image is unclear (perhaps their places of trade). Kohut's long note discusses later readings (קינים, 'lament'); rendered literally."
+  },
+  "6": {
+    "he": "וי\"א ולא זיברית",
+    "note": "Kohut prints זיברית (his note: so the first print; the Mishnah has זבורית). The second explanation is obscure: perhaps 'without ziberit' = 'without cleansing'. Kohut prints the words פי' … וטהרה between quotation marks, which are left out."
+  },
+  "7": {
+    "he": "ולא הניחם אדומי … שר אדום המושל עליהם",
+    "note": "Hebrew אדומי / אדום ('Edomite', 'Edom'): the Talmud's coded name for Rome; Nathan glosses it as the ruler of Rome. Rendered 'this Roman' and 'Rome'."
+  },
+  "8": {
+    "he": "לא צריכא דיזגא מיזגא",
+    "note": "Kohut ‹י':›; Sefaria's Bavli (Bava Kamma 10b) reads לא צריכא דבהדי דסמיך בהו תבר ('where it broke as he leaned on them'). Nathan's reading rendered."
+  },
+  "9": {
+    "he": "דזיג כזוגא חיוורא",
+    "note": "Kohut prints כזוגא ('like glass'; his note 5: so the first print and Rabbenu Ḥananel); Sefaria's Bavli (Pesaḥim 74b) and the Lublin print have כזוזא ('like a white zuz')."
+  },
+  "10": {
+    "he": "רחיץ במים ‹ויקרא ח', כ\"א› שזג במיא",
+    "note": "Kohut refers to Lev 8:21; Pseudo-Jonathan there has חליל במוי. The words שזג במיא stand in the Fragment Targum on disk at Deut 23:12 ('he shall wash in water'). Kohut's reference kept in the Hebrew."
+  },
+  "11": {
+    "he": "לישנא אחרינא שלמים",
+    "note": "Read as an alternative for the letter ש of the mnemonic מקד\"ש (שלמים instead of שלישי), as the second ל\"א below ('not stated explicitly except for peace-offerings') shows; what follows explains מ' מחשבה. Both prints have the words without a break."
+  }
+}

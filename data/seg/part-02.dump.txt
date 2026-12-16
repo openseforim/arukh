@@ -1,0 +1,343 @@
+# Part 2: the letter ז
+# Write the alignment to part-02.align.txt (see scripts/seg_align.py)
+
+======== u2  (6 H, 5 E)
+H1: <<זאזא>> בספ"ק דשבת ‹כ':› רמי בר אבא אמ' זאזא.
+H2: פי' ענף של אילנות כגון אילני תמרים ופרישים ודורמסקנין משברין מראש ענפיהן כשהן יבשין ומציתין בהן את האור ומתחממין בהן בימות הגשמים.
+H3: מבין עפאים ‹תהלי' ק"ד, י"ב› תרג' מבין זאזיא.
+H4: ועשה קציר כמו נטע ‹איוב י"ד, ט'› תרג' ויעבד זאזא היך נציב.
+H5: וי"א גוזא יבישתא דרומנא וי"א עץ ששמו רידא.
+H6: וי"א שגדל סביב האילן כמו שערות.
+
+E1: *Zaza*: At the end of the first chapter of Shabbat [Shabbat 20b]: "Rami bar Abba said: *zaza*."
+E2: Explanation: branches of trees, such as palm trees, quince trees (*perishim*) and damask plum trees (*duramaskanin*) ⚠1, which are broken off from the tops of their branches when they are dry; and they kindle the fire with them and warm themselves by them in the rainy season.
+E3: "From among the branches (*ofa'im*)" [Ps 104:12]: the Targum renders "from among the *zazya*."
+E4: "And put forth a crop (*katsir*) like a plant" [Job 14:9]: the Targum renders "and makes *zaza* like a plant."
+E5: And some say: a dry stalk of pomegranate; and some say: a tree whose name is *rida* ⚠2; and some say: what grows around the tree like hair.
+
+======== u3  (1 H, 1 E)
+H1: ☞ <<זַאר>> תרג' ולא עדה עליו שחל ‹איוב כ"ח, ח'› ולא זיאר עלוהי ליתא.
+
+E1: (Mussafia's entry) *Za'ar*: "Nor has the lion passed by it" [Job 28:8]: the Targum renders "nor has the lion passed (*ze'ar*) over it."
+
+======== u4  (4 H, 10 E)
+H1: <<זָב>> בר"ג דפ' השוחט אחד בעוף ‹חולין כ"ז.› רב יימר אמר אמר קרא ‹דברי' י"ב, כ"א› וזבחת ממקום שזב חתיהו ומפרש ‹שם› זב ע"י חיתוי בענין כלומ' מן הצואר בסימנין יזוב הדם.
+H2: במנחו' בר"ג דפ' ר"י ‹ס"ד סע"ב› הנהו תלת נשים דאתיין ג' קינים חדא אמרה לזיבתי וחדא אמרה לימתי וחדא אמרה לעינתי ומפרש בירו' בשקלים בפ' אלו הן הממונין בגמ' פתחיה ‹ירו' שקלי' רפ"ה דמ"ח ע"ד› זו שאמרה לְיַמָּתִי סברין מימר שופעת דם כים והיינו זבה ודינה אחד לחטאת ואחד לעולה אמר להון מרדכי בימא אסתכנת ונדרה עולות, זו שאמרה לעינתי סברין מימר שופעת דם כמעיין דהיינו זבה אמר לון בְעַיינא אסתכנת ושתיהן עולות, וזו שאמרת לזיבתי סברין מימר זבה ממש אמר לון זאב בא לטרוף את בנה ונדרה וכו'.
+H3: זב מטמא בשלש ראיות ביום אחד ובשלש ראיות בשלשה ימים זבה אינה מטמאה בג' ראיות ביום א' אלא בג' ראיות לשלשה ימים כמפורש בפ' כיצד הרגל בגמ' מועד שהעידו בו ג' ימים ‹ב"ק כ"ד רע"א›.
+H4: בפרק בנות כותים בגמרא דם הטהורה ‹נדה ל"ה רע"ב› זוב דומה למי בצק של שעורים, זוב בא מבשר המת, שכבת זרע בא מבשר החי, זוב דיהה ודומה ללובן ביצה מוזרת שכבת זרע קשורה ודומה ללובן ביצה שאינה מוזרת.
+
+E1: *Zav*: At the beginning of the Gemara of chapter *Ha-shoḥet eḥad ba-of* [Ḥullin 27a]: "Rav Yeimar said: Scripture says: 'And you shall slaughter (*ve-zavaḥta*)' [Deut 12:21]: from the place where it flows (*she-zav*), cut it (*ḥatehu*)."
+E2: And it is explained there [Ḥullin 27a]: a flow (*zav*) by means of cutting is what we require ⚠3; that is to say, from the neck, through the signs [the windpipe and the gullet], the blood will flow.
+E3: In Menaḥot, at the beginning of the Gemara of chapter *Rabbi Yishma'el* [Menaḥot 64b]: "Those three women who brought three pairs of birds: one said: 'For my flow (*le-zivati*)'; and one said: 'For my sea (*le-yammati*)'; and one said: 'For my spring (*le-einati*).'"
+E4: And it is explained in the Yerushalmi, in Shekalim, in chapter *Elu hen ha-memunin*, in the Gemara on Petaḥiah [Yerushalmi Shekalim 5:1]: "The one who said 'for my sea': they thought to say: she issues blood like a sea, and that is a *zavah*, and her law is one [bird] for a sin-offering and one for a burnt-offering.
+E5: Mordecai said to them: She was in danger at sea and vowed burnt-offerings.
+E6: The one who said 'for my spring': they thought to say: she issues blood like a spring, that is a *zavah*.
+E7: He said to them: She was in danger at a spring, and both are burnt-offerings.
+E8: And the one who said 'for my flow': they thought to say: an actual *zavah*.
+E9: He said to them: A wolf (*ze'ev*) came to seize her child, and she vowed," etc. A *zav* becomes impure by three sightings in one day and by three sightings in three days; a *zavah* does not become impure by three sightings in one day, but by three sightings over three days, as is explained in chapter *Keitsad ha-regel*, in the Gemara on "an ox declared forewarned once there is testimony against it for three days" [Bava Kamma 24a].
+E10: In chapter *Benot kutim*, in the Gemara on "the blood of a pure woman" [Niddah 35b]: "Flux (*zov*) resembles the water of barley dough; flux comes from dead flesh, semen comes from living flesh; flux is watery and resembles the white of an addled egg, semen is viscous and resembles the white of an egg that is not addled."
+
+======== u5  (9 H, 20 E)
+H1: <<ז"ב>> בזבחים פ' כל הזבחים שקבל בגמ' 『סמוך』 כיצד קרוב המתיר כמצותו ‹זבחי' כ"ח רע"ב› מסתברא בנותר הוה ליה לאוקומי בכרת לאגמורי עון עון לחוץ לזמנו דדמי ליה בזב.
+H2: פי' האי זב סימן הוא ז' זמן, ב' במה דנותר פסולו בזמן וחוץ לזמנו פסולו בזמן לאפוקי חוץ למקומו שאין פסולו בזמן אלא פסול מקום הוא נותר פסול בבמה וחוץ למקומו פסולו בבמה אבל יוצא כשר בבמה דהיינו חוץ למקומו דהכי אמרינן בפרק אחרון ‹קי"ג.› אדרבה חוץ למקומו הוה ליה לאוקומי בכרת לאגמורי עון עון לחוץ לזמנו דדמי ליה במקד"ש.
+H3: פי' האי מקדש סימן הוא מ' מחשבה, ק' קצת, ד' דם, ש' שלישי.
+H4: לישנא אחרינא שלמים חוץ לזמנו וחוץ למקומו ישנו במחשבה אבל נותר אינו במחשבה קצת אפי' לא חשב חוץ לזמנו וחוץ למקומו אלא במקצת נפסל כל הזבח כדתנן במשנתינו ‹כ"ז:› השוחט את הזבח לזרוק דמו לחוץ וכו', אבל נותר מה שהותיר נפסל ואינו צריך להביא קרבן אחר דם חוץ לזמנו וחוץ למקומו ישנו לפני זריקת דמים אבל נותר מה שהותיר נפסל אינו לפני זריקת דמים.
+H5: והני תלת מצאנו בבריתא דתניא ‹בתוספתא דמסכת קרבנות פ"ה› חומר בפיגול שאין בנותר שהפיגול נוהג במחשבה ונוהג לפני זריקת דמים ואם נתפגל קצת הזבח נתפגל כולו מה שאין כן בנותר וחוץ לזמנו וחוץ למקומו שניהן פיגול חוץ לזמנו פיגול שיש בו כרת חוץ למקומו פיגול שאין בו כרת.
+H6: שלישי חוץ לזמנו וחוץ למקומו שלישי באכילתן אם האכל יאכל וגו' ‹ויקר' ז', י"ח› אחד בצו את אהרן ‹שם› ואחד בקדושים תהיו ‹שם י"ט, ז'› אבל נותר אין כתוב בו שלישי אלא בשריפתו.
+H7: ל"א שלמים חוץ לזמנו וחוץ למקומו אינו מפורש אלא בשלמים ואלו נותר נמי מפורש בפסח.
+H8: יש ספרים שכתוב בהן מסתברא בנותר הוה ליה לאוקומי וכו', דדמי ליה במקדש ומפרש מקדש ממש ומסקי הכי אדרבה חוץ למקומו וכו' דדמי ליה במחשבה וזב דלקמן בתרוצא דאיפוך אנא זב ממש ומפר' הכי דכי זב וזבה שהן בחזקת טהרה כשפסקו לראות כיון שחזרו ודאי סתרי מה שלפניהן כך נותר הוה בחזקת היתר דהא קרב המתיר כמצותו וכשיגיע יום שלישי נפסל חוץ לזמנו נמי בחזקת היתר שהרי בזמנו קרב המתיר כמצותו דאין נפסל אלא במחשבה דחוץ לזמנו לאפוקי חוץ למקומו דלא קרב המתיר כמצותו שהרי חשב עליו חוץ למקדש, וראיה לדבר מהא דאמרינן לקמן ‹שם כ"ט.› אחר שהוכשר יחזור ויפסל א"ל ר"ע הן מצינו בזב וזבה וכו'.
+H9: לשון הראשון עיקר. — (א"ב בעל הערוך גורס מותיר כלומ' מניח נותר והן שיריים למזבח או לכהנים ובשעה שהמותיר נקרב חשבינן זמן לנותר להפסל אבל בנוסחאות שלנו גרסינן מתיר וכן דעת המפרשים כלומ' היתרו השיריים להקרב או להאכל שעד כאן היו אסורים).
+
+E1: *Zav*: In Zevaḥim, in chapter *Kol ha-zevaḥim she-kibbel*, in the Gemara [Kohut adds: near] on "How is the permitting [part] offered according to its rule?"
+E2: [Zevaḥim 28b]: "It is more reasonable that he should have placed *karet* with *notar* [the leftover], to derive [by the analogy] 'iniquity'–'iniquity' for [the offering intended to be eaten] outside its time, which resembles it in *ZaV*."
+E3: Explanation: this *ZaV* is a mnemonic: *Z* for *zeman* [time], *B* for *bamah* [high place].
+E4: For *notar* is disqualified by time and outside-its-time is disqualified by time, to the exclusion of outside-its-place, which is not disqualified by time, but it is a disqualification of place.
+E5: *Notar* is disqualified on a *bamah*, and outside-its-time is disqualified on a *bamah*; but what has gone out [of its precinct], that is, outside-its-place, is fit on a *bamah*; for so we say in the last chapter [Zevaḥim 120a; Kohut: 113a].
+E6: "On the contrary: he should have placed *karet* with outside-its-place, to derive 'iniquity'–'iniquity' for outside-its-time, which resembles it in *MiKDaSh*" [Zevaḥim 28b].
+E7: Explanation: this *MiKDaSh* is a mnemonic: *M* for *maḥshavah* [intention], *K* for *ketsat* [part], *D* for *dam* [blood], *Sh* for *shelishi* [third].
+E8: Another version: [*Sh* for] *shelamim* [peace-offerings] ⚠11.
+E9: [*Intention*:] outside its time and outside its place occur by intention, but *notar* does not occur by intention.
+E10: *Part*: even if he intended outside its time or outside its place only for a part, the whole offering is disqualified, as we have learned in our Mishnah [Zevaḥim 27b]: "One who slaughters the offering to sprinkle its blood outside," etc.; but with *notar*, what he left over is disqualified, and he need not bring another offering.
+E11: *Blood*: outside its time and outside its place occur before the sprinkling of the blood; but with *notar*, what he left over is disqualified, and this is not before the sprinkling of the blood.
+E12: And these three we have found in a baraita, as it is taught [Tosefta Zevaḥim 5:5]: "*Piggul* is more stringent than *notar*: *piggul* occurs by intention, and it occurs before the sprinkling of the blood, and if part of the offering became *piggul*, the whole of it became *piggul*; which is not so with *notar*."
+E13: And outside its time and outside its place are both *piggul*: outside its time is *piggul* that carries *karet*; outside its place is *piggul* that does not carry *karet*.
+E14: *Third*: outside its time and outside its place [have] the "third" in their eating: "If any of it is eaten [on the third day]," etc. [Lev 7:18], once in *Tsav et Aharon* [Lev 7:18] and once in *Kedoshim tihyu* [Lev 19:7]; but with *notar*, "third" is written only regarding its burning.
+E15: Another version: outside its time and outside its place are stated explicitly only for peace-offerings, whereas *notar* is stated explicitly also for the Passover offering.
+E16: There are books in which it is written: "It is more reasonable that he should have placed it with *notar*," etc., "which resembles it in *mikdash*," and they explain *mikdash* as the actual Sanctuary, and they conclude thus: "On the contrary, outside its place," etc., "which resembles it in intention"; and the *zav* below, in the answer "Reverse it, I say" [Zevaḥim 29a], is an actual *zav*, and they explain it thus: just as a *zav* and a *zavah*, who are in a presumption of purity when they stop seeing, once they see again certainly undo what preceded, so *notar* was in a presumption of permission, for the permitting [part] was offered according to its rule ⚠4, and when the third day comes it becomes disqualified.
+E17: Outside-its-time is also in a presumption of permission, for in its time the permitting [part] was offered according to its rule, and it becomes disqualified only by the intention of outside its time; to the exclusion of outside its place, where the permitting [part] was not offered according to its rule, for he intended it to be outside the Sanctuary.
+E18: And the proof of the matter is from what we say below [Zevaḥim 29a]: "After it has been made fit, shall it go back and become disqualified?
+E19: Rabbi Akiva said to him: Indeed we have found [so] with a *zav* and a *zavah*," etc. The first version is the main one.
+E20: (Benjamin [Mussafia] adds: The author of the *Arukh* reads *motir* [the one who leaves over], that is to say, one who leaves *notar*, and these are the remainders for the altar or for the priests; and from the time that the one who leaves over is offered, we count the time for the *notar* to be disqualified. But in our versions we read *matir* [the permitting part], and so is the view of the commentators: that is to say, the remainders became permitted to be offered or to be eaten, for until then they were forbidden.)
+
+======== u6  (2 H, 3 E)
+H1: <<זבזגי>> בפ' דם הנדה בגמ' השרץ והנבלה ‹נדה נ"ו.› אמר רבא הני זבזגי דמחוזא כי שלדן קיימת טמאים.
+H2: פי' שרצים יבשים. — (א"ב בנוסחאות דידן כתוב זבובי).
+
+E1: *Zavzagei*: In chapter *Dam ha-niddah*, in the Gemara on "the creeping thing and the carcass" [Niddah 56a]: "Rava said: These *zavzagei* of Meḥoza, when their skeleton is intact, are impure."
+E2: Explanation: dried creeping things.
+E3: (Benjamin [Mussafia] adds: In our versions it is written *zevuvei* [flies].)
+
+======== u7  (2 H, 2 E)
+H1: <<זבזגי>> בס"ג דפ' אלו מגלחין ‹מ"ק כ"ח.› אחאנא תגרי אזבזגי מיבדקי.
+H2: פי' אחינו סוחרים שעל קיניהן נבדקין כלומ' במקום סחורתם נבדקין הנאמנין הן אם לאו כמו שאמרו בגמרא 『דפרק הדר』 ‹עירובי' ס"ה רע"ב› בשלשה דברים אדם ניכר בכוסו בכיסו ובכעסו.
+
+E1: *Zavzagei*: At the end of the Gemara of chapter *Elu megalleḥin* [Mo'ed Katan 28b]: "Our brothers the merchants are examined at the *zavzagei*."
+E2: Explanation: our brothers the merchants are examined at their nests ⚠5; that is to say, at the place of their merchandise it is tested whether they are trustworthy or not; as they said in the Gemara [Kohut adds: of chapter *Ha-dar*] [Eruvin 65b]: "By three things a man is known: by his cup, by his purse, and by his anger."
+
+======== u8  (2 H, 2 E)
+H1: <<זָבַח>> בחטאת העוף בפ"ב דמעילה ‹ט'.› זבחי שלמי צבור.
+H2: פי' אותם המביאין בעצרת כדכתיב באמור אל הכהנים ‹ויקר' כ"ג, י"ט› ושני כבשים בני שנה לזבח השלמים.
+
+E1: *Zavaḥ*: In *Ḥattat ha-of*, the second chapter of Me'ilah [Me'ilah 9a; Mishnah Me'ilah 2:5]: "the communal peace-offerings (*ziv'ḥei shalmei tsibbur*)."
+E2: Explanation: those that are brought on Shavuot, as it is written in *Emor el ha-kohanim*: "and two yearling lambs for a sacrifice (*zevaḥ*) of peace-offerings" [Lev 23:19].
+
+======== u9  (27 H, 24 E)
+H1: <<זָבַל>> בפ' במה טומנין ‹שבת פ"ד, מ"א› לא בזבל .
+H2: . ולא בחול. ובפ' המוציא יין ‹שם פ':› זבל וחול דק כדי לְזַבֵּל קלח של כרוב.
+H3: ובכל קרבנות פ"ח במנחות ‹פ"ה רע"א› אין מביאין לא מבית הזבלים ולא מבית השלחין.
+H4: ובפ"ב בשביעית ‹מ"ב› מזבלין מייבלין מעדרין מפרקין מאבקין מעשנין.
+H5: מקרסמין מזרדין ומפסלין ‹שביעי' שם מ"ג›.
+H6: מזהמין . . וכורכין .
+H7: . וקוטמין ומסקלין ‹שם מ"ד›.
+H8: פי' מזבלין ומעדרין במקשאות:
+H9: משליכין זבל בשדה או בעיקר האילן, מעדרין:
+H10: חופרין. מייבלין ירושלמי ‹שביעי' רפ"ב דל"ג רע"ד› מעבירין את היבלת, כלומ' אם יש לאילן יבלת יסירה ממנו וירפא.
+H11: ירוש' ‹שם› מפרקין: בעלים כלומ' משברין העלים היבשים.
+H12: ירושל' ‹שם› מאבקין: עושה לה אבק, כלומ' משליכין אבק על עיקר האילן.
+H13: ירוש' ‹שם› מעשנין: מתננין לה כלומ' עושין עשן תחת האילן שימותו התולעים.
+H14: מסקלין: מסירין האבנים מלשון ‹ישעי' ס"ב, י'› סקלו מאבן.
+H15: מקרסמין כמו מכרסמין שחותך הענפים שיבשו.
+H16: מזרדין כורתין הפרחים העולים בשרש האילן.
+H17: מפסלין שנוטל הפסולת. וי"א מזרדין שחותך קצת מן הענפים הלחים ומניח מקצת.
+H18: מפסלין שנוטלין מן הכל כדי שתתעבה הקורה מלשון ‹שמות ל"ד, ד'› ויפסול שני לוחות אבנים.
+H19: מזהמין נותנין זבל ומים בעיקרין.
+H20: כורכין מלשון ‹אסתר ח', ט"ו› ותכריך בוץ וארגמן.
+H21: קוטמין תרג' ‹בראשי' י"ח, כ"ז› אפר:
+H22: קטם. וי"א שובר הראשים כמו ‹סוכ' ל"ב: ל"ג.› נקטם ראשו.
+H23: סכין את הפגין ‹שביעי' שם מ"ה› פי' שלא נתבשלו סכין אותן שמן ומיד מתבשלין, ובע"ז בפ' ר' ישמעאל ‹נ':› התם פטומי פירא 『ואסור』.
+H24: — בפ"ק דברכו' בסוף הלכה וחכ"א עד חצות ‹ברכו' ח'.› עד זבילא בתריתא שלמא.
+H25: ובר"ג דפ' המקבל שדה ‹ב"מ ק"ג:› אמר רב יוסף דוולא מרא וזבילא וזרנוקא דבעל הבית.
+H26: פי' פלא בלעז הנושאת הזבל ומשליכין על המת.
+H27: — (א"ב תרג' כדומן על פני השדה ‹מ"ב ט', ל"ז› כזבל מבדר על אפי חקלא).
+
+E1: *Zaval*: In chapter *Ba-meh tomnin* [Mishnah Shabbat 4:1]: "Not in manure … nor in sand."
+E2: And in chapter *Ha-motsi yayin* [Shabbat 80b; Mishnah Shabbat 8:5]: "Manure or fine sand: enough to manure (*le-zabbel*) a cabbage stalk."
+E3: And in *Kol ha-korbanot*, the eighth chapter of Menaḥot [Menaḥot 85a; Mishnah Menaḥot 8:2]: "One does not bring [them] from manured fields, nor from irrigated fields."
+E4: And in the second chapter of Shevi'it [Mishnah Shevi'it 2:2]: "They manure, remove warts, hoe, strip leaves, dust, fumigate; they trim, cut off shoots and prune [Mishnah Shevi'it 2:3]; they daub … and wrap … and cut back [Mishnah Shevi'it 2:4], and clear stones [Mishnah Shevi'it 2:3]."
+E5: Explanation: "they manure and hoe in cucumber fields": they throw manure on the field or at the root of the tree; "hoe": dig.
+E6: "Remove warts (*meyablin*)": Yerushalmi [Yerushalmi Shevi'it 2:2]: "they remove the wart"; that is to say, if the tree has a wart, he removes it from it and it heals.
+E7: Yerushalmi [ibid.]: "Strip (*mefarkin*): of leaves"; that is to say, they break off the dry leaves.
+E8: Yerushalmi [ibid.]: "Dust (*me'abbekin*): he makes dust for it"; that is to say, they throw dust on the root of the tree.
+E9: Yerushalmi [ibid.]: "Fumigate (*me'ashnin*): they smoke it"; that is to say, they make smoke under the tree so that the worms die.
+E10: "Clear stones (*mesakkelin*)": they remove the stones, from the expression "clear it of stones" [Isa 62:10].
+E11: "Trim (*mekarsemin*)" is like *mekharsemin* [gnaw]: that he cuts off the branches that have dried.
+E12: "Cut off shoots (*mezardin*)": they cut off the shoots that come up at the root of the tree.
+E13: "Prune (*mefasselin*)": that he removes the refuse.
+E14: And some say: "cut off shoots": that he cuts off some of the green branches and leaves some; "prune": that they take from all [the branches], so that the trunk becomes thick, from the expression "And he carved (*va-yifsol*) two tablets of stone" [Exod 34:4].
+E15: "Daub (*mezahamin*)": they put manure and water at the roots.
+E16: "Wrap (*korkhin*)", from the expression "and a wrap (*takhrikh*) of fine linen and purple" [Esth 8:15].
+E17: "Cut back (*kotmin*)": the Targum renders "ashes" [Gen 18:27] as *ketam*.
+E18: And some say: he breaks off the tops, as in "its top was cut off (*niktam*)" [Sukkah 32b–33a].
+E19: "They anoint the unripe figs" [Mishnah Shevi'it 2:5]: explanation: [figs] that have not ripened; they anoint them with oil and at once they ripen.
+E20: And in Avodah Zarah, in chapter *Rabbi Yishma'el* [Avodah Zarah 50b]: "There it is fattening the fruit [Kohut adds: and it is forbidden]."
+E21: In the first chapter of Berakhot, at the end of the halakhah "And the Sages say: until midnight" [Berakhot 8a]: "until the last shovelful (*zevila*), peace."
+E22: And at the beginning of the Gemara of chapter *Ha-mekabbel sadeh* [Bava Metzia 103b]: "Rav Yosef said: The bucket, the spade, the basket (*zevila*) and the water-skin belong to the landowner."
+E23: Explanation: *pala* in the vernacular [Italian], with which they carry the manure and throw [earth] on the dead.
+E24: (Benjamin [Mussafia] adds: The Targum renders "as dung upon the face of the field" [2 Kgs 9:37]: "like manure scattered on the face of the field.")
+
+======== u10  (2 H, 2 E)
+H1: <<זְבִיל>> בר"ג דפ' בני העיר ‹מגילה כ"ו:› הני זבילי דחומשי.
+H2: פי' עושין סביב הספר מסגרת של עור לשמור הספר ענין מדור הוא כמו ‹בראשי' ל', כ'› יזבלני אישי.
+
+E1: *Zevil*: At the beginning of the Gemara of chapter *Benei ha-ir* [Megillah 26b]: "These *zevilei* of the Pentateuchs."
+E2: Explanation: they make around the book a frame of leather to guard the book; it is a term of dwelling, as in "now my husband will dwell (*yizbeleni*) with me" [Gen 30:20].
+
+======== u11  (3 H, 3 E)
+H1: <<זַבְלְגָן>> בפ' הקורא את המגלה עומד בגמ' כהן שיש בידיו מומין ‹מגילי' כ"ד:› אמר רב הונא זבלגן לא ישא את כפיו.
+H2: ובר"ג דפ' מומין אלו ‹בכורו' מ"ג:› א"ר יוחנן הקרחנין והננסין והזבלגנין פסולין.
+H3: פי' מי שיש לו לפלוף בעינו, איכא דאמרי שיורד רירו.
+
+E1: *Zavlegan*: In chapter *Ha-kore et ha-megillah omed*, in the Gemara on "A priest who has blemishes on his hands" [Megillah 24b]: "Rav Huna said: A *zavlegan* may not lift up his hands [for the priestly blessing]."
+E2: And at the beginning of the Gemara of chapter *Mumin elu* [Bekhorot 43b]: "Rabbi Yoḥanan said: The bald, the dwarfs and the *zavleganin* are unfit."
+E3: Explanation: one who has a discharge in his eye; some say: whose rheum runs down.
+
+======== u12  (3 H, 2 E)
+H1: <<זבָן>> בפ' אלו מומין ‹בכורות ל"ט:› נפגם הזובן והעריה של נקבה.
+H2: פי' האבר שיזוב ממנו.
+H3: ועוד בל' ישמעאל קורין זובן לאבר.
+
+E1: *Zavan*: In chapter *Elu mumin* [Bekhorot 39b; Mishnah Bekhorot 6:5]: "If the *zoven* or the female genitals were damaged."
+E2: Explanation: the member from which [fluid] flows (*yazuv*); and also in Arabic they call the member *zoven*.
+
+======== u13  (4 H, 4 E)
+H1: <<זְבַן>> בס"ג דפ' ארבעה נדרים ‹ל"א סע"א› בזבינא דרמי על אפיה.
+H2: פי' סחורה שאינה עוברת אלא ע"י הדחק.
+H3: בר"ג דפ' חזקת הבתים ‹ב"ב ל':› אמר רבא עביד איניש דזבין דיניה.
+H4: פי' יקנה המריבות כלו' אעפ"י שהוא שלו אינו מוציאה מידו אלא במריבות ודינים אקנה אותם 『הדינין והמריבות』 באלו המעות.
+
+E1: *Zevan*: At the end of the Gemara of chapter *Arba'ah nedarim* [Nedarim 31a]: "[The Mishnah speaks] of merchandise (*zevina*) that is thrown back on his face."
+E2: Explanation: merchandise that does not sell except with difficulty.
+E3: At the beginning of the Gemara of chapter *Ḥezkat ha-battim* [Bava Batra 30b]: "Rava said: A man is apt to buy (*de-zavin*) his lawsuits."
+E4: Explanation: he buys the quarrels; that is to say: although it is his, he cannot get it out of his [opponent's] hand except by quarrels and lawsuits; I will buy them [Kohut adds: the lawsuits and the quarrels] with this money.
+
+======== u14  (2 H, 3 E)
+H1: <<זְבוּרָא>> בר"ג דחגיגה ‹ה' סע"א ובמד"ר פ"י› מאי רעות 『רבות』 וצרות ‹דברים ל"א, י"ז› אמר רב רעות שנעשו צרות זו לזו כגון זיבורא ועקרבא.
+H2: פי' כגון שעקצוהו זיבורא ועקרב ביחד לעקיצת עקרב יועיל חמימי ולעקיצת זיבורא יועיל קרירי וחילופא סכנתא נמצא המועיל לאחד מזיק לאחר לכן הן צרות זו לזו כמפורש בפרק אין מעמידין בגמרא מתרפאין מהן ‹ע"ז כ"ח סע"ב›.
+
+E1: *Zevura*: At the beginning of the Gemara of Ḥagigah [Ḥagigah 5a; Numbers Rabbah 10:2]: "What are 'evils [Kohut adds: many] and troubles' [Deut 31:17]?
+E2: Rav said: Evils that become troubles to one another, such as the wasp (*zibbura*) and the scorpion."
+E3: Explanation: as when a wasp and a scorpion have stung him together: for the scorpion's sting hot things help, and for the wasp's sting cold things help, and the reverse is a danger; so what helps the one harms the other; therefore they are troubles to one another, as is explained in chapter *Ein ma'amidin*, in the Gemara on "They may be healed by them" [Avodah Zarah 28b].
+
+======== u15  (2 H, 2 E)
+H1: <<זְבוּרִית>> פ"ק דב"ק בגמ' כשהזיק חב המזיק ‹ז':› כתובת אשה בזיבורית.
+H2: — (א"ב פירושו הפחות שבנכסים).
+
+E1: *Zevurit*: The first chapter of Bava Kamma, in the Gemara on "When it did damage, the one who did the damage is liable" [Bava Kamma 7b]: "A woman's marriage settlement [is collected] from the poorest land (*ziburit*)."
+E2: (Benjamin [Mussafia] adds: Its meaning: the poorest of the properties.)
+
+======== u16  (3 H, 3 E)
+H1: <<זְבוּרִית>> בכל ידות בפ' אחרון דמקואות ‹פ"י מ"א› הטבילו כדרכו דרך פיו בלא זיבורית עד שיטנו על צדו.
+H2: פי' הטבילו ולא הטביל בית ידו.
+H3: וי"א ולא זיברית פי' לא עלתה לו נקיה וטהרה.
+
+E1: *Zevurit*: In *Kol yedot*, the last chapter of Mikva'ot [Mishnah Mikva'ot 10:1]: "If he immersed it in its usual way, by its mouth, without *ziburit*, [it is not clean] until he tilts it on its side."
+E2: Explanation: he immersed it but did not immerse its handle.
+E3: And some say: "and not *ziberit*" ⚠6: explanation: it did not obtain cleanness and purity for him.
+
+======== u17  (4 H, 6 E)
+H1: <<זָג>> בפ' במה טומנין ‹שבת פ"ד מ"א, דף מ"ז:› ולא בתבן ולא בזגין.
+H2: ובפ' אחרון דמעשרות ‹פ"ה מ"ד› לא ימכור אדם את תבנו ואת גפתו ואת זגיו.
+H3: ובשלשה מינין פ"ו בנזיר ‹ל"ד רע"ב› וחייב על היין בפני עצמו ועל הענבים בפני עצמן ועל החרצנים בפני עצמן ועל הזגין בפני עצמן ר"א בן עזריה אומר אינו חייב עד שיאכל שני חרצנים וזגין.
+H4: אלו הן החרצנין ואלו הן הזגין החרצנין אילו החיצונין והזגין אילו הפנימין דברי ר' יהוד' ר' יוסי אומר שלא תטעה כזוג של בהמה החיצון זוג הפנימי ענבול.
+
+E1: *Zag*: In chapter *Ba-meh tomnin* [Mishnah Shabbat 4:1; Shabbat 47b]: "nor in straw nor in grape skins (*zagin*)."
+E2: And in the last chapter of Ma'asrot [Mishnah Ma'asrot 5:4]: "A man may not sell his straw, his olive pulp or his grape skins."
+E3: And in *Shelosha minin*, the sixth chapter of Nazir [Nazir 34b; Mishnah Nazir 6:2]: "And he is liable for the wine by itself, for the grapes by themselves, for the *ḥartsanim* by themselves and for the *zagin* by themselves.
+E4: Rabbi Eli'ezer ben Azariah says: He is not liable until he eats two *ḥartsanim* and *zagin*.
+E5: These are the *ḥartsanim* and these are the *zagin*: the *ḥartsanim* are the outer ones and the *zagin* the inner ones; the words of Rabbi Yehudah.
+E6: Rabbi Yose says: So that you do not err: like the bell (*zog*) of an animal: the outer one is the *zog* and the inner one the clapper (*inbol*)."
+
+======== u18  (5 H, 5 E)
+H1: <<זָג>> בפ' במה בהמה ‹שבת נ"ד:› ולא בזוג אעפ"י שהוא פקוק.
+H2: ובפ' במה אשה ‹שם ס"ו:› ובני מלכים בזוגין.
+H3: פי' במלבושיהן משום נוי.
+H4: 『ובשלשה מינין פ"ו בנזיר』 ‹ל"ד:› והחיצון זוג והפנימי ענבול.
+H5: — (א"ב תרג' פעמון זהב ‹שמות כ"ח, ל"ד› זגא דדהבא).
+
+E1: *Zag*: In chapter *Ba-meh behemah* [Shabbat 54b]: "nor with a bell (*zog*), even if it is stopped up."
+E2: And in chapter *Ba-meh ishah* [Shabbat 66b; Mishnah Shabbat 6:9]: "and princes [go out] with bells (*zogin*)."
+E3: Explanation: on their garments, for adornment.
+E4: [Kohut adds: And in *Shelosha minin*, the sixth chapter of Nazir] [Nazir 34b]: "and the outer one is the *zog* and the inner one the clapper."
+E5: (Benjamin [Mussafia] adds: The Targum renders "a golden bell" [Exod 28:34] as *zaga de-dahava*.)
+
+======== u19  (5 H, 9 E)
+H1: <<זָג>> בפ"ב בפיאה ‹מ"ו› שקיבל מן הזוגות.
+H2: פי' הם החכמים שבפ"ק דאבות שקבלו את התורה מאנטיגנוס ולמטה, ולפיכך קרויין זוגות שהן נזכרין זוגות זוגות שנים שנים.
+H3: בפ"ק דסנהדרין בגמ' עיבור החודש ‹סנהד' י"ב.› זוג בא מרקת.
+H4: פי' שני תלמידי חכמים באו מטבריא כדאמרן במגילה ‹ו'.› רקת זו טבריא ותפשו נשר עיכבו המלך 『יש מי שאומר』 כי נשר הוא המלך כדכתיב ‹יחזקאל י"ז, ג'› הנשר הגדול, ויש אומרים עיכבו המטר הנושר מן השמים ובידו דברים הנעשים בלוז היא תכלת וציצית ‹עיין סוטה מ"ו:› ובזכותם יצא לשלום ועמוסי ירכי נחשון כלומר נשיאי בני דוד המתייחסים מזרע נחשון שהוא משבט יהודה 『ביקשו לעבר ולהוסיף חודש על שנה זו』 ולא הניחם אדומי זה, 『כלומ' מנעם』 שר אדום המושל עליהם 『אבל』 בעלי אסופות הם החכמים כדכתיב ‹קהלת י"ב, י"א› דברי חכמים כדרבונות וגו' בעלי אסופות 「ביקשו לקבוע נציב אחד」 『צ"ל נאספו וקבעו להם נציב אחד』 זה חודש העיבור בירח שמת בו אהרן 『הכהן』 זה חודש אב.
+H5: — (א"ב תרג' וצמד חמורים ‹ש"ב ט"ז, א'› וזוגא חמרין, ופי' בל"י שני דברים מחוברין הן שיהיו אנשים הן בהמות הן כלים).
+
+E1: *Zag*: In the second chapter of Pe'ah [Mishnah Pe'ah 2:6]: "which he received from the Pairs (*zugot*)."
+E2: Explanation: they are the sages in the first chapter of Avot who received the Torah from Antigonus onward; and therefore they are called Pairs, because they are mentioned in pairs, two by two.
+E3: In the first chapter of Sanhedrin, in the Gemara on the intercalation of the month [Sanhedrin 12a]: "A pair (*zug*) came from Rakkath."
+E4: Explanation: two scholars came from Tiberias, as we said in Megillah [Megillah 6a]: "Rakkath is Tiberias."
+E5: "And the eagle seized them": the king detained them [Kohut adds: there is one who says], for the eagle is the king, as it is written: "the great eagle" [Ezek 17:3]; and some say: the rain that falls (*ha-noshar*) from the heavens detained them.
+E6: "And in their hand are things made in Luz": that is the blue thread and the fringes [cf. Sotah 46b]; "and by their merit they went out in peace.
+E7: And the burdened ones of the loins of Naḥshon": that is to say, the princes of the sons of David who trace their descent from the seed of Naḥshon, who is of the tribe of Judah, [Kohut adds: sought to intercalate and to add a month to this year], "and this Roman ⚠7 did not let them": [Kohut adds: that is to say, he prevented them] the prince of Rome who rules over them.
+E8: [Kohut adds: But] "the masters of assemblies": they are the sages, as it is written: "The words of the wise are as goads," etc., "masters of assemblies" [Eccl 12:11]; [Nathan's text: "sought to fix one pillar"; Kohut corrects: "gathered and fixed for themselves one pillar"]: that is the month of intercalation; "in the month in which Aaron [Kohut adds: the priest] died": that is the month of Av.
+E9: (Benjamin [Mussafia] adds: The Targum renders "a pair (*tsemed*) of donkeys" [2 Sam 16:1] as *zuga ḥamarin*; and its meaning in Greek is two things joined, whether men, animals or vessels.)
+
+======== u20  (4 H, 5 E)
+H1: <<זָג>> בפי"ג בכלים ‹מ"א› הסייף והסכין הפגיון והרומח מגל יד ומגל קציר השחור והזוג של ספרים שנחלקו הרי אלו טמאין.
+H2: ובי"ש שער בפ"ד בנגעים ‹מ"ד› כדי לקרוץ בזוג.
+H3: ובבא סימן פ"ו בנדה ‹מי"ב דף נ"ב:› ב' שערות האמורות בפרה ובנגעים כמה שיעורן כדי שיהו ניטלות בזוג.
+H4: ובס"ג דפ' המקבל ‹ב"מ קט"ז רע"א› חבל זוג של ספרים. פי' מספרים.
+
+E1: *Zag*: In the thirteenth chapter of Kelim [Mishnah Kelim 13:1]: "The sword, the knife, the dagger and the spear, the hand sickle and the harvest sickle, the razor and the pair (*zug*) of shears, which came apart: these are impure."
+E2: And in *Yesh se'ar*, the fourth chapter of Nega'im [Mishnah Nega'im 4:4]: "enough to clip with shears (*zug*)."
+E3: And in *Ba siman*, the sixth chapter of Niddah [Niddah 52b; Mishnah Niddah 6:12]: "The two hairs spoken of for the [red] heifer and for plagues: how much is their size?
+E4: Enough for them to be taken off with shears."
+E5: And at the end of the Gemara of chapter *Ha-mekabbel* [Bava Metzia 116a]: "a pair of barber's shears." Explanation: scissors.
+
+======== u21  (1 H, 1 E)
+H1: <<זָג>> ששה צעדים ‹ש"ב ו', י"ג› תרג' שיתא זוגין.
+
+E1: *Zag*: "Six paces" [2 Sam 6:13]: the Targum renders "six *zugin*."
+
+======== u22  (8 H, 8 E)
+H1: <<זָג>> בפ' ערבי פסחים בגמ' אפי' עני ‹פסחים ק"ח.› כי הוינן בי מר הוה זגינן אבירכי דהדדי.
+H2: ובפ' כל הכלים בגמ' כל הכלים הניטלים בשבת שבריהן ניטלין ‹שבת קכ"ד:› הני לבני דאשתיור מבניינא שרי לטלטולינהו למיזגא עלייהו.
+H3: ובפ' כל כתבי בסוף מימרות דר' יוסי ‹שם קי"ט רע"א› לא מזגינא רישי אבי סדיא כמה דלא מהפיכנא בזכותיה.
+H4: פי' לא שכבתי על המטה.
+H5: ובפ' אלו הן הנחנקין בגמ' הגונב נפש ‹סנהד' פ"ה:› ישן דזגא עליה.
+H6: פי' כשהיה ישן סמך עליו והסב עליו.
+H7: ובמעילה בס"ג דפ' ולד חטאת ‹י"ד:› דילמא בעי למיזגא וזאגא עליהו ואשתכח דקא מעיל בקדשים.
+H8: ובפרק קמא דב"ק בגמרא הכשרתי ‹י':› לא צריכא דיזגא מיזגא.
+
+E1: *Zag*: In chapter *Arvei pesaḥim*, in the Gemara on "even a poor man" [Pesaḥim 108a]: "When we were at the master's house we would lean (*zaginan*) on each other's knees."
+E2: And in chapter *Kol ha-kelim*, in the Gemara on "All vessels that may be carried on the Sabbath, their broken pieces may be carried" [Shabbat 124b]: "These bricks left over from the building may be moved, [because they are fit] to recline (*le-mizga*) on them."
+E3: And in chapter *Kol kitvei*, at the end of the sayings of Rabbi Yose [Shabbat 119a]: "I did not lay (*mazgina*) my head on the pillow until I had turned over [the case] in his favour."
+E4: Explanation: I did not lie on the bed.
+E5: And in chapter *Elu hen ha-neḥenakin*, in the Gemara on "one who kidnaps a person" [Sanhedrin 85b]: "a sleeping man: where he leaned (*de-zaga*) on him."
+E6: Explanation: when he [the kidnapped man] was asleep, he [the kidnapper] leaned on him and reclined on him.
+E7: And in Me'ilah, at the end of the Gemara of chapter *Valad ḥattat* [Me'ilah 14b]: "Perhaps he will want to recline and will recline on them, and it will turn out that he commits sacrilege with consecrated things."
+E8: And in the first chapter of Bava Kamma, in the Gemara on "I have made it fit" [Bava Kamma 10b]: "It is needed only where he leaned with [his full] leaning (*de-yazga mizga*)" ⚠8.
+
+======== u23  (3 H, 2 E)
+H1: <<זָג>> בבראש' רבה פצ"ג ‹לפנינו פ' צ"ב והובא בילקוט מקץ רמז ק"נ› הבקר אור:
+H2: עובדא הוה בדרומא דהוה תמן חד פונדקי דהוה קאים לביש זוגוי בליליא.
+H3: — (א"ב מסכת עירובין פרק המוציא תפילין ‹עירובין ק' סע"ב› זבנינא ליך זיגא דמטו ליך עד כרעיך פי' לבוש).
+
+E1: *Zag*: In Genesis Rabbah, section 93 [Genesis Rabbah 92:6; Kohut: in our editions section 92, and quoted in Yalkut Shimoni, Miketz 150], on "The morning was light" [Gen 44:3]: "A story happened in the south: there was an innkeeper there who would rise and put on his garments (*zugoi*) at night."
+E2: (Benjamin [Mussafia] adds: Tractate Eruvin, chapter *Ha-motsi tefillin* [Eruvin 100b]: "I will buy you a garment (*ziga*) that reaches down to your feet." Explanation: a garment.)
+
+======== u24  (8 H, 9 E)
+H1: <<זָג>> בפ' ר"א אומר אם לא הביא בגמ' אין עושין לה חלוק ‹שבת קל"ד.› והיכא דזייג ליקרעיה בסערתא.
+H2: ובר"ג דפרק כיצד צולין ‹פסחים ע"ד:› אי לאו דחזיתיה דזיג כזוגא חיוורא לא אכלי.
+H3: ובפ' בהמה המקשה בגמרא בהמה שנחתכו רגליה ‹חולין ע"ו רע"ב› כיון דזייגי אע"ג דלא חוורי.
+H4: אמרי רבואתא דלית הלכתא כמר בר רב אשי לא בהא ולא באפוכי שבועתא וסימנך הפך לבן ‹ויקרא י"ג, ג' והלאה› כלומ' אפוכי שבועה וחיוורי דגידים.
+H5: ובפ' המפלת בגמ' המפלת שפיר ‹נדה כ"ה.› ההיא שפירא דאתאי לקמיה דמר שמואל ומתח ליה חוט השערה מהאי גיסא וחזייה באידך גיסא אמר אם איתא דולד הוא לא הוה זייג כולי האי.
+H6: פי' צלול. — ורחצת קרבו ‹שמות כ"ט, י"ז› תרג' ירו' ‹ב'› ותשזג בני גווה.
+H7: רחיץ במים ‹ויקרא ח', כ"א› שזג במיא.
+H8: — (א"ב תרגום כשבת המלך אחשורוש ‹אסתר שני א', ב'› בבי זוגיתא פי' מרחץ).
+
+E1: *Zag*: In chapter *Rabbi Eli'ezer omer im lo hevi*, in the Gemara on "One does not make a shirt for it" [Shabbat 134a]: "And where it is clear (*de-zayyig*), let him tear it with a barley grain."
+E2: And at the beginning of the Gemara of chapter *Keitsad tsolin* [Pesaḥim 74b]: "Had I not seen that it was clear (*de-zig*) like white glass ⚠9, I would not have eaten."
+E3: And in chapter *Behemah ha-makshah*, in the Gemara on "an animal whose legs were cut off" [Ḥullin 76b]: "Once they are clear (*de-zayygei*), even though they are not white.
+E4: The great ones said: The halakhah is not according to Mar bar Rav Ashi, neither in this nor in reversing an oath; and your mnemonic: 'turned white' [Lev 13:3ff.]"; that is to say, reversing an oath and the whiteness of the sinews.
+E5: And in chapter *Ha-mappelet*, in the Gemara on "One who aborts a sac" [Niddah 25a]: "That sac that came before Mar Shemuel: he stretched a hair across it on this side and saw it from the other side.
+E6: He said: If it were a foetus, it would not be so clear (*zayyig*)."
+E7: Explanation: clear. "And wash its entrails" [Exod 29:17]: the Targum Yerushalmi [Kohut: the second; the Fragment Targum] renders "and you shall rinse (*ve-tishzog*) its entrails."
+E8: "He washed in water" [Lev 8:21]: "*shezag* in water" ⚠10.
+E9: (Benjamin [Mussafia] adds: The Targum [Targum Sheni] renders "when King Ahasuerus sat" [Esth 1:2] with "in the *bei zugita*." Explanation: a bath-house.)
+
+======== u25  (8 H, 8 E)
+H1: <<זָג>> בר"ג דפ' אין עומדין ‹ברכות ל"א רע"א› אייתי כסי דזגוגיתא תבר קמייהו ואתעציבו.
+H2: בפרק מקום שנהגו בגמ' מוליכין ומביאין כלים ‹פסחים נ"ה:› ובס"ג דפ' מי שהפך ‹מ"ק י"ג:› וכוס מבית הזגג.
+H3: ובפ' המניח את הכד בגמ' שני קדרים ‹ב"ק ל"א.› הקדרים והזגגים שהיו מהלכין זה אחר זה.
+H4: ובס"ג דפ' המוכר את הספינה ‹ב"ב פ"ט.› ושל צמרין ושל זגגין תלויה באויר ב' טפחים.
+H5: ובשלשה תריסין בפ' כ"ד בכלים ‹מ"ח› של זגגים טמאה טמא מת.
+H6: פי' עושין מלאכת זכוכית.
+H7: פי' כסא דזגוגיתא 『כסא』 של זכוכית חשוב ויקר.
+H8: — (א"ב תרגום זהב וזכוכית ‹איוב כ"ח, י"ז› דהבא וזגוגיתא).
+
+E1: *Zag*: At the beginning of the Gemara of chapter *Ein omedin* [Berakhot 31a]: "He brought cups of glass (*zegugita*), broke them before them, and they became sad."
+E2: In chapter *Makom she-nahagu*, in the Gemara on "They take and bring vessels" [Pesaḥim 55b], and at the end of the Gemara of chapter *Mi she-hafakh* [Mo'ed Katan 13b]: "and a cup from the glassmaker's house."
+E3: And in chapter *Ha-menia'ḥ et ha-kad*, in the Gemara on "Two potters" [Bava Kamma 31a]: "The potters and the glassmakers who were walking one after the other."
+E4: And at the end of the Gemara of chapter *Ha-mokher et ha-sefinah* [Bava Batra 89a]: "And that of the wool [dealers] and of the glassmakers hangs in the air two handbreadths."
+E5: And in *Shelosha terisin*, the twenty-fourth chapter of Kelim [Mishnah Kelim 24:8]: "that of the glassmakers is susceptible to corpse impurity."
+E6: Explanation: they do work in glass.
+E7: Explanation: *kasa di-zegugita*: a cup [Kohut adds: cup] of glass, valuable and precious.
+E8: (Benjamin [Mussafia] adds: The Targum renders "gold and glass" [Job 28:17] as *dahava u-zegugita*.)
+
+======== u26  (3 H, 6 E)
+H1: <<זָגְדּוֹס>> במומין אלו פ"ז בבכורות ‹מ"ג:› סכי שמש והזגדוס והצירן.
+H2: פי' בגמ' ‹שם מ"ד.› מחוי רב הונא חדא מדידן וחדא מדידהו 『היינו』 עינו אחת 『בריאה』 דומה לשלנו ועינו אחת דומה לאותן שעיניהן משונות ועוד פי' בבריתא ‹שם ועיי' ריש פ"ה דתוספתא שם› שגבינו אחד שחור ואחד לבן מ"ט תני כל זוגא דלא שוי להדדי זגדוס קרי ליה.
+H3: פי' זוגדוס: זוג שנים, דוס שנים כלומר הזוג של עינים או של גבינים בשני ענינים.
+
+E1: *Zagdos*: In *Mumin elu*, the seventh chapter of Bekhorot [Bekhorot 43b; Mishnah Bekhorot 7:3]: "the *sekhei shemesh*, the *zagdos* and the *tsiran*."
+E2: Explanation in the Gemara [Bekhorot 44a]: "Rav Huna demonstrated: one of ours and one of theirs": [Kohut adds: that is,] one eye [Kohut adds: healthy] resembles ours, and one eye resembles those whose eyes are different.
+E3: And another explanation in a baraita [Bekhorot 44a; Kohut also cites Tosefta Bekhorot 5:1]: that one of its eyebrows is black and one white.
+E4: What is the reason?
+E5: It is taught: any pair that is not alike they call *zagdos*.
+E6: Explanation: *zogdos*: *zog*, two; *dos*, two; that is to say, the pair of eyes or of eyebrows in two forms.

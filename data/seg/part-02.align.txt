@@ -1,0 +1,24 @@
+# Part 2: the letter Zayin (leaves 1095-1104). Rows left as one paragraph: u3, u21 (one piece on each side).
+u2: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5-6=E5
+u4: H1=E1-2 | H2-3=E3-9 | H4=E10
+u5: H1=E1-2 | H2=E3-6 | H3=E7 | H4=E8-11 | H5=E12-13 | H6=E14 | H7=E15 | H8-9=E16-20
+u6: H1=E1 | H2=E2-3
+u7: H1=E1 | H2=E2
+u8: H1=E1 | H2=E2
+u9: H1-2=E1-2 | H3=E3 | H4-7=E4 | H8-10=E5-6 | H11=E7 | H12=E8 | H13=E9 | H14=E10 | H15=E11 | H16=E12 | H17-18=E13-14 | H19=E15 | H20=E16 | H21-22=E17-18 | H23=E19-20 | H24=E21 | H25=E22 | H26=E23 | H27=E24
+u10: H1=E1 | H2=E2
+u11: H1=E1 | H2=E2 | H3=E3
+u12: H1=E1 | H2-3=E2
+u13: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u14: H1=E1-2 | H2=E3
+u15: H1=E1 | H2=E2
+u16: H1=E1 | H2=E2 | H3=E3
+u17: H1=E1 | H2=E2 | H3=E3-4 | H4=E5-6
+u18: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5
+u19: H1=E1 | H2=E2 | H3=E3 | H4=E4-8 | H5=E9
+u20: H1=E1 | H2=E2 | H3=E3-4 | H4=E5
+u22: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7 | H8=E8
+u23: H1-2=E1 | H3=E2
+u24: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5-6 | H6=E7 | H7=E8 | H8=E9
+u25: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7 | H8=E8
+u26: H1=E1 | H2=E2-5 | H3=E6

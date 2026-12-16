@@ -1,0 +1,18 @@
+{
+ "1": {
+  "he": "פרק מגלה נקראת 「סמך」 『צ\"ל בגמ'』 אין בין ספרים",
+  "note": "Kohut marks סמך (\"adjoining\") for deletion and reads בגמ' (\"in the Gemara\"); the English follows Kohut's reading. The passage is Megillah 9a, in the Gemara on the mishnah אין בין ספרים (8b)."
+ },
+ "2": {
+  "he": "מסכת נדרי' פי' אין בין המודר",
+  "note": "The print has פי' (normally \"explanation\"); here it must stand for פ' (chapter): the chapter אין בין המודר is the fourth of Nedarim; the passage is Nedarim 50b. Rendered as a chapter name."
+ },
+ "3": {
+  "he": "בפ' דבינה בס\"ג",
+  "note": "The print reads דבינה (checked on the 600-dpi scan). Shabbat 105a is the end of chapter 12, הבונה; read as a misprint for הבונה."
+ },
+ "4": {
+  "he": "הבכור מוכרין אותו תמים חי ולא בעל מום שחוט",
+  "note": "So the print (checked on the 600-dpi scan, leaf 1124). Mishnah Ma'aser Sheni 1:2 reads תמים חי ובעל מום חי ושחוט, and Sefaria's Lublin text has the full passage (with the first of the fleece and the tithe of cattle) that Kohut's text lacks. Translated as printed; ולא may be a misprint for ובעל מום חי."
+ }
+}

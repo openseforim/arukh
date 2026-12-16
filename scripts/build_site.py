@@ -1,4 +1,4 @@
-"""Build the Arukh reader: docs/part-NN.html per part (one letter or a run of entries), docs/index.html,
+"""Build the Arukh reader: docs/part-NN.html per part (a letter, or a run of pages of a long letter), docs/index.html,
 docs/background.html (if BACKGROUND.md is there), docs/work.json. Settings: scripts/config.py.
 
   py -3.13 -I scripts/build_site.py
@@ -9,9 +9,12 @@ Hebrew: data/he/part-NN.he.txt, one block per row (a blank line between blocks):
   '☞ '            at the start: an entry of Mussafia's own
   '(א"ב …)'       Mussafia's addition, in place (shown in its own colour)
   '‹ref›'         Kohut's reference to the source (shown in small type)
-  '{page:l1087}'  where leaf 1087 of the scan begins
+  '{page:l1087}'  where leaf 1087 of the scan begins (the Scan panel of the site loads the page image from
+                  archive.org, from the link of the page box; the repository keeps no page images)
 English: data/en/part-NN.en.txt, one block per Hebrew block; ⚠n = uncertain, explained in data/en/part-NN.notes.json.
-Printed page numbers: data/pages.json (leaf -> page as printed)."""
+Printed page numbers: data/pages.json (leaf -> page as printed). The same entries in Sefaria's text:
+data/sefaria/part-NN.json. The parts and their letters: PARTS in scripts/config.py; a part whose files are not there
+yet is passed over with a line on the screen. The title of a part and its leaves are read from its text."""
 import html
 import json
 import re
@@ -40,7 +43,7 @@ def page_label(stem):
 def scan_box(m):
     stem = m.group(1)
     lab = page_label(stem)
-    return (f'<a class="scanlink" href="{C.scan_url(stem)}" data-scan-img="scans/{stem}.jpg" '
+    return (f'<a class="scanlink" href="{C.scan_url(stem)}" '
             f'data-scan-label="p. {lab}" title="Page {lab} ({C.SCAN_NAME})">p. {lab}</a>')
 
 
@@ -108,26 +111,66 @@ def entry_slug(en_block, used):
     return slug, m.group(1)
 
 
+def bare(text):
+    return re.sub(r"[\u0591-\u05C7]", "", text)
+
+
+INFO = {}   # part -> title, subtitle, leaves ... (part_info)
+
+
+def part_info(num):
+    """What the text of a part says about it: its leaves, its first and last headword, its title."""
+    if num in INFO:
+        return INFO[num]
+    letter, vol, first_leaf = PARTS[num]
+    he = oslib.read_blocks(ROOT / "data" / "he" / f"part-{num:02d}.he.txt")
+    marks = [int(m.group(1)[1:]) for m in TOK.finditer(" ".join(he))]
+    entries = [b for b in he if not b.startswith("#")]
+    # the first entry starts lower on its page: the page has no mark in this part
+    leaves = marks if TOK.match(entries[0].lstrip("☞ ")) else [first_leaf] + marks
+    if leaves != list(range(first_leaf, leaves[-1] + 1)):
+        sys.exit(f"part {num}: page marks {marks}; expected the leaves from {first_leaf} on, in order")
+    heads = [bare(m.group(1)) for b in entries for m in [re.search(r"<<(.+?)>>", b)] if m]
+    sibs = sorted(k for k, v in PARTS.items() if v[0] == letter)
+    name = C.LETTER_NAME[letter]
+    seq = sibs.index(num) + 1
+    INFO[num] = {"letter": letter, "vol": vol, "leaves": leaves, "first": heads[0], "last": heads[-1], "seq": seq,
+                 "of": len(sibs), "n_entries": len(heads),
+                 "title": f"The letter {name}" + (f", part {seq}" if len(sibs) > 1 else ""),
+                 "subtitle": f"Nathan's entries of the letter {letter}, from {heads[0]} to {heads[-1]}, with the "
+                             f"additions of Benjamin Mussafia"}
+    return INFO[num]
+
+
+def part_nav(num):
+    """The parts of the same letter, and the letters before and after, for the foot of a part page."""
+    info = part_info(num)
+    sibs = [k for k in sorted(READY) if PARTS[k][0] == info["letter"]]
+    if len(sibs) < 2:
+        return ""
+    links = " · ".join(f"<b>{part_info(k)['seq']}</b>" if k == num else
+                       f'<a href="part-{k:02d}.html" title="{e(part_info(k)["first"])}–{e(part_info(k)["last"])}">'
+                       f'{part_info(k)["seq"]}</a>' for k in sibs)
+    return f'<p class="letter-parts">The letter {C.LETTER_NAME[info["letter"]]}, parts: {links}</p>'
+
+
 def part_page(num):
-    title, subtitle, vol, leaves = PARTS[num]
+    info = part_info(num)
+    title, subtitle, vol, leaves = info["title"], info["subtitle"], info["vol"], info["leaves"]
     he = oslib.read_blocks(ROOT / "data" / "he" / f"part-{num:02d}.he.txt")
     en = oslib.read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
     warn = json.loads((ROOT / "data" / "en" / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
     if len(he) != len(en):
         sys.exit(f"part {num}: Hebrew {len(he)} rows, English {len(en)}")
-    found = [m.group(1) for m in TOK.finditer(" ".join(he))]
     want = [f"l{x}" for x in leaves]
-    if found != want:
-        sys.exit(f"part {num}: page marks {found}, expected {want}")
-    for stem in want:
-        if not (DOCS / "scans" / f"{stem}.jpg").exists():
-            sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     marks = set(re.findall(r"⚠(\d+)", " ".join(en)))
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
-    rows, cur, used = [], None, set()
+    rows, cur, used = [], want[0], USED_SLUGS
     segs = oslib.seg_rows(ROOT, num)
-    sef_sec, sef_map = getattr(C, "SEFARIA", {}).get(num, (None, {}))
+    sef_file = ROOT / "data" / "sefaria" / f"part-{num:02d}.json"
+    sef = json.loads(sef_file.read_text(encoding="utf-8")) if sef_file.exists() else {"section": None, "rows": {}}
+    sef_sec, sef_map = sef["section"], {int(k): v for k, v in sef["rows"].items()}
     for i, (h, x) in enumerate(zip(he, en), 1):
         raw = h
         head = h.startswith("#")
@@ -162,20 +205,23 @@ def part_page(num):
             ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
         if i in sef_map:
             ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
-            badge = (f' <a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
-                     f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a>')
-            # in a sentence row the reader rebuilds the row from the pieces: the badge goes inside the last piece
-            en_html = en_html[:-len("</span>")] + badge + "</span>" if sg else en_html + badge
+            badge = (f'<a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
+                     f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a> ')
+            # at the start of the entry (owner, 16-Dec-2026). In a sentence row the reader rebuilds the row from the
+            # pieces: the badge goes inside the first piece
+            k = en_html.index(">") + 1 if sg else 0
+            en_html = en_html[:k] + badge + en_html[k:]
         rows.append(f'{anchor}<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {cite.link(oslib.italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
     pages = [page_label(f"l{x}") for x in leaves]
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All letters</a> · {e(title)}</span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
+{part_nav(num)}
 <details class="about"><summary>About this text</summary>
 <p class="meta">Kohut's edition, vol. {vol}, pp. {pages[0]}–{pages[-1]}. One row is one entry of Nathan. The
 headword is in bold; <span class="musaf">Mussafia's additions</span> (<span lang="he" dir="rtl">א"ב</span>,
@@ -192,7 +238,8 @@ spelling and abbreviations are as printed.</p>
 </main>
 <footer id="notes">
 {('<h2>Uncertain renderings</h2>' + chr(10) + '<ul class="notes">' + chr(10) + warn_rows + chr(10) + '</ul>') if warn_rows else ''}
-<nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav>
+{part_nav(num)}
+<nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All letters</a></span></nav>
 </footer>
 </body>
 </html>
@@ -201,14 +248,70 @@ spelling and abbreviations are as printed.</p>
     print(f"wrote docs/part-{num:02d}.html: {len(he)} rows")
 
 
+# The lookup box of the index page: type a headword (Hebrew, points or not) or its transliteration (marks or not).
+FIND = """<p class="hw-find"><label>Find an entry: <input id="hw-find" type="search" autocomplete="off" spellcheck="false"
+placeholder="זבל or zevel" dir="auto"></label> <span id="hw-count"></span></p>
+<script>
+(function () {
+  var box = document.getElementById('hw-find'), count = document.getElementById('hw-count');
+  function norm(s) { return s.normalize('NFKD').replace(/[\\u0300-\\u036f\\u0591-\\u05c7'’ʿʾ\\-]/g, '').toLowerCase().trim(); }
+  var lists = Array.prototype.slice.call(document.querySelectorAll('details.entry-list'));
+  var items = lists.map(function (d) {
+    return Array.prototype.map.call(d.querySelectorAll('li'), function (li) { return [li, norm(li.textContent)]; }); });
+  box.addEventListener('input', function () {
+    var q = norm(box.value), n = 0;
+    lists.forEach(function (d, i) {
+      var hit = 0;
+      items[i].forEach(function (p) { var ok = !q || p[1].indexOf(q) >= 0; p[0].hidden = !ok; if (ok) hit++; });
+      d.hidden = !!q && !hit; d.open = !!q && hit > 0; n += hit;
+    });
+    count.textContent = q ? (n === 1 ? '1 entry' : n + ' entries') : '';
+  });
+  box.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter') return;
+    for (var i = 0; i < items.length; i++) for (var j = 0; j < items[i].length; j++)
+      if (!items[i][j][0].hidden && !lists[i].hidden) { location.href = items[i][j][0].querySelector('a').href; return; }
+  });
+})();
+</script>
+"""
+USED_SLUGS = set()   # the address of an entry is its own in the whole reader: an entry can move to another part
+READY = []
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     for k in sorted(PARTS):
+        if all((ROOT / "data" / d / f"part-{k:02d}.{x}").exists() for d, x in
+               [("he", "he.txt"), ("en", "en.txt"), ("en", "notes.json"), ("sefaria", "json")]):
+            READY.append(k)
+        else:
+            print(f"part {k}: no text yet, passed over")
+    order = {h: i for i, (h, _, _) in enumerate(C.LETTERS)}
+    READY.sort(key=lambda k: (order[PARTS[k][0]], k))   # the order of the alphabet: entry addresses, contents, lists
+    for k in READY:
         part_page(k)
-    items = "\n".join(f'<li><a href="part-{p:02d}.html#{s}"><span lang="he" dir="rtl">{e(h)}</span> '
-                        f'<i>{e(t)}</i></a></li>' for p, s, h, t in ENTRIES)
-    entries = f'<h2 id="entries">Entries</h2>\n<ul class="entries">\n{items}\n</ul>' if ENTRIES else ""
-    oslib.index_page(ROOT, DOCS, C, oslib.toc_parts(PARTS, C.REST) + entries)
+    groups, lists = [], []
+    for h, name, _ in C.LETTERS:
+        ks = [k for k in READY if PARTS[k][0] == h]
+        if not ks:
+            continue
+        inf = [part_info(k) for k in ks]
+        pp = f"{page_label('l%d' % inf[0]['leaves'][0])}–{page_label('l%d' % inf[-1]['leaves'][-1])}"
+        n = sum(i["n_entries"] for i in inf)
+        groups.append({"title": f"{h} · The letter {name}", "open": True,
+                       "desc": f"{n} entries · Kohut, vol. {inf[0]['vol']}, pp. {pp}",
+                       "sections": [{"label": "", "items": [
+                           {"href": f"part-{k:02d}.html", "n": i["seq"], "title": f'<span lang="he" dir="rtl">{e(i["first"])}</span> – <span lang="he" dir="rtl">{e(i["last"])}</span>'}
+                           for k, i in zip(ks, inf)]}]})
+        items = "\n".join(f'<li><a href="part-{p:02d}.html#{sl}"><span lang="he" dir="rtl">{e(hw)}</span> '
+                            f'<i>{e(t)}</i></a></li>' for p, sl, hw, t in ENTRIES if p in ks)
+        lists.append(f'<details class="entry-list"><summary><span lang="he" dir="rtl">{h}</span> {name}: {n} entries</summary>\n'
+                     f'<ul class="entries">\n{items}\n</ul></details>')
+    entries = ('<h2 id="entries">Entries</h2>\n' + FIND + "\n".join(lists)) if lists else ""
+    from oskit import toc as toc_mod
+    contents = toc_mod.render(groups, note=f"{C.REST}: not yet translated." if C.REST else None)
+    oslib.index_page(ROOT, DOCS, C, contents + entries)
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
     g = SEG_STATS.get

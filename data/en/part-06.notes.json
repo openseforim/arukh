@@ -1,0 +1,38 @@
+{
+  "1": {
+    "he": "ובטיית מנתקא",
+    "note": "בטיית read as 'in the language of the Tayyi' = Arabic (Arabic minṭaqa, belt). Kohut corrects מנתקא to מנטקא."
+  },
+  "2": {
+    "he": "אהרן התיר זוני שלו והעמידו בבימה",
+    "note": "The Yelamdenu passage was not found in either Tanhuma on disk (Kohut also: not in Tanhuma); the sense of והעמידו בבימה ('set him up on the platform') is uncertain without the source."
+  },
+  "3": {
+    "he": "זנב לשון",
+    "note": "Read as a second sense: zanav = a strip (lashon), proved from Yoma 41b 'he tied a strip of scarlet'. Sefaria's text has '(שבת סד) זנב לשון'; the phrase 'זנב לשון' is not in the Bavli on disk."
+  },
+  "4": {
+    "he": "והוא זינזברי",
+    "note": "Vernacular (Italian) name of ginger, zenzevero / zinzibri; Kohut's note gives zenzero, zenzevero, gengiovo."
+  },
+  "5": {
+    "he": "אנו פי' פשע של מיתה",
+    "note": "The print (600-dpi scan, top of the right column of leaf 1140) has 'אנו פי' פשע של מיתה'; Sefaria's text has only 'ס\"א זיטימא פי' פשע של מיתה'. אנו is kept as printed; its sense is not clear (perhaps a corrupt word of the variant)."
+  },
+  "6": {
+    "he": "(ואכ)",
+    "note": "A word that Kohut deletes, perhaps an abbreviation of 'and in [Leviticus Rabbah, parashat] Emor'; Kohut replaces it with 'צ\"ל ויק\"ר אמור אל הכהנים [פרש' מה יתרון]'. The Leviticus Rabbah text on disk (28:6) reads אסר מטי וסתיה, not זונסתיה."
+  },
+  "7": {
+    "he": "כותבין כמו כן פירוש [בערך] גוהא",
+    "note": "Printed in spaced letters (Kohut's sign of a doubtful passage); Sefaria's text reads 'פי' זועות גוהא'. 'We have written' renders כותבין loosely (lit. 'they write' / 'one writes')."
+  },
+  "8": {
+    "he": "כל המוזיף טולמיין לעני יתעלה",
+    "note": "A word play on the names Ziph, Telem, Bealoth. Kohut's small-type remark here (perhaps its source is in Gittin 7, cf. the entries קבץ and קדש 3; not in our texts) is left out by the rule of the brief; Gittin 7a has like word plays on place names (Kinah, Dimonah; Ziklag, Madmannah) but not this one, and the saying was not found in the Bavli on disk."
+  },
+  "9": {
+    "he": "ודי הן",
+    "note": "Read ד' = four (so Sefaria's text: וד' הן); the print has ודי."
+  }
+}

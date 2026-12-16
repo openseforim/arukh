@@ -1,0 +1,385 @@
+# Part 3: the letter ז
+# Write the alignment to part-03.align.txt (see scripts/seg_align.py)
+
+======== u1  (4 H, 6 E)
+H1: <<זָגְתָא>> בפרק השוכר את הפועלים בגמ' מעשה בר' יוחנן בן מתיה ‹ב"מ פ"ו:› מובחר שבעופות תרנגולת אמר אמימר זגתא אוכמתי 「בדפטמתא」 『צ"ל בת פטמתא』 דמשתכחא ביני עצרי דלא מציא פסיא קניא.
+H2: פי' תרנגולה שחורה המפוטמת המצויה בין היקבים ואינה יכולה לפסוע הקנה מרוב שמנה.
+H3: ובפ"ק דבכורות ‹ח' סע"ב› אייתו ליה תרתי ביעי 『א"ל』 הי דזגתא חיורתי הי דזגתא אוכמתי.
+H4: ועיש על בניה תנחם ‹איוב ל"ח, ל"ב› וזגתא על אפרוחהא.
+
+E1: *Zagta*: In chapter *Ha-sokher et ha-po'alim*, in the Gemara on "It happened with Rabbi Yoḥanan ben Mattiah" [Bava Metzia 86b]: "The choicest of fowl is the hen.
+E2: Amemar said: A black *zagta*, (of the fattened ones) [Kohut: read "a fattened one"], that is found among the winepresses, which cannot step over a reed."
+E3: Explanation: a black hen, fattened, that is found among the winepresses, and it cannot step over the reed because of its great fatness.
+E4: And in the first chapter of Bekhorot [Bekhorot 8b]: "They brought him two eggs; [Kohut adds: they said to him:] Which is of a white *zagta*, which of a black *zagta*?"
+E5: And "Or can you guide Ayish with her children?"
+E6: [Job 38:32]: "and the *zagta* over her chicks" [Targum Job 38:32].
+
+======== u2  (5 H, 9 E)
+H1: <<זֻד>> בפ"ק בסוטה בגמ' וכך לענין הטובה ‹י"א.› מאי דכתיב ‹שמות י"ח, י"א› כי בדבר אשר זדו עליהם בקדרה שבשלו בה נתבשלו מאי משמע דהאי זדו לישנא דקדירא הוא דכתיב ‹בראשית כ"ה, כ"ט› ויזד יעקב נזיד.
+H2: בר"ג דפ' בן סורר ומורה ‹סנהד' ס"ט.› דבי חזקיה תנא וכי יזיד איש על רעהו ‹שמות כ"א, י"ד› איש מזיד ומזריע ואין קטן מזיד ומזריע.
+H3: א"ל רב מרדכי לרב אשי מאי משמע דהאי נזיד לישנא דבושלי הוא דכתיב ויזד יעקב נזיד.
+H4: בפ' השוחט אחד בעוף בגמ' השוחט בהמה ‹חולין ל"ד סע"ב› איתיביה רב המנונא לעולא מהא דתנן בפ"ב בטהרות ‹מ"ג› הראשון שבחולין טמא ומטמא השני 「פסול」 『פוסל』 ולא מטמא הג' נאכל בנזיד הדמע.
+H5: פי' תבשיל שיש בו שמן של תרומה כי התרומה שנתערבה בחולין נקראת דמע.
+
+E1: *Zud*: In the first chapter of Sotah, in the Gemara on "And so with regard to the good" [Sotah 11a]: "What is meant by what is written: 'for in the thing in which they acted presumptuously (*zadu*) against them' [Exod 18:11]?
+E2: In the pot in which they cooked, in it they were cooked.
+E3: How is it implied that this *zadu* is a term for a pot?
+E4: For it is written: 'And Jacob cooked (*va-yazed*) a stew' [Gen 25:29]."
+E5: At the beginning of the Gemara of chapter *Ben sorer u-moreh* [Sanhedrin 69a]: "The school of Ḥizkiyyah taught: 'And if a man act presumptuously (*yazid*) against his neighbour' [Exod 21:14]: a man ripens (*mezid*) and can emit seed, but a minor does not ripen and emit seed.
+E6: Rav Mordekhai said to Rav Ashi: How is it implied that this *nazid* is a term for cooking?
+E7: For it is written: 'And Jacob cooked a stew (*nazid*).'"
+E8: In chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "One who slaughters an animal" [Ḥullin 34b]: "Rav Hamnuna raised an objection to Ulla from what we learned in the second chapter of Tohorot [Mishnah Tohorot 2:3]: The first [degree of impurity] in unconsecrated food is impure and makes impure; the second (is unfit) [Kohut: makes unfit] and does not make impure; the third may be eaten in a stew of *dema*."
+E9: Explanation: a cooked dish that has oil of *terumah* in it; for *terumah* that has been mixed into unconsecrated food is called *dema*.
+
+======== u3  (2 H, 2 E)
+H1: <<זד"ד יה"ז>> בשתי הלחם פרק י"א במנחות ‹מנחות צ"ו רע"א› שתי הלחם אורכן ז' טפחים ורחבן ד' טפחים וקרנותיהן ד' אצבעות והיינו זד"ד.
+H2: לחם הפנים ארכו י' טפחי' ורחבו ה' טפחי' וקרנותיו ז' אצבעות והיינו יה"ז.
+
+E1: *Zadad yahaz*: In *Shetei ha-leḥem*, the eleventh chapter of Menaḥot [Menaḥot 96a; Mishnah Menaḥot 11:4]: "The two loaves: their length is seven handbreadths, their width four handbreadths, and their horns four fingerbreadths; and this is *zadad* [z = 7, d = 4, d = 4].
+E2: The showbread: its length is ten handbreadths, its width five handbreadths, and its horns seven fingerbreadths; and this is *yahaz* [y = 10, h = 5, z = 7]."
+
+======== u4  (1 H, 1 E)
+H1: ☞ <<זדנז>> עיי"ע מזדנדזין.
+
+E1: (Mussafia's entry) *Zadnaz*: See the entry *mizdandezin*.
+
+======== u5  (4 H, 3 E)
+H1: <<זִה>> בר"ג אמר להם הממונה ‹יומא כ"ח סע"ב› זיהא דשמשא קשי משמשא.
+H2: פי' חמימות השמש אחרי שסר ועבר השמש מאותו מקום וסימנך דנא דחלא.
+H3: כלומר אחר שתריק החומץ ממנו ריחו חזק יותר מן החומץ עצמו.
+H4: — (א"ב בנוסח' זוהמא כתיב).
+
+E1: *Zih*: At the beginning of the Gemara of chapter *Amar lahem ha-memuneh* [Yoma 28b]: "The *ziha* of the sun is harsher than the sun."
+E2: Explanation: the heat of the sun after the sun has turned aside and passed from that place; and your mnemonic: the jar of vinegar; that is to say, after one empties the vinegar out of it, its smell is stronger than the vinegar itself.
+E3: (Benjamin [Mussafia] adds: In the versions *zuhama* is written.)
+
+======== u6  (2 H, 2 E)
+H1: <<זֹה>> בפ' הרואה מקום בגמ' על הזיקין ‹ברכות נ"ח:› זיהיא הוא דעבר ומחזי כדעבר הוא נמי.
+H2: פי' זיוו הוא שמתראה.
+
+E1: *Zoh*: In chapter *Ha-ro'eh makom*, in the Gemara on the shooting stars [Berakhot 58b]: "It is its brightness (*zihaya*) that passes, and it seems as though it, too, passes."
+E2: Explanation: it is its radiance that appears.
+
+======== u7  (4 H, 5 E)
+H1: <<זֹה>> בסוף סוטה בגמרא משרבו הרצחנין ‹מ"ז:› משרבו זהוהי הלב רבו מחלוקות בישראל.
+H2: ובהלכתא קמא דחולין ‹ז'.› ואמרי לה אין מזהיהין אותו.
+H3: פי' ענין גבהות. שפכו לפניו לבבכם ‹תהלים ס"ב, ט'› תרג' שדו קומוי זהוהי לבכון.
+H4: — (א"ב בנוסח' דידן כתוב זחוחי).
+
+E1: *Zoh*: At the end of Sotah, in the Gemara on "When murderers multiplied" [Sotah 47b]: "When the haughty (*zehuhei*) of heart multiplied, disputes multiplied in Israel."
+E2: And in the first halakhah of Ḥullin [Ḥullin 7a]: "And some say: one does not make him haughty (*mezahihin*)."
+E3: Explanation: a term of haughtiness.
+E4: "Pour out your heart before Him" [Ps 62:9]: the Targum renders "pour out before Him the haughtiness (*zehuhei*) of your heart" [Targum Psalms 62:9].
+E5: (Benjamin [Mussafia] adds: In our versions *zeḥuḥei* is written.)
+
+======== u8  (2 H, 3 E)
+H1: <<זַהֲיָין>> בויק"ר ריש אחרי מות ‹פ"כ עיין בסמוך› ובפסיקתא דאחרי מות ‹פסיקת' דר"כ צד ק"ע.› ר' לוי פתח אמרתי להוללים ‹תהלים ע"ה, ה'› למערבביא אלו שלבן מלא 『עליהם』 חולחליות רעות ר' לוי קרא יתהון זהיינא אלו שמביאין אללי לעולם.
+H2: פי' שמחים בכל עת.
+
+E1: *Zahayan*: In Leviticus Rabbah, at the beginning of *Aḥarei mot* [Leviticus Rabbah 20:2], and in the Pesikta of *Aḥarei mot* [Pesikta de-Rav Kahana 26:3; ed. Buber 170a]: "Rabbi Levi opened: 'I said to the boasters (*holelim*)' [Ps 75:5]: to the confounders, those whose heart is full [Kohut adds: within them] of evil tremblings (*ḥolḥaliyyot*).
+E2: Rabbi Levi called them *zahayyana*, those who bring wailing (*allelai*) into the world."
+E3: Explanation: who are merry at all times.
+
+======== u9  (2 H, 3 E)
+H1: <<זָהַב>> בפ"ק דחולין בגמ' נמצא כשר בתורין ‹חולין כ"ב:› מאימתי התורין כשרין משיזהיבו.
+H2: — (א"ב פירש"י שיהיו כנפי גופן גדולים ואדומים ומוזהבים כזהב).
+
+E1: *Zahav*: In the first chapter of Ḥullin, in the Gemara on "It is found fit in turtledoves" [Ḥullin 22b]: "From when are turtledoves fit?
+E2: From when they turn golden (*she-yazhivu*)."
+E3: (Benjamin [Mussafia] adds: Rashi explained: when the feathers of their body are large and red and gilded like gold.)
+
+======== u10  (9 H, 8 E)
+H1: <<זְהַם>> בכתובות בפ' המדיר בגמ' כל המומין ‹ע"ה.› והתנן בפרק על אילו מומין ‹בכורות מ"א.› הזקן והחולה והמזוהם.
+H2: בספרא ‹ויקרא פרק ו' פרשה ה'› ואם מן הצאן .
+H3: . פרט לזקן לחולה ולמזוהם.
+H4: בפ' אין מעמידין בגמ' בת ישראל ‹ע"ז כ"ו סע"א› לא מזדהמנא באפי גברי.
+H5: בפ' מצות חליצה בגמ' דסמך חלצה בסנדל ‹יבמות ק"ג: וש"נ› בשעה שבאה נחש על חוה הטיל בה זוהמא.
+H6: ובר"ג דפ' יש בכור לנחלה ‹בכורות מ"ז.› אפי' למ"ד אין מזהמין את הולד לוי פסול מיקרי.
+H7: ובר"ג דכל הבשר ‹חולין ק"ה סע"א› מים אחרונים אין ניטלין 『אלא』 בצונן מפני שהחמין מפעפעין את הידים ואין מעבירין הזוהמא.
+H8: חלאתה בה ‹יחזקאל כ"ד, ו'› תרג' דזיהמותא ביה.
+H9: — מזהמין את האילנות בפ"ב בשביעית ‹מ"ד› ובע"ז בר"ג דפ' ר' ישמעאל ‹נ':› תרי זיהומי הוו חד לאוקומי אילנא ושרי וחד לאברויי אילנא ואסיר.
+
+E1: *Zeham*: In Ketubbot, in chapter *Ha-maddir*, in the Gemara on "All the blemishes" [Ketubbot 75a]: "But have we not learned in the chapter *Al elu mumin* [Bekhorot 41a]: the old, the sick and the foul-smelling (*mezuham*)?"
+E2: In the Sifra [Sifra, Vayikra, Dibbura de-Nedavah 5:2]: "'And if from the flock' [Lev 1:10] … to exclude the old, the sick and the foul-smelling."
+E3: In chapter *Ein ma'amidin*, in the Gemara on "A Jewish woman" [Avodah Zarah 26a]: "I do not make myself loathsome (*mizdahamna*) before men."
+E4: In chapter *Mitsvat ḥalitsah*, in the Gemara on "If she performed *ḥalitsah* with a sandal" [Yevamot 103b, and the places cited there]: "When the serpent came upon Eve, it cast filth (*zuhama*) into her."
+E5: And at the beginning of the Gemara of chapter *Yesh bekhor la-naḥalah* [Bekhorot 47a]: "Even according to the one who says: one does not taint (*mezahamin*) the child, he is called a disqualified Levite."
+E6: And at the beginning of the Gemara of *Kol ha-basar* [Ḥullin 105a]: "The last waters may not be used [Kohut adds: except] with cold water, because hot water softens the hands and does not remove the grease (*zuhama*)."
+E7: "Whose scum is in it" [Ezek 24:6]: the Targum renders "whose filth (*de-ziham'uta*) is in it" [Targum Jonathan Ezekiel 24:6].
+E8: *Mezahamin et ha-ilanot* ("they daub the trees"): in the second chapter of Shevi'it [Mishnah Shevi'it 2:4], and in Avodah Zarah, at the beginning of the Gemara of chapter *Rabbi Yishma'el* [Avodah Zarah 50b]: "There are two kinds of daubing (*zihumei*): one to keep the tree alive, and it is permitted; and one to make the tree strong, and it is forbidden."
+
+======== u11  (1 H, 1 E)
+H1: ☞ <<זהם>> זוהמא דשמשא בעל הערוך גרס זיהא עיי"ע זה.
+
+E1: (Mussafia's entry) *Zeham*: "The *zuhama* of the sun": the author of the Arukh reads *ziha*; see the entry *zih*.
+
+======== u12  (7 H, 7 E)
+H1: <<זהר>> בר"ג דפרק במה בהמה ‹שבת נ"ג.› ולא בזהורית שבין עיניו.
+H2: פי' לשון זהורית שתולין לסוס משום נוי.
+H3: ובר"ג דפ' טרף בקלפי ‹יומא ס"ט: וירו' יומא פ"ו דמ"ג ע"ג› והיה לשון של זהורית מלבין.
+H4: ובפ' המפלת בגמ' אם היה מרוקם ‹נדה כ"ה:› ושני ירכותיו כשני חוטין של זהורית.
+H5: וברפואות דמי שאחזו ‹גיטין ס"ט:› ליתי חוטא דזהוריתא דשדתיה דומה 『בת דומה』.
+H6: ובפ' כ"ז בכלים ‹מי"ב› חוץ משל ארגמן ושל זהורית טובא.
+H7: ובס"ג דסוטה ‹מ"ט:› מאי חופת חתנים זהורית מוזהבת.
+
+E1: *Zehar*: At the beginning of the Gemara of chapter *Ba-meh behemah* [Shabbat 53a]: "And not with the scarlet (*zehorit*) that is between its eyes."
+E2: Explanation: a strip of scarlet that they hang on a horse for ornament.
+E3: And at the beginning of the Gemara of chapter *Taraf ba-kalpei* [Yoma 39a; Kohut: 69b; Yerushalmi Yoma 6:3]: "And the strip of scarlet would turn white."
+E4: And in chapter *Ha-mappelet*, in the Gemara on "If it was shaped" [Niddah 25b]: "And its two thighs like two threads of scarlet."
+E5: And in the remedies of chapter *Mi she-aḥazo* [Gittin 69b]: "Let him bring a scarlet thread that Dumah [Kohut adds: daughter of Dumah] has spun ⚠1."
+E6: And in the twenty-seventh chapter of Kelim [Mishnah Kelim 27:12]: "Except for that of purple and that of fine scarlet."
+E7: And at the end of the Gemara of Sotah [Sotah 49b]: "What is 'the canopy of bridegrooms'? Gilded scarlet."
+
+======== u13  (3 H, 3 E)
+H1: <<זהר>> בפ"ק דפסחים בגמ' ר"מ אומר אוכלים ‹י"ג רע"א› ובס"ג היו בודקין ‹סנהד' מ"ב.› בגולהא הוה קאי וזהרורא הוא דחזא.
+H2: ובר"ג דפ' השוכר את הפועלים ‹ב"מ פ"ד.› וההוא זהרורי מעין שופריה דר' יוחנן.
+H3: ובס"ג דפ' י' יוחסין ‹קידושין פ"א.› נפל זיהרא באיפומא.
+
+E1: *Zehar*: In the first chapter of Pesaḥim, in the Gemara on "Rabbi Meir says: They eat" [Pesaḥim 13a], and at the end of the Gemara of *Hayu bodekin* [Sanhedrin 42a]: "He was standing in the open, and it was mere glimmering (*zahrura*) that he saw."
+E2: And at the beginning of the Gemara of chapter *Ha-sokher et ha-po'alim* [Bava Metzia 84a]: "And that radiance (*zahrurei*) is something like the beauty of Rabbi Yoḥanan."
+E3: And at the end of the Gemara of chapter *Asarah yuḥasin* [Kiddushin 81a]: "Light (*zihara*) fell into the skylight."
+
+======== u14  (2 H, 2 E)
+H1: <<זהר>> השמש והירח ‹בראשית ל"ז, ט'› תרג' ירו' ‹א'› שימשא וזיהרא.
+H2: ולשמש או לירח 『ולשימשא או לזיהרא』.
+
+E1: *Zehar*: "The sun and the moon" [Gen 37:9]: the Targum Yerushalmi [I, i.e. Pseudo-Jonathan] renders *shimsha ve-zihara* ⚠2.
+E2: "And to the sun or to the moon" [Deut 17:3]: [Kohut adds: *ve-le-shimsha o le-zihara*].
+
+======== u15  (1 H, 2 E)
+H1: <<זהר>> בס"ג דפ"ק דע"ז ‹כ':› מכאן אמר ר' פנחס בן יאיר זהירות מביאה לידי זריזות לשון זריזות מפורש בפ"ק דשבת ירושלמי ‹דף ג' רע"ג›.
+
+E1: *Zehar*: At the end of the Gemara of the first chapter of Avodah Zarah [Avodah Zarah 20b]: "From here Rabbi Pinḥas ben Ya'ir said: Caution (*zehirut*) leads to alacrity."
+E2: [*Zehirut* is] a term of alacrity ⚠3; it is explained in the first chapter of Shabbat of the Yerushalmi [Yerushalmi Shabbat 1:3].
+
+======== u16  (4 H, 7 E)
+H1: <<זַהֲרָא>> בפ' חזקת הבתים בגמרא בד"א ‹ב"ב נ"ה.› והני זהרורי דזבין ארעא לטסקא זבנינהו זביני.
+H2: פי' זהרא ‹ב"ב ס"א:› כבר פירשתי בע' בסתן.
+H3: ופי' זהרורי הממונים מן המלכות לקבל טסקא דפרדיסי שמם כן ואם עריק מריה דפרדיסא ולא פרע טסקא ואתי זהרורי ולא משכחי ליה דינא דמלכותא למזבן ההוא פרדיסא ולאפרועי טסקא ומאן דזבין מיניהו קנה והני מילי לטסקא אבל לכרגא לא מזבני ארעיה כלומ' דינא דמלכותא דכרגא אקרקף גברי מנח.
+H4: וזה השם לשון פרסי הוא.
+
+E1: *Zahara*: In chapter *Ḥezkat ha-battim*, in the Gemara on "In what case are these words said?"
+E2: [Bava Batra 55a]: "And these *zahrurei* who sold land for the land-tax: their sale is a sale."
+E3: Explanation: *zahara* [Bava Batra 61b]: I have already explained it in the entry *bustan*.
+E4: And the explanation of *zahrurei*: those appointed by the government to collect the tax of the orchards are so called.
+E5: And if the owner of the orchard ran away and did not pay the tax, and the *zahrurei* came and did not find him, the law of the kingdom is to sell that orchard and to pay the tax, and whoever buys from them acquires it.
+E6: And these words apply to the land-tax; but for the poll-tax they do not sell his land; that is to say, the law of the kingdom is that the poll-tax rests on the heads of the men.
+E7: And this name is Persian.
+
+======== u17  (4 H, 5 E)
+H1: <<זַהֲרָ『א』>> בפ' אין מעמידין בגמ' והחומץ ‹ע"ז ל':› כח מוסיף זהריה קליש.
+H2: ובפ' אלו טרפות בגמ' דרוסת הזאב ‹חולין נ"ג.› קמ"ל דאינה לדרוסה אלא לבסוף דזיהריה בהדי דשקיל ליה לסחופיה הוא דשדי.
+H3: ובפ' השולח גט בגמ' אין לוקחין ספרים ‹גיטין מ"ה:› אימליא זיהרא שדתינהי לנהרא.
+H4: ובפ' דם הנדה בגמ' הרוק ‹נ"ה:› נהי 「לדרוסה」 דזיהרא דמעתא גופה לא נפקא. פי' זיהרא ארס.
+
+E1: *Zahara*: In chapter *Ein ma'amidin*, in the Gemara on "And the vinegar" [Avodah Zarah 30b]: "It adds strength; its venom (*zehareih*) is weak."
+E2: And in chapter *Elu terefot*, in the Gemara on "The clawing of the wolf" [Ḥullin 53a]: "It teaches us that there is no clawing except at the end, for its venom (*ziharei*): when it draws [its claw] back (*le-saḥufeih*), then it casts it."
+E3: And in chapter *Ha-sholeaḥ get*, in the Gemara on "One may not buy books" [Gittin 45b]: "She was filled with venom (*zihara*); she threw them into the river."
+E4: And in chapter *Dam ha-niddah*, in the Gemara on "The spittle" [Niddah 55b]: "Granted that (for clawing) [Kohut deletes these words] the venom (*zihara*) [comes out]; the tear itself does not come out."
+E5: Explanation: *zihara* is venom.
+
+======== u18  (9 H, 13 E)
+H1: <<זַוו>> בס"ג דפ' המקבל שדה ‹ב"מ קט"ז.› ובפרק חזקת הבתים בגמ' ולא את האב בנכסי הבן ‹ב"ב נ"ב סע"א›, ובפ' כל הנשבעין בגמ' 「הנחבל」 『צ"ל בסמוך נחבל』 כיצד ‹שבועות מ"ו:› רבא אפיק זווא דסרבלי וספרא דאגדתא מיתמי בדברים העשויים להשאיל ולהשכיר.
+H2: ובס"ג דע"ז ‹ע"ה:› אי הכי אפי' זווא דסרבלי נמי א"ל רבא כלי סעודה אמורין בפרשה.
+H3: פי' שני סרבלים. בפרק במה בהמה בגמ' פרתו של ר"א ‹שבת נ"ד:› ובפ"ק דסוכה בגמ' ושאינה גבוהה י' טפחים ‹סוכה ד':› איתמר רב ור' חנינא ור' יוחנן ורב חביבה מתנו בכוליה סדר מועד כל כי האי זווא חלופי ר' יוחנן ועייל ר' יונתן.
+H4: בפ' מי שמתו בגמ' ר' יהודה אומר מברך לפניהם ‹ברכות כ"ב:› ר' יוחנן ור' יהושע בן לוי ור' אלעזר ור' יוסי בר' חנינה 『חד מהאי זווא וחד מהאי זווא』.
+H5: פי' נמצאו תרי זווי ר' יוחנן ור' יהושע בן לוי זווא חד, ר' אלעזר ור' יוסי בר' חנינה זווא חד.
+H6: חד מהאי זווא וחד מהאי זווא כגון ר' יוחנן ור"א ור' יהושע ור' יוסי או אפכא ר' יוחנן ור' יוסי ור' יהושע ור"א.
+H7: בפ' המדיר בגמ' ר' יהודה אומר חדש ‹כתובות ע"א.› אם תמצא לומר זווי זווי קתני.
+H8: בס"ג דמפנין ‹שבת קכ"ט:› בתלתא מ"ט לא משום דקאי מאדים בזווי.
+H9: פי' יום ג' יבא מאדים ב' פעמים בזווי בשעת ח' ובשעה כ"ב משום הכי חיישינן לסכנה כי מאדים ממונה על הדם זה פי' ר"ח ז"ל.
+
+E1: *Zav*: At the end of the Gemara of chapter *Ha-mekabbel sadeh* [Bava Metzia 116a], and in chapter *Ḥezkat ha-battim*, in the Gemara on "And not the father in the property of the son" [Bava Batra 52a], and in chapter *Kol ha-nishba'in*, in the Gemara on (*Ha-neḥbal*) [Kohut: read, below, *Neḥbal keitsad*] [Shevu'ot 46b]: "Rava took a pair (*zavva*) of cloaks and a book of Aggadah away from orphans, among things that are made for lending and hiring out."
+E2: And at the end of the Gemara of Avodah Zarah [Avodah Zarah 75b]: "If so, even a pair of cloaks too!
+E3: Rava said to him: Vessels of a meal are spoken of in the passage."
+E4: Explanation: two cloaks.
+E5: In chapter *Ba-meh behemah*, in the Gemara on "The cow of Rabbi El'azar" [Shabbat 54b], and in the first chapter of Sukkah, in the Gemara on "And one that is not ten handbreadths high" [Sukkah 4b]: "It was stated: Rav, Rabbi Ḥanina, Rabbi Yoḥanan and Rav Ḥaviva taught: In the whole order Mo'ed, wherever this pair (*zavva*) occurs, take out Rabbi Yoḥanan and bring in Rabbi Yonatan."
+E6: In chapter *Mi she-meto*, in the Gemara on "Rabbi Yehudah says: He blesses before them" [Berakhot 22b]: "Rabbi Yoḥanan and Rabbi Yehoshua ben Levi, and Rabbi El'azar and Rabbi Yose son of Rabbi Ḥanina [Kohut adds: one of this pair and one of that pair]."
+E7: Explanation: they turn out to be two pairs: Rabbi Yoḥanan and Rabbi Yehoshua ben Levi are one pair; Rabbi El'azar and Rabbi Yose son of Rabbi Ḥanina are one pair.
+E8: One of this pair and one of that pair: for example, Rabbi Yoḥanan and Rabbi El'azar, and Rabbi Yehoshua and Rabbi Yose; or the reverse: Rabbi Yoḥanan and Rabbi Yose, and Rabbi Yehoshua and Rabbi El'azar.
+E9: In chapter *Ha-maddir*, in the Gemara on "Rabbi Yehudah says: A month" [Ketubbot 71a]: "And if you should say: it teaches them in pairs (*zavei zavei*)."
+E10: At the end of the Gemara of *Mefanin* [Shabbat 129b]: "On the third day [of the week], what is the reason [one does not let blood]?
+E11: Because Mars stands in the even hours (*be-zavei*)."
+E12: Explanation: on the third day Mars comes twice in the even [hours], at the eighth hour and at the twenty-second hour; for this reason we fear danger, for Mars is appointed over blood.
+E13: This is the explanation of Rabbenu Ḥananel, of blessed memory.
+
+======== u19  (2 H, 2 E)
+H1: <<זַוָּא>> בס"ג דפ"ק דמגיל' ‹ט"ז.› אייתי זווא מביתיה וקא שקיל ליה 「במזייה」 『צ"ל מזייה』.
+H2: פי' היינו זוג של מספרים.
+
+E1: *Zavva*: At the end of the Gemara of the first chapter of Megillah [Megillah 16a]: "He brought a pair of scissors (*zavva*) from his house and was cutting for him (with his hair) [Kohut: read "his hair"]."
+E2: Explanation: that is, a pair of scissors.
+
+======== u20  (2 H, 3 E)
+H1: <<זווא>> בס"ג דמשקין ‹מ"ק כ"ח.› תנא להו זווא דמן הדייב.
+H2: ובר"ג דהמפלת ‹נדה כ"א:› וכן כי אתא זווא מהדייב. פי' שם אדם.
+
+E1: *Zavva*: At the end of the Gemara of *Mashkin* [Mo'ed Katan 28a]: "Zavva from Hadyab taught them."
+E2: And at the beginning of the Gemara of *Ha-mappelet* [Niddah 21b]: "And so when Zavva came from Hadyab."
+E3: Explanation: the name of a man.
+
+======== u21  (4 H, 4 E)
+H1: <<זִוֵּג>> המזווג בכלאים בפ' השוכר את 「האומנין」 『הפועלים』 ‹ב"מ צ' סע"ב›.
+H2: פי' מזווג נותן עול על צואר שור וחמור פטור.
+H3: שש עגלות צב ‹במדב' ז', ג'› תרג' ‹ירו' ב'› 『שית』 עגלן מזווגן.
+H4: — (א"ב פי' בל"י עול רצועה או מתר המחבר צמד בהמות).
+
+E1: *Zivveg*: "One who yokes (*ha-mezavveg*) mixed kinds": in chapter *Ha-sokher et (ha-ummanin)* [Kohut: *ha-po'alim*] [Bava Metzia 90b].
+E2: Explanation: *mezavveg*: one who puts a yoke on the neck of an ox and an ass is exempt.
+E3: "Six covered wagons" [Num 7:3]: the Targum [Yerushalmi II, i.e. the Fragment Targum] renders "[Kohut adds: six] yoked (*mezavvegan*) wagons" [Fragment Targum Numbers 7:3].
+E4: (Benjamin [Mussafia] adds: Explanation: in Greek, a yoke, a strap, or a cord that joins a pair of beasts.)
+
+======== u22  (2 H, 3 E)
+H1: <<זְוַד>> בס"ג דפ' אלו מגלחין ‹מ"ק כ"ז:› תימוש ההיא איתתא זוודתא לאידך.
+H2: ובר"ג דפ' מי שהוציאוהו ‹עירו' מ"א:› למאי נפקא מינה למשמושיה ליה זוודתא. פי' תכריכין.
+
+E1: *Zevad*: At the end of the Gemara of chapter *Elu megalleḥin* [Mo'ed Katan 27b]: "May that woman prepare (*timush*) the shrouds (*zevadta*) for the other one."
+E2: And at the beginning of the Gemara of chapter *Mi she-hotsi'uhu* [Eruvin 41b]: "What difference does it make?
+E3: To prepare for him the shrouds (*zevadta*)." Explanation: shrouds.
+
+======== u23  (3 H, 3 E)
+H1: <<זְוַד>> בר"ג דפ' מציאת האשה ‹כתובו' ס"ז:› אמר זוודין קלילין ואורחא רחיקא.
+H2: פי' צידה מעוטה והדרך רחוקה.
+H3: (א"ב תרג' צידה לדרך ‹בראשי' מ"ב, כ"ה› זוודין לאורחא).
+
+E1: *Zevad*: At the beginning of the Gemara of chapter *Metsi'at ha-ishah* [Ketubbot 67b]: "He said: Light provisions (*zevadin*) and a long road."
+E2: Explanation: little food for the journey, and the road is long.
+E3: (Benjamin [Mussafia] adds: The Targum renders "provisions for the way" [Gen 42:25] *zevadin le-orḥa* [Onkelos Genesis 42:25].)
+
+======== u24  (2 H, 2 E)
+H1: <<זווד>> בר"ג דפ"ק דקידושי' בגמ' 「ב"ש אומ' בדינר」 『צ"ל בית הלל אומרים בפרוטה』 ‹קידושי' י"ב.› ההוא גברא דקדיש בזוודי דאודרי.
+H2: פי' שק שמשימין בו כל דבר קורין בל' ישמעאל מזווד.
+
+E1: *Zevad*: At the beginning of the Gemara of the first chapter of Kiddushin, in the Gemara on (the House of Shammai say: With a dinar) [Kohut: read "The House of Hillel say: With a *perutah*"] [Kiddushin 12a]: "A certain man who betrothed with a sack (*zevadei*) of rags."
+E2: Explanation: a sack in which one puts every kind of thing; in Arabic it is called *mizwad*.
+
+======== u25  (7 H, 9 E)
+H1: <<זוּז>> בס"ג דפ' במה אשה ‹שבת ס"ו:› לאשתא בת יומא לישקול זוזא חיורא.
+H2: פי' זוז של כסף צרוף.
+H3: רבע שקל כסף ‹ש"א ט', ח'› תרג' זוזא חד דכספא.
+H4: פי' שקל של תורה הוא סלע וכן תרג' שקל סילעא ויש בו ארבעה דינרין ודינר וזוז אחד הן, שקל דרבנן הוא חצי סלע ויש בו ב' דינרין כדגרסינן בר"ג דפ' הזהב ‹ב"מ מ"ה.› תנן במעשר שני בפ' ב' ‹מ"ט› הפורט סלע של מעשר שני ב"ש אומרים בכל הסלע מעות וב"ה אומרי' בשקל כסף בשקל מעות.
+H5: בר"ג דחגיג' ‹ה'.› זוזא לעללא לא שכיח לתילותא שכיח.
+H6: פי' הממציא מעות לעני בשעה שהנוגשים עליו ומלוה אותן לו ונוגשים באים ולוקחין הממון וכי מסתלקי הוא בא ונושה אותו בכל יום היינו דאמרי אנשי לקנות התבואה אינו מצוי ולמי שתולין אותו הנוגשים מצוי.
+H7: — (וא"ב פי' בל"י שם אליל על כל האלילים וצורתה נטבעה במטבע הנקרא על שמו ולכן ר' מנחם בר סימאי בצורתא דזוזא לא הוה מסתכל בר"פ דר' ישמעאל במס' ע"ז ‹נ'.›).
+
+E1: *Zuz*: At the end of the Gemara of chapter *Ba-meh ishah* [Shabbat 66b]: "For a fever of one day, let him take a white *zuza*."
+E2: Explanation: a *zuz* of refined silver.
+E3: "A quarter of a shekel of silver" [1 Sam 9:8]: the Targum renders "one *zuza* of silver" [Targum Jonathan 1 Samuel 9:8].
+E4: Explanation: the shekel of the Torah is a *sela*, and so the Targum renders "shekel" as *sil'a*, and it contains four dinars; a dinar and a *zuz* are one and the same.
+E5: The shekel of the Rabbis is half a *sela* and contains two dinars, as we read at the beginning of the Gemara of chapter *Ha-zahav* [Bava Metzia 45a]: "We learned in Ma'aser Sheni, in the second chapter [Mishnah Ma'aser Sheni 2:9]: One who changes a *sela* of second tithe: the House of Shammai say: The whole *sela* into small coins; and the House of Hillel say: A shekel of silver and a shekel of small coins."
+E6: At the beginning of the Gemara of Ḥagigah [Ḥagigah 5a]: "A *zuza* for produce is not to be found; for hanging, it is to be found."
+E7: Explanation: one who provides money for a poor man at the time when the oppressors are upon him, and lends it to him, and the oppressors come and take the money; and when they have gone away, he comes and presses him every day.
+E8: This is what people say: to buy produce it is not to be found, but for the one whom the oppressors hang, it is to be found ⚠4.
+E9: (And Benjamin [Mussafia] adds: Explanation: in Greek, the name of an idol above all the idols, and its image was struck on the coin that is called by its name; and therefore Rabbi Menaḥem bar Simai would not look at the image of a *zuza*, at the beginning of [the Gemara of] *Rabbi Yishma'el* in tractate Avodah Zarah [Avodah Zarah 50a].)
+
+======== u26  (1 H, 1 E)
+H1: ☞ <<זוז>> תר"י לשם שבו ואחלמה ‹תר"י ב' שמות כ"ח, י"ט› זוזין ובירולין וזמרגדין.
+
+E1: (Mussafia's entry) *Zuz*: The Targum Yerushalmi of "a *leshem*, a *shevo* and an *aḥlamah*" [Exod 28:19; Kohut: Targum Yerushalmi II]: *zuzin*, *birulin* and *zemaragdin* [Fragment Targum Exodus 28:19].
+
+======== u27  (1 H, 1 E)
+H1: <<זָוִי>> אתיק אל פני אתיק ‹יחזק' מ"ב, ג'› תרג' זוי לקבל זוי.
+
+E1: *Zavi*: "Gallery against gallery" [Ezek 42:3]: the Targum renders "corner against corner (*zavi le-kevel zavi*)" [Targum Jonathan Ezekiel 42:3].
+
+======== u28  (2 H, 2 E)
+H1: <<זְוִיק>> בגמ' דהכחל בכל הבשר ‹חולי' ק"ט סע"ב› אמר להו רב נחמן זויקו לה כחלי.
+H2: פי' עזבו הכחל מלא מן החלב כמו זיקים מלאים ‹עיי' ע"ז ס'.›.
+
+E1: *Zevik*: In the Gemara of *Ha-kaḥal*, in [chapter] *Kol ha-basar* [Ḥullin 109b]: "Rav Naḥman said to them: Make udders like full skins (*zevikku*) for her."
+E2: Explanation: leave the udder full of milk, like full skin-bottles (*zikkim*) [see Avodah Zarah 60a].
+
+======== u29  (1 H, 2 E)
+H1: <<זָוַר>> בפ' אלו מומין בגמ' זגדום ‹בכורו' מ"ד.› זיוור דמזוורן עיניה. פי' מנומרין עיניו.
+
+E1: *Zavar*: In chapter *Elu mumin*, in the Gemara on "*Zagdom*" [Bekhorot 44a]: "*Zivor*: whose eyes are *mezavvaran*."
+E2: Explanation: whose eyes are spotted.
+
+======== u30  (2 H, 2 E)
+H1: <<זָוִית>> בפ' אלו מגלחין ‹מ"ק י"ח.› אמר אביטול ספרא משמיה דרב שפה מזוית לזוית, הנחה כל שמעכבת.
+H2: פי' שפה עשויה מזוית לזוית כלומ' אם צריכה כולה תיקון שרי אבל מקצתה לאו, הנחה כל שהיא מעכבת פי' אם עשה שפמו והניח מקצת שאינו עשוי מותר ליטלו כי מעכבתו באכילתו וכיוצא בו ומשום זה הצער שרי.
+
+E1: *Zavit*: In chapter *Elu megalleḥin* [Mo'ed Katan 18a]: "Avitul the scribe said in the name of Rav: The lip [of the moustache] from corner (*zavit*) to corner; the *hanaḥah*, whatever hinders."
+E2: Explanation: a moustache that is made from corner to corner; that is to say, if all of it needs trimming, it is permitted, but part of it, no. "The *hanaḥah*, whatever hinders": explanation: if he trimmed his moustache and left a part that was not done, he may take it off, because it hinders him in his eating, and the like; and because of this discomfort it is permitted.
+
+======== u31  (4 H, 3 E)
+H1: <<ז>> בב"ר פ' ס"ד ‹ס"ג› ויצא הראשון אדמוני:
+H2: אנא קלוון 「דתאזין」 『דאתזון』 בני.
+H3: פי' כמו 「אזא」 『אזה』 יתירה ‹דניאל ג', כ"ב›.
+H4: — (א"ב שיבער ויחם המרחץ כמו ואתונא אזה יתירה בדניאל ‹שם›. ואין זה הערך).
+
+E1: *Zaz*: In Genesis Rabbah, section 64 [Genesis Rabbah 63:8; Kohut: 63], on "And the first came out red" [Gen 25:25]: "I will make proclamations, (that they should heat) [Kohut: read *de-atzun*, that they should heat] the baths."
+E2: Explanation: as in "(*aza*) [Kohut: *azeh*] exceedingly" [Dan 3:22].
+E3: (Benjamin [Mussafia] adds: that one should kindle [the fire] and the bath be heated, as in "and the furnace heated exceedingly" in Daniel [Dan 3:22]; and this is not its entry.)
+
+======== u32  (6 H, 7 E)
+H1: <<ז>> בפ"ק דשבת בגמ' לא יצא החייט ‹שבת י"ב רע"א› הא לא דמיא אלא לסיפא דתנן בפ"ד במכשירין ‹מ"ה› נתנה תחת ארובה מים הניתזין והצפין 「הרי」 『צ"ל אין』 זה בכי יותן ובפ"ה ‹מ"ה› זרק את האבן לבור לידע אם יש בו מים הניתזין אינן בכי יותן.
+H2: ובפ' השוחט ‹חולי' ל':› התיז את הראש בבת אחת.
+H3: בחלק בר"ג דג' מלכים ‹סנהד' ק"ב.› וידח ירבעם את ישראל מאחרי ה' ‹מ"ב י"ז, כ"א› אמר ר' יוחנן כשני מקלות המתיזות זו את זו.
+H4: פי' כשני מקלות כשאדם מכה זה בזה ומתיזין למרחוק כן הדיח ירבעם את ישראל מאחרי ה'.
+H5: כענין הסיר התז ‹ישעי' י"ח, ה'›.
+H6: — (א"ב ערכו תזז).
+
+E1: *Zaz*: In the first chapter of Shabbat, in the Gemara on "The tailor may not go out" [Shabbat 12a]: "This is comparable only to the latter clause, for we learned in the fourth chapter of Makhshirin [Mishnah Makhshirin 4:5]: If he put it under the skylight, the water that splashes (*ha-nittazin*) and that floats (is) [Kohut: read "is not"] under 'if it be put'."
+E2: And in the fifth chapter [Mishnah Makhshirin 5:5]: "If he threw the stone into the cistern to know whether there is water in it, what splashes out is not under 'if it be put.'"
+E3: And in chapter *Ha-shoḥet* [Ḥullin 30b]: "If he severed (*hettiz*) the head at one stroke."
+E4: In *Ḥelek*, at the beginning of the Gemara of "Three kings" [Sanhedrin 102a]: "'And Jeroboam drove Israel away from following the Lord' [2 Kgs 17:21]: Rabbi Yoḥanan said: Like two sticks that strike (*ha-mattizot*) each other."
+E5: Explanation: like two sticks when a man strikes one against the other and they spring far apart; so Jeroboam drove Israel away from following the Lord.
+E6: As in "he will cut off (*hettaz*) the branches" [Isa 18:5].
+E7: (Benjamin [Mussafia] adds: its entry is *tazaz*.)
+
+======== u33  (4 H, 5 E)
+H1: <<זָח>> בפ"ק דכתובו'. בגמ' בתולה כתובתה מאתים ‹י':› היינו מזיח היינו מכפר מזיח נזרות ומכפר עונות.
+H2: בפ' מציאת האשה בגמ' דמשיא את בתו ‹כתובו' ס"ז:› הבא משכון וטול כדי שתזוח דעתו עליו.
+H3: פי' מלשון ‹שמו' כ"ח, כ"ח› ולא יזח החשן.
+H4: — (א"ב תרג' וחנפי לב ‹איוב ל"ו, י"ג› וזחוחי לבא. פי' גבהי לב, ובע"ה גרם זהוהי ע"ש).
+
+E1: *Zaḥ*: In the first chapter of Ketubbot, in the Gemara on "A virgin: her *ketubbah* is two hundred" [Ketubbot 10b]: "*Meziaḥ* is the same as *mekhapper*!
+E2: *Meziaḥ* removes decrees ⚠5, and *mekhapper* atones for sins."
+E3: In chapter *Metsi'at ha-ishah*, in the Gemara on "One who marries off his daughter" [Ketubbot 67b]: "Bring a pledge and take, so that his mind may be lifted up (*she-tazuaḥ*)."
+E4: Explanation: from the expression "and the breastplate shall not be loosed (*yizzaḥ*)" [Exod 28:28].
+E5: (Benjamin [Mussafia] adds: The Targum renders "the hypocrites in heart" [Job 36:13] *ve-zeḥuḥei libba*. Explanation: the haughty of heart; and in the entry *zoh* he reads *zehuhei*; see there.)
+
+======== u34  (5 H, 5 E)
+H1: <<זָחַל>> בפ"ז בעדיות ‹מ"ג› ובמעיין פ"ה במקואות ‹מ"ה› העיד ר' צדוק על הזוחלין שרבו על הנוטפין כשרין.
+H2: ובפ"ה בפרה ‹מ"ח› ובפ' ח' שרצים בגמ' אין עושין הילמי ‹שבת ק"ט:› כל הימים מטהרין בזוחלין ופסולין לזבין ולמצורעים ולקדש בהן מי חטאת.
+H3: ובפ' כל הזבחים שקבל בגמ' נשפך על הרצפה ‹כ"ה:› ובפ"ז בעדיות ‹מ"ד› העיד ר' צדוק על הזוחלין שקילחן בעלי אגוז שהן כשרין.
+H4: בפ' במה אשה בגמ' הבנות יוצאות ‹שבת ס"ה רע"ב›, ובפ' אין בין המודר הנאה מחברו ונכנס לבקרו ‹נדרים מ' סע"א› ובפ' אחרון דבכורות ‹נ"ה:› דאמר שמואל אין המים מטהרין בזוחלין אלא פרות בימי תשרי.
+H5: פי' בע' טף 『א'』.
+
+E1: *Zaḥal*: In the seventh chapter of Eduyot [Mishnah Eduyot 7:3], and in *Ha-ma'ayan*, the fifth chapter of Mikva'ot [Mishnah Mikva'ot 5:5]: "Rabbi Tsadok testified concerning flowing waters (*zoḥalin*) that were more than the dripping waters, that they are fit."
+E2: And in the fifth chapter of Parah [Mishnah Parah 8:8], and in chapter *Shemonah sheratsim*, in the Gemara on "One may not make brine" [Shabbat 109a; Kohut: 109b]: "All seas purify when flowing (*be-zoḥalin*), and are unfit for men with a flux and for lepers and for mixing in them the water of purification."
+E3: And in chapter *Kol ha-zevaḥim she-kibbel*, in the Gemara on "If it was spilled on the floor" [Zevaḥim 25b], and in the seventh chapter of Eduyot [Mishnah Eduyot 7:4]: "Rabbi Tsadok testified concerning flowing waters that were made to flow with walnut leaves, that they are fit."
+E4: In chapter *Ba-meh ishah*, in the Gemara on "The girls go out" [Shabbat 65b], and in chapter *Ein bein ha-mudar hana'ah me-ḥavero*, on "And he enters to visit him" [Nedarim 40a], and in the last chapter of Bekhorot [Bekhorot 55b]: "For Shemuel said: Waters do not purify when flowing, except the Euphrates in the days of Tishri."
+E5: Explanation: in the entry *taf* [Kohut adds: (1)].
+
+======== u35  (4 H, 4 E)
+H1: <<זַחַל>> בפ' אלו טרפות בגמ' ובחגבים ‹חולי' ס"ה.› ת"ר אין לו עכשיו ועתיד לגדל לאחר זמן כגון הזחל הזה מותר.
+H2: אסף החסיל ‹ישעי' ל"ג, ד'› תרג' כמה דמכנשין ית זחליא.
+H3: כי אם מלאתיך אדם כילק ‹ירמיה נ"א, י"ד› תרג' כזחלא.
+H4: יתר הגזם ‹יואל א', ד'› תרג' מותר זחלא.
+
+E1: *Zaḥal*: In chapter *Elu terefot*, in the Gemara on "And among locusts" [Ḥullin 65a]: "Our Rabbis taught: If it does not have them now but will grow them later, like this *zaḥal*, it is permitted."
+E2: "As the caterpillar gathers" [Isa 33:4]: the Targum renders "as they gather the *zaḥlaya*" [Targum Jonathan Isaiah 33:4].
+E3: "Surely I will fill you with men as with the *yelek*" [Jer 51:14]: the Targum renders "as with the *zaḥla*" [Targum Jonathan Jeremiah 51:14].
+E4: "What the *gazam* left" [Joel 1:4]: the Targum renders "what the *zaḥla* left" [Targum Jonathan Joel 1:4].
+
+======== u36  (1 H, 2 E)
+H1: <<זָחַל>> בפסיקתא דפרה ‹צד ל"ז:› זחלין אפוי דבר פדא. פי' צהבו פניו.
+
+E1: *Zaḥal*: In the Pesikta of *Parah* [Pesikta de-Rav Kahana 4:4; ed. Buber 37b]: "The face of Bar Pada shone (*zaḥalin*)."
+E2: Explanation: his face shone.
+
+======== u37  (5 H, 6 E)
+H1: <<זט>> בפ' כ"ג בכלי' ‹מ"ה› החרם טמא מפני זוטו.
+H2: ובשלש על שלש פכ"ח בכלי' ‹מ"ט› העושה בגד מן החרם טהור מן הזוטו טמא.
+H3: ובר"ג דפ' אלו מציאות ‹ב"מ כ"א:› בזוטו של ים ובשלילותו של נהרא ע"ג דאית ביה סימן רחמנא שרייה.
+H4: ובפ' כל הצלמי' בגמ' המוצא ‹ע"ז מ"ג. וכ"ה בב"מ כ"ד.› המציל מן הגיים ומן הנהר ומזוטו של ים ומשלוליתו של נהר הרי אלו שלו.
+H5: ובריש מגילת איכה ‹פתיחתא סי' כ"ג פי' ר' יהושע› ונרוץ הגלגל אל הבור ‹קהלת י"ב, ג'› זו בבל שהיא זוטו של עולם. פי' ארעיתו ותחתיתו.
+
+E1: *Zat*: In the twenty-third chapter of Kelim [Mishnah Kelim 23:5]: "The net is impure because of its *zuto*."
+E2: And in *Shalosh al shalosh*, the twenty-eighth chapter of Kelim [Mishnah Kelim 28:9]: "One who makes a garment out of the net: it is clean; out of its *zuto*: it is impure."
+E3: And at the beginning of the Gemara of chapter *Elu metsi'ot* [Bava Metzia 21b]: "In the *zuto* of the sea and in the flood of a river, even though it has a mark, the Merciful One permitted it."
+E4: And in chapter *Kol ha-tselamim*, in the Gemara on "One who finds" [Avodah Zarah 43a; so also Bava Metzia 24a]: "One who rescues [things] from the troops, from the river, from the *zuto* of the sea and from the flood of a river: they are his."
+E5: And at the beginning of the Scroll of Lamentations [Lamentations Rabbah, Petiḥta 23]: "'And the wheel runs to the pit' [Eccl 12:6; Kohut: 12:3]: this is Babylonia, which is the *zuto* of the world."
+E6: Explanation: its bottom and its lowest part.

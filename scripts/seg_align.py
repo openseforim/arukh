@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import build_site as B  # noqa: E402
 import config as C  # noqa: E402
 
-PARTS = {n: {"title": v[0]} for n, v in B.PARTS.items()}
+PARTS = {n: {"title": f"the letter {v[0]}"} for n, v in B.PARTS.items()}
 OPEN, CLOSE = "([{⟦‹", ")]}⟧›"
 CLOSERS = set(")]”’\"'»")
 # English words that end with a period but do not end a sentence

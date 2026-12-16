@@ -1,0 +1,259 @@
+# Part 6: the letter ז
+# Write the alignment to part-06.align.txt (see scripts/seg_align.py)
+
+======== u1  (5 H, 6 E)
+H1: <<זן>> בסנדל בפ' כ"ו בכלים ‹מ"ג› הזון והבורכייר טמאין.
+H2: פי' אבנט ובלשון ארמית קמרא ובטיית מנתקא 『צ"ל מנטקא』 ובלעז צינגולי"ו ול"י הוא 『כמין חגור, קורין חגור זונא』 והוא פי' והזנות רחצו ‹מ"א כ"ב, ל"ח›, וי"א והזונות אלו כלי זיין.
+H3: ובילמדנו בואתה תצוה ובפסיקתא דנחמו ‹צד קכ"ד:› ובמגילת איכה מה אעידך כשאמרו ישראל נעשה ונשמע שלח הקב"ה לכל אחד ואחד שני מלאכים אחד להלבישו עטרה ואחד 「לאסרו זוני」 『ונראה שצ"ל ואחד לאוסרו זייני רב הונה רבא דציפורין אמר זוני』 כמה דתימא ‹איוב י"ב, י"ח› מוסר מלכים פתח ויאסור אזור במתניהם.
+H4: ובילמדנו ואתחנן ‹בתנחו' לי'› אהרן התיר זוני שלו והעמידו בבימה.
+H5: — (א"ב פי' בל"י ורומי חגורה).
+
+E1: *Zon*: In *Sandal*, the twenty-sixth chapter of Kelim [Mishnah Kelim 26:3]: "The *zon* and the *burkhayyar* are susceptible to impurity."
+E2: Explanation: a belt; in Aramaic *kamra*, and in Arabic ⚠1 *mantka* [Kohut: read *manṭka*], and in the vernacular [Italian] *cingolo*; and it is Greek [Kohut adds: a kind of belt; they call a belt *zona*].
+E3: And it is the explanation of "and the harlots (*ve-ha-zonot*) washed" [1 Kgs 22:38]; and some say: *ve-ha-zonot*, these are weapons.
+E4: And in Yelamdenu on *Ve-attah tetsavveh*, and in the Pesikta of *Naḥamu* [Pesikta de-Rav Kahana 16:3; ed. Buber 124b], and in the Scroll of Lamentations on "What shall I testify for you" [Lam 2:13; Lamentations Rabbah 2:17]: "When Israel said 'We will do and we will hear' [Exod 24:7], the Holy One, blessed be He, sent to each and every one two angels, one to clothe him with a crown and one to gird him with a *zoni* [Kohut: it seems one should read: and one to gird him with weapons; Rav Huna Rabba of Tsippori said: *zoni*], as you say: 'He loosens the bond of kings and binds a girdle on their loins' [Job 12:18]."
+E5: And in Yelamdenu on *Va-etḥannan* [not in Tanhuma, so Kohut]: "Aaron untied his *zoni* and set him up on the platform" ⚠2.
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek and in the language of Rome [Latin], a belt.)
+
+======== u2  (5 H, 4 E)
+H1: <<זָן>> בפ"ק דכתובו' בגמ' בתולה כתובתה מאתים ‹כתובות י' סע"ב› מזבח מזיח מֵזִין מחבב 『ומכפר』.
+H2: פי' מזין מפרנס העולם.
+H3: ובב"ר פצ"ה ‹פ' צ"ד› בר עיבור.
+H4: לחם כמשמעו מזון אמר רב אחא בר אילא מכאן שכל הדברים קרויין מזון.
+H5: ובפי"ג באהלות ‹מ"ד› לזון את עיניו ולדבר עם חברו ולתשמיש בפותח טפח.
+
+E1: *Zan*: In the first chapter of Ketubbot, in the Gemara on "A virgin, her marriage settlement is two hundred" [Ketubbot 10b]: "*Mizbe'aḥ* (altar): it removes (*meziaḥ*), it feeds (*mezin*), it endears [Kohut adds: it atones]."
+E2: Explanation: *mezin*, it sustains the world.
+E3: And in Genesis Rabbah, section 95 [Genesis Rabbah 94:2; Kohut: section 94]: "*Bar* [Gen 45:23]: grain; *leḥem*: as it sounds; *mazon*: Rav Aḥa bar Ila said: from here, that all things are called *mazon* (food)."
+E4: And in the thirteenth chapter of Oholot [Mishnah Oholot 13:4]: "To feed (*la-zun*) his eyes, and to speak with his fellow, and for use: with an opening of a handbreadth."
+
+======== u3  (4 H, 4 E)
+H1: <<זַן>> בר"ג דפ' אין עומדין ‹ברכות ל"ב רע"א› היינו דאמרי אינשי מלי כרסאה זנא בישא.
+H2: פי' מי שאוכל וממלא כריסו עושה כל מיני רעות.
+H3: ובס"ג דפ"ק דב"ק ‹ט"ז:› וישכיבהו במשכב אשר מלא בשמים וזנים מרוקחים ‹דה"ב ט"ז, י"ד› אמר ר' אלעזר זְנֵי זְנֵי כלומ' מיני מיני בשמים ור' שמואל בר נחמני אמר בשמים שכל המריח בהם בא לידי זנות.
+H4: — (א"ב תרג' עשה פרי למינו ‹בראשית א', י"א› עביד פרי לזניה).
+
+E1: *Zan*: At the beginning of the Gemara of chapter *Ein omedin* [Berakhot 32a]: "This is what people say: A full belly [brings] a bad kind (*zana*)."
+E2: Explanation: one who eats and fills his belly does all kinds of evils.
+E3: And at the end of the Gemara of the first chapter of Bava Kamma [Bava Kamma 16b]: "'And they laid him on the bed which was filled with spices and kinds (*zenim*) compounded' [2 Chr 16:14]: Rabbi El'azar said: *zenei zenei*, that is to say, all kinds of spices; and Rabbi Shemuel bar Naḥmani said: spices of which whoever smells them comes to lewdness (*zenut*)."
+E4: (Benjamin [Mussafia] adds: The Targum renders "yielding fruit after its kind" [Gen 1:11]: *aveid peri le-zeneih*.)
+
+======== u4  (2 H, 2 E)
+H1: <<זן>> בס"ג דפ' אחד דיני ממונות ‹סנהד' ל"ט:› והזונות רחצו ‹מ"א כ"ב, ל"ח› אמר ר' אלעזר למרק שני חזיונות א' של מיכיהו שאמר ‹שם כ"ב, כ"ח› אם שוב תשוב בשלום וגו' וא' של אליהו שאמר ‹שם כ"א, י"ט› אשר לקקו הכלבים רבא אמ' זונות ממש וכו'.
+H2: ואיש משך בקשת לתמו ‹שם כ"ב, ל"ד› מהפכין טעמן ר' אלעזר אמר לפי תומו רבא אמר לתמם שני חזיונות.
+
+E1: *Zon*: At the end of the Gemara of chapter *Eḥad dinei mamonot* [Sanhedrin 39b]: "'And the harlots (*ve-ha-zonot*) washed' [1 Kgs 22:38]: Rabbi El'azar said: to fulfil (lit. to scour clean) two visions (*ḥezyonot*), one of Micaiah, who said: 'If you return in peace' etc. [1 Kgs 22:28], and one of Elijah, who said: 'where the dogs licked' [1 Kgs 21:19].
+E2: Rava said: actual harlots, etc." "And a man drew his bow in his simplicity (*le-tummo*)" [1 Kgs 22:34]: they reverse their reasons: "Rabbi El'azar said: in his simplicity (*le-fi tummo*); Rava said: to fulfil (*le-tammem*) the two visions."
+
+======== u5  (2 H, 2 E)
+H1: <<זִנֵּב>> בשביעית פ"ד ‹מ"ו› והמזנב בגפנים.
+H2: פי' הקוטע מקצת גפנים להגביר בהם מלשון וזנב ‹דברים כ"ה, י"ח› ועיקרו נופל על לשון זנב שחותך זנבם ויתרותם כדי ליפות הגפנים.
+
+E1: *Zinnev*: In the fourth chapter of Shevi'it [Mishnah Shevi'it 4:6]: "And one who trims (*ha-mezanev*) vines."
+E2: Explanation: one who cuts off part of the vines to strengthen them; from the expression "and he cut off [your rear]" [Deut 25:18; the print: *ve-zanav*]; and its root falls on the word *zanav* (tail), that he cuts off their tails and their excess growths in order to improve the vines.
+
+======== u6  (2 H, 2 E)
+H1: <<זָנָב>> בפ"ק דעוקצין ‹פ"א מ"ג› זנב האשכול שריקנה.
+H2: פי' קנוקנה אח' של אשכול והיא עוללה האשכול עשוי כולו קנוקנות וכל אחד מלא ענבים.
+
+E1: *Zanav*: In the first chapter of Uktsin [Mishnah Uktsin 1:3]: "The tail (*zanav*) of a cluster that he has stripped."
+E2: Explanation: one tendril of a cluster, and it is a gleaning-cluster (*olelah*); the cluster is made entirely of tendrils, and each one is full of grapes.
+
+======== u7  (7 H, 8 E)
+H1: <<זָנָב>> שועל בגמ' דפרק במה אשה ‹שבת נ"ג.› זנב לשון, בפ' טרף בקלפי בגמ' קשר לשון זהורית ‹יומא מ"א:›.
+H2: בהקומץ רבה בגמ' ב' פרשיות ‹מנחות ל"א:› לא יעשנה כזנב.
+H3: פי' רחבה מצד אחד וקצרה מצד אחר.
+H4: בהגדה דמגילה ‹י"ב:› בא גבריאל ועשה לה זנב.
+H5: פי' כל דבר שהוא יתר שאינו כמדת חברו משתנה כמות שהוא ממה שהעולם נוהג קרוי זנב, ובזה תמצא הרבה.
+H6: 『הנוטע』 שתים כנגד שתים ואחת יוצאה זנב ‹כלאים פ"ד מ"ו ועיין ערך חצב א'›.
+H7: חד אמר פרצוף וחד אמר זנב בר"ג דפ' עושין פסין ‹עירובין י"ח.› כי בודאי הדבר מתברר כי לא אמר זנב ממש.
+
+E1: *Zanav*: "[The tail] of a fox," in the Gemara of chapter *Ba-meh ishah* [Shabbat 53a; the passage is in chapter *Ba-meh behemah*].
+E2: *Zanav*: a strip (*lashon*) ⚠3; in chapter *Taraf ba-kalpi*, in the Gemara: "He tied a strip of scarlet" [Yoma 41b].
+E3: In *Ha-kometz rabbah*, in the Gemara on "Two passages" [Menaḥot 31b]: "Provided that he does not make it like a tail."
+E4: Explanation: broad on one side and narrow on the other side.
+E5: In the Aggadah of Megillah [Megillah 12b]: "Gabriel came and made her a tail."
+E6: Explanation: anything that is extra, that is not like the measure of its fellow, changed from the way it is, from what the world is used to, is called *zanav*; and you will find much of this.
+E7: "[Kohut adds: One who plants] two opposite two, and one going out as a tail" [Mishnah Kilayim 4:6].
+E8: "One said: a face; and one said: a tail," at the beginning of the Gemara of chapter *Osin pasin* [Eruvin 18a]: for certainly the matter becomes clear that he did not say an actual tail.
+
+======== u8  (6 H, 6 E)
+H1: <<זַנְגְּבִיל>> בפרק כיצד מברכין בגמ' חוץ מן היין ‹ברכות ל"ו:› ובפ' יוה"כ בגמ' אבל אוכלין שאינן ראויין ‹יומא פ"א:› 『כס』 זנגבילא ביומא דכפורי פטור.
+H2: ובר"ג דאלו עוברין בפסח ‹פסחים מ"ב רע"ב› זנגבילא רטיבא ופלפלי אריכתא ופת נקיה ובשר שמן ויין ישן מעלו לכל גופא.
+H3: ובפ' במה אשה בגמ' וכל דבר שתתן לתוך פיה ‹שבת ס"ה.› זנגבילא אי נמי דארציני.
+H4: פי' בתשובות דארציני עצי סממנין הן הבאין מארץ סין וחדין בטעמם ויבישים ודומין לקנמון וזנגבילא דומה לחתיכות של עצים והוא זינזברי.
+H5: דארצינו לש' ישמעאל הוא ודומה לקליפי אילן ואדום הוא ובלשון כשדי קינומא והוא צינמומו.
+H6: — (א"ב תרג' בפסוק אפריון עשה לו המלך שלמה ‹שה"ש ג', ט'› אלני זנגבל. ולא יתכן שיהיה פי' מלה זו בתרג' מין תבלין כי הזנגבל שהוא ממיני תבלין אינו אילן כי אם שורש עשב).
+
+E1: *Zangevil*: In chapter *Keitsad mevarekhin*, in the Gemara on "except for wine" [Berakhot 36b], and in chapter *Yom ha-kippurim*, in the Gemara on "But foods that are not fit" [Yoma 81b]: "[Kohut adds: One who chews] ginger (*zangevila*) on the Day of Atonement is exempt."
+E2: And at the beginning of the Gemara of chapter *Elu overin ba-pesaḥ* [Pesaḥim 42b]: "Fresh ginger, long pepper, fine bread, fat meat and old wine are good for the whole body."
+E3: And in chapter *Ba-meh ishah*, in the Gemara on "and anything that she puts into her mouth" [Shabbat 65a]: "Ginger, or else *dartsini*."
+E4: Explanation: in the Responsa: *dartsini* are woods of spices that come from the land of China, and they are sharp in taste and dry, and resemble cinnamon; and *zangevila* resembles pieces of wood, and it is *zenzevero* ⚠4.
+E5: *Dartsini* is Arabic, and it resembles the bark of a tree, and it is red; and in Chaldean [Aramaic] *kinuma*, and it is *cinnamomo*.
+E6: (Benjamin [Mussafia] adds: The Targum on the verse "King Solomon made himself a palanquin" [Song 3:9] has *ilanei zangevil* (trees of ginger) [Targum Song of Songs 3:9]. And it is not possible that the explanation of this word in the Targum is a kind of spice, for ginger, which is one of the kinds of spices, is not a tree but the root of a herb.)
+
+======== u9  (2 H, 3 E)
+H1: <<זָנְדּוּקְנָא>> בפ' סדר תעניות האלו בגמ' איזהו דבר ‹כ"ב.› א"ל מאי עובדך א"ל זנדוקנא אנא ואסרנא גברי לחוד ונשי לחוד.
+H2: פי' שומר בית האסורים.
+
+E1: *Zandukna*: In chapter *Seder ta'aniyyot elu*, in the Gemara on "What is a pestilence" [Ta'anit 22a]: "He said to him: What is your work?
+E2: He said to him: I am a jailer (*zandukna*), and I lock up the men separately and the women separately."
+E3: Explanation: keeper of the prison.
+
+======== u10  (1 H, 1 E)
+H1: <<זָנוֹח>> בכל קרבנות פ"ח במנחות ‹מ"א דף פ"ג:› מכמס וזנוחא אלפא לסולת.
+
+E1: *Zanoḥ*: In *Kol korbanot*, the eighth chapter of Menaḥot [Mishnah Menaḥot 8:1; Menaḥot 83b]: "Mikhmas and Zanoḥa are first (*alfa*) for fine flour."
+
+======== u11  (6 H, 7 E)
+H1: <<זֻנִין>> בריש כלאים ‹פ"א מ"א› החיטין והזונין אינן כלאים זה בזה.
+H2: ובריש כלאים ירו' ‹שם דף כ"ו ע"ד› זונין מין חיטין 『הן』 אלא שהפירות מזנין כהדא דכתיב ‹ויקר' י"ט, כ"ט› ולא תזנה הארץ.
+H3: בבראי' רבה בסוף סדר בראשית ‹ס"פ כ"ח› ר' לוליאני בר טיברי בשם ר' יצחק אמר אף הארץ זינת היו זורעין לה חיטין ומסקא זונין אילין זוניא מדריה דמבולא אינון.
+H4: ובפ"ס ‹פנ"ט› כי אל ארצי ואל מולדתי אלך א"ר יצחק חיטיא דקרתך זונין מנהון זרע.
+H5: פי' זונין גיילו בלעז ובלשון ישמעאל זואן והם זרעונים שחורים הנמצאים בין החיטים.
+H6: — (א"ב פי' זיזנין בל"י ורומי מין נטע כמון מין דגן נולד מחיטים מעופשים קודם הזרעם).
+
+E1: *Zunin*: At the beginning of Kilayim [Mishnah Kilayim 1:1]: "Wheat and darnel (*zunin*) are not diverse kinds with one another."
+E2: And at the beginning of Kilayim in the Yerushalmi [Yerushalmi Kilayim 1:1; Kohut: 26d]: "*Zunin* [Kohut adds: are] a kind of wheat, but the fruits go astray (*mezannin*), as it is written: 'lest the land go astray (*tizneh*)' [Lev 19:29]."
+E3: In Genesis Rabbah, at the end of the portion Bereshit [Genesis Rabbah 28:8]: "Rabbi Luliani bar Tivri said in the name of Rabbi Yitsḥak: Even the land went astray (*zinnat*): they would sow wheat in it and it brought up darnel.
+E4: This darnel is from the generation of the Flood."
+E5: And in section 60 [Genesis Rabbah 59:8; Kohut: section 59]: "'But you shall go to my land and to my birthplace' [Gen 24:4]: Rabbi Yitsḥak said: The wheat of your town, [even] darnel, sow from it."
+E6: Explanation: *zunin* are *gioglio* in the vernacular [Italian], and in Arabic *zuwan*; and they are black seeds that are found among the wheat.
+E7: (Benjamin [Mussafia] adds: Explanation: *zizanin* in Greek and in the language of Rome [Latin] is a kind of plant like cumin, a kind of grain that grows from wheat that rotted before it was sown.)
+
+======== u12  (3 H, 4 E)
+H1: <<זנם>> בויק"ר 「באחרי מות פרשה א'」 『צ"ל ריש פרש' אחרי מות』 ‹פ"כ› ובפסיקת' דאחרי מות ‹צד קע"ג:› למלך שהיה משיא בתו אירע בשושבינות דבר של זינימון.
+H2: ס"א זיטימא. אנו פי' פשע של מיתה.
+H3: — (א"ב בנוסחאות דידן כתוב במדרש רבה דבר של שמצא).
+
+E1: *Zanam*: In Leviticus Rabbah, (on *Aḥarei mot*, section 1) [Kohut: read: the beginning of the portion *Aḥarei mot*] [Leviticus Rabbah 20:10], and in the Pesikta of *Aḥarei mot* [Pesikta de-Rav Kahana 26:9; ed. Buber 173b]: "Like a king who was marrying off his daughter, and there happened among the groomsmen a matter of *zinimon*."
+E2: Another version: *ziṭima*.
+E3: *Anu* ⚠5: explanation: a crime worthy of death.
+E4: (Benjamin [Mussafia] adds: In our versions, in the Midrash Rabbah, is written "a matter of disgrace (*shimtza*).")
+
+======== u13  (4 H, 6 E)
+H1: <<זָנַס>> בויק"ר זאת החיה פרש' 『ר'』 פנחס ‹ריש י"ג› רב הונא אמר התיר זונס שלהן המד"א ‹איוב י"ב, י"ח› מוסר מלכים פתח.
+H2: 「ואכ」 『צ"ל ויק"ר אמור אל הכהנים』 『פרש' מה יתרון』 ‹ויק"ר פכ"ח› ובפסיקתא דהעומר ‹צד ע"ב.› מה עבד אסר זונסתיה ועל אסחתיה.
+H3: ס"א זוסתיה. פי' מכנסים, וי"מ אזור כמו זוני של מעלה.
+H4: — (א"ב פי' בל"י ורומיי חגורות אך פי' זוסתיה בל"ר לבוש).
+
+E1: *Zanas*: In Leviticus Rabbah, *Zot ha-ḥayyah*, the portion of [Kohut adds: Rabbi] Pineḥas [Leviticus Rabbah 13:2]: "Rav Huna said: He untied their belts (*zunas*), as it is said: 'He loosens the bond of kings' [Job 12:18]."
+E2: And (*ve-akh*) ⚠6 [Kohut: read: Leviticus Rabbah, *Emor el ha-kohanim*, the portion *Mah yitron*] [Leviticus Rabbah 28:6], and in the Pesikta of *Ha-omer* [Pesikta de-Rav Kahana 8:4; ed. Buber 72a]: "What did he do?
+E3: He tied on his belt (*zunasteh*) and went in to bathe."
+E4: Another version: *zusteh*.
+E5: Explanation: trousers; and some explain: a belt, like *zoni* above.
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek and in the language of Rome [Latin], belts; but the explanation of *zusteh* in the language of Rome [Latin] is a garment.)
+
+======== u14  (4 H, 4 E)
+H1: <<זָנַק>> בפ' כל הזבחים בגמ' נשפך על הרצפה ‹כ"ה:› א"ל תנינא חבית שמונחת תחת הזינוק מים שבתוכה ושבחוצה לה פסולין.
+H2: ובפ' השוחט אחד בעוף ‹חולין ל"ז רע"א› ר' אליעזר אומר דייה אם זינקה.
+H3: ובר"ג דפ' האשה שהיא עושה צרכיה ‹נדה נ"ט:› אמר שמואל במזנקתא.
+H4: פי' זינוק כמו קילוח מן יזנק מן הבשן ‹דברי' ל"ג, כ"ב›.
+
+E1: *Zanak*: In chapter *Kol ha-zevaḥim*, in the Gemara on "It was spilled on the pavement" [Zevaḥim 25b]: "He said to him: We have learned: A barrel that stands under the jet (*ha-zinnuk*): the water that is in it and that is outside it is unfit."
+E2: And in chapter *Ha-shoḥet eḥad ba-of* [Ḥullin 37a]: "Rabbi Eli'ezer says: It is enough if it spurted (*zinnekah*)."
+E3: And at the beginning of the Gemara of chapter *Ha-ishah she-hi osah tserakheha* [Niddah 59b]: "Shemuel said: When she passes [water] in a spurt (*be-mezanketa*)."
+E4: Explanation: *zinnuk* is like a stream, from "he leaps (*yezannek*) from Bashan" [Deut 33:22].
+
+======== u15  (8 H, 9 E)
+H1: <<זָנַר>> וחגור נתנה לכנעני ‹משלי ל"א, כ"ד› תרג' וזונרא יהבת לכנענאה.
+H2: ירו' בפ' במה אשה ‹פ"ו ד"ח:› החריטין ‹ישעי' ג', כ"ב› זונרין מצויירין כד"א ‹שמות ל"ב, ד'› ויקח מידם ויצר אותו בחרט.
+H3: בפי' ר"ח ז"ל בס"ג נגמר הדין ‹סנהד' מ"ט.› אמר כתוב בירו' בחלק ‹פ"י דכ"ט.› ויאמר המלך לרצים הנצבים עליו סבו והמיתו כהני ה' ‹ש"א כ"ב, י"ז› מי היו .
+H4: . אבנר ועמשא אמרו ליה כלום אית לך 「עלנא」 『צ"ל עלינן』 אלא הדין זונרא והדין כלינרין.
+H5: פי' כלי זין ורסן הסוס בל' יון כך שמם.
+H6: א"ל הא טריפין לך כלומ' אין חפצים לא בעבודתך ולא במתנותיך.
+H7: שלש תיבות בזה הפרק זוני וזנס וזנר כולם אחד הן.
+H8: — (א"ב פי' בל"י חגורה).
+
+E1: *Zanar*: "And she gives a belt to the merchant" [Prov 31:24]: the Targum renders: "and a belt (*zunara*) she gives to the merchant" [Targum Proverbs 31:24].
+E2: Yerushalmi, in chapter *Ba-meh ishah* [Yerushalmi Shabbat 6:4; Kohut: 8b]: "'The purses (*ha-ḥaritim*)' [Isa 3:22]: decorated belts (*zunarin*), as you say: 'And he took from their hand and fashioned it with a graving tool (*ba-ḥeret*)' [Exod 32:4]."
+E3: In the commentary of Rabbenu Ḥananel, of blessed memory, at the end of the Gemara of *Nigmar ha-din* [Sanhedrin 49a]: he said: It is written in the Yerushalmi, in *Ḥelek* [Yerushalmi Sanhedrin 10:2; Kohut: 29a]: "'And the king said to the runners who stood about him: Turn and kill the priests of the Lord' [1 Sam 22:17].
+E4: Who were they? … Abner and Amasa.
+E5: They said to him: Have you anything against us (*alana*) [Kohut: read *alinan*] except this belt (*zunara*) and this bridle (*kelinarin*)?"
+E6: Explanation: weapons and the bridle of the horse; in Greek that is their name.
+E7: "They said to him: Here, they are thrown back to you," that is to say: we desire neither your service nor your gifts.
+E8: Three words in this section, *zoni*, *zanas* and *zanar*: all of them are one.
+E9: (Benjamin [Mussafia] adds: Explanation: in Greek, a belt.)
+
+======== u16  (2 H, 2 E)
+H1: ☞ <<זוֹסְטָא>> במד"ר ס"פ פקוד כל זכר ‹ספ"ד› אבל בשעה שהוא עומד לבשל לובש מקורעים וזוסטא.
+H2: פי' זוסטא או זוסטר חגורה וכתונת נתון לפני הבגדים כדי שלא יטנפו.
+
+E1: (Mussafia's entry) *Zosta*: In Numbers Rabbah, at the end of the portion *Pekod kol zakhar* [Numbers Rabbah 4:20; Kohut: end of section 4]: "But at the time that he stands to cook, he puts on torn [clothes] and a *zosta*."
+E2: Explanation: *zosta* or *zoster* is a belt and a tunic, put in front of the clothes so that they do not become soiled.
+
+======== u17  (4 H, 6 E)
+H1: <<זַע>> בפ' הרואה ‹ברכות פ"ט מ"א דנ"ד.› על הזיקין ועל הזועות כותבין כמו כן פירוש 『בערך』 גוהא והן רעדין.
+H2: 「רעד ורעש」 『צ"ל ברעם ורעש』 ‹ישעי' כ"ט, ו'› תרג' זיע.
+H3: בפ"ג בשביעית ‹מ"ז› אבנים שזעזעתן המחרישה.
+H4: ובריש ערלה ‹פ"א מ"ג› זעזעתו המחרישה או שזעזעתו ועשאו כעפר. פי' נענע והרעידו.
+
+E1: *Za'*: In chapter *Ha-ro'eh* [Mishnah Berakhot 9:2; Berakhot 54a; Kohut: Mishnah 9:1]: "For shooting stars and for earthquakes (*zeva'ot*)."
+E2: We have written likewise its explanation ⚠7 [Kohut adds: in the entry] *Guha*; and they are tremors.
+E3: "(Tremor and earthquake) [Kohut: read: with thunder and earthquake]" [Isa 29:6]: the Targum renders *zia'* [Targum Jonathan Isaiah 29:6].
+E4: In the third chapter of Shevi'it [Mishnah Shevi'it 3:7]: "Stones that the plough moved (*she-zi'ze'atan*)."
+E5: And at the beginning of Orlah [Mishnah Orlah 1:3]: "The plough moved it, or one moved it and made it like dust."
+E6: Explanation: he shook it and made it tremble.
+
+======== u18  (4 H, 8 E)
+H1: <<זַע>> בר"פ ט' בטהרות ‹מ"א› ובס"ג דמעילה ‹כ"א.› זתים מאימתי מקבלין טומאה משיזיעו זיעת מעטן אבל לא זיעת קופה.
+H2: בר"פ ב' דמכשירין ‹מ"א› זיעת בתים שיחים ומערות טהורה.
+H3: ובר"ג דפ' כל שעה ‹פסחים כ"ד:› משום דזיעא בעלמא הוא מי תותים ורימונים.
+H4: ובר"ג דפ' כל הזבחים שקבל ‹י"ח סע"ב וי"ט רע"א› מאי לא יחגרו ביזע ‹יחזקאל מ"ד, י"ח› אמר אביי לא יחגרו במקום שמזיעין כדתניא כשהן חוגרין אין חוגרין לא למטה ממתניהם ולא למעלה מאציליהם אלא כנגד אצילי ידיהם אמר רב אשי אמר לי הונא בר נתן 『זימנא חדא』 הוה קאימנא קמיה דיזדגר מלכא והוה מדלי המייניה ותותיה ניהלי ואמר לי ממלכת כהנים וגוי קדוש כתיב ‹עיין שמות י"ט, ו'› כי אתאי לקמיה דאמימר א"ל קיים בך והיו מלכים אומניך ‹ישעי' מ"ט, כ"ג›.
+
+E1: *Za'*: At the beginning of the ninth chapter of Tohorot [Mishnah Tohorot 9:1] and at the end of the Gemara of Me'ilah [Me'ilah 21a]: "Olives: from when do they receive impurity?
+E2: From when they exude the sweat (*zei'at*) of the vat, but not the sweat of the basket."
+E3: At the beginning of the second chapter of Makhshirin [Mishnah Makhshirin 2:1]: "The sweat of houses, of pits and of caves is clean."
+E4: And at the beginning of the Gemara of chapter *Kol sha'ah* [Pesaḥim 24b]: "Because it is mere exudation (*zei'a*)": the juice of mulberries and pomegranates.
+E5: And at the beginning of the Gemara of chapter *Kol ha-zevaḥim she-kibbel* [Zevaḥim 18b–19a]: "What is 'They shall not gird themselves with sweat (*ba-yeza*)' [Ezek 44:18]?
+E6: Abbaye said: They shall not gird themselves in the place where they sweat; as it was taught: When they gird themselves, they gird neither below their loins nor above their elbows, but opposite their elbows.
+E7: Rav Ashi said: Huna bar Natan said to me: [Kohut adds: Once] I was standing before King Yazdegerd, and my belt rode up, and he pulled it down for me, and said to me: 'A kingdom of priests and a holy nation' is written [cf. Exod 19:6].
+E8: When I came before Amemar, he said to me: It is fulfilled in you: 'And kings shall be your nursing fathers' [Isa 49:23]."
+
+======== u19  (1 H, 1 E)
+H1: ☞ <<זעטוטי>> תרג' ירו' ואל אצילי בני ישראל ‹שמות כ"ד, י"א› ואל זעטוטי.
+
+E1: (Mussafia's entry) *Za'tutei*: The Targum Yerushalmi renders "And upon the nobles of the Children of Israel" [Exod 24:11]: *ve-al za'tutei* [not in Pseudo-Jonathan or the Fragment Targum on disk].
+
+======== u20  (3 H, 4 E)
+H1: <<זַעַף>> בפ' הרואה 『בגמ'』 על הרוחות ‹ברכות נ"ט.› מאי רוחות אמר אביי זעפא.
+H2: פי' רוח של זעף רוח קשה.
+H3: רוח גדולה באה מעבר המדבר ‹איוב א', י"ט› תרגום זעפא רבתא.
+
+E1: *Za'af*: In chapter *Ha-ro'eh*, [Kohut adds: in the Gemara] on "For the winds" [Berakhot 59a]: "What are 'winds'?
+E2: Abbaye said: a storm (*za'afa*)."
+E3: Explanation: a wind of rage (*za'af*), a hard wind.
+E4: "A great wind came from across the wilderness" [Job 1:19]: the Targum renders *za'afa rabbeta* [Targum Job 1:19].
+
+======== u21  (2 H, 2 E)
+H1: ☞ <<זַעְפְּרָנָא>> תר"י 『א'』 בפסוק ואשה כי תהיה זבה ‹ויקר' ט"ו, י"ט› מוריק הי כגון זעפרנא.
+H2: פי' בלש' ישמעאל כרכם.
+
+E1: (Mussafia's entry) *Za'perana*: The Targum Yerushalmi [Kohut adds: I, i.e. Pseudo-Jonathan], on the verse "And if a woman has a discharge" [Lev 15:19]: "yellowish like saffron (*za'perana*)."
+E2: Explanation: in Arabic, *karkam*.
+
+======== u22  (2 H, 2 E)
+H1: <<זָעַר>> במיתת אבשלום כי חשך יואב את העם וגו' ‹ש"ב י"ח, ט"ז› תר' ארי זער יואב ית עמא.
+H2: — (א"ב במקצת נוסחאות כתוב ארי מנע).
+
+E1: *Za'ar*: At the death of Absalom: "For Joab held back the people" etc. [2 Sam 18:16]: the Targum renders: "For Joab held back (*ze'ar*) the people."
+E2: (Benjamin [Mussafia] adds: In some versions is written "for [Joab] restrained (*mena'*)" [so the Targum Jonathan on 2 Sam 18:16 in Sefaria's text].)
+
+======== u23  (3 H, 3 E)
+H1: <<זִיף>> זיף וטלם ובעלות ‹יהושע ט"ו, כ"ד› כל המוזיף טולמיין לעני יתעלה.
+H2: ועשרה לחם ‹ש"א י"ז, י"ז; ועיין מ"א י"ד, ג'› תרג' 「טולמון」 『צ"ל טולמין』 דלחם.
+H3: ועבד לוה לאיש מלוה ‹משלי כ"ב, ז'› תרגו' ועבדא יוזיפא לגברא מוזפנא.
+
+E1: *Zif*: "Ziph, and Telem, and Bealoth" [Josh 15:24]: whoever lends (*ha-mozif*) loaves (*tulmayin*) to the poor (*le-ani*) will be exalted (*yit'aleh*) ⚠8.
+E2: "And ten loaves of bread" [1 Sam 17:17; cf. 1 Kgs 14:3]: the Targum renders (*tulmon*) [Kohut: read *tulmin*] of bread [Targum Jonathan 1 Sam 17:17].
+E3: "And the borrower is servant to the lender" [Prov 22:7]: the Targum renders: "and the borrowing servant (*yozifa*) to the lending man (*mozfana*)" [Targum Proverbs 22:7].
+
+======== u24  (2 H, 5 E)
+H1: <<זִף>> בר"ג דפ' כה"ג ונזיר ‹נזיר נ' סע"א› ובס"ג דסוט' ‹מ"ח:› תנן התם במי שטבל פ"ה במכשירין ‹מ"ט› כל הנצוק טהור חוץ מדבש הזיפים והצפחת מאי זיפים א"ר יוחנן דבש שמזיפין בו פי' לפי שהוא טוב הרבה ויכולים לערב בו פסולת ר"ל אמ' על שם מקומם כדכתיב ‹יהושע ט"ו, כ"ד› זיף וטלם 『ובעלות』 וכיוצא בדבר אתה אומר בבוא הזיפים ‹תהלים נ"ד, ב'› א"ר יוחנן בני אדם המזייפין 『דבריהם』 א"ר אלעזר על שם מקומן כדכתיב זיף וטלם ובעלות.
+H2: פ"א זיפין אלו דומים לדבורים ודי הן דבורין וזיפין גזין וצרעין.
+
+E1: *Zif*: At the beginning of the Gemara of chapter *Kohen gadol ve-nazir* [Nazir 50a] and at the end of the Gemara of Sotah [Sotah 48b]: "We have learned there, in *Mi she-tavel*, the fifth chapter of Makhshirin [Mishnah Makhshirin 5:9]: 'Every unbroken stream is clean, except for honey of *zifim* and batter.'
+E2: What is *zifim*?
+E3: Rabbi Yoḥanan said: honey with which they deceive (*mezayyefin*)" (explanation: because it is very good, and one can mix waste into it); "Resh Lakish said: after the name of their place, as it is written: 'Ziph, and Telem, [Kohut adds: and Bealoth]' [Josh 15:24].
+E4: And similarly you say: 'When the Ziphites came' [Ps 54:2]: Rabbi Yoḥanan said: people who falsify [Kohut adds: their words]; Rabbi El'azar said: after the name of their place, as it is written: 'Ziph, and Telem, and Bealoth.'"
+E5: Another explanation: *zifin* are those that resemble bees; and there are four ⚠9: bees, *zifin*, wasps (*gazin*) and hornets.

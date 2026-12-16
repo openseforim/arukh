@@ -1,0 +1,20 @@
+# Part 7: the letter Zayin (leaves 1144-1154). Rows left as one paragraph: u1, u2, u3, u20, u23 (one Hebrew piece), u9 (Nathan's "Explanation: wind" sits in H1).
+u4: H1=E1 | H2=E2-5 | H3=E6
+u5: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u6: H1=E1 | H2=E2-4 | H3=E5 | H4=E6 | H5=E7 | H6=E8
+u7: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6
+u8: H1=E1 | H2=E2 | H3=E3 | H4-5=E4-5
+u10: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u11: H1=E1 | H2=E2 | H3=E3-5 | H4=E6-7 | H5=E8 | H6=E9 | H7=E10-13 | H8=E14 | H9=E15 | H10=E16 | H11=E17 | H12=E18-19 | H13=E20 | H14=E21 | H15-16=E22 | H17=E23-24 | H18=E25-26
+u12: H1=E1-2 | H2=E3 | H3=E4 | H4=E5 | H5=E6 | H6=E7 | H7=E8-9 | H8=E10-11 | H9=E12-14 | H10=E15 | H11=E16
+u13: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7 | H8=E8 | H9=E9 | H10-12=E10
+u14: H1=E1-3 | H2=E4
+u15: H1=E1 | H2=E2 | H3=E3
+u16: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7
+u17: H1=E1 | H2=E2-5 | H3=E6-9
+u18: H1=E1 | H2=E2
+u19: H1=E1 | H2=E2
+u21: H1=E1 | H2=E2
+u22: H1=E1 | H2=E2
+u24: H1=E1-2 | H2=E3 | H3-4=E4-5 | H5=E6 | H6-7=E7-8 | H8=E9 | H9=E10 | H10=E11
+u25: H1=E1-5 | H2=E6
