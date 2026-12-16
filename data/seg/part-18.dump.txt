@@ -1,0 +1,244 @@
+# Part 18: the letter ח
+# Write the alignment to part-18.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 3 E)
+H1: <<חליקוסתא>> בפ' במה טומנין בגמ' ר"א ב"ע אמ' ‹שבת נ' סע"ב› אמר רב הונא האי חליקוסתא דצה שלפה והדר דצה שרי.
+H2: ס"א סליקוסתא ופי' במקומו.
+H3: — ובפ' המניח את הכד בגמ' דסמך שני קדרים ‹ב"ק ל' סע"ב ול"א רע"א› רב אדא בר אהבה אפקר חליקוסתא.
+
+E1: *Ḥalikusta*: In chapter *Ba-meh tomnin*, in the Gemara on "Rabbi Eliezer ben Ya'akov says" [Shabbat 50b]: "Rav Huna said: This *ḥalikusta* — if he pressed it, pulled it out and pressed it again, it is permitted."
+E2: Another version: *salikusta*, and it is explained in its place.
+E3: — And in chapter *Ha-meniaḥ et ha-kad*, in the Gemara on "one who placed two pots near" [Bava Kamma 30b–31a]: "Rav Adda bar Ahavah declared *ḥalikusta* ownerless."
+
+======== u2  (3 H, 4 E)
+H1: <<חָלַשׁ>> בפ' מי שאחזו בגמ' אמר רשב"נ ‹גיטין ע"ד:› תנן התם בסוף ערכין ‹ל"א סע"ב› התקין הלל שיהא חולש את מעותיו ללשכה ויהא שובר את הדלת ונכנס.
+H2: בפ' שואל אדם ‹שבת פכ"ג מ"ב קמ"ח סע"ב› מטילין חלשים.
+H3: גמרא ‹שם קמ"ט:› מאי משמע דהאי חלשים לישנא דפורא הוא דכתיב ‹ישעי' י"ד, י"ב› חולש על גוים.
+
+E1: *Ḥalash*: In chapter *Mi she-aḥazo*, in the Gemara on "Rabbi Shimon ben Naḥmani said" [Gittin 74b]: "We have learned there, at the end of Arakhin [Mishnah Arakhin 9:4; Arakhin 31b]: Hillel enacted that he should cast (*ḥolesh*) his money into the chamber, and break open the door and enter."
+E2: In chapter *Sho'el adam* [Mishnah Shabbat 23:2; Shabbat 148b]: "They cast lots (*ḥalashim*)."
+E3: Gemara [Shabbat 149b]: "From where is it implied that this *ḥalashim* is an expression for lots?
+E4: As it is written: 'Who cast lots (*ḥolesh*) over the nations'" [Isa 14:12].
+
+======== u3  (3 H, 2 E)
+H1: <<חָלַשׁ>> בב"ר 「פ' פ"ג」 『צ"ל פ' כ"ג』 ‹לפנינו כ"ב› ויאמר קין אל הבל אחיו ‹בראשי' ד', ח'› דין אמר חלוש ודין אמר פרוח מתוך כן ויקם קין וגו'.
+H2: ובריש וישלח יעקב פ' ע"ז ‹ע"ה› חלש פורפורה ומלקיה קומוי.
+H3: — (א"ב תר"י 『ב'』 והפשיט את העולה ‹ויק' א', ו'› ויחליש ית עלתא).
+
+E1: *Ḥalash*: In Genesis Rabbah, [Kohut deletes: section eighty-three; Kohut: read section twenty-three] [in our texts 22] [Genesis Rabbah 22:7], on "And Cain said to Abel his brother" [Gen 4:8]: "This one said: Strip off (*ḥalush*), and that one said: Fly off; out of this, 'and Cain rose up,'" etc. And at the beginning of [the section] *Va-yishlaḥ Ya'akov*, section seventy-seven [Genesis Rabbah 75:4]: "He stripped off (*ḥalash*) the purple and threw it before him."
+E2: — (Benjamin [Mussafia] adds: The Targum Yerushalmi [Kohut adds: II] of "and he shall flay the burnt-offering" [Lev 1:6]: "and he shall strip (*ve-yaḥlish*) the burnt-offering" [Fragment Targum Lev 1:6].)
+
+======== u4  (1 H, 1 E)
+H1: ☞ <<חֲלָשׁ>> תרג' השליכהו אל היוצר ‹זכריה י"א, י"ג› כתב עובדיהן בחילש כתבא.
+
+E1: (Mussafia's entry) *Ḥalash*: The Targum of "Cast it to the potter" [Zech 11:13]: "Write their deeds in the *ḥilash* of writing" [Targum Jonathan Zech 11:13].
+
+======== u5  (2 H, 2 E)
+H1: <<חלשתא>> קאמרת בפ' כיצד מברכין ‹ברכו' ל"ח.› פי' בערך טרימה.
+H2: — (א"ב בנוסח' דידן כתוב חשילתא).
+
+E1: *Ḥalashta*: "You are speaking of *ḥalashta*," in chapter *Keitzad mevarkhin* [Berakhot 38a]: I have explained it in the entry *Terimah*.
+E2: — (Benjamin [Mussafia] adds: In our texts *ḥashilta* is written.)
+
+======== u6  (2 H, 2 E)
+H1: <<חֹלַת>> בפ"ג בערכין ‹י"ד.› אחד המקדיש בחולת המחוז.
+H2: פירוש מדינה שהיא חול ואינה עושה פירות.
+
+E1: *Ḥolat*: In the third chapter of Arakhin [Mishnah Arakhin 3:2; Arakhin 14a]: "Whether one consecrates [a field] in the sand-land (*ḥolat*) of Meḥoza."
+E2: Explanation: a region that is sand and does not produce fruit.
+
+======== u7  (2 H, 2 E)
+H1: <<חֲלַת>> בסוף עוקצין ‹פ"ד מ"ה› הפלפלין וחלת חריע.
+H2: ובפרק בא סימן בגמ' כל שהוא חייב בפיאה ‹נדה נ"א:›.
+
+E1: *Ḥalat*: At the end of Oktzin [Mishnah Oktzin 3:5]: "The peppers and the *ḥalat* of safflower."
+E2: And in chapter *Ba siman*, in the Gemara on "whatever is liable to *pe'ah*" [Niddah 51b].
+
+======== u8  (1 H, 1 E)
+H1: ☞ <<חלת>> תרג' ויקבר אותו בגי ‹דברים ל"ד, ו'› וקבר יתיה בחילתא.
+
+E1: (Mussafia's entry) *Ḥalat*: The Targum of "And he buried him in the valley" [Deut 34:6]: "And he buried him in the valley (*ḥilta*)" [Onkelos Deuteronomy 34:6].
+
+======== u9  (7 H, 9 E)
+H1: <<חֲלְתָּא>> בס"ג דפ' במה מדליקין ‹שבת ל"ה רע"א› חלתא בת תרי כורי שרי לטלטולה.
+H2: בגמ' דפ' כלל גדול ‹שם ע"ד:› מאן דעבד חלתא חייב 「י"ג」 『צ"ל י"א』 חטאות.
+H3: פי' חתך קנים חייב ב' אחת משום קוצר וכיון דהדר קדחן חייב משום נוטע ‹שבת ע"ג:› ומנא לן דהכי מדרב יוסף באספסתא ומדאביי בקניבי סילקא ‹שם›.
+H4: כנסינון חייב אחד משום מעמר מדאמר רבא ‹שם› מאן דמכניף מילחא וכו', אמר אביי אין אימור אלא בגידולי קרקע ‹שם› חריות מיהא גידולי קרקע ננהו.
+H5: דקדק הקנים חייב משום טוחן ‹שם ע"ד:› חתכם שיעור כגון אמה אמה חייב משום מחתך קילפם חייב משום דש השליך קליפתם וקנים שאין ראויין למלאכה חייב משום בורר הטיל שתי חייב משום מסיך וכשמטיל הערב משום עושה ב' בתי נירים וכשמכה אותן כדי לקרבן זה לזה ולהדחיק אריג, זה כל זמן שעושה ארעית הכוורת וכשכופף הקנים למעלה לארוג קירותיה בונה הוא, וגמר מלאכה שישבור קרומיות של קנה היוצאות משום מכה בפטיש הרי אלו י"א אבות, ואם כפף פיה למטה ותפרה כשכונן החוט חייב משום טווה כרב ‹שבת ע"ה רע"א› דאמר המותח חוט של תפירה בשבת חייב חטאת, וכשתופרה חייב משום תופר.
+H6: בס"ג דע"ז ‹ע"ה סע"א› חלתא דדיקולי 『דארמאי』 דחייטי בחבלי.
+H7: — (א"ב פירוש כוורת על שם חלות דבש שבה).
+
+E1: *Ḥalta*: At the end of the Gemara of chapter *Ba-meh madlikin* [Shabbat 35a]: "A *ḥalta* [holding] two *kor* may be moved."
+E2: In the Gemara of chapter *Kelal gadol* [Shabbat 74b]: "One who makes a *ḥalta* is liable to [Kohut deletes: thirteen; Kohut: read eleven] sin-offerings."
+E3: Explanation: [if] he cut reeds, he is liable two: one on account of reaping, and since they sprout again, he is liable on account of planting [Shabbat 73b]; and from where do we have that this is so?
+E4: From Rav Yosef with the alfalfa and from Abaye with the beet tops [ibid.].
+E5: [If] he gathered them, he is liable one, on account of binding sheaves, since Rava said [ibid.]: "One who gathers salt," etc.; "Abaye said: there is no binding (*imur*) ⚠1 except with things that grow from the ground" [ibid.]; "palm ribs (*ḥariyot*), at any rate, are things that grow from the ground" [ibid.].
+E6: [If] he made the reeds thin, he is liable on account of grinding [Shabbat 74b]; [if] he cut them to a measure, for example a cubit each, he is liable on account of cutting to shape; [if] he peeled them, he is liable on account of threshing; [if] he threw away their peel and the reeds that are not fit for the work, he is liable on account of selecting; [if] he laid the warp, he is liable on account of setting up the warp; and when he lays the weft, on account of making two heddles; and when he beats them to bring them close to one another and to press them tight, [he is liable on account of] weaving: all this while he makes the bottom of the basket; and when he bends the reeds upward to weave its walls, he is building; and the completion of the work, that he breaks off the shoots of reed that stick out, [is] on account of striking with the hammer: these are eleven principal labours.
+E7: And if he bent its mouth downward and sewed it, when he adjusts the thread he is liable on account of spinning, according to Rav [Shabbat 75a], who said: "One who pulls tight a sewing thread on the Sabbath is liable to a sin-offering"; and when he sews it, he is liable on account of sewing.
+E8: At the end of the Gemara of Avodah Zarah [Avodah Zarah 75a]: "A *ḥalta* of baskets [Kohut adds: of the Arameans] that they sew with ropes."
+E9: — (Benjamin [Mussafia] adds: Explanation: a beehive, named after the honeycombs (*ḥalot*) that are in it.)
+
+======== u10  (6 H, 6 E)
+H1: <<חִלְתִּית>> בפרק ר"א אומר תולין ‹שבת ק"מ.› אין שורין את החלתית בפושרין.
+H2: ובפ' אין מעמידין ואלו מותרין באכילה חלב שחלבו גוי וכו' עד וציר 「שאין」 『צ"ל שיש』 בה דגה ‹ע"ז פ"ב מ"ז דף ל"ט:› ועלה של חלתית.
+H3: ובפ"ק דטבול יום ‹מ"ה› התיה והחלתית והאילום.
+H4: ובפ"ג דעוקצין ‹מ"ה› התיה והחלתית והפלפלין.
+H5: ובפ' בא סימן בגמ' כל שהוא חייב בפיאה ‹נדה נ"א:›.
+H6: פי' בלע"ז 「לזרו פודולינטו ובלשון ישמעאל הם הכי חלתית」 『צ"ל לזרפיטיון ובל' ישמעאל הס הכי חלתית』.
+
+E1: *Ḥiltit*: In chapter *Rabbi Eliezer omer tolin* [Mishnah Shabbat 20:3; Shabbat 140a]: "One may not soak asafoetida (*ḥiltit*) in lukewarm water."
+E2: And in chapter *Ein ma'amidin*, [the Mishnah] "And these are permitted to be eaten: milk that a gentile milked," etc., up to "and fish-brine that [Kohut deletes: has no; Kohut: read has] fish in it, and a leaf of asafoetida" [Mishnah Avodah Zarah 2:7; Avodah Zarah 39b].
+E3: And in the first chapter of Tevul Yom [Mishnah Tevul Yom 1:5]: "The *tiyah*, and the asafoetida, and the *ilum*."
+E4: And in the third chapter of Oktzin [Mishnah Oktzin 3:5]: "The *tiyah*, and the asafoetida, and the peppers."
+E5: And in chapter *Ba siman*, in the Gemara on "whatever is liable to *pe'ah*" [Niddah 51b].
+E6: Explanation: in the vernacular [Italian] [Kohut deletes: *lazaro podolinto*, and in Arabic *hem hakhi ḥaltit*; Kohut: read *lazarpitiyon*, and in Arabic *has hakhi ḥaltit*] ⚠2.
+
+======== u11  (4 H, 4 E)
+H1: <<חָם>> בפ"ק דשבת בגמ' לא יצא החייט במחטו ‹שבת י"א:› דתנן בפ"ד במעשרות ‹מ"ד› השותין על הגת בין על החמין בין על הצונן פטור.
+H2: פי' וכן בגת לענין מעשר ‹שבת שם› שאם מכניס ראשו ורובו לגת פטור מן המעשר ואם לאו חייב במעשר.
+H3: 「בין על הצונין בין על החמין」 『צ"ל בין על החמין בין על הצונין』 אם מזגו במים חמים ששוב אין מחזיר את המותר לגת, בין אם מזגו בצונין שיכול להחזיר המותר.
+H4: אבל ירקא אפשר בחמימי ‹ר"ה כ'.› פי' בע' מת.
+
+E1: *Ḥam*: In the first chapter of Shabbat, in the Gemara on "the tailor may not go out with his needle" [Shabbat 11b], for we have learned in the fourth chapter of Ma'asrot [Mishnah Ma'asrot 4:4]: "Those who drink at the winepress, whether with hot [water] or with cold, are exempt."
+E2: Explanation: "and so at the winepress" with regard to tithe [Shabbat 11b]: that if he puts his head and the greater part [of his body] into the winepress, he is exempt from the tithe, and if not, he is liable to the tithe.
+E3: [Kohut deletes: "whether with cold or with hot"; Kohut: read "whether with hot or with cold"]: if he mixed it with hot water, so that he no longer returns the remainder to the winepress; or if he mixed it with cold, so that he can return the remainder.
+E4: "But a vegetable can be [had] in hot [water]" [Rosh Hashanah 20a]: explained in the entry *Met*.
+
+======== u12  (3 H, 3 E)
+H1: <<חם>> בס"ג דפרק האשה שהלך בעלה למדינת הים ‹יבמות צ"ו סע"ב› ובירוש' בשקלים בס"פ מצרפין שקלים דרכונות ‹פ"ב דמ"ז.› אלא אימא עד שנקרע ספר תורה בַּחֲמָתָן.
+H2: פי' זה היה מושכו אצלו וזה היה מושכו אצלו עד שנקרע —.
+H3: בחלק בגמ' והלוחש על המכה ‹סנהדרין ק"א.› אמר להם בני חמה עזה יש בעולם.
+
+E1: *Ḥam*: At the end of the Gemara of chapter *Ha-ishah she-halakh ba'alah li-medinat ha-yam* [Yevamot 96b], and in the Yerushalmi on Shekalim, at the end of chapter *Metzarfin shekalim darkonot* [Yerushalmi Shekalim 2:5]: "Rather, say: until a Torah scroll was torn in their anger (*ba-ḥamatan*)."
+E2: Explanation: this one was pulling it toward himself and that one was pulling it toward himself until it was torn.
+E3: In *Ḥelek*, in the Gemara on "and one who whispers over a wound" [Sanhedrin 101a]: "He said to them: My sons, there is fierce wrath (*ḥemah*) in the world."
+
+======== u13  (3 H, 4 E)
+H1: <<חם>> בס"ג דפ' במה אשה ‹שבת ס"ז.› וכי היכי דחמיתיה 『אשתא』 לחנניה מישאל ועזריה וכו'.
+H2: וראיתיה לזכר ברית עולם ‹בראשית ט', ט"ז› תר"י 『א'』 ואחמי.
+H3: בריש פסיקתא דאת קרבני לחמי לאשי ‹נ"ז:› ויהי שם עם ה' ארבעים יום וארבעים לילה ‹שמות ל"ד, כ"ח› חמתי אכל חמתי שתה. פי' ראה אותי.
+
+E1: *Ḥam*: At the end of the Gemara of chapter *Ba-meh ishah* [Shabbat 67a]: "And as [Kohut adds: the fire] saw (*de-ḥamiteih*) Ḥananiah, Mishael and Azariah," etc. "That I may see it and remember the everlasting covenant" [Gen 9:16]: the Targum Yerushalmi [Kohut adds: I]: "and I will see (*ve-aḥmei*)" [Targum Pseudo-Jonathan Gen 9:16].
+E2: At the beginning of the Pesikta of "My offering, my bread for my fire-offerings" [Pesikta de-Rav Kahana 6:1]: "'And he was there with the Lord forty days and forty nights' [Exod 34:28]: you saw me (*ḥamatai*) eat?
+E3: You saw me drink?"
+E4: Explanation: did you see me?
+
+======== u14  (2 H, 3 E)
+H1: <<חָם>> בס"ג דפרק שואל אדם ‹שבת קנ"ג רע"א› אַחֵים לי בהספדאי דהתם קאימנא 『לא קשיא』 הא דמחמי ליה וחיים.
+H2: פי' נעימות קול וביסום.
+
+E1: *Ḥam*: At the end of the Gemara of chapter *Sho'el adam* [Shabbat 153a]: "Make it warm (*aḥeim*) at my eulogy, for I shall be standing there.
+E2: [Kohut adds: It is no difficulty:] this, where they make it warm for him and he is moved."
+E3: Explanation: sweetness of voice and pleasantness.
+
+======== u15  (2 H, 5 E)
+H1: <<חַם>> בב"ר פ' ל"ז ‹לפנינו פ' ל"ו› ויאמר ארור כנען ‹בראשית ט', כ"ה› חם חטא וכנען נתקלל לפי שכתוב ‹שם פ' א'› ויברך אלהים את נח ואת בניו ואין קללה במקום ברכה לפיכך ארור כנען.
+H2: ר' נחמיה אמר כנען ראה והגיד להם לפיכך תולין את הקללה במקלקל 『רבי הונא בשם ר' יוסף א"ל』 אתה מנעתני מלהוליד בן רביעי אני מארר בן רביעי שלך.
+
+E1: *Ḥam*: In Genesis Rabbah, section thirty-seven [in our texts section 36] [Genesis Rabbah 36:7]: "'And he said: Cursed be Canaan' [Gen 9:25].
+E2: Ham sinned and Canaan was cursed?
+E3: Because it is written: 'And God blessed Noah and his sons' [Gen 9:1], and there is no curse in the place of a blessing; therefore 'Cursed be Canaan.'
+E4: Rabbi Neḥemiah said: Canaan saw and told them ⚠3; therefore they hang the curse on the one who did the damage.
+E5: [Kohut adds: Rabbi Huna in the name of Rabbi Yosef: He said to him:] You prevented me from begetting a fourth son; I curse your fourth son."
+
+======== u16  (4 H, 4 E)
+H1: <<חם>> בפ' אין מעמידין בגמרא מתרפאין ‹ע"ז כ"ח סע"ב› חמא לחמה וסילקא לזיקה וחילופא סכנתא.
+H2: פי' צנון הוא יפה לחמה, תרדין יפין לרוח שהיא בכריסו של אדם.
+H3: ובפ' ערבי פסחים בגמרא הביאו לפניו ‹פסחים קט"ז רע"א› קפא דחסא חמא וקפא דחמא כרתי.
+H4: ברפואות דפרק מי שאחזו ‹גיטין ס"ט סע"ב› חומרתא דפילון ושיפא דחמימתא.
+
+E1: *Ḥam*: In chapter *Ein ma'amidin*, in the Gemara on "they heal themselves" [Avodah Zarah 28b]: "Radish (*ḥama*) for fever, and beet for wind (*zikah*), and the reverse is a danger."
+E2: Explanation: the radish is good for fever; beets are good for the wind that is in a person's belly.
+E3: And in chapter *Arvei pesaḥim*, in the Gemara on "they brought before him" [Pesachim 116a]: "The *kappa* of lettuce [is countered by] radish; and the *kappa* of radish, leeks."
+E4: Among the remedies of chapter *Mi she-aḥazo* [Gittin 69b]: "the *ḥumreta* of *pilon* and the droppings of the *ḥamimta*."
+
+======== u17  (2 H, 2 E)
+H1: <<חָמָא>> בב"ר פ' פ"ח ‹פ"ז› מטרונה שאלה את ר' יוסי אפשר יוסף בן י"ז שנה היה עומד בכל חומאו והיה עושה דבר זה.
+H2: פי' גם זה ענין חמימות כערך ראשון כלומר בכחו כשדמו חם בבחרותו אבל זקן מצונן כדכתיב ‹מ"א א', א'› ויכסהו בבגדים ולא יחם לו.
+
+E1: *Ḥama*: In Genesis Rabbah, section eighty-eight [Genesis Rabbah 87:6]: "A noblewoman asked Rabbi Yose: Is it possible that Joseph, seventeen years old, standing in all his heat (*ḥumo*), would do such a thing?"
+E2: Explanation: this too is in the sense of heat, as in the first entry; that is, in his strength, when his blood is hot in his youth; but an old man is cold, as it is written: "And they covered him with clothes, and he did not become warm" [1 Kgs 1:1].
+
+======== u18  (1 H, 1 E)
+H1: ☞ <<חָמִי>> תרג' ומעלים עיניו רב מארות ‹משלי כ"ח, כ"ז› דמחמי עיניה מן מסכנא.
+
+E1: (Mussafia's entry) *Ḥami*: The Targum of "but he that hides his eyes shall have many a curse" [Prov 28:27]: "and he that turns (*de-maḥmei*) his eyes from the poor" [Targum Proverbs 28:27].
+
+======== u19  (4 H, 4 E)
+H1: <<חָמַד>> בפ' אלו טרפות ‹חולין נ"ו. במשנה ושם בגמ'› נפלה לעור ונחמדו בני מעיה.
+H2: פי' נתחממו כמו ‹דניאל י', ג'› לחם חמודות.
+H3: ויש ששונים ונחמרו כמו ‹איכה ב', י"א› חמרמרו מעי.
+H4: ובפ' ד' מיתות ‹סנהד' נ"ב. בגמ'› ויורדת לתוך מעיו וחומדת את בני מעיו ויש ששונה חומרת.
+
+E1: *Ḥamad*: In chapter *Elu terefot* [Mishnah Chullin 3:3; Chullin 56a, in the Mishnah and there in the Gemara]: "[If] it fell into the skin (*la-or*) ⚠4 and its bowels were heated (*ve-neḥmedu*)."
+E2: Explanation: they became hot, as in "pleasant bread (*leḥem ḥamudot*)" [Dan 10:3].
+E3: And some read *ve-neḥmeru*, as in "my bowels are troubled (*ḥomarmeru*)" [Lam 2:11].
+E4: And in chapter *Arba mitot* [Mishnah Sanhedrin 7:2; Sanhedrin 52a, in the Gemara]: "And it goes down into his bowels and burns (*ve-ḥomedet*) his entrails"; and some read *ḥomeret*.
+
+======== u20  (3 H, 8 E)
+H1: <<חָמַד>> בילמדנו לך לקראת משה המדברה ‹תנחומא סוף שמות סי' כ"ט› והיה כל מחמד עיניך 『ישימו בידם ולקחו』 ‹מ"א כ', ו'› וכי כל מה שתבע בראשונה אינו חמדה ביקש כסף וזהב והן חמדה שנאמר ‹חגי ב', ז'› ובאו חמדת כל הגוים, ביקש נשים והן חמדה שנאמר ‹יחזקאל כ"ד, ט"ז› בן אדם הנני לקח ממך את מחמד עיניך 『במגפה』, ביקש בנים והן חמדה שנאמר ‹הושע ט', ט"ז› והמתי מחמדי בטנם 『הוי כל מה שתבע בראשונה חמדה』 ומהו כל מחמד עיניך דבר שהוא חמדה זה ספר התורה שנאמר ‹תהלים י"ט, י"א› הנחמדים מזהב ומפז רב.
+H2: ובחלק בגמ' אחאב ‹סנהדרי ק"ב:› מחמד עיניך מאי היא לאו ספר תורה.
+H3: בר"ג דפ' תינוקת ‹נדה ס"ו.› משום דמחמדה ואגב חימוד שופעת דם.
+
+E1: *Ḥamad*: In the Yelamdenu on "Go to meet Moses in the wilderness" [Midrash Tanchuma, Shemot 29]: "'And whatever is pleasant (*maḥmad*) in your eyes [Kohut adds: they shall put in their hand and take away]' [1 Kgs 20:6].
+E2: And was not everything that he demanded at first a pleasant thing?
+E3: He demanded silver and gold, and they are a pleasant thing, as it is said: 'And the desirable things (*ḥemdat*) of all the nations shall come' [Hag 2:7]; he demanded women, and they are a pleasant thing, as it is said: 'Son of man, behold, I take away from you the desire (*maḥmad*) of your eyes [Kohut adds: with a stroke]' [Ezek 24:16]; he demanded children, and they are a pleasant thing, as it is said: 'Yet will I slay the beloved fruit (*maḥmadei*) of their womb' [Hos 9:16].
+E4: [Kohut adds: So everything that he demanded at first was a pleasant thing.] And what is 'whatever is pleasant in your eyes'?
+E5: A thing that is a pleasant thing: this is the Torah scroll, as it is said: 'More to be desired (*ha-neḥmadim*) are they than gold, yea, than much fine gold' [Ps 19:11]."
+E6: And in *Ḥelek*, in the Gemara on Ahab [Sanhedrin 102b]: "'Whatever is pleasant in your eyes' — what is it?
+E7: Is it not the Torah scroll?"
+E8: At the beginning of the Gemara of chapter *Tinoket* [Niddah 66a]: "Because she desires (*de-meḥamdah*), and through the desire she flows with blood."
+
+======== u21  (6 H, 7 E)
+H1: <<חַמָּה>> בילמדנו בריש כי תשא ‹תנחו' כי תשא סי' ה'› ובפסיקתא דכי תשא ‹פסדר"כ צד י"ג והלאה› ויעלהו עולה על החומה ‹מ"ב ג', כ"ז› החמה כתיב שהיה משתחוה לחמה מיד ויהי קצף גדול על ישראל ‹שם› א"ל הקב"ה לישראל אומות העולם אין מכירין אותי לפיכך מורדין בי ואתם מכירין אותי וכבודי ומורדין בי.
+H2: אמר רב מני אילולי זכות אשתו של עובדיה כבר כלו ישראל באותה שעה דסמיך ליה ואשה אחת מנשי בני הנביאים צעקה 『אל אלישע וגו'』 ‹מ"ב ד', א'›.
+H3: בפ' הרואה בגמ' על ההרים ‹ברכו' נ"ט רע"ב› ת"ר הרואה חמה בתקופתה ולבנה בתקופתה וכו'.
+H4: פי' חמה בתקופתה בתחילת מחזור כ"ח שנופלת התקופה של ניסן בתחילת ליל ד' בכוכב שבתי בתחילת ברייתה.
+H5: פירוש אחר חמה בתקופתה וכוכבים ומזלות כסדרן בימות הגשמים בעת שהיו ג' ימים מעוננין ולא נראת חמה בהן ולא כוכבים אותה העת צריכין לברך עליהן בעת שיתראו וזולתי זאת העת לא.
+H6: ירוש' ‹פ"ט די"ג ע"ד› אמר רב הונא הדא דאת אמר בימות הגשמים ולאחר שלשה ימים שנאמ' ‹איוב ל"ז, כ"א› ועתה לא ראו אור בהיר הוא בשחקים ורוח עברה ותטהרם.
+
+E1: *Ḥammah*: In the Yelamdenu at the beginning of *Ki tissa* [Midrash Tanchuma, Ki Tisa 5], and in the Pesikta of *Ki tissa* [Pesikta de-Rav Kahana 2:5]: "'And he offered him for a burnt-offering upon the wall (*ha-ḥomah*)' [2 Kgs 3:27]: 'the sun (*ha-ḥammah*)' is written, for he bowed down to the sun.
+E2: At once, 'and there was great wrath against Israel' [ibid.].
+E3: The Holy One, blessed be He, said to Israel: The nations of the world do not know me, therefore they rebel against me; but you know me and my glory, and you rebel against me.
+E4: Rav Mani said: Were it not for the merit of the wife of Obadiah, Israel would already have perished at that hour; for next to it: 'Now there cried a certain woman of the wives of the sons of the prophets [Kohut adds: unto Elisha, etc.]' [2 Kgs 4:1]."
+E5: In chapter *Ha-ro'eh*, in the Gemara on "on the mountains" [Berakhot 59b]: "Our Rabbis taught: One who sees the sun in its season (*tekufah*) and the moon in its season," etc. Explanation: the sun in its season: at the beginning of the cycle of twenty-eight [years], when the season of Nisan falls at the beginning of the night of the fourth [day], in [the hour of] the planet Saturn, at the beginning of its creation.
+E6: Another explanation: the sun in its season, and the stars and the constellations in their order, in the rainy season, when there were three cloudy days and neither the sun nor the stars were seen in them: at that time one must bless over them when they become visible, and apart from that time, not.
+E7: The Yerushalmi [Yerushalmi Berakhot 9:2]: "Rav Huna said: This that you say is in the rainy season, and after three days, as it is said: 'And now men see not the light which is bright in the skies, but the wind passes and cleanses them'" [Job 37:21].
+
+======== u22  (4 H, 7 E)
+H1: <<חמט>> במעשרות פ"ק ‹מ"ז› נוטל מן העקל ומן הממל ומבין הפצים ונותן לחמיטה ולתמחוי.
+H2: פי' קערה. ויש מפרשי' לחם דק ובלעז פוכקצ"א.
+H3: ובריש טבול יום ‹פ"א מ"א› האופה חמיטה על גבי חמיטה עד שלא קרמו בתנור י"א הוא ריפתא בלשון חכמים כדרב הונא אכל תליסר ריפי ‹ברכו' מ"ב רע"א›.
+H4: ופי' ריפתא שתי ככרות 「דומין」 『צ"ל דבוקין』 זו לזו 『וכן האופה חמיטה ע"ג חמיטה』 ופי' חמיטה מלה בטיי"ת ובלעז קומפלינו.
+
+E1: *Ḥamat*: In the first chapter of Ma'asrot [Mishnah Ma'asrot 1:7]: "He takes from the press-bag and from the press-beam and from between the boards, and puts it on a *ḥamitah* or a dish."
+E2: Explanation: a bowl.
+E3: And some explain: thin bread, and in the vernacular [Italian] *fokaccia*.
+E4: And at the beginning of Tevul Yom [Mishnah Tevul Yom 1:1]: "One who bakes a *ḥamitah* on top of a *ḥamitah* before they formed a crust in the oven."
+E5: Some say: it is *rifta* in the language of the Sages, as [in the story] of Rav Huna: "He ate thirteen loaves (*rifei*)" [Berakhot 42a].
+E6: And *rifta* means two loaves [Kohut deletes: alike; Kohut: read stuck] to one another [Kohut adds: and so "one who bakes a *ḥamitah* on top of a *ḥamitah*"].
+E7: And *ḥamitah* means a word with *ṭet*, and in the vernacular [Italian] *komplino* ⚠5.
+
+======== u23  (3 H, 4 E)
+H1: <<חמט>> בפ' במה מדליקין בסוף הלכה לא יקוב ‹שבת ל"א סע"א› קב חומטון.
+H2: פי' עפר מלוח מן הארץ מלחה.
+H3: וי"א חול. — (א"ב פי' בל"י המטון חול).
+
+E1: *Ḥamat*: In chapter *Ba-meh madlikin*, at the end of the law "he may not pierce" [Shabbat 31a]: "a *kav* of *ḥomṭon*."
+E2: Explanation: salty earth from a salt land.
+E3: And some say: sand.
+E4: — (Benjamin [Mussafia] adds: Explanation: in Greek *hamton* is sand.)
+
+======== u24  (2 H, 2 E)
+H1: <<חָמַט>> בפ' במה בהמה בגמ' אין חמור יוצא ‹שבת נ"ד:› כי היכי דלא ליחמטן אליתייהו.
+H2: פי' שלא יעלה כעין עיפוש באליה.
+
+E1: *Ḥamat*: In chapter *Ba-meh behemah*, in the Gemara on "a donkey may not go out" [Shabbat 54b]: "So that their fat tails do not become *ḥamaṭ*."
+E2: Explanation: that there does not come up something like mould on the fat tail.
+
+======== u25  (2 H, 2 E)
+H1: <<חָמַט>> ובחורי ישראל הכריע ‹תהלים ע"ח, ל"א› תרגום 『ועולימי ישראל』 אַחְמִיט.
+H2: וברכים כורעות תאמץ ‹איוב ד', ד'› וארכוביא דחמטן בעבידתא תחייל.
+
+E1: *Ḥamat*: "And smote down the chosen men of Israel" [Ps 78:31], the Targum: "[Kohut adds: and the young men of Israel] he bent down (*aḥmit*)" [Targum Psalms 78:31].
+E2: "And you have strengthened the feeble knees" [Job 4:4]: "and knees that are bent (*de-ḥamṭan*) in the work you strengthen" [Targum Job 4:4].

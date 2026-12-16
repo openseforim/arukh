@@ -1,0 +1,20 @@
+# Part 19: the letter ח (leaves 1261-1270). Rows left as one paragraph (one piece on a side, or one Hebrew piece): u1, u2, u6, u11, u12, u13, u16, u18.
+u3: H1=E1 | H2=E2
+u4: H1=E1 | H2=E2 | H3=E3
+u5: H1=E1-3 | H2=E4-5 | H3=E6 | H4=E7 | H5=E8 | H6-7=E9-12 | H8=E13-17 | H9=E18 | H10=E19 | H11=E20 | H12=E21-23 | H13-14=E24
+u7: H1=E1 | H2=E2 | H3=E3
+u8: H1=E1 | H2=E2 | H3=E3 | H4=E4-5
+u9: H1=E1-4 | H2=E5
+u10: H1=E1 | H2=E2-3
+u14: H1=E1 | H2=E2 | H3=E3 | H4=E4-7 | H5=E8 | H6-8=E9-10 | H9=E11 | H10=E12 | H11=E13 | H12=E14 | H13=E15-16 | H14=E17 | H15=E18-19 | H16-17=E20 | H18=E21-24 | H19=E25-26 | H20=E27-32
+u15: H1=E1-2
+u17: H1=E1 | H2=E2
+u19: H1=E1-2
+u20: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u21: H1=E1 | H2=E2
+u22: H1=E1-2 | H2=E3 | H3=E4 | H4=E5 | H5=E6 | H6=E7 | H7=E8 | H8=E9 | H9=E10 | H10=E11
+u23: H1=E1 | H2=E2-4 | H3=E5 | H4=E6-7 | H5=E8 | H6=E9 | H7=E10 | H8=E11
+u24: H1=E1 | H2=E2 | H3=E3
+u25: H1=E1 | H2=E2
+u26: H1=E1 | H2=E2
+u27: H1=E1-2

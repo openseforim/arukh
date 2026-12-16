@@ -1,0 +1,295 @@
+# Part 16: the letter ח
+# Write the alignment to part-16.align.txt (see scripts/seg_align.py)
+
+======== u1  (1 H, 1 E)
+H1: ☞ <<חַלָז>> תמרי בחלוזך ‹פסחי' קי"ג.› עיי"ע הלז 『ב'』 כי כן גרס בעל הערוך.
+
+E1: (Mussafia's entry) *Ḥalaz*: "Dates in your belt (*be-ḥaluzakh*)" [Pesaḥim 113a]: see the entry *Halaz* [Kohut adds: 2], for so the author of the *Arukh* reads.
+
+======== u2  (5 H, 5 E)
+H1: <<חִלְזוֹן>> בפ' על אילו מומין ‹בכורו' פ"ו מ"ב דף ל"ח.› היה בעינו דק תבלול חלזון נחש ועינב.
+H2: גמרא ‹שם ל"ח:› חלזון זה מום קבוע הוא לשחוט עליו וזהו נחש.
+H3: פי' שמנומר עינו כנחש.
+H4: ויש מפרשין חלזון הוא תבלול ותרג' בבלי ‹אונקלוס לויק' כ"א, כ'› חליז בעיניה ותרג' ירו' חלזונא.
+H5: — (א"ב פי' בל"י ברד וזה שם מורסא קטנה עגולה וזכה כמו אבן ברד בין העפעף והעין או בעין עצמו).
+
+E1: *Ḥilzon*: In chapter *Al elu mumin* [Mishnah Bekhorot 6:2; Bekhorot 38a]: "[If] there was in his eye a film, a *tevallul*, a *ḥilzon*, a *naḥash* or an *inav*."
+E2: The Gemara [Bekhorot 38b]: "*Ḥilzon*: this is a permanent blemish, to slaughter [the firstling] on account of it; and this is the *naḥash*."
+E3: Explanation: that his eye is speckled like a snake (*naḥash*).
+E4: And some explain: the *ḥilzon* is the *tevallul*; and the Babylonian Targum [Onkelos Lev 21:20] renders "*ḥaliz* in his eye," and the Jerusalem Targum: "*ḥilzona*" ⚠1.
+E5: — (Benjamin [Mussafia] adds: Explanation: in Greek, hail; and this is the name of a small swelling, round and clear like a hailstone, between the eyelid and the eye or in the eye itself.)
+
+======== u3  (3 H, 3 E)
+H1: <<חִלְזוֹן>> בפי"ב בכלים ‹מ"א› או שקשר חלזון בראשה טמאה.
+H2: פי' זהו צורתו: ◯ ונקרא חלזון כמו החלזון שהוא מוקף.
+H3: — (א"ב בעל הערוך צייר בספרו צורת חלזון וכן עשה בקרדום שנוטל עושפו עיי"ע בקע ג').
+
+E1: *Ḥilzon*: In the twelfth chapter of Kelim [Mishnah Kelim 12:1]: "Or [if] he tied a *ḥilzon* at its head, it is susceptible to uncleanness."
+E2: Explanation: this is its shape: [a drawn ring]; and it is called *ḥilzon* like the snail (*ḥilzon*), which is coiled round.
+E3: — (Benjamin [Mussafia] adds: The author of the *Arukh* drew the shape of the *ḥilzon* in his book, and so he did for "an axe whose blade (*ushpo*) was removed": see the entry *Baka* 3.)
+
+======== u4  (9 H, 9 E)
+H1: <<חִלְזוֹן>> בר"ג דחלק ‹סנהד' צ"א.› עלה להר וראה שהיום אין שם חלזון אפילו אחד ולמחר יורדין גשמים ומתמלא כל ההר כולו חלזונות.
+H2: תרג' ירו' 『א'』 יירש הצלצל ‹דברי' כ"ח, מ"ב› חלזונא.
+H3: בפסיקת' דויהי בשלח פרעה ‹פסיק' דר"כ צ"ב.› ולא היו גדילין?
+H4: אמר להן חלזון הזה כל זמן שהוא גדל נרתיקו גדול עמו.
+H5: בפ' במה מדליקין בגמ' ר' ישמעאל אומ' אין מדליקין בעיטרן ‹שבת כ"ו.› יוגבים ‹ירמיה ל"ט, י' ושם נ"ב, ט"ז› אלו צדי חלזון מסולמה דצור עד חיפה.
+H6: ובפ' כלל גדול גמר' הצד צבי והשוחטו ‹שם ע"ה.› הצד חלזון והפוצעו אינו חייב אלא אחת.
+H7: בפ"ק דמגיל' בגמ' אבל עצי כהנים ‹ו'.› חייך כולן צריכין לך על ידי חלזון.
+H8: בסוף הלכה קמ' דפ' התכלת ‹מנחו' מ"ד רע"א› ת"ר חלזון זה גופו דומה לים וברייתו דומה לדג ועולה אחת לע' שנה ובדמו צובעין תכלת לפיכך דמיו יקרין.
+H9: — (א"ב גם זה נרתיקו גדל עמו).
+
+E1: *Ḥilzon*: At the beginning of the Gemara of [chapter] *Ḥelek* [Sanhedrin 91a]: "He went up to a mountain and saw that today there was not a single snail (*ḥilzon*) there; and the next day the rains came down, and the whole mountain was filled with snails."
+E2: The Jerusalem Targum [Kohut adds: I] of "the locust (*ha-tzelatzal*) shall possess" [Deut 28:42]: "*ḥilzona*" [Targum Pseudo-Jonathan Deut 28:42] ⚠2.
+E3: In the Pesikta of "And it came to pass when Pharaoh had let go" [Pesikta de-Rav Kahana 11:21]: "And did [their garments] not grow?
+E4: He said to them: This snail, all the time that it grows, its shell grows with it."
+E5: In chapter *Ba-meh madlikin*, in the Gemara on "Rabbi Yishma'el says: one may not light with tar" [Shabbat 26a]: "'Farmers (*yogevim*)' [Jer 39:10; and ibid. 52:16]: these are those who catch the *ḥilzon* from the Ladder of Tyre to Haifa."
+E6: And in chapter *Kelal gadol*, the Gemara on "one who traps a deer and slaughters it" [ibid. 75a]: "One who traps a *ḥilzon* and crushes it is liable only once."
+E7: In the first chapter of Megillah, in the Gemara on "but the wood of the priests" [Megillah 6a]: "By your life, all of them need you through the *ḥilzon*."
+E8: At the end of the first *halakhah* of chapter *Ha-tekhelet* [Menaḥot 44a]: "Our Rabbis taught: The *ḥilzon*: its body resembles the sea, and its form resembles a fish, and it comes up once in seventy years, and with its blood they dye the blue (*tekhelet*); therefore its price is high."
+E9: — (Benjamin [Mussafia] adds: This one too, its shell grows with it.)
+
+======== u5  (3 H, 3 E)
+H1: <<חָלַט>> בפ"ק דב"מ בגמ' מצא שטרי חוב ‹ט"ז:› מתניתין בשטרי חלטתא ואדרכתא דלאו בני פרעון נינהו.
+H2: בפ"ק דמגיל' ‹ח'.› אין בין מצורע מוסגר למצורע מוחלט.
+H3: צרעת ממארת ‹ויק' י"ג, נ"א› תרג' ירו' 『א'』 צרעה מחלטא.
+
+E1: *Ḥalat*: In the first chapter of Bava Metzia, in the Gemara on "he found bonds of debt" [Bava Metzia 16b]: "Our Mishnah [speaks] of bonds of final transfer (*ḥalatta*) and of seizure, which are not subject to repayment."
+E2: In the first chapter of Megillah [Mishnah Megillah 1:7; Megillah 8b]: "There is no [difference] between a leper who is shut up and a leper who is declared certain (*muḥlat*)."
+E3: "A fretting leprosy" [Lev 13:51]: the Jerusalem Targum [Kohut adds: I] renders "a certain (*meḥalta*) leprosy" [Targum Pseudo-Jonathan Lev 13:51].
+
+======== u6  (6 H, 12 E)
+H1: <<חָלַט>> בריש חלה ‹פ"א מ"ו› ובפרק כל שעה בגמ' והקדש שלא נפדו ‹פסחי' ל"ז:› החלטה ב"ש מחייבין וב"ה פוטרין איזוהי המעיסה ואיזוהי החלטה המעיסה קמח ע"ג מי גלשין החלטה מי גלשים ע"ג קמח.
+H2: ת"ר ‹שם ל"ז.› הסופגנין והדובשנין והאסקריטין וחלת המסרת והמדומע פטורין מן החלה, ובריש חלה ‹פ"א מ"ד› מאי חלת המסרת אמר ר' יהושע בן לוי זה חלוט של בעלי בתים.
+H3: פי' חולטין ברותחין ואח"כ אופין בתנור.
+H4: פ"א חלת המסרת חלות שאינן אפויות בתנור אלא על המסרת שהיא כמין טיגן ואופין אותן החלות ע"י שמן לפיכך נקראו חלות המסרת וזהו חלוט של בעלי בתים.
+H5: לביבות ‹ש"ב י"ג, ו'. ח'› תרג' חליטתא.
+H6: בב"ר פ' מ"ב ויהי בימי אמרפל ר"ש פתח וגם זו רעה חולה כל עומת שבא כן ילך א"ר שמואל כמה דאתא בחלוטין כך הוא אזל בחלוטין אמר ר' אבין כשם שפתח בארבע מלכיות כך חתום בארבע מלכיות.
+
+E1: *Ḥalat*: At the beginning of Ḥallah [Mishnah Ḥallah 1:6], and in chapter *Kol sha'ah*, in the Gemara on "and consecrated [dough] that was not redeemed" [Pesaḥim 37b]: "The scalded dough (*ha-ḥalitah*): the House of Shammai declare it liable and the House of Hillel exempt.
+E2: Which is the *me'isah* and which is the *ḥalitah*?
+E3: The *me'isah* is flour [poured] on boiling water; the *ḥalitah* is boiling water [poured] on flour."
+E4: "Our Rabbis taught" [ibid. 37a]: "Sponge cakes, honey cakes, *iskeritin*, pan-cakes (*ḥallat ha-masret*) and mixed [dough] are exempt from the dough-offering."
+E5: And at the beginning of Ḥallah [Mishnah Ḥallah 1:4; Pesaḥim 37a]: "What is *ḥallat ha-masret*?
+E6: Rabbi Yehoshua ben Levi said: This is the scalded [bread] (*ḥalut*) of householders."
+E7: Explanation: they scald it in boiling water and afterwards bake it in the oven.
+E8: Another explanation: *ḥallat ha-masret* are loaves that are not baked in the oven but on the *masret*, which is a kind of frying pan, and they bake those loaves with oil; therefore they are called "loaves of the *masret*"; and this is "the *ḥalut* of householders."
+E9: "Cakes" [2 Sam 13:6, 8]: the Targum renders "*ḥalitata*."
+E10: In Genesis Rabbah, section forty-two [Genesis Rabbah 42:2], "And it came to pass in the days of Amraphel" [Gen 14:1]: "Rabbi Shimon opened: 'And this also is a grievous evil, that in all points as he came, so shall he go' [Eccl 5:15].
+E11: Rabbi Shmuel said: As he came with *ḥalutin*, so he goes with *ḥalutin* ⚠3.
+E12: Rabbi Avin said: As He opened with four kingdoms, so He sealed with four kingdoms."
+
+======== u7  (2 H, 2 E)
+H1: <<חָלַט>> ובתי הנפש והלחשים ‹ישעי' ג', כ'› תרגם וקדישיא וחליטתא.
+H2: ותעד נזמה וחליתה ‹הושע ב', ט"ו› תרג' ואיתקנת בקדשהא ובחליטת מרגליתהא.
+
+E1: *Ḥalat*: "And the perfume boxes and the amulets" [Isa 3:20]: the Targum renders "and the ornaments and the *ḥalitata*" [Targum Jonathan Isa 3:20].
+E2: "And she decked herself with her earrings and her jewels" [Hos 2:15]: the Targum renders "and she adorned herself with her ornaments and with her *ḥalitat* of pearls" [Targum Jonathan Hos 2:15].
+
+======== u8  (1 H, 1 E)
+H1: ☞ <<חַלִיטִין>> ר' יוחנן כד הוה אכיל חליטין בעל הערוך גרס אליטין ע"ש.
+
+E1: (Mussafia's entry) *Ḥalitin*: "Rabbi Yoḥanan, when he ate *ḥalitin*" [Genesis Rabbah 94:2]: the author of the *Arukh* reads *alitin*; see there.
+
+======== u9  (2 H, 2 E)
+H1: ☞ <<חַלְיַטַר>> ירו' שביעית פרק כלל גדול ‹פ"ז דל"ז רע"ג› ר' יוסי מפקד לאילן חלטריא לא תהוון מחשבין אגריכון על משחא אלא על חטייא.
+H2: פי' בל"י ממונים על התבשילים ומיני מאכל המובאים על השולחן.
+
+E1: (Mussafia's entry) *Ḥalyatar*: The Yerushalmi, Shevi'it, chapter *Kelal gadol* [Yerushalmi Shevi'it 7:1]: "Rabbi Yose commanded these *ḥaltarya*: Do not reckon your wages on the oil, but on the wheat."
+E2: Explanation: in Greek, those appointed over the cooked dishes and the kinds of food that are brought to the table ⚠4.
+
+======== u10  (9 H, 9 E)
+H1: <<חלי>> בר"ג דברכו' ‹ג' סע"ב ועיי' נ"ט רע"א› אין הבור מתמלא מחוליתו.
+H2: פי' עפר שעל פי הבור.
+H3: איכא דאמרי מעפר שחופרין מן הבור אינו מתמלא עד שתוסיף בו עפר אחר.
+H4: בפ' הזורק ‹שבת צ"ט.› ובפ' כיצד משתתפין ‹עירו' פ"ג:› חליות הבור והסלע שהן גבוהין י' טפחים.
+H5: פי' עפר היוצא מן הבור מניחין אותו סביביו כדי שיהא לו כמו מעקה 『ו』אם החוליה גבוהה י' ורחבה ד' הרי היא כרשות היחיד.
+H6: בפ' יוה"כ בגמ' מפני שספק נפשות ‹יומ' פ"ד:› ראה תינוק שנפל לבור עוקר חוליה ומעלהו.
+H7: פי' עוקר חוליה משפת הבור כדי שיוכל לירד לבור.
+H8: בפ' שור שנגח את הפרה בגמ' בור של שני שותפין ‹ב"ק נ"א.› כגון שעקרו שניהן חוליה בבת אחת והשלימוה לעשרה.
+H9: — חתכו חוליות ונתן חול בין חוליה לחוליה ‹כלי' פ"ה מ"י ועיי' מ"ח. ברכו' י"ט. ירו' מ"ק פ"ג דפ"א ע"ד› כבר פי' בע' חכן.
+
+E1: *Ḥalei*: At the beginning of the Gemara of Berakhot [Berakhot 3b; and see 59a]: "The pit is not filled from its *ḥulyah*."
+E2: Explanation: the earth that is at the mouth of the pit.
+E3: Some say: from the earth that they dig out of the pit it is not filled, until you add other earth to it.
+E4: In chapter *Ha-zorek* [Mishnah Shabbat 11:2; Shabbat 99a] and in chapter *Keitzad mishtatfin* [Mishnah Eruvin 8:3; Eruvin 83b]: "The *ḥulyot* of the pit and the rock that are ten handbreadths high."
+E5: Explanation: the earth that comes out of the pit they put around it, so that it has something like a parapet; [Kohut adds: and] if the *ḥulyah* is ten high and four wide, it is a private domain.
+E6: In chapter *Yom ha-kippurim*, in the Gemara on "because of doubt concerning life" [Yoma 84b]: "[If] he saw a child that fell into a pit, he pulls out a *ḥulyah* and brings him up."
+E7: Explanation: he pulls out a *ḥulyah* from the edge of the pit, so that he can go down into the pit.
+E8: In chapter *Shor she-nagaḥ et ha-parah*, in the Gemara on "a pit of two partners" [Bava Kamma 51a]: "For example, where both of them removed a *ḥulyah* at the same time and completed it to ten."
+E9: — "He cut it into rings (*ḥulyot*) and put sand between ring and ring" [Mishnah Kelim 5:10; see 5:8; Berakhot 19a; Yerushalmi Mo'ed Katan 3:1]: I have already explained it in the entry *Ḥakhan*.
+
+======== u11  (9 H, 14 E)
+H1: <<חלי>> בפ"ק דאהילות ‹פ"א מ"ח› י"ח חוליות שבשידרה.
+H2: ובפ' תפילת השחר ר"ג אומ' בכל יום מתפלל אדם י"ח ‹ברכו' כ"ח:› הני י"ח כנגד מי כנגד י"ח חוליות שבשדרה.
+H3: ובפ' על אלו מומין ‹בכורו' ל"ט:› או שיש בשר בין חוליה לחוליה.
+H4: בפ' אלו טרפות בגמ' ניקבה הקיבה ‹חולי' נ'.› רבה ורבא דאמרי תרווייהו מקיפין בקנה אמר רב פפא לא אמרן אלא באותה חוליה אבל מחוליה לחוליה לא.
+H5: — בס"ג דכירה ‹שבת מ"ו רע"א› אלא אמר רבה תהא בשל חוליות.
+H6: ובביצ' בפ' יו"ט אין זוקפין את המנורה ‹כ"א:› הכא במנורה של חוליות עסקינן דמיחזי כבונה — בר"ג דפ' התכלת ‹מנחו' ל"ח:› צריך לקשור על כל חוליה וחוליה כמה שעור חוליה תניא ‹שם ל"ט.› ר' אומ' כדי שיכרוך וישנה וישלש.
+H7: ובר"ג דפרק המוכר את הספינה ‹ב"ב ע"ד.› איבעי לך למימני חוט ולמימני חוליות.
+H8: — בכלי מתכות פי"א בכלי' ‹מ"ח› קטלא שחוליות שלה של מתכת.
+H9: חוט של מתכת וחוליות של אבנים טובות ושל מרגליות ‹שם› — אלו ד' חליות לבד מן הראשון כולן ענין פרקין וטבעות הן.
+
+E1: *Ḥalei*: In the first chapter of Oholot [Mishnah Oholot 1:8]: "Eighteen vertebrae (*ḥulyot*) in the spine."
+E2: And in chapter *Tefillat ha-shaḥar*, on "Rabban Gamliel says: every day a man prays eighteen" [Berakhot 28b]: "These eighteen, to what do they correspond?
+E3: To the eighteen vertebrae in the spine."
+E4: And in chapter *Al elu mumin* [Mishnah Bekhorot 6:5; Bekhorot 39b]: "Or if there is flesh between joint and joint."
+E5: In chapter *Elu terefot*, in the Gemara on "[if] the stomach was perforated" [Ḥullin 50a]: "Rabbah and Rava both say: one combines [perforations to make up the measure] in the windpipe.
+E6: Rav Pappa said: We said this only within the same ring (*ḥulyah*); but from ring to ring, no."
+E7: — At the end of the Gemara of [chapter] *Kirah* [Shabbat 46a]: "Rather, Rabbah said: Let it be of one [made] of joints (*ḥulyot*)."
+E8: And in Beitzah, in chapter *Yom tov*, on "one may not set up the candlestick" [Beitzah 22a]: "Here we are dealing with a candlestick of joints, which looks like building."
+E9: — At the beginning of the Gemara of chapter *Ha-tekhelet* [Menaḥot 38b]: "One must tie [a knot] on each and every link (*ḥulyah*)."
+E10: "How much is the measure of a link?
+E11: It was taught [ibid. 39a]: Rabbi says: Enough to wind and repeat and do it a third time."
+E12: And at the beginning of the Gemara of chapter *Ha-mokher et ha-sefinah* [Bava Batra 74a]: "You should have counted the threads and counted the links."
+E13: — [In the chapter on] metal vessels, the eleventh chapter of Kelim [Mishnah Kelim 11:8]: "A necklace whose links (*ḥulyot*) are of metal; a thread of metal, and links of precious stones and of pearls [ibid.]."
+E14: — These four [senses of] *ḥulyot*, apart from the first: all of them mean joints and rings.
+
+======== u12  (2 H, 3 E)
+H1: <<חָלֵי>> בבכורו' בפ"ק בגמ' היוצא מן הטמא ‹ז':› הני חלי דיחמורתא סבור רבנן קמיה דרב ספרא למימר ביצי נינהו ואסירי באכילה אמר להו רב ספרא וכו'.
+H2: פי' חלי דיחמורתא שנמצאין ברעי שלה כעין ביצים סבור רבנן קמיה דרב ספרא למימר ביצי נינהו ואסירי באכילה דהוו כאבר מן החי דלא התירה תורה שום ביצים אלא דעוף אבל אילו כביצים של בהמה שפורשין ממנה בחייה אמ' להו רב ספרא לאו ביצים נינהו אלא זרעא דאיילא דאזל בתר איילתא למזקק לה ולא מקבלה ליה איילתא משום דרחמה צר וכיון דחזי דלא מקבלה ליה אזיל בתר יחמורתא שדומה לאילתא ועד שהוא הולך אחריה סובל 『בגופו』 שכבת זרע ומתבשל בגופו 『הרבה』 וכשבא על היחמורה אגב דנתקרש הזרע הרבה אינו נבלע בגופה ומוציאתה לחוץ עם הרעי שלה ואותו זרע כיון שנתבשל נראה כעין ביצים ואינן ביצים ושרו דלאו כאבר מן החי נינהו.
+
+E1: *Ḥalei*: In Bekhorot, in the first chapter, in the Gemara on "what comes out of the unclean" [Bekhorot 7b]: "These *ḥalei* of the she-ass: the Rabbis before Rav Safra thought to say that they are eggs and forbidden to be eaten.
+E2: Rav Safra said to them," etc. Explanation: the *ḥalei* of the she-ass, which are found in her dung like eggs; the Rabbis before Rav Safra thought to say that they are eggs and forbidden to be eaten, since they are like a limb from a living animal; for the Torah permitted no eggs but those of a bird; but these are like eggs of a beast that come away from it while it lives.
+E3: Rav Safra said to them: They are not eggs; rather [it is] the seed of the hart, which goes after the hind to couple with her, and the hind does not receive him because her womb is narrow; and when he sees that she does not receive him, he goes after the she-ass, which resembles the hind; and while he goes after her, he bears [Kohut adds: in his body] seed, and it ripens in his body [Kohut adds: much]; and when he comes upon the she-ass, since the seed has congealed much, it is not absorbed in her body, and she puts it out with her dung; and that seed, since it has ripened, looks like eggs, and they are not eggs; and they permitted them, since they are not like a limb from a living animal.
+
+======== u13  (2 H, 2 E)
+H1: <<חליקופרי>> בריש מכשירין ‹פ"א מ"ג› אמר ר' יהושע משום אבא יוסי חליקופרי איש טובעין.
+H2: פי' כנוי שם הוא, איש טובעין ראש מקום ששמו טובעין כמו ‹ש"ב י"ט, מ"ד› ויען איש ישראל ובאבות ‹פ"א מ"ד ומ"ה› ויוסף בן יוחנן איש ירושלים.
+
+E1: *Ḥalikufri*: At the beginning of Makhshirin [Mishnah Makhshirin 1:3]: "Rabbi Yehoshua said in the name of Abba Yose Ḥalikufri, the man of Tiv'on."
+E2: Explanation: it is a surname; "the man of Tiv'on": the head of a place whose name is Tiv'on, as "And the men of Israel answered" [2 Sam 19:44], and in Avot [Mishnah Avot 1:4–5]: "and Yosef ⚠5 ben Yoḥanan, a man of Jerusalem."
+
+======== u14  (3 H, 4 E)
+H1: <<חלם>> בכלי מתכות פי"א בכלים ‹מ"ד› וכן מן החלמה ומן הגללים.
+H2: פי' טיט עבה היא ששמה חלמא ועושין ממנו הכיורות דתניא ‹תוספת' ב"מ פ"א› כיורת שעשאה מן החלמא ושוליה מן הגללים טהורה.
+H3: וי"א יש בו חלמונות כמו אם יש טעם בריר חלמות ‹איוב ו', ו'› וכמו חלמון של ביצה ‹חולין ס"ד; ע"ז מ'.›.
+
+E1: *Ḥalam*: [In the chapter on] metal vessels, the eleventh chapter of Kelim [Mishnah Kelim 11:4]: "And likewise of the *ḥalmah* and of the dung."
+E2: Explanation: it is thick clay whose name is *ḥalma*, and they make the basins of it; as it was taught [Tosefta Kelim Bava Metzia 1:2]: "A basin that he made of *ḥalma* and its bottom of dung is clean."
+E3: And some say: there are *ḥalmonot* in it, as "Is there any taste in the white of an egg (*ḥallamut*)?"
+E4: [Job 6:6], and as "the yolk (*ḥelmon*) of an egg" [Ḥullin 64a; Avodah Zarah 40a].
+
+======== u15  (3 H, 3 E)
+H1: <<חלם>> בפ"ק דכלאים ‹מ"ח› אין נותנין זרע דלעת לתוך החלמות שתהא משמרתו מפני שהוא ירק בירק.
+H2: פי' בלעז מלוו"א ובלש' ארמי הרני.
+H3: — (א"ב בל"י נקרא מלחי בחלוף אותיות).
+
+E1: *Ḥalam*: In the first chapter of Kilayim [Mishnah Kilayim 1:8]: "One may not put the seed of a gourd into a mallow (*ḥallamut*) so that it should protect it, because it is a vegetable in a vegetable."
+E2: Explanation: in the vernacular [Italian], *malva*; and in Aramaic, *harni* ⚠6.
+E3: — (Benjamin [Mussafia] adds: In Greek it is called *malḥi* [*malache*], with the letters interchanged.)
+
+======== u16  (16 H, 25 E)
+H1: <<חָלַם>> בפ' כיצד צולין בגמ' נטמא בשר ‹פסחי' ע"ח:› היה חלום בשעת שחיטה וחולה בשעת זריקה וכו', ובפ' ראוהו ב"ד בגמ' התוקע לתוך הבור ‹ר"ה כ"ח.› והתניא ‹תוספת' תרומ' רפ"א› עתים חלום עתים שוטה אבל כשהוא חלום הרי הוא כפיקח לכל דבריו.
+H2: פי' חלים בריא כדכתיב ‹ישעי' ל"ח, ט"ז› ותחלימני ותחייני.
+H3: —. בר"ג דפ' המצניע ‹שבת צ"א סע"ב› והא איכא מקום חלמי דאי בעי מפקע ליה ושקיל.
+H4: פי' מקום התפר בשולי הכיס.
+H5: ובע"ז בפ' השוכר בגמ' המניח ‹ס"ט:› ורבנן .
+H6: . לא מסקי ארעתין דאפיך וחזי ליה אי נמי זמנין דחלים.
+H7: פי' פעמים שיבוא הסיתום מבפנים שוה בשוה ויתחבר החדש עם הישן.
+H8: ובפ"ק דקידושין בגמ' דסמוך בהמה נסה ‹קידוש' כ"ה.› שפתו פשיטא מהו דתימא זמנין דחלים שפוותיה קמ"ל.
+H9: פי' פעמים שקופץ את פיו ונמצאו שפתותיו דבוקות ואינן נראות הי"ת אומר אינן גלויין קמ"ל.
+H10: ובפ' העור והרוטב בגמ' המפשיט בבהמה ‹חולי' קכ"ג:› אר"ל לא שנו אלא טלית אבל עור חלים.
+H11: פי' לא שנו אלא טלית דכיון דנקרעה רובה קרע לה לכולה אבל עור חלים, פי' מתחבר ואינו קורע הנשאר כי ממעט ליה מה' טפחים מיהא טהור דברי הכל ואמאי לימא דחלים ופריק מתניתא במקצע סביבותיו שאין יכול לתופרו ולחלמו וכי אמינא דחלים במקצע להדיא פי' במחתך נכוחו דרך נכוחה ואפשר לו לתופרה תפירה כעין חלימה אבל המחתך בעקמומית לא חלים ואקשינן ממתניתין ‹קפ"ג.› המפשיט בבהמה ובחיה וכו'.
+H12: ואמאי לימא דחלים תרג' ר' אבון ראשון ראשון עושה ניסול.
+H13: פי' ניסול כל מה שמפשיט כאלו אפשיט ואותבינן מעור שעל הצואר שעדיין לא נפשט והנה הוא חלים וקאי למה אמ' ר' יוחנן אינו חיבור ופריק אביי בשומר העשוי לינתק מאליו.
+H14: פי' עור שעל הצואר עשוי כשימתח להינתק מאליו אין צריך חתיכת סכין ואקשינן מן התנור שניטמא כיצד מטהרין אותו ממעטו מבפנים מד' טפחים וכי ממעט ליה מד' טפחים בטל מתורת תנור ואמאי לימא חלים שזה ודאי כי מחבר ליה וממרס ליה בטיט חלים.
+H15: פי' חלים מחבר דגרסינן בע"ז בפ' כל הצלמי' ‹ע"ז מ"ד.› ויתנו עליו את הנזר ואת העדות עדות הוא לבית דוד כל הראוי למלכות חולמתו וכו'.
+H16: — (א"ב בנוסח' דידן כתוב הולמתו וגם בעל הערוך הביאו בע' הלם).
+
+E1: *Ḥalam*: In chapter *Keitzad tzolin*, in the Gemara on "the flesh became unclean" [Pesaḥim 78b]: "He was healthy (*ḥalum*) at the time of the slaughter and sick at the time of the sprinkling," etc. And in chapter *Re'uhu beit din*, in the Gemara on "one who blows into a pit" [Rosh Hashanah 28a]: "But it was taught [Tosefta Terumot 1:3]: At times he is sound, at times insane; but when he is sound, he is like a sane man in all his affairs."
+E2: Explanation: *ḥalim* is healthy, as it is written: "So you restore me to health (*va-taḥalimeni*) and make me live" [Isa 38:16].
+E3: — At the beginning of the Gemara of chapter *Ha-matznia* [Shabbat 91b]: "But there is the place of the seams (*ḥalmei*), so that if he wishes he can split it and take [the coin]."
+E4: Explanation: the place of the seam at the bottom of the purse.
+E5: And in Avodah Zarah, in chapter *Ha-sokher*, in the Gemara on "one who leaves" [Avodah Zarah 69b]: "And the Rabbis . . . it does not occur to them that he turned it over and looked at it; or else, sometimes it joins up (*de-ḥalim*)."
+E6: Explanation: sometimes the sealing comes [back] from inside evenly, and the new joins with the old.
+E7: And in the first chapter of Kiddushin, in the Gemara on "for one who lays [his hands on] a beast, [it is] a trial" [Kiddushin 25a]: "His lip — that is obvious!
+E8: You might say: sometimes his lips join together; it teaches us [otherwise]."
+E9: Explanation: sometimes he shuts his mouth and his lips are found stuck together and are not seen; you would have said they are not exposed; it teaches us [otherwise].
+E10: And in chapter *Ha-or ve-ha-rotev*, in the Gemara on "one who flays a beast" [Ḥullin 123b]: "Resh Lakish said: They taught this only of a cloak; but leather joins up (*ḥalim*)."
+E11: Explanation: they taught this only of a cloak, for since most of it is torn, he tears all of it; but leather *ḥalim*: explanation: it joins together, and he does not tear the rest, for when he diminishes it below five handbreadths, at least it is clean, according to all.
+E12: "And why? Let us say that it joins up!"
+E13: And he answered: the Mishnah [speaks] where he cut it out all round, so that he cannot sew it and join it; "and when I said that it joins up, [it is] where he cut it out straight": explanation: where he cut it straight, in a straight way, and it is possible to sew it with a sewing like a joining; but one who cuts it crookedly — it does not join.
+E14: And we raised a difficulty from our Mishnah [Mishnah Ḥullin 9:3; Ḥullin 123a]: "One who flays a beast or a wild animal," etc. "And why?
+E15: Let us say that it joins up!
+E16: Rabbi Avun explained: [Each part, as it is flayed,] first one, first one, makes it fall away (*nissul*) [the Bavli reads *nippul*]."
+E17: Explanation: *nissul*: whatever he flays is as if it were flayed off.
+E18: And we objected from the skin of the neck, which has not yet been flayed, and see, it joins up and stands; why then did Rabbi Yoḥanan say it is not a connection?
+E19: And Abaye answered: [it speaks] of a guard that is made to be torn off by itself.
+E20: Explanation: the skin of the neck is made, when it is stretched, to be torn off by itself, and needs no cutting with a knife.
+E21: And we raised a difficulty from "the oven that became unclean: how does one purify it?
+E22: He diminishes it from inside below four handbreadths" [Mishnah Kelim 5:7; Ḥullin 124a]; "and when he diminishes it below four handbreadths it is annulled from the category of an oven; and why?
+E23: Let us say it joins up, for this one surely joins it and smears (*u-memares*) it with clay — it joins up."
+E24: Explanation: *ḥalim* is "joins," as we read in Avodah Zarah, in chapter *Kol ha-tzelamim* [Avodah Zarah 44a]: "'And they put the crown upon him and the testimony' [2 Kgs 11:12]: it was a testimony for the House of David: whoever is fit for kingship, it fits him (*ḥolamto*)," etc.
+E25: — (Benjamin [Mussafia] adds: In our versions *holamto* is written, and the author of the *Arukh* also brought it in the entry *Halam*.)
+
+======== u17  (1 H, 1 E)
+H1: ☞ <<חלמון>> אפי' חלמון שלה אסור ‹תרומו' פ"י מי"ב› בעל הערוך גרס הלמון ע"ש.
+
+E1: (Mussafia's entry) *Ḥelmon*: "Even its yolk (*ḥelmon*) is forbidden" [Mishnah Terumot 10:12]: the author of the *Arukh* reads *helmon*; see there.
+
+======== u18  (9 H, 13 E)
+H1: <<חַלּוֹן>> בפ' חזקת הבתים ‹ב"ב נ"ח:› חלון מצרית אין לה חזקה ולצורית יש לה חזקה איזו היא חלון המצרית כל שאין ראשו של אדם יכול ליכנס בתוכה.
+H2: בפסיקתא דהחדש ‹פס' דר"כ צד מ"ט.› הנה זה עומד אחר כתלינו ‹שה"ש ב', ט'› אחר בתי כנסיות ואחר בתי מדרשות, משגיח מן החלונות ‹שם› מבין כתפיהן של כהנים, מציץ מן החרכים ‹שם› מבין אצבעותיהן של כהנים.
+H3: שאלה לפני הגאונים כהן שלא התפלל ומצא צבור מתפללין מותר לעלות לדוכן או לא?
+H4: והשיב: לא מצינו דבר שמעכב בברכה אלא נטילת ידים דאמרינן ‹סוטה ל"ט. וכ"ה במד"ר פי"א› כהן שלא נטל ידיו לא ישא את כפיו שנא' ‹תהלים קל"ד, ב'› שאו ידיכם קודש וברכו את ה' אבל תפלה לא מצינו שמעכבת הילכך יעלה ויברך.
+H5: כהן שעלה לדוכן מסייעו החזן שלא יטעה או לא?
+H6: גם בזו לא מצינו חילוק בין אחד לשנים אלא כדאמר אביי ‹סוטה ל"ח סע"א› נקיטינן לב' קורא כהנים.
+H7: לא' אין קורא כהנים ורב חסדא אמר אפילו לאחד קורא כהנים שאין קורא אלא לשבט ‹ירו' ברכות פ"ה ד"ט ע"ד› אבל להקרותו מקרהו וכך מנהג פשוט בכל ישראל בין אחד בין שנים החזן מקרא אותן דבר דבר והן עונין אחריו.
+H8: ראינו כהנים כשהן מברכין ובאין לברך פותחין אצבעותיהן יש בהן ממש או מסורת?
+H9: לא מצינו בתלמוד כל עיקר אלא שאומרין בה בכהנים בכמה טעמים שהוא סימן שאימת שכינה עליהן כאילו הן מתחלחלין והיא שם עוברת ואעפ"י ששנינו ‹סוטה ל"ז: תמיד פ"ז מ"ב› ברכת כהנים 『כיצד וכו'』 במקדש היו אומרים השם ככתבו ובמדינה בכנויו וזה סימן הוא כלומר שמזכירו ככתבו נאמר כאן אלא בשביל שהוא מדינה אנו מכנים, ועוד לשום אותו סימן לפיסוקין כי בברכה ראשונה מניחין אצבע הסמוכה לגודל ומשהין כן בשניה מניחין האמצעית הסמוכה לאמה ומשהין אותה כן בשלישית מניחין רביעית הסמוכה לזרת והיא נקראת קמיצה כסדר הראשון.
+
+E1: *Ḥallon*: In chapter *Ḥezkat ha-batim* [Bava Batra 58b]: "An Egyptian window (*ḥallon*) has no presumptive right, and a Tyrian one has a presumptive right.
+E2: Which is an Egyptian window?
+E3: Any one into which a man's head cannot enter."
+E4: In the Pesikta of *Ha-ḥodesh* [Pesikta de-Rav Kahana 5:8, in Buber's text; cf. Numbers Rabbah 11:2]: "'Behold, he stands behind our wall' [Song 2:9]: behind the synagogues and behind the houses of study; 'he looks in at the windows' [ibid.]: between the shoulders of the priests; 'he peers through the lattices' [ibid.]: between the fingers of the priests."
+E5: A question before the Geonim: A priest who has not prayed and found the congregation praying: is he permitted to go up to the platform or not?
+E6: And he answered: We have found nothing that prevents [a priest] from the blessing except the washing of the hands, as we say [Sotah 39a; and so in Numbers Rabbah 11:4]: "A priest who has not washed his hands may not lift up his hands, as it is said: 'Lift up your hands in holiness and bless the Lord' [Ps 134:2]."
+E7: But prayer we have not found to prevent [him]; therefore he goes up and blesses.
+E8: A priest who went up to the platform: does the cantor help him so that he does not err, or not?
+E9: In this too we have found no distinction between one and two, except as Abaye said [Sotah 38a]: "We hold: for two he calls out 'Priests'; for one he does not call out 'Priests'; and Rav Ḥisda said: even for one he calls out 'Priests'," for he calls only to the tribe [Yerushalmi Berakhot 5:4]; but to prompt him, he prompts him; and so is the custom widespread in all Israel: whether one or two, the cantor prompts them word by word and they answer after him.
+E10: We have seen priests, when they bless and come to bless, open their fingers: is there substance in this, or a tradition?
+E11: We have found nothing at all in the Talmud, but they say several reasons for it concerning the priests: that it is a sign that the awe of the Shekhinah is upon them, as if they tremble, and it passes there.
+E12: And although we have learned [Sotah 37b; Mishnah Tamid 7:2]: "The priestly blessing [Kohut adds: how, etc.]: in the Temple they said the Name as it is written, and in the provinces by its substitute," and this is a sign, that is: one who mentions it as it is written is meant here, but because it is the provinces we use the substitute.
+E13: And further, to make it a sign for the pauses: for at the first blessing they place [apart] the finger next to the thumb and hold it so; at the second they place [apart] the middle one, next to the middle finger, and hold it so; at the third they place [apart] the fourth, next to the little finger, which is called the ring finger, in the order of the first.
+
+======== u19  (2 H, 2 E)
+H1: <<חלון>> בויק"ר בר"פ קדושים תהיו ‹פכ"ד› לכהן גבור שהיה מהלך בדרך ופגע בו חילוני אחד.
+H2: פי' תרג' זר ‹שמות כ"ט, ל"ג; ל', ל"ג; במדבר י"ח, ד'› חילוני.
+
+E1: *Ḥallon*: In Leviticus Rabbah, at the beginning of the section *Kedoshim tihyu* [Leviticus Rabbah 24:7] ⚠7: "[Like] a mighty priest who was walking on the road, and a *ḥiloni* met him."
+E2: Explanation: the Targum renders "a stranger" (*zar*) [Exod 29:33; 30:33; Num 18:4]: "*ḥiloni*" [Onkelos].
+
+======== u20  (6 H, 7 E)
+H1: <<חלס>> בפ"ק דמגילה בגמ' דסמך קראו את המגלה ‹מגילה ו':›.
+H2: בפ' המוכר את הבית בגמ' ר"א אומ' המוכר את החצר ‹ב"ב ס"ז.› מכר לו חולסית ומצולה החזיק בחולסית קנה מצולה, במצולה לא קנה חולסית.
+H3: ובס"ג דערכין ‹ל"ב.› חולסית ומצולה ר"מ אומ' כבתים ור' יהודה אומ' כשדות.
+H4: פי' חלסית גובהה דאיכא בארעא דומיא דתל, מצולה דאיכא בארעא דלא מזדרעא עם ארעא כולה.
+H5: פ"א חולסית קרקע שעפרו חול שמוציאין ממנו זכוכית, מצולה קרקעית הנהר שמוציאין זהב וכסף.
+H6: — (א"ב פי' חליקס בל"י אבנים קטנים וגושים מוכנים לרצף קרקע הבית).
+
+E1: *Ḥalas*: In the first chapter of Megillah, in the Gemara on "[a town] near [a walled city] reads the Megillah" [Megillah 6b] ⚠8.
+E2: In chapter *Ha-mokher et ha-bayit*, in the Gemara on "Rabbi Eliezer says: one who sells the courtyard" [Bava Batra 67a]: "He has sold him the *ḥulsit* and the *metzulah*.
+E3: [If] he took possession of the *ḥulsit*, he acquired the *metzulah*; of the *metzulah*, he did not acquire the *ḥulsit*."
+E4: And at the end of the Gemara of Arakhin [Arakhin 32a]: "The *ḥulsit* and the *metzulah*: Rabbi Meir says: like houses; and Rabbi Yehudah says: like fields."
+E5: Explanation: the *ḥalsit* is a rise that there is in the land, like a mound; the *metzulah* is [a hollow] in the land that is not sown together with all the land.
+E6: Another explanation: the *ḥulsit* is ground whose earth is sand, from which they make glass; the *metzulah* is the bottom of the river, from which they bring out gold and silver.
+E7: — (Benjamin [Mussafia] adds: Explanation: *ḥalikas* [*chalix*] in Greek: small stones and lumps, prepared to pave the floor of the house.)
+
+======== u21  (8 H, 7 E)
+H1: <<חָלַף>> בפ' מי שמתו ‹ברכות פ"ג מ"א די"ז:› נושאי המטה וחילופיהן וחילופי חילופיהן.
+H2: ובפ"ק דשביעית ‹פ"א, מ"ח› אילן שניגמם והוציא חליפין.
+H3: פ"ד במדות ‹מ"ז› הוא היה נקרא בית החילפות ששם גונזין את הסכינין.
+H4: בפ"ק דקידושין בגמ' עבד כנעני ‹כ"ב:› תנא אף בחליפין.
+H5: פי' הוא קנין והוא ענין חילוף שמחליף לו הדבר שמקנה לו בקרנא דגלימא.
+H6: ובפ' 「השותפין」 『צ"ל שנים אוחזין』 ‹ב"מ י"א:› בגמ' ראה אותן רצין:
+H7: וכי לא היה להן סודר לקנות ממנו בחליפין.
+H8: חליפין דרך מקח וממכר הוא.
+
+E1: *Ḥalaf*: In chapter *Mi she-meto* [Mishnah Berakhot 3:1; Berakhot 17b]: "The bearers of the bier, and those who relieve them (*ḥilufeihen*), and those who relieve those who relieve them."
+E2: And in the first chapter of Shevi'it [Mishnah Shevi'it 1:8]: "A tree that was cut down and put out new shoots (*ḥalifin*)."
+E3: The fourth chapter of Middot [Mishnah Middot 4:7]: "It was called the House of the Knives (*ha-ḥalifot*), for there they store the knives."
+E4: In the first chapter of Kiddushin, in the Gemara on "a Canaanite slave" [Kiddushin 22b]: "It was taught: also by exchange (*ḥalifin*)."
+E5: Explanation: it is a mode of acquisition, and it means an exchange: that he exchanges with him the thing that he transfers to him, with the corner of a cloak.
+E6: And in chapter [Kohut: read *Shenayim oḥazin* for *Ha-shutafin*] [Bava Metzia 11b], in the Gemara on "he saw them running": "And did they have no kerchief to acquire it from him by exchange?"
+E7: Exchange is a way of buying and selling.

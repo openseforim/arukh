@@ -1,0 +1,233 @@
+# Part 20: the letter ח
+# Write the alignment to part-20.align.txt (see scripts/seg_align.py)
+
+======== u1  (26 H, 34 E)
+H1: <<חָמֵשׁ>> בפ' הזהב בגמ' ונותנה למעשר שני ‹ב"מ נ"ג סע"ב› אבעיא להו חומשא מלבר או חומשא מלגו.
+H2: פירוש חפץ שדמיו שמונים כספים צריך להביא כ' מבחוץ ולהשלימם ק' זה חומשא מלבר דהא מחוץ הבאת חמישיתם כ' והשלמתם ק', ואם דמיו ק' והוספת עליו כ' זהו חומשא מלגו שהוא חומש הקרן, ואסיקנא ‹שם נ"ד.› שיהא הוא וחומשו ה' וזה חומשא מלבר.
+H3: בפ' איזהו נשך בגמ' כיצד לקח ‹ב"מ ס"ג סע"ב› היכי דמי בכדי שהדעת טועה אמר רב אחא בריה דרב יוסף עישוריתא וחומשייתא.
+H4: פי' שהיה מונה ה' ה' ומצא ה' טפי או טעה בה' ולא מנאם והוא הדין אם מונה י' י'.
+H5: פ"א כגון שמונה י' ומניח א' 『והדר מני י'』 ומניח א' כדי לידע כמה עשרות הן יש לומ' חזר וכללן במנויין ושכח והן אינן מן המנויין לפיכך חייב להחזיר וה"ה לחומשייתא.
+H6: הבגד מטמא משום ה' שמות וכו' פרק כ"ז בכלי' ‹מ"א›.
+H7: פי' מפני שהוא כלי קיבול, ומושב, ואהל, ומטמא משום אריג — שהשתי והערב אינו מטמא אלא בצרעת — ומשום ג' על ג'.
+H8: השק משום ד' ‹שם› שהוא כלי קיבול, ומושב, ומטמא באהל, ומשום אריג.
+H9: העור משום ג' ‹שם› שהוא כלי קיבול, ומושב, ומיטמא באהל.
+H10: והעץ משום ב' ‹שם› שהוא כלי קיבול, ומושב.
+H11: כלי חרס משום אחד ‹שם› שהוא כלי קבול.
+H12: בפ' נערה שנתפתתה בגמ' לא כתב לה כתובה ‹כתוב' נ"א:› ובפ' הגוזל עצים בגמ' גזל פרה מעוברת ‹ב"ק צ"ה סע"א› חמשה גובין מן המחוררין ואילו הן פירות ושבח והמקבל עליו לזון בן אשתו ובת אשתו וגט חוב שאין בו אחריות וכתובת אשה שאין בה אחריות האי פירות ושבח היכי דמי וכו'.
+H13: פי' לשון חירות כלומ' לא מן המשועבדין.
+H14: בילמדנו ‹בתנחומא ליתא› בריש אמור אל הכהנים ה' דברים חייבים בחלה מן המקרא וכבר פי' בע' חט.
+H15: חמשה לא יתרומו ואם תרמו אין תרומתן תרומה החרש והשוטה וכו' בריש תרומו' ‹מ"א› ומפורש בירוש' ‹פ"א ד"מ.› ובילמדנו בריש ויקחו לי תרומה ר' שמואל בר נחמן שמע לכולהון מן הכא דבר אל בני ישראל ויקחו לי תרומה ‹שמות כ"ה, ב'› פרט לגוי, מאת כל איש פרט לקטן, אשר ידבנו לבו פרט לחרש ולשוטה, וזאת התרומה אשר תקחו מאתם פרט לתורם את שאינו שלו.
+H16: חמשה בקר ישלם תחת השור וארבע צאן תחת השה ‹ושם כ"א, ל"ז› בפ' מרובה בגמ' היה מושכו ‹ב"ק ע"ט:› שאלו תלמידיו את ריב"ז מפני מה החמירה תורה בגנב יותר מבגזלן אמ' להן זה השוה כבוד עבד לכבוד קונו וזה לא השוה כבוד עבד וכו' תניא ‹שם› אמר ר"מ בוא וראה כמה גדולה כוחה של מלאכה שור שבטלו ממלאכתו ה' שה שלא בטל ממלאכתו ד'.
+H17: אמר ריב"ז בוא וראה כמה גדול כבוד הבריות שור שהלך ברגליו ה' שה שהרכיבו על כתיפו ד'.
+H18: חמשה פעמים כתובים ישראל בפסוק אחד ‹במדב' ח', י"ט› בריש ויק"ר פ' הבן יקיר לי אפרים ‹פ"ב›, ובילמדנו בריש כי תשא ‹תנחומ' שם סי' ח'› ובפסיקתא דכי תשא ‹י"ז.› אמר ר' יודן באו וראה כמה חיבב הקב"ה את ישראל שמזכירין חמשה פעמים 『בפסוק אחד』 שנאמ' ‹במדב' שם› ואתנה את הלוים נתונים לאהרן ולבניו מתוך בני ישראל לעבוד את עבודת בני ישראל באהל מועד ולכפר על בני ישראל, ולא יהיה בני ישראל נגף, בגשת בני ישראל אל הקודש.
+H19: חמש אצבעות של יד ימינו של הקב"ה כולן לסוד הגאולות, אצבע קטנה בה הראה את נח התיבה שנאמ' ‹בראשי' ו', ט"ו› וזה אשר תעשה אותה וכו'.
+H20: ה' אותיות שנכפלו מכל אותיות שבתורה כולן לסוד הגאולה.
+H21: כ"כ בו נגאל אברהם אבינו מאור כשדים שנא' ‹שם י"ב, א'› לך לך, מ"מ בו נגאל יצחק מארץ פלשתים שנא' ‹שם כ"ו, ט"ז› לך מעמנו כי עצמת ממנו מאוד, נ"נ בו נגאל יעקב מיד עשו שנא' ‹שם ל"ב, י"א› הצילני נא, פ"פ בו נגאלו ישראל ממצרים שנא' ‹שמות ג', ט"ז› פקד פקדתי 『אתכם』, צ"צ בו עתיד הקב"ה לגאול את ישראל שנא' ‹זכרי' ו', י"ב› הנה איש צמח שמו ומתחתיו יצמח בברייתא דר' אליעזר פ' מ"ח.
+H22: חמשה שיעורן טפח שליה שופר שידרו של לולב אזוב ודופן סוכה בפרק המפלת בגמ' שליה ‹נדה כ"ו.› ושם מפורשים.
+H23: בפ' התכלת ‹מנחו' מ"ה:› כל האמור בחומש הפקודים קרב במדבר, כל האמור בתורת כהנים אינו קרוב במדבר משבאו לארץ קרבו אלו ואלו.
+H24: בסוטה בפ' אלו נאמרין בגמ' ו' שבטים ‹ל"ו סע"א ורע"ב› ר' חנינא בן גמליאל אומ' לא כדרך שחלוקין בחומש הפקודים חלוקין באבני אפוד אלא כדרך שחלוקין בחומש שני, פי' חומש הפקודים הוא ספר וידבר, חומש שני הוא ספר ואלה שמות.
+H25: בס"ג דהוריות ‹י"ג:› חמשה דברים משיבין את התלמוד האוכל פת חיטין וכש"כ חיטין עצמן והאוכל ביצה מגולגלת בלא מלח והרגיל ביין ובשמים 『והרגיל בשמן זית』 והשותה מים של שירי עיסה וכו'.
+H26: חמש חטאות מיתות בספרא בפ' חטאת נשיא ‹דיבורא דחטאת פרק ז' פרש' ו'›.
+
+E1: *Ḥamesh*: In chapter *Ha-zahav*, in the Gemara on "and gives it [the redemption of] second tithe" [Bava Metzia 53b]: "They asked: Is the fifth [reckoned] from outside, or is the fifth [reckoned] from inside?"
+E2: Explanation: an object whose value is eighty silver pieces: he must bring twenty from outside and complete them to a hundred; this is "the fifth from outside," for from outside you brought their fifth, twenty, and completed a hundred.
+E3: And if its value is a hundred and you add twenty to it, this is "the fifth from inside," which is a fifth of the principal.
+E4: And the conclusion is [Bava Metzia 54a]: "That it and its fifth be five," and this is "the fifth from outside."
+E5: In chapter *Eizehu neshekh*, in the Gemara on "how so, he took" [Bava Metzia 63b–64a]: "What is the case of [an error] within the margin in which the mind errs?
+E6: Rav Aḥa the son of Rav Yosef said: [Counting] by tens and by fives."
+E7: Explanation: he was counting five by five and found five more, or he erred by five and did not count them; and the same law [applies] if he counts ten by ten.
+E8: Another explanation: for example, he counts ten and sets down one [Kohut adds: and counts ten again] and sets down one, in order to know how many tens there are; one may say that he went back and included them among those counted and forgot, and they are not among those counted; therefore he is liable to return [it]; and the same law [applies] to fives.
+E9: "A garment becomes unclean under five headings," etc., in the twenty-seventh chapter of Kelim [Mishnah Kelim 27:1].
+E10: Explanation: because it is a receptacle, and a seat, and a tent, and it becomes unclean as woven stuff — for warp and woof become unclean only with *tzara'at* — and as three by three [fingerbreadths].
+E11: "Sackcloth, under four" [Mishnah Kelim 27:1]: for it is a receptacle, and a seat, and it becomes unclean as a tent, and as woven stuff.
+E12: "Leather, under three" [ibid.]: for it is a receptacle, and a seat, and it becomes unclean as a tent.
+E13: "And wood, under two" [ibid.]: for it is a receptacle, and a seat.
+E14: "An earthenware vessel, under one" [ibid.]: for it is a receptacle.
+E15: In chapter *Na'arah she-nitpatetah*, in the Gemara on "he did not write her a marriage contract" [Ketubot 51b], and in chapter *Ha-gozel etzim*, in the Gemara on "one who robbed a pregnant cow" [Bava Kamma 95a]: "Five collect [only] from free property, and these are they: produce, and improvement, and one who takes upon himself to feed his wife's son and his wife's daughter, and a bond of debt that has no security, and a woman's marriage contract that has no security.
+E16: These produce and improvement, what is the case?" etc. Explanation: a term of being free (*ḥerut*), that is, not from mortgaged property.
+E17: In Yelamdenu [Kohut: not in the Tanhuma], at the beginning of *Emor el ha-kohanim*: "Five things are liable to *ḥallah* by Scripture" ⚠1; and I have already explained it in the entry *Ḥat*.
+E18: "Five may not give *terumah*, and if they gave, their *terumah* is not *terumah*: the deaf-mute, and the imbecile," etc., at the beginning of Terumot [Mishnah Terumot 1:1]; and it is explained in the Yerushalmi [Yerushalmi Terumot 1:1], and in Yelamdenu at the beginning of "that they take for me an offering": "Rabbi Shmuel bar Naḥman learned all of them from here: 'Speak to the children of Israel, that they take for me an offering' [Exod 25:2] — to exclude a gentile; 'of every man' — to exclude a minor; 'whose heart makes him willing' — to exclude the deaf-mute and the imbecile; 'and this is the offering which you shall take of them' — to exclude one who gives *terumah* from what is not his."
+E19: "He shall pay five oxen for an ox, and four sheep for a sheep" [Exod 21:37], in chapter *Merubbah*, in the Gemara on "he was pulling it" [Bava Kamma 79b]: "His disciples asked Rabban Yoḥanan ben Zakkai: Why was the Torah more severe with a thief than with a robber?
+E20: He said to them: This one made the honour of the servant equal to the honour of his master, and that one did not make the honour of the servant equal," etc. It was taught [ibid.]: "Rabbi Meir said: Come and see how great is the power of work: an ox, which he kept from its work, five; a sheep, which he did not keep from its work, four.
+E21: Rabban Yoḥanan ben Zakkai said: Come and see how great is the honour of people: an ox, which went on its own feet, five; a sheep, which he carried on his shoulders, four."
+E22: "Israel is written five times in one verse" [Num 8:19], at the beginning of Leviticus Rabbah, at the section "Is Ephraim a dear son to me" [Jer 31:20] [Leviticus Rabbah 2:4], and in Yelamdenu at the beginning of *Ki tissa* [Tanhuma, Ki Tisa 8], and in the Pesikta of *Ki tissa* [Pesikta de-Rav Kahana 2:7; ed. Buber 17a]: "Rabbi Yudan said: Come and see how the Holy One, blessed be He, loved Israel, that He mentions them five times [Kohut adds: in one verse], as it is said: 'And I have given the Levites as a gift to Aaron and to his sons from among the children of Israel, to do the service of the children of Israel in the tent of meeting, and to make atonement for the children of Israel, that there be no plague among the children of Israel ⚠2, when the children of Israel come near to the sanctuary' [Num 8:19]."
+E23: "The five fingers of the right hand of the Holy One, blessed be He, all of them [are] for the secret of the redemptions.
+E24: The little finger: with it He showed Noah the ark, as it is said: 'And this is how you shall make it' [Gen 6:15]," etc. "Five letters that are doubled, of all the letters in the Torah, all of them [are] for the secret of the redemption.
+E25: *Kaf-kaf*: with it our father Abraham was redeemed from Ur of the Chaldees, as it is said: '*Lekh lekha*' [Gen 12:1].
+E26: *Mem-mem*: with it Isaac was redeemed from the land of the Philistines, as it is said: 'Go from us (*immanu*), for you are much mightier than we (*mimmenu*)' [Gen 26:16].
+E27: *Nun-nun*: with it Jacob was redeemed from the hand of Esau, as it is said: 'Deliver me, I pray (*hatzileni na*)' [Gen 32:12].
+E28: *Pe-pe*: with it Israel was redeemed from Egypt, as it is said: 'I have surely remembered (*pakod pakadti*) [Kohut adds: you]' [Exod 3:16].
+E29: *Tzade-tzade*: with it the Holy One, blessed be He, will in the future redeem Israel, as it is said: 'Behold a man whose name is the Shoot (*tzemaḥ*), and he shall shoot up (*yitzmaḥ*) from his place' [Zech 6:12]," in the Baraita of Rabbi Eliezer, chapter forty-eight [Pirkei DeRabbi Eliezer 48].
+E30: "Five whose measure is a handbreadth: the afterbirth, the shofar, the spine of the *lulav*, the hyssop, and the wall of a sukkah," in chapter *Ha-mappelet*, in the Gemara on "an afterbirth" [Niddah 26a], and there they are explained.
+E31: In chapter *Ha-tekhelet* [Menachot 45b]: "All that is said in the Book of the Numberings was offered in the wilderness; all that is said in the Law of the Priests was not offered in the wilderness; from when they came into the Land, both these and those were offered."
+E32: In Sotah, in chapter *Elu ne'emarin*, in the Gemara on "six tribes" [Sotah 36a–b]: "Rabbi Ḥanina ben Gamliel says: Not in the way that they are divided in the Book of the Numberings are they divided on the stones of the ephod, but in the way that they are divided in the second book."
+E33: Explanation: the Book of the Numberings is the book *Va-yedabber* [Numbers]; the second book is the book *Ve-elleh shemot* [Exodus].
+E34: At the end of the Gemara of Horayot [Horayot 13b]: "Five things make one forget learning: one who eats wheat bread ⚠3, and all the more so wheat itself; and one who eats an egg rolled [in its shell] without salt; and one who is accustomed to wine and spices [Kohut adds: and one who is accustomed to olive oil]; and one who drinks water left over from kneading," etc. "Five sin-offerings [are left] to die," in the Sifra, in the section of the sin-offering of a prince [Sifra, Vayikra, Dibbura de-Ḥovah, Section 6:9].
+
+======== u2  (6 H, 7 E)
+H1: <<חֵמֶת>> בהמפרק פי"ט בכלים ‹מ"ח› החמת שהבצים שלה מקבלות עמה ונפחתו טהורות שאין מקבלות כדרכן.
+H2: פירוש כשפושטין הבהמה לעשות ממנו נוד פושטין עור הבצים עמה ויש להן בית קיבול ומיטמאין נחתכו מן העור אעפ"י שמקבלין טהורין.
+H3: ובפ' כ' ‹מ"ב› חמת חלילין טהורה מן המדרס.
+H4: פי' נוד קטן שעושין הרועין לזמר בו ולקבץ הבהמות וכן עושין אותו לוקחין עור הגדי וקושרין כל נקביו לבד משתי ידיו ובנקב אחד קושרין שתי קרנות קטנות ובנקב אחד קושרין שפופרת של קנה ובאותו קנה מניח פיו ונופחו ויוצא הקול מן הקרנות כמשתי שופרות ויש נקבים קטנים בצדי הקרנות ומחליף אצבעותיו על הנקבין ומזמר בהן.
+H5: ובפ' כ"ד בכלים ‹מי"א› ג' חמתות הן וג' תרמלין הן.
+H6: ובפ' כ"ח ‹מ"ה› חמת שעשאה תרמל ותרמל שעשאה חמת.
+
+E1: *Ḥemet*: In [chapter] *Ha-mefarek*, the nineteenth chapter of Kelim [Mishnah Kelim 19:8]: "A skin bottle (*ḥemet*) whose testicle-pouches hold [liquid] together with it, and they were broken: they are clean, for they do not hold [liquid] in their usual way."
+E2: Explanation: when they flay the beast to make of it a skin bottle, they flay the skin of the testicles together with it, and they have a receptacle and become unclean; [if] they were cut off from the skin, even though they hold, they are clean.
+E3: And in chapter twenty [Mishnah Kelim 20:2]: "The bagpipe (*ḥemet ḥalilin*) is clean from *midras* uncleanness."
+E4: Explanation: a small skin bottle that the shepherds make, to play on it and to gather the cattle.
+E5: And this is how they make it: they take the skin of a kid and tie up all its holes except [those of] its two forelegs; in one hole they tie two small horns, and in one hole they tie a tube of reed; and in that reed he puts his mouth and blows it, and the sound goes out from the horns like two shofars; and there are small holes in the sides of the horns, and he moves his fingers over the holes and plays with them.
+E6: And in chapter twenty-four of Kelim [Mishnah Kelim 24:11]: "There are three [kinds of] skin bottles and three [kinds of] wallets."
+E7: And in chapter twenty-eight [Mishnah Kelim 28:5]: "A skin bottle that he made into a wallet, and a wallet that he made into a skin bottle."
+
+======== u3  (2 H, 3 E)
+H1: ☞ <<חֲמַת>> תרג' שני בפסוק ויאמר חרבונה ‹ז', י'› מחמת דמיני נסבין חמר דנסוכין.
+H2: ובל' התלמוד מחמת החולי, פי' בעבור ולעולם בא באות מ"ם כמו בעבור באות בי"ת.
+
+E1: (Mussafia's entry) *Ḥamat*: The second Targum, on the verse "And Ḥarbonah said" [Targum Sheni on Esther 7:9]: "because (*meḥamat*) they took from me wine for libations."
+E2: And in the language of the Talmud: "because of (*meḥamat*) the illness."
+E3: Explanation: on account of; and it always comes with the letter *mem*, as *ba'avur* [comes] with the letter *bet*.
+
+======== u4  (2 H, 3 E)
+H1: <<חָמְתִּי>> ברפואות דפ' מי שאחזו ‹גיטין ס"ט סע"א› לחינכי א"ר יוחנן חומתי וממרו.
+H2: פי' בלע"ז פילטר"ו. — (א"ב עשב זה נקרא חומתי כי חם הוא במעלה רביעית ולכן נקרא בל"י עשב של אש).
+
+E1: *Ḥomti*: In the remedies of chapter *Mi she-aḥazo* [Gittin 69a]: "For *ḥinkhei*, Rabbi Yoḥanan said: *ḥumti* and *mamru*."
+E2: Explanation: in the vernacular [Italian], *pilatro*.
+E3: — (Benjamin [Mussafia] adds: This herb is called *ḥumti* because it is hot in the fourth degree; and therefore it is called in Greek "herb of fire.")
+
+======== u5  (1 H, 2 E)
+H1: <<חֵן>> ובחיקו תשכב ‹ש"ב י"ב, ג'› תרג' ובחייניה שכבא וכן ואת נשי אדניך בחיקך ‹שם פסוק ח'› 『תרגום בְּחֲנָךְ』, ויקחהו מחיקה ‹מ"א י"ז, י"ט› 『תרג' ונסביה מחינה』, ובחיקו ישא עלות ינהל ‹ישעי' מ', י"א› 『תרג' ובחיניה מסובר』.
+
+E1: *Ḥen*: "And it lay in his bosom" [2 Sam 12:3], the Targum: "and it lay in his *ḥein*" ⚠4.
+E2: And so: "and your master's wives into your bosom" [2 Sam 12:8] [Kohut adds: Targum: "into your *ḥen*"]; "and he took him out of her bosom" [1 Kings 17:19] [Kohut adds: Targum: "and he took him from her *ḥen*"]; "and carry them in his bosom, and gently lead those that give suck" [Isa 40:11] [Kohut adds: Targum: "and in his *ḥen* he will carry"].
+
+======== u6  (1 H, 1 E)
+H1: <<חן>> כדי שתתחונן דעתו עליו, כבר פי' בע' חל 『ז'』.
+
+E1: *Ḥen*: "So that his mind be at ease about it (*she-titḥonen*)": I have already explained it in the entry *Ḥal* [Kohut adds: 7].
+
+======== u7  (14 H, 20 E)
+H1: <<חֵן>> בפ' החולץ בגמ' שומרת יבם ‹יבמו' ל"ח:› דלמא כתובת אשה שאני משום חינא.
+H2: פי' מ"ט אמרו ב"ש נוטלות כתובתן דמשום הכי תקינו רבנן כתובה לאשה מספק משום חינא דכיון שיודעת שאפי' בספק נוטלת כתובתה משמשת לבעלה ויעלת חן בעיני בעלה ואנן בעינן שתהא נושאת חן בעיני בעלה.
+H3: ובפ' הכותב לאשתו 『בגמ'』 דסמוך הניח פירות ‹כתובות פ"ד סע"א› ור' אלעזר אומר כתובת אשה משום חינא.
+H4: פירוש דכיון דידעא איתתא דמידחו בעלי חוב ויורשין לאחר מיתה מקמה תהא משרתת לבעלה בכל כחה מחיים ומתוך כך תמצא חן לפניו ויהיה שלום בינו לבינה.
+H5: ובפ' אלמנה ניזונת בגמ' אלמנה בין מן הנישואין וכו' ‹שם צ"ז רע"ב› בשלמא מן הנישואין משום הכי מוכרת שלא בבית דין משום דאית ליה מזוני ומזוני צריכה מיד ולא לאהדורי אבי דינא אלא אלמנה מן האירוסין דלית לה מזוני אלא כתובה מנה מאתים אמאי מוכרת שלא בבית דין לצורך כתובה הא מציא לאמתוני עד דתשכח בי דינא דזבנא על פיו משום חינא כדי שימצאו חן בעיני בעליהן דמתוך דידעא דאיתת אלמן בין מן הנשואין בין מן האירוסין תוכל לגבות כתובתה דלא תצטרך לחזר אחר ב"ד בשביל חיבה זו תהא משרתת לבעליה ומתוך כך תמצא חן לפניו.
+H6: אילו פי' ממגנצא. ור' חננאל פי' משום חינא שתקח ממון ותנשא בו.
+H7: ארוסה דלא נפיש חן דידה ‹כתובו' צ"ז:›.
+H8: פי' שאין לה אלא מנה מאתים אבל גרושה אית לה גם תוספת ומפורש בירושלמי בפ' הכותב ‹פ"ט דל"ג:› כדי שיהיו הכל קופצין לישאנה אבל בעל חוב אינו נפרע שלא בפני הלוה וכן הלכה.
+H9: — בפ' אעפ"י בגמ' מניקה ‹כתובות ס"א רע"א› דאכלה כוורי הוו לה בני חינני.
+H10: פי' יפיפים בעלי חן.
+H11: ובפ' עגלה ערופה בגמ' זקני העיר ‹סוט' מ"ז.› אמר ר' חנינא ג' חֵנות הן חן מקום על יושביו חן אשה על בעלה חן מקח על לוקחו וכענין הזה בע' בשר.
+H12: ובפ' אעפ"י בגמרא ארבע ‹כתובות ס"א סע"א› ובס"ג דסוטה ‹מ"ט.› רב הונא אשכח תומרתא דחינוניתא.
+H13: פי' תמרים שיש להם ריח יפה כלומ' לכן הן בעלי חן.
+H14: ס"א דהינוניתא פי' שם מקום והתמרים שגדילות שם שמינות הן הרבה ולפיכך אין משהין אותן לפני שמש שיש להן צער.
+
+E1: *Ḥen*: In chapter *Ha-ḥoletz*, in the Gemara on "one awaiting the levir" [Yevamot 38b]: "Perhaps the marriage contract of a woman is different, because of favour (*ḥina*)."
+E2: Explanation: what is the reason that the House of Shammai said they take their marriage contract?
+E3: Because the Rabbis instituted a marriage contract for a woman even in a doubt because of favour; for since she knows that even in a doubt she takes her marriage contract, she serves her husband, and she is a graceful doe in her husband's eyes, and we want her to find favour in her husband's eyes.
+E4: And in chapter *Ha-kotev le-ishto*, [Kohut adds: in the Gemara] on "if he left produce" [Ketubot 84a]: "And Rabbi Elazar says: the marriage contract of a woman, because of favour."
+E5: Explanation: for since the woman knows that the creditors and the heirs are pushed aside before her after [her husband's] death, she will serve her husband with all her strength in his lifetime, and thereby she will find favour before him, and there will be peace between him and her.
+E6: And in chapter *Almanah nizonet*, in the Gemara on "a widow, whether from marriage," etc. [Ketubot 97b]: "Granted [a widow] from marriage, on that account she sells without a court, because she has maintenance, and maintenance she needs at once, and not to go about to the court.
+E7: But a widow from betrothal, who has no maintenance but only a marriage contract of a maneh [or] two hundred, why does she sell without a court for the needs of the marriage contract?
+E8: She can wait until she finds a court that will sell by its authority!
+E9: — Because of favour": so that they find favour in their husbands' eyes; for since [the woman] knows that a widowed woman, whether from marriage or from betrothal, can collect her marriage contract, so that she will not need to go about after a court, for the sake of this affection she will serve her husband, and thereby she will find favour before him.
+E10: This is the explanation of [the scholars of] Mainz.
+E11: And Rabbenu Ḥananel explained "because of favour": that she take money and be married with it; "a betrothed woman, whose favour is not great" [Ketubot 97b].
+E12: Explanation: for she has only a maneh [or] two hundred, but a divorcee has also the addition; and it is explained in the Yerushalmi, in chapter *Ha-kotev* [Yerushalmi Ketubot 9:7]: "so that all will leap to marry her."
+E13: But a creditor is not paid except in the presence of the borrower; and so is the law.
+E14: — In chapter *Af al pi*, in the Gemara on "one who nurses" [Ketubot 61a]: "She who eats fish has graceful (*ḥinnanei*) children."
+E15: Explanation: beautiful, full of grace.
+E16: And in chapter *Eglah arufah*, in the Gemara on "the elders of the city" [Sotah 47a]: "Rabbi Ḥanina said: There are three graces: the grace of a place on its inhabitants, the grace of a wife on her husband, the grace of a purchase on its buyer"; and of this kind in the entry *Basar*.
+E17: And in chapter *Af al pi*, in the Gemara on "four" [Ketubot 61a], and at the end of the Gemara of Sotah [Sotah 49a]: "Rav Huna found a date of the *ḥinnunita* [kind]."
+E18: Explanation: dates that have a pleasant smell, that is, therefore they are full of grace.
+E19: Another version: *de-hinnunita*.
+E20: Explanation: the name of a place; and the dates that grow there are very fat, and therefore one does not leave them in the sun, for they suffer [from it].
+
+======== u8  (5 H, 12 E)
+H1: <<חֵן>> בפ' איזהו נשך בגמ' אין מקבלין ‹ב"מ דף ע':› מרבה הונו בנשך ותרבית לחונן דלים יקבצנו ‹משלי כ"ח, ח'› 『מאן חונן דלים』 אמר רב כגון שבור מלכא.
+H2: ובהגדת ילמדנו ‹תנחו' משפטים סי' י"ד, ילק' משלי הנ"ל בשם המדרש› באם כסף תלוה:
+H3: זה שאמר הכתוב מרבה הונו בנשך ותרבית וגו' ‹משלי שם› כיצד היה ישראל צריך ללוות ובא נכרי ללוות ואמר מוטב שאלוה לגוי ברבית מללוות ישראל שלא ברבית והלוה לו והעשיר לפיכך שלמה צווח עליו מרבה הונו בנשך ותרבית לחונן דלים יקבצנו זה עשו ועשו חונן דלים הוא עושק דלים הוא אלא שהמלכות שומעת שהוא נושה בריבית מתגרה בו ונוטלין ממונו ובונה ממנו דימוסיות מרחצאות ואסטווניות שבמדינה וצרכי עוברים ושבים הוי לחונן דלים יקבצנו.
+H4: ובפ' במה בהמה יוצאה ‹שבת נ"ד במשנה› אין הרחלים יוצאות חנונות, פי' בגמ' ‹שם› 『מאי חנונות דעבדינן להו מלתא דמרחמינן עלייהו』.
+H5: ובפרק אלו מגלחין בגמ' אין קורעין ‹מ"ק כ"ה:› בעת חנינתו אבד חנינא, פירש בעת חנינתו דולד אבד חנינא אביו המחננו.
+
+E1: *Ḥen*: In chapter *Eizehu neshekh*, in the Gemara on "one does not take" [Bava Metzia 70b]: "'He who increases his wealth by interest and increase gathers it for him who is gracious (*ḥonen*) to the poor' [Prov 28:8] [Kohut adds: Who is gracious to the poor?]
+E2: — Rav said: For example, Shapur the king."
+E3: And in the Aggadah of Yelamdenu [Tanhuma, Mishpatim 14; Yalkut Shimoni on Proverbs 961, in the name of the Midrash], on "If you lend money": "This is what Scripture says: 'He who increases his wealth by interest and increase,' etc. [Prov 28:8].
+E4: How so? An Israelite needed to borrow, and a gentile came to borrow, and he said: It is better that I lend to the gentile at interest than lend to the Israelite without interest; and he lent to him and became rich.
+E5: Therefore Solomon cries out against him: 'He who increases his wealth by interest and increase gathers it for him who is gracious to the poor.'
+E6: This is Esau.
+E7: And is Esau gracious to the poor?
+E8: He is an oppressor of the poor!
+E9: But when the government hears that he lends at interest, it attacks him and they take his money, and it builds from it the public baths, the bath-houses and the porticoes that are in the city, and the needs of passers-by; that is, 'for him who is gracious to the poor he gathers it.'"
+E10: And in chapter *Ba-meh behemah yotzeah* [Mishnah Shabbat 5:4; Shabbat 54b]: "The ewes may not go out *ḥanunot*."
+E11: It is explained in the Gemara [Shabbat 54b]: [Kohut adds: "What is *ḥanunot*? That we do for them a thing so that [people] will pity them."] And in chapter *Elu megalleḥin*, in the Gemara on "one does not rend" [Moed Katan 25b]: "In the time of his being granted grace (*ḥaninato*), he lost Ḥanina."
+E12: He explained: at the time of his being granted grace with a child, he lost Ḥanina, his father who brought him up (*ha-meḥanneno*).
+
+======== u9  (3 H, 3 E)
+H1: <<חָנָא>> בר איסק אתא ליה אחא מבי חוזאי בפרק המפקיד בגמ' רשב"ג ‹ב"מ ל"ט:› ובסוף פ"ב בכתובות ‹כ"ז:›.
+H2: חנן הנחבא ‹תעני' כ"ג:› יש מפרשין שהיו חכמים רוצים למנותו פרנס ולא קבל והלך ונחבא.
+H3: ובגמ' שלנו ‹תענית שם› מפורש אמאי קרו ליה חנן הנחבא שהיה מחביא עצמו בבית הכסא יותר מכל אדם.
+
+E1: *Ḥana*: "[Ḥana] bar Isak — a brother came to him from Bei Ḥozai," in chapter *Ha-mafkid*, in the Gemara on "Rabban Shimon ben Gamliel" [Bava Metzia 39b], and at the end of the second chapter of Ketubot [Ketubot 27b].
+E2: "Ḥanan ha-Neḥba" [Taanit 23b]: some explain that the Sages wanted to appoint him a community leader, and he did not accept, and went and hid himself.
+E3: And in our Gemara [Taanit 23b] it is explained why they called him Ḥanan ha-Neḥba: because he used to hide himself in the privy more than any man.
+
+======== u10  (2 H, 2 E)
+H1: <<חִנְג>> בפ' במה בהמה בגמ' לא יקשור גמלים ‹שבת נ"ד.› ובפרק המביא בגמרא אין מנהיגין ‹ביצה ל"ג.› משום דמחזי כמאן דקא אזיל לחינגא.
+H2: פי' חינגא שוק מלשון חג איד חגיגת גוים.
+
+E1: *Ḥing*: In chapter *Ba-meh behemah*, in the Gemara on "he may not tie camels together" [Shabbat 54a], and in chapter *Ha-mevi*, in the Gemara on "one does not drive" [Beitzah 33a]: "Because he looks like one who is going to the *ḥinga*."
+E2: Explanation: *ḥinga* is a market; from the term *ḥag*, *eid*, a festival of the gentiles.
+
+======== u11  (3 H, 3 E)
+H1: <<חִנְג>> בפרק ערבי פסחים בגמרא לא יפחתו ‹פסחים קי"א:› שמע דקא תלו חינגא וקא משרן.
+H2: ובהגדה דהנזיקין ‹גיטין נ"ז.› ובהך גיסא הלולי וחינגי ולא הוו ידעי.
+H3: בתופים ובמחולות ‹שמות ט"ו, כ'› תרגום בתופין ובחינגין.
+
+E1: *Ḥing*: In chapter *Arvei pesaḥim*, in the Gemara on "they shall not give him less" [Pesachim 111b]: "He heard that they were hanging up a *ḥinga* and making merry (*ve-ka mashran*)."
+E2: And in the Aggadah of [chapter] *Ha-nizakin* [Gittin 57a]: "And on this side, weddings and dances (*ḥingei*), and they did not know [of each other]."
+E3: "With timbrels and with dances" [Exod 15:20], the Targum: "with timbrels and with dances (*u-ve-ḥingin*)" [Onkelos Exodus 15:20].
+
+======== u12  (1 H, 1 E)
+H1: ☞ <<חִנְט>> בעזרא ‹ז', כ"ב› 『ועד』 חנטין כורין מאה כמו חטין.
+
+E1: (Mussafia's entry) *Ḥint*: In Ezra [Ezra 7:22]: "[Kohut adds: and up to] a hundred kors of *ḥintin*," like *ḥittin*, wheat.
+
+======== u13  (1 H, 3 E)
+H1: <<חָנְיוֹ>> בפ"ק דמגילה בגמ' אין בין שילה ‹י' רע"א› שמעתי שמקריבין בבית חוניו ובסוף מנחות ‹ק"ט. במשנה› אם הקריבה בבית חוניו לא יצא, ובגמ' ‹שם:› מפורש שהיה בנו של שמעון הצדיק הולך לאלכסנדריא של מצרים ובנה מזבח והעלה עליו ר"מ אומר לשם ע"ז ור' יהודה אומ' לשם שמים וכו' והגאון נקד חוניי.
+
+E1: *Ḥonyo*: In the first chapter of Megillah, in the Gemara on "there is no difference between Shiloh" [Megillah 10a]: "I have heard that they offer sacrifices in the house of Ḥonyo."
+E2: And at the end of Menachot [Mishnah Menachot 13:10; Menachot 109a]: "If he offered it in the house of Ḥonyo, he has not fulfilled [his vow]."
+E3: And in the Gemara [Menachot 109b] it is explained that the son of Shimon the Righteous went to Alexandria of Egypt, and built an altar and offered on it: Rabbi Meir says, for the sake of idol worship, and Rabbi Yehudah says, for the sake of Heaven, etc. And the Gaon pointed [the name] *Ḥonyai*.
+
+======== u14  (3 H, 4 E)
+H1: <<חָנַךְ>> בר"ג דפ' סדר תעניות האלו ‹כ':› ובגמ' בפ' בני העיר ‹מגילה כ"ח.› ולא קראתי לחבירי בחניכתי ואמרי לה בחניכתו.
+H2: פי' חניכתי שלא כיניתי לו שם, ולא בחניכתו ואפי' שם שכינו אחרים לא קראתיו.
+H3: בסוף משנת גטין ‹פ"ט מ"ח דף פ"ז:› כתב חניכתו וחניכתה כשר, פי' שם לווי ולא הזכיר שמו ממש.
+
+E1: *Ḥanakh*: At the beginning of the Gemara of chapter *Seder ta'aniyot elu* [Taanit 20b], and in the Gemara in chapter *Benei ha-ir* [Megillah 28a]: "And I did not call my fellow by my nickname (*ḥanikhati*), and some say, by his nickname."
+E2: Explanation: "my nickname": that I did not give him a name; "and not by his nickname": and even a name that others gave him I did not call him.
+E3: At the end of the Mishnah of Gittin [Mishnah Gittin 9:8; Gittin 87b]: "If he wrote his nickname and her nickname, it is valid."
+E4: Explanation: a by-name, and he did not mention his actual name.
+
+======== u15  (4 H, 4 E)
+H1: <<חנךְ>> בס"ג דפ' המניח את הכד ‹ב"ק ל"ה.› ההוא תורא דהוו כייבין ליה חינכיה.
+H2: פי' חינכי למעלה מבית הבליעה קרוב לשינים.
+H3: ובפ' גיד הנשה ‹חולין ק"ג:› כי פליגי בשל בין החניכים מר סבר הרי נהנה גרונו בכזית ומר סבר אכילת מעים בענן.
+H4: פי' מקום החיך שהחיך הוא הטועם לאוכל.
+
+E1: *Ḥanakh*: At the end of the Gemara of chapter *Ha-manniaḥ et ha-kad* [Bava Kamma 35a]: "That ox whose gums (*ḥinkheih*) were aching."
+E2: Explanation: the *ḥinkhei* are above the place of swallowing, near the teeth.
+E3: And in chapter *Gid ha-nasheh* [Chullin 103b]: "Where they disagree is about what is between the gums: one master holds that, after all, his throat has had benefit of an olive's bulk, and the other master holds that we require eating [that reaches] the bowels (*be'anan*) ⚠5."
+E4: Explanation: the place of the palate, for the palate is what tastes the food.
+
+======== u16  (1 H, 1 E)
+H1: <<חנם>> תרג' חמן והכרתי את חמניכם ‹ויקרא כ"ו, ל'› ואיקצץ ית חניסנסיכון.
+
+E1: *Ḥanam* ⚠6: The Targum of "sun-images" (*ḥamman*): "And I will cut down your sun-images" [Lev 26:30]: "and I will cut down your *ḥanisnasikhon*" [Onkelos Leviticus 26:30].
+
+======== u17  (1 H, 1 E)
+H1: <<חנם>> תרג' רעל, הנטיפות והשרות והרעלות ‹ישעי' ג', י"ט›.
+
+E1: *Ḥanam*: The Targum of "veil" (*ra'al*): "the pendants, and the bracelets, and the veils" [Isa 3:19] [Targum Jonathan Isaiah 3:19: *ḥanisnasaya*].

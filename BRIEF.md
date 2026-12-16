@@ -163,6 +163,34 @@ touch their files.
 - **Aramaic phrases from the Talmud:** read the passage in its context in the corpus before translating (the review
   of part 1 found five errors of sense in short Aramaic phrases translated without the context).
 
+## Lessons of the letter ח, parts 9–15 (16-Dec-2026): read these before you start
+
+- **Type Nathan's words from the scan, not from Sefaria's text.** In part 15 a long entry had Sefaria's wording in 17
+  places. Sefaria's text helps you find the entry; each word of the file must be the word of Kohut's page. Where
+  Kohut's print and Sefaria differ, the print stands, also when the print has a misprint (keep it, with a ⚠ note or
+  a bracket in the English).
+- **Read every headword and its points on a close crop** (a strip a few lines high), not on a view of the whole
+  page: in part 11, 9 of 33 headwords had wrong points. A headword that the print leaves without points stays
+  without. Two entries of one word that the print points differently keep their own points.
+- **Letters that look alike in this type:** ג and נ, ט and מ, ב and כ, ד and ר, ה and ח. Decide by the Talmud text and
+  by Kohut's notes, and say so.
+- **Kohut's notes fill whole pages in this letter.** A leaf can have no entry of Nathan at all; it still gets its
+  page mark, at the start of the next entry block. If no entry starts on leaf `FIRST`, say so in the report (the
+  editor then changes the first leaf of the part).
+- **A Mussafia entry at the start of a leaf:** `☞ {page:lNNNN} <<…>>`.
+- **Kohut's low-high quotation marks „…"** inside Nathan's text (words that he found in a commentary): the words
+  stay, the marks go.
+- **Compare Nathan's explanation (פי') with the commentaries on disk** (`Bavli commentary\Rabbeinu Chananel on …`,
+  `Rabbeinu Gershom on …`, `Rashi on …`, `Rif …`) and report word-for-word agreement: Nathan copies Rabbenu Ḥananel
+  often, without his name.
+- **Pesikta references by Buber's leaves** (Kohut's `‹פסי' דר"כ צ"ו:›`): the map
+  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\pesikta-buber\buber_page_map.csv` gives, for each piska and
+  section of Sefaria's text, the leaf of Buber on which it begins. Give Sefaria's piska and section in the English.
+- **Is a work on Sefaria?** Search `corpora\sefaria\export_index.txt`; do not query the network. What is known to be
+  missing: `data\MISSING-SOURCES.md`.
+- **Yalkut Shimoni on the Prophets and Writings is on disk** (`Midrash Aggadah\Yalkut Shimoni on Nach.json`): check
+  Kohut's Yalkut references there.
+
 ## Check before you finish
 
 Run `py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\arukh\scripts\check_part.py" NN` and read all of its

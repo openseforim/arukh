@@ -222,3 +222,47 @@ one 5-hour limit with the session's own work.
   commentary printed as Rabbenu Gershom's does appear**: חבר (Keritot 3b, three places), חט (Bekhorot 35a), close in
   חי (Tamid 32a); same readings in Ḥullin 59b. The Rif's wording in חבש (Ḥullin 52a). Kohut found "ולא חבלוני" in
   no verse: it is Dan 6:23.
+
+
+# Parts 16–20 (the letter ח, second run), 16-Dec-2026
+
+Leaves 1231–1280 (pp. 398–447), 103 entries (Sefaria 151–258). The makers had the new section of the brief
+("Lessons of the letter ח") and the task file; the reviewers' brief is `REVIEW-BRIEF.md`. Each agent wrote its full
+report to `data/work/reports/` (not in git) and sent a short message. Cost: the 7 makers of parts 16–22 about 2.95
+million tokens (about 420,000 each, twice the first run: they read every word on close crops), the 5 reviewers about
+1.85 million. Seven makers and five reviewers took one 5-hour limit from 4% to about 80%.
+
+| Part | Leaves | Entries | First … last | Faults corrected by the reviewer | Sefaria's wording in place of the print's | ⚠ left |
+|---|---|---|---|---|---|---|
+| 16 | 1231–1240 | 21 | חלז … חלף | 18 (Hebrew 8, of them 4 headword points; sense 1; references 4; form 5) | 1 | 8 |
+| 17 | 1241–1250 | 13 | חלף … חלק ובלק | 10 (Hebrew 3, a missing letter, a mark of Kohut, sense 2, form 3) | 1 | 5 |
+| 18 | 1251–1260 | 25 | חליקוסתא … חמט | 11 (Hebrew 3, sense 6, form 2) | 2 | 5 |
+| 19 | 1261–1270 | 27 | חמט … חמר | 12 (Hebrew 2, sense 4, references 2, form 4) | 0 | 6 |
+| 20 | 1271–1280 | 17 | חמש … חנם | 8 (Hebrew 3, sense 2, an omission, a reference, form 1) | 0 | 6 |
+
+- **The new brief worked:** 59 faults in 103 entries against 144 in 152 in the first run, and 4 places of Sefaria's
+  wording against 17 in one entry of part 15. All rows were read word by word on close crops, but the last lines of
+  rows 20, 21, 22 and 25 of part 18 (whole-page view only: open).
+- **Kohut's two kinds of correction** (part 18, row 3): he sets corrections of numbers and references in the small
+  type ((פ' פ"ג) [צ"ל פ' כ"ג]) and corrections of words in Nathan's size. Both are `「」` `『』` in the reader.
+- **Kohut's ( ) in Nathan's type is a deletion** (part 17, row 6): written `「…」`, in the English "[Kohut deletes: …]".
+- **A headword that Kohut corrects** ("(חמס) חַמָם", part 19): the block has `<<חַמָם>>`, the English says
+  "[Kohut's correction; the prints have *ḥamas*]" after the headword. Nathan's headword that Kohut puts in ( ) and
+  corrects (part 22, חפושית) is kept, with Kohut's reading in the English.
+- **A drawing in the text** (part 16, row 3: a ring that Nathan drew; part 12: two drawings from the Paris
+  manuscript): `◯` or `[ציור]` in the Hebrew, "[a drawn ring]" in the English.
+- **Misprints kept** with a ⚠ note: שכור for שבור, הלוקת (17); "והגיד להם", "נפלה לעור" (18); "ולא יהיה בני ישראל" (20);
+  Kohut's reference ‹קפ"ג.› for קכ"ג (16).
+- **The headword חנם** (part 20, two entries) has a final mem in the print (running head: "חנם (= חנסנם)").
+- **Nathan and the commentaries**, new places: Rabbenu Ḥananel word for word in חלתא (Shabbat 74b, about 110 words),
+  חמט (Shabbat 54b), חמק (Mo'ed Katan 16a, about 40), חלק (Avodah Zarah 35b/39a, about 40), חלץ (Mo'ed Katan 22b), חמר
+  (Shabbat 57b, 62a), חלון (Bava Batra 67a, as Rashbam quotes him). Rabbenu Gershom: חלק ובלק (Ḥullin 19a, about 45
+  words, **named by Nathan**), חלף (Bava Batra 69a, about 30), חמר (Bekhorot 28b, about 12). **A caution:** the
+  printed Rabbenu Gershom on Bekhorot 7b (about 120 words shared with the entry חלי) says in the edition itself that
+  the text was filled in from the *Arukh*: it is not independent evidence. The same may hold elsewhere in that
+  commentary.
+- **Sefaria rows left out on purpose:** 155 (inside Kohut's 154), 163–165 (inside 162), 201 (inside 200), 228 (inside
+  Kohut's חֲמֹר).
+- **Parts 21–22** (leaves 1281–1301, 44 entries, חנף … חפת) are made and pass `check_part.py`, but are not reviewed:
+  they are not in git. Open from their makers: an unstarred entry חָסָא on leaf 1285 that is all Kohut's writing (left
+  out; the reviewer must confirm); the headword חפֶשׁ (part 22, row 22).

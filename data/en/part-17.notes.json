@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "שקורין בלע\"ז קרטקא",
+    "note": "The vernacular gloss is not identified. Kohut's note 5 gives the readings קרטקא and (MS B\"R) קטרטא and, on the next leaf, thinks of Latin cortex / Italian corteccia (bark, bast) or carta (leaf); the transliteration follows the print."
+  },
+  "2": {
+    "he": "והשני שכתוב חלף סרדא ותתכן סדרה",
+    "note": "Mussafia's sense is not quite clear: he seems to say that the second error is the reading סרדא, and that it should be corrected to סדרה (that is, to the -sydra/-sudra of klepsudra). Sefaria's Genesis Rabbah 49:12 reads לחלף סרדה."
+  },
+  "3": {
+    "he": "גרים: שכור",
+    "note": "The print has שכור with a clear כ (compared with the כ and ב of the same line on the 600-dpi page), a misprint for שבור, 'broken', as the sense and Sefaria's text require (Rabbenu Gershom's gloss on גריס, with גרש כרמל). The Hebrew keeps the print; translated as שבור."
+  },
+  "4": {
+    "he": "של פול הלוקת נפש",
+    "note": "The print has הלוקת with ה (clear on the 600-dpi page), a misprint for חלוקת, as in the Mishnah and in the lines before and after. Translated as חלוקת."
+  },
+  "5": {
+    "he": "ובחפת חלוקו",
+    "note": "Kohut prints ובחפת (his note 1: see the entry חפת); the Bavli and the Mishnah on disk (Shabbat 92a; Mishnah Shabbat 10:3) read ובשפת חלוקו, 'in the hem of his shirt'. Rendered 'hem' for both."
+  }
+}

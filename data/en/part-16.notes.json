@@ -1,0 +1,34 @@
+{
+  "1": {
+    "he": "ותרג' ירו' חלזונא",
+    "note": "Neither Jerusalem Targum on disk has the word חלזונא at Lev 21:20: Pseudo-Jonathan reads דחילזון בעינוי, the Fragment Targum (Targum Jerusalem) reads יחלזווה בעינוי. Kohut's note 3 gives the same two readings. Nathan's form is kept."
+  },
+  "2": {
+    "he": "יירש הצלצל ‹דברי' כ\"ח, מ\"ב› חלזונא",
+    "note": "Targum Pseudo-Jonathan Deut 28:42 on disk reads חלנונא; the Fragment Targum on disk has another rendering (מסיקיא). Kohut's note 3 also cites the reading חלנונא."
+  },
+  "3": {
+    "he": "כמה דאתא בחלוטין כך הוא אזל בחלוטין",
+    "note": "Genesis Rabbah 42:2 on disk reads בחליטין (and names the sage R. Shmuel bar Shilat); Kohelet Rabbah 5 has the same saying. The sense of חלוטין here is not certain (scalded cakes? something mixed?), so the word is transliterated."
+  },
+  "4": {
+    "he": "פי' בל\"י ממונים על התבשילים",
+    "note": "Kohut prints a question mark in parentheses after בל\"י: he doubts that the word is Greek (his own etymology: Persian, 'confectioner'). The mark is left out of the Hebrew. The Yerushalmi on disk (Shevi'it 7:1) reads רבי לא, not ר' יוסי, and חיטיא."
+  },
+  "5": {
+    "he": "ובאבות ‹פ\"א מ\"ד ומ\"ה› ויוסף בן יוחנן איש ירושלים",
+    "note": "The print reads ויוסף (Kohut's note 6); the Mishnah (Avot 1:4–5) has יוסי בן יוחנן. Kept as printed."
+  },
+  "6": {
+    "he": "ובלש' ארמי הרני",
+    "note": "The Aramaic word הרני for the mallow is not identified; it is transliterated."
+  },
+  "7": {
+    "he": "בויק\"ר בר\"פ קדושים תהיו ‹פכ\"ד› לכהן גבור",
+    "note": "The passage is in Leviticus Rabbah 24:7 on disk, not at the beginning of the section, and it reads כהן גדול ('a high priest'), not כהן גבור ('a mighty priest'), and חלוני."
+  },
+  "8": {
+    "he": "בפ\"ק דמגילה בגמ' דסמך קראו את המגלה ‹מגילה ו':›",
+    "note": "The print gives only the place, without the quotation; Kohut's notes 1–2 say that the words are missing in his texts and give the passage of Megillah 6b: צידו אחר חולסית ומצולה ('its side is the ḥulsit and the metzulah'). The heading of the Gemara is translated as it stands; its sense is not certain."
+  }
+}

@@ -1,0 +1,12 @@
+# Part 20: the letter Ḥet (leaves 1271-1280). Rows left as one paragraph (one piece on a side, or one piece on one side): u5, u6, u12, u13, u16, u17.
+u1: H1=E1 | H2=E2-4 | H3=E5-6 | H4=E7 | H5=E8 | H6=E9 | H7=E10 | H8=E11 | H9=E12 | H10=E13 | H11=E14 | H12-13=E15-16 | H14=E17 | H15=E18 | H16=E19-20 | H17=E21 | H18=E22 | H19-20=E23-24 | H21=E25-29 | H22=E30 | H23=E31 | H24=E32-33 | H25-26=E34
+u2: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7
+u3: H1=E1 | H2=E2-3
+u4: H1=E1 | H2=E2-3
+u7: H1=E1 | H2=E2-3 | H3=E4 | H4=E5 | H5=E6-9 | H6-7=E10-11 | H8=E12-13 | H9=E14 | H10=E15 | H11=E16 | H12=E17 | H13=E18 | H14=E19-20
+u8: H1=E1-2 | H2-3=E3-9 | H4-5=E10-12
+u9: H1=E1 | H2=E2 | H3=E3
+u10: H1=E1 | H2=E2
+u11: H1=E1 | H2=E2 | H3=E3
+u14: H1=E1 | H2=E2 | H3=E3-4
+u15: H1=E1 | H2=E2 | H3=E3 | H4=E4
