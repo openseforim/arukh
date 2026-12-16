@@ -1,0 +1,307 @@
+# Part 13: the letter ח
+# Write the alignment to part-13.align.txt (see scripts/seg_align.py)
+
+======== u1  (10 H, 12 E)
+H1: <<חָט>> בס"ג דפ' מציאות האשה ‹כתובות ס"ט רע"א› ותלא ליה רב לרבי בי חיטי.
+H2: פי' בבית התפירות כלומר מקום שתופרין קצת היריעות הקלפין שהן עשויות במגילה כן כתב רב שאלות הרבה לפני רבי ותלא ליה בחלק שבין התפר.
+H3: הוי למתפרות כסתות ‹יחזקאל י"ג, י"ח› תרג' ווי עליכון דמחטטין רקיעי חשוך.
+H4: ובס"ג דע"ז ‹ע"ה סע"א› הני חלתא ודיקולי דארמאי דחייטי בחבלי.
+H5: ובס"ג דפרק הקומץ רבה ‹מנחות ל"ז סע"ב› האי מאן דחטיה 『צ"ל דחייטיה』 לגלימיה לא עביד ולא כלום.
+H6: בפ' כ"ט בכלים ‹מ"ג› חוט משקולת י"ב ושל חרשים י"ח ושל בנאים נ' אמה.
+H7: חוט מאזנים של זהבים ושל שוקלי ארגמן טוב שלשה אצבעות ‹שם מ"ד›, חוט מאזנים של חנוונים ושל בעלי בתים טפח ‹שם מ"ה›, חוט מאזנים של צמרין ושל שוקלי זכוכית טפחים ‹שם מ"ו›.
+H8: ובפ' המוכר את הספינה בגמ' מקום שנהגו למוד בגסה ‹ב"ב פ"ט רע"ב› אמר רב מני בר פטיש כדרך שאמרו לענין איסורין כך אמרו לענין טומאה מאי קמ"ל תנינא חוט של חנווני ושל בעלי בתים טפח.
+H9: ובפ' גיד הנשה בגמ' ונוהג בשליל ‹חולין צ"ג.› חמשה חוטי אית בהו בכפלי תלתא מימינא ותרתי משמאלא..
+H10: אמר אביי ואיתימא רב יהודה חמשה חוטי אית בחיותא שלשה משום תרבא ותרתין משום דמא וכו'.
+
+E1: *Ḥat*: At the end of the Gemara of chapter *Metziat ha-ishah* [Ketubot 69a]: "And Rav hung [his questions] for Rabbi *bei ḥitei*."
+E2: Explanation: in the place of the seams, that is, the place where they sew together some of the sheets, the parchments that are made into a scroll; so Rav wrote many questions before Rabbi and hung them for him in the part that is between the seams.
+E3: "Woe to the women who sew pillows" [Ezek 13:18], the Targum: "Woe to you who sew (*de-meḥattetin*) dark patches."
+E4: And at the end of the Gemara of Avodah Zarah [Avodah Zarah 75a]: "These baskets and wicker trays of the Arameans that are sewn with ropes."
+E5: And at the end of the Gemara of chapter *Ha-kometz rabbah* [Menachot 37b]: "One who sews up (*de-ḥateih*; Kohut: read *de-ḥayteih*) his cloak has done nothing at all."
+E6: In the twenty-ninth chapter of Kelim [Mishnah Kelim 29:3]: "The plumb line: twelve [cubits]; and that of carpenters: eighteen; and that of builders: fifty cubits."
+E7: "The string of the scales of goldsmiths and of those who weigh fine purple: three fingerbreadths" [Mishnah Kelim 29:4]; "the string of the scales of shopkeepers and of householders: a handbreadth" [Mishnah Kelim 29:5]; "the string of the scales of wool dealers and of those who weigh glass: two handbreadths" [Mishnah Kelim 29:6].
+E8: And in chapter *Ha-mokher et ha-sefinah*, in the Gemara on "a place where they were accustomed to measure with a heaped measure" [Bava Batra 89b]: "Rav Mani bar Patish said: As they said with regard to prohibitions, so they said with regard to uncleanness.
+E9: What does he teach us?
+E10: We have learned it: the string of a shopkeeper and of householders, a handbreadth."
+E11: And in chapter *Gid ha-nasheh*, in the Gemara on "and it applies to a fetus" [Chullin 93a]: "There are five threads in them, in the flanks: three on the right and two on the left.
+E12: Abaye said, and some say Rav Yehudah: There are five threads in the *ḥiyuta* ⚠1: three on account of the fat and two on account of the blood," etc.
+
+======== u2  (2 H, 5 E)
+H1: <<חָט>> בבכורות בפ' כל פסולי המוקדשין בגמ' היה בכור רודפו ‹ל"ה.› אמר רב פפא אכיל ולא מיחזי מום שבשפתיו ופעי ומיחזי הוה מומא מאי קמ"ל תנינא בפ' על אלו מומין ‹שם ל"ט.› חטין החיצונות שנפגמו או שנגממו.
+H2: פי' השינים החיצונות שעומדות לפני הפה שנפגמו מקצתן או נחתכו ועיקרן קיימין, והפנימיות 『שינים』 שנעקרו לגמרי הוי מום' נעקרו אין נפגמו או נגממו לא.
+
+E1: *Ḥat*: In Bekhorot, in chapter *Kol pesulei ha-mukdashin*, in the Gemara on "a firstborn was pursuing him" [Bekhorot 35a]: "Rav Pappa said: [If] he eats and the blemish in his lips is not seen, but [when] he opens [his mouth] it is seen, it is a blemish.
+E2: What does he teach us?
+E3: We have learned it" in chapter *Al elu mumin* [Mishnah Bekhorot 6:4]: "His outer teeth (*ḥittin*) that were chipped or cut down."
+E4: Explanation: the outer teeth, which stand at the front of the mouth, that were partly chipped or were cut while their roots remain; and the inner [teeth, Kohut adds: teeth] that were pulled out altogether, it is a blemish.
+E5: Pulled out, yes; chipped or cut down, no.
+
+======== u3  (12 H, 16 E)
+H1: <<חִט>> בפ"ק דחולין בגמ' השוחט מתוך הטבעת ‹חולין י"ח:› פגע בחיטי טרפה.
+H2: פי' חיטי נקודות קטנות כמין חיטי שיש למעלה מטבעת הגדולה ונקראות חיטי.
+H3: פי' פגע ולא נגע בהן ונשארו כמו שהן ושחט מלמטה, פגע ונגע בהן חתך מהן מקצת ושייר מקצת וזהו שייר בחיטי.
+H4: בס"ג דע"ז ‹ע"ג סע"ב› אלא טבל מ"ט כהיתרו כך איסורו כדשמואל דאמר שמואל חיטה אחת פוטרת את הכרי וזהו שאמרו בפ"ק דשבת בגמ' י"ח דברים ‹י"ז:› כיון דאפשר להו למעבד כדשמואל.
+H5: בס"ג דפ' אותו ואת בנו ‹חולין פ"ב:› האי דקתני כלאים כלאים לאפוקי מדר' יאשיה דאמר אינו חייב עד שיזרע חטה ושעורה וחרצן במפולת יד קמ"ל או חטה וחרצן או שעורה וחרצן.
+H6: בפ' כל שעה ‹פסחים ל"ה.› ואלו דברים שאדם יוצא בהן ידי חובתו בפסח בחטים ובשעורים ובכוסמין ושבולת שועל ושיפון.
+H7: ירוש' בריש חלה ‹פ"א דנ"ז רע"ב› כולהון מן הדין קריא ‹ישעי' כ"ח, כ"ה› ושם חטה 『שורה ושעורה נסמן וכסמת גבלתו.
+H8: ושם חטה』 כמשמעה שורה זו שבולת שועל ולמה נקרא שמה שורה שהיא עשוייה כשורה שעורה כמשמעה נסמן זה שיפון כוסמת כוסמין גבולתו:
+H9: עד כאן גבול של לחם.
+H10: וכי למדים מדברי קבלה א"ר סימון מדכתיב ‹שם פסוק כ"ו› ויסרו למשפט אלהיו יורנו כמו שהוא דבר תורה.
+H11: בס"ג דהוריות ‹י"ד.› שלחו ליה סיני עדיף הכל צריכין למרי חיטיא.
+H12: ובפרק מי שמת בגמרא שהשושבינות ‹ב"ב קמ"ה:› הכל צריכין למרי חיטיא.
+
+E1: *Ḥit*: In the first chapter of Chullin, in the Gemara on "one who slaughters from within the ring" [Chullin 18b]: "[If] he struck the *ḥittei*, it is *terefah*."
+E2: Explanation: the *ḥittei* are small dots like grains of wheat that are above the large ring, and they are called *ḥittei*.
+E3: Explanation: "he struck" and did not touch them, and they remained as they were, and he slaughtered below; "he struck" and touched them: he cut part of them and left part, and this is "he left [part] of the *ḥittei*."
+E4: At the end of the Gemara of Avodah Zarah [Avodah Zarah 73b]: "But untithed produce, what is the reason?
+E5: As its permission, so is its prohibition, according to Shmuel; for Shmuel said: One grain of wheat exempts the heap."
+E6: And this is what they said in the first chapter of Shabbat, in the Gemara on "eighteen things" [Shabbat 17b]: "Since they are able to act according to Shmuel."
+E7: At the end of the Gemara of chapter *Oto ve-et beno* [Chullin 82b]: "This that it teaches 'mixed kinds, mixed kinds,' is to exclude [the view] of Rabbi Yoshiyah, who said: He is not liable until he sows wheat and barley and a grape seed with one throw of the hand.
+E8: It teaches us: either wheat and a grape seed, or barley and a grape seed."
+E9: In chapter *Kol sha'ah* [Mishnah Pesachim 2:5; Pesachim 35a]: "And these are the things with which a person fulfils his obligation on Passover: with wheat, with barley, with spelt, with oats and with rye."
+E10: The Yerushalmi, at the beginning of Challah [Yerushalmi Challah 1:1]: "All of them [are learned] from this verse: 'And puts in the wheat in rows, and the barley in its appointed place, and the spelt in its border' [Isa 28:25].
+E11: 'And puts in the wheat' — as its plain sense; 'in rows' (*sorah*) — this is oats; and why is its name called *sorah*?
+E12: Because it is made like a row (*shurah*); 'barley' — as its plain sense; 'appointed place' (*nisman*) — this is rye; 'spelt' (*kussemet*) — spelt (*kussemin*); 'in its border' — up to here is the border of bread.
+E13: And do we learn from words of tradition?
+E14: Rabbi Simon said: From what is written: 'For his God instructs him rightly, he teaches him' [Isa 28:26] — as it is a word of the Torah."
+E15: At the end of the Gemara of Horayot [Horayot 14a]: "They sent to him: Sinai is preferable; all need the owner of the wheat."
+E16: And in chapter *Mi she-met*, in the Gemara on "the gifts of groomsmen" [Bava Batra 145b]: "All need the owner of the wheat."
+
+======== u4  (9 H, 13 E)
+H1: <<חט>> בפ"ק דסוכה ‹י"ב. ט"ו.› החוטט בגדיש לעשות לו סוכה.
+H2: ובריש משקין ‹מ"ק ב'.› ומתקנין את קלקולי המים שברשות הרבים וחוטטין אותן.
+H3: בפ"ד במקואות ‹מ"ג› החוטט בצינור.
+H4: ובר"ג דכיצד הרגל ‹ב"ק י"ז סע"ב וי"ח רע"א› תרנגולין שהיו מחטטין בחבל הדלי.
+H5: ובס"ג דפ' הבא על יבמתו ‹יבמות ס"ג:› קא מחטטי שכבי.
+H6: ובפ"ק דחולין בגמ' הטהור בכלי עץ ‹כ"ה סע"א› מחוסר חטיטא טהור פשיטא לא צריכא דחט קפיזא בקבא.
+H7: פי' זה העץ כוונתו לחקוק בו קב וחקק בו קפיזא ורוצה להשלימו לקב כיון שאין רצונו לקפיזא אלא לקב אחר כוונתו הולכין וחטיטת קפיזא אינה חשובה חטיטה.
+H8: ובפ' גיד הנשה בגמ' ונוהג בשליל ‹חולין צ"ב:› מחטט אחריו.
+H9: פי' חותך וחופר. שנחטטה עינה ‹זבחים ס"ח רע"ב› בע' נף ‹פי' ע"ש›.
+
+E1: *Ḥat*: In the first chapter of Sukkah [Mishnah Sukkah 1:8; Sukkah 12a; 15a]: "One who hollows out a stack [of grain] to make himself a sukkah."
+E2: And at the beginning of *Mashkin* [Mishnah Moed Katan 1:2]: "And they repair damaged water channels in the public domain and dig them out."
+E3: In the fourth chapter of Mikvaot [Mishnah Mikvaot 4:3]: "One who hollows out the gutter."
+E4: And at the beginning of the Gemara of [chapter] *Keitzad ha-regel* [Bava Kamma 17b–18a]: "Hens that were pecking at the rope of the bucket."
+E5: And at the end of the Gemara of chapter *Ha-ba al yevimto* [Yevamot 63b]: "They dig up the dead."
+E6: And in the first chapter of Chullin, in the Gemara on "the clean among wooden vessels" [Chullin 25a]: "If it lacks hollowing out, it is clean.
+E7: That is obvious!
+E8: — It is needed only where he hollowed out a *kefiza* in [a block meant for] a *kav*."
+E9: Explanation: [the owner of] this wood intended to carve a *kav* in it, and he carved a *kefiza* in it and wishes to complete it to a *kav*.
+E10: Since he does not want a *kefiza* but a *kav*, they follow his intention, and the hollowing of a *kefiza* is not considered a hollowing.
+E11: And in chapter *Gid ha-nasheh*, in the Gemara on "and it applies to a fetus" [Chullin 92b]: "He digs after it."
+E12: Explanation: he cuts and digs.
+E13: "Whose eye was hollowed out" [Zevachim 68b]: in the entry *Gaf* ⚠2 (see there).
+
+======== u5  (5 H, 5 E)
+H1: <<חַט>> בפרק ח' שרצים בגמ' אין עושין הילמי בשבת ‹ק"ט:› רוחצין במי טבריא ובמי משרה ובימה של סדום אעפ"י שיש לו חטטין בראשו.
+H2: ובפ' יוה"כ בגמ' ברחיצה ובסיכה ‹יומא ע"ז:› ואם היה חולה או שהיו לו חטטין בראשו סך כדרכו ואינו חושש.
+H3: ובב"ר ספ"ט ‹ר"פ פ"ח› לא היו ראויין אומות העולם שיהא בהן מעלה חטטין.
+H4: ובפ' צנומות דקות שדופות קדים צומחות אחריהן ‹שם פ' פ"ט› בעת שהשנים רעות גופן של בריות מעלה חטטין.
+H5: — (א"ב תרג' אם בפידו להם שוע ‹איוב ל', כ"ד› אין בחטטי ישוי להון 「אספלעיתא」 『צ"ל אספלניתא』).
+
+E1: *Ḥat*: In chapter *Shemonah sheratzim*, in the Gemara on "one does not make brine on the Sabbath" [Shabbat 109b]: "One may bathe in the waters of Tiberias, and in steeping water, and in the Sea of Sodom, even though he has scabs (*ḥatatin*) on his head."
+E2: And in chapter *Yom ha-kippurim*, in the Gemara on "in washing and in anointing" [Yoma 77b]: "And if he was sick, or he had scabs on his head, he anoints in his usual way and has no concern."
+E3: And in Genesis Rabbah, at the end of section eighty-nine [Genesis Rabbah 88:1]: "The nations of the world were not fit to have in them [a body] that breaks out in scabs."
+E4: And on the passage "withered, thin, blasted by the east wind, sprang up after them" [Gen 41:23; Genesis Rabbah 89:4]: "At the time when the years are bad, the body of people breaks out in scabs."
+E5: — (Benjamin [Mussafia] adds: The Targum of "though they cry in his destruction" [Job 30:24]: "if in scabs, he will lay on them a plaster" (*ispla'ita*; Kohut: read *isplanita*).)
+
+======== u6  (8 H, 25 E)
+H1: <<חָט>> בס"ג דפ' מי שאמר הריני נזיר ושמע ‹כ"ט.› והתניא ר' יוסי בר ר' חנינא אומ' מנין לחטאת העוף שהיא באה על הספק שאינה נאכלת ת"ל ‹ויקרא ט"ו, ל"ג› והזב את זובו לזכר ולנקבה מה זכר מביא קרבן על הודאי אף נקבה מביאה קרבן על הודאי וכו'.
+H2: פי' אדם ששגג באחד מחייבי כריתות ונודע לו חייב חטאת כשבה או שעירה ואם לא נודע לו ודאי חייב איל בכסף שקלים לאשם ואיל וכבש מין אחד הן אף נקבה כשהיא יולדת ודאי מביאה שתי תורים או שני בני יונה וכן כשהיא זבה ודאי מביאה ב' תורים או ב' בני יונה אחד לחטאת וא' לעולה וכשהיא ספק יולדת כגון ספק רוח הפילה או נפל הפילה או ספק זבה מביאה עוף ותנן בריש כריתות ‹ב'.› על ל"ו כריתות מי שעובר על אחת מהן חייב על זדונו כרת ועל שגגתו חטאת ועל לא הודע לו אשם תלוי אי מה זכר מביא אשם תלוי ונאכל אף נקבה חטאת העוף שמביאה על הספק נאכל לא אם אמרת בזכר שכן איסור אחד וכו' ותנן בפ"ק דכריתות ‹ז':› אלו מביאות ואינו נאכל המפלת ואין ידוע מה הפילה ואי קשיא לך הא דגרסינן בפ' כל שעה בגמ' ר' יהודה אומר אין ביעור חמץ ‹פסחים כ"ח.› א"ל אשם תלוי וחטאת העוף הבא על הספק יוכיחו שהן בכל תותירו אנו אומרים שהן בשריפה ואתה אומ' בקבורה לא קשיא הא דאמ' אשם תלוי אינו נאכל מיירי בנודע לו לאחר שחיטה שחטא ודאי או שלא חטא כלל כמפורש בספרא בס"פ ויקרא ‹י"ב, כ"א› ותנן נמי בפ"ו דכריתות ‹כ"ג:› ואם משנשחט נודע לו הדם ישפך והבשר יצא לבית השריפה ופלונתא דר' יהודה ורבנן בסוף תמורה ‹ל"ד.› אשם תלוי ישרף ר' יהודה אומ' יקבר חטאת העוף הבא על הספק תשרף ר' יהודה אומר יטילנה לאמה.
+H3: גמר' ‹שם› ת"ר כיצד אמר ר' יהודה יטילנה לאמה מנתחה אבר אבר וישליכנה לפני האמה ומתגלגלת ויורדת לנחל קדרון.
+H4: ת"ר ‹בתוספתא בתרא דתמורה› אשם תלוי וחטאת העוף הבא על הספק חולין שנשחטו בעזרה ר' יהודה אומ' יקברו ר"ש אומ' ישרפו ואי קשיא לך הא דתנן בפ"ו דכריתות ‹כ"ח.› חטאת העוף הבא על הספק אם משנמלקה נודע לו הרי זו תקבר מכלל שאם לא נודע לו לא נאכלת לעולם וזה מפורש בגמ' מתניתין בנודע לה שלא ילדה ובדין הוא דמותרת בהנאה דכיון דמלקה איסור חולין שנשחטו בעזרה לית בה ומאי תקבר מדרבנן ואצטריך מתניתא לגופה לאוסרה בהנאה ולאו לאשמעינן שאם לא נודע לה שנאכלת ועוד בזו הלכה כר' יוחנן דאמר אסורה באכילה גזירה שמא יאמרו חטאת העוף הבאה על הספק נאכלת.
+H5: ובס"ג 『ירושלמי』 דפ' מי שאמר הריני נזיר ושמע ‹ירו' נזיר ספ"ד דנ"ג ע"ג› ומלקה מי מיחייב עליה משום חולין שנשחטו בעזרה והתניא הנוחר והמעקר אין בו משום שוחט חולין בעזרה.
+H6: בפ' ראוהו ב"ד בגמ' שופרות ‹ר"ה כ"ו.› חוטא בל יתנאה פי' אדם שחטא בל יתנאה.
+H7: בפ' אמר להם הממונה בגמ' בא לו אצל פרו ‹יומא ל"ו:› וחכמים אומרי' חטאתי עויתי פשעתי וכן הלכה.
+H8: בויק"ר פ' לעולם ה' דברך נצב ‹פ' כ"ט› ובסוף גמ' דר"ה ירושלמי ‹דף נ"ט סע"ג› מפני מה בכל המועדים כתיב חטאת ובעצרת לא כתיב ביה חטאת אמר הקב"ה הואיל וקבלתם את תורתי מעלה אני עליכם כאילו לא חטאתם עולה היא ואמר רחמנא עיביד בה מעשה חטאת בפ"ק דיומא בגמ' ומקטיר את הקטרת ‹יומא ט"ו.› פי' כך מעשה ההזאות כל הזאה הניתנת בחודו של קרן כשתי הזיות היא חשובה ודין העולה שתים בחודם של קרנות ונחשבות ד' והחטאת דינה ד' מתנות על ד' קרנות לפיכך אח"כ נותן ב' שהן ב' במעשה חטאת ואע"ג שדם חטאת נזרק למעלה מחציו ודם העולה נזרק למטה מחציו של מזבח כדתנן בפ"ג במדות ‹מ"א› חוט של סקרא חוגרו באמצע להבדיל בין דמים העליונים לדמים התחתונים.
+
+E1: *Ḥat*: At the end of the Gemara of chapter *Mi she-amar harei ani nazir ve-shama* [Nazir 29a]: "But it was taught: Rabbi Yose son of Rabbi Ḥanina says: From where [do we learn] that the bird sin-offering that comes for a doubt is not eaten?
+E2: Scripture says: 'And of him that has an issue, of the male and of the female' [Lev 15:33]: as the male brings an offering for a certainty, so the female brings an offering for a certainty," etc. Explanation: a person who erred in one of the transgressions liable to excision and it became known to him is liable to a sin-offering, a ewe-lamb or a she-goat; and if it did not become known to him for certain, he is liable to a ram worth [two] shekels of silver for a guilt-offering; and a ram and a lamb are one kind.
+E3: So too the female: when she has certainly given birth she brings two turtledoves or two young pigeons, and likewise when she has certainly had a flux she brings two turtledoves or two young pigeons, one for a sin-offering and one for a burnt-offering; and when it is in doubt whether she gave birth — for example, it is in doubt whether she miscarried a wind or miscarried a fetus — or in doubt whether she had a flux, she brings a bird.
+E4: And we have learned at the beginning of Keritot [Mishnah Keritot 1:1–2]: "For thirty-six [transgressions liable to] excision: one who transgresses one of them is liable for its wilful doing to excision, and for its error to a sin-offering, and for 'he knew it not' to a suspensive guilt-offering."
+E5: [One might say:] as the male brings a suspensive guilt-offering and it is eaten, so the female, the bird sin-offering that she brings for a doubt, is eaten.
+E6: No: if you say so of the male, it is because it is one prohibition, etc. And we have learned in the first chapter of Keritot [Mishnah Keritot 1:4]: "These bring [an offering] and it is not eaten: she who miscarries and it is not known what she miscarried."
+E7: And if it is difficult for you what we read in chapter *Kol sha'ah*, in the Gemara on "Rabbi Yehudah says: there is no removal of leaven" [Pesachim 28a]: "They said to him: The suspensive guilt-offering and the bird sin-offering that comes for a doubt will prove it, for they are under 'you shall not leave any of it,' [and] we say that they are for burning and you say for burial" — it is not difficult: what he said, that the suspensive guilt-offering is not eaten, speaks of [a case where] it became known to him after the slaughter that he certainly sinned or did not sin at all, as is explained in the Sifra at the end of [the section] *Va-yikra* [Sifra, Vayikra, Dibbura de-Ḥovah 21:3], and as we have also learned in the sixth chapter of Keritot [Mishnah Keritot 6:1]: "And if it became known to him after it was slaughtered, the blood is to be poured out and the flesh goes out to the place of burning."
+E8: And the dispute of Rabbi Yehudah and the Rabbis is at the end of Temurah [Mishnah Temurah 7:6; Temurah 34a]: "The suspensive guilt-offering is to be burnt; Rabbi Yehudah says: it is to be buried.
+E9: The bird sin-offering that comes for a doubt is to be burnt; Rabbi Yehudah says: he casts it into the channel."
+E10: Gemara [ibid.]: "Our Rabbis taught: How did Rabbi Yehudah mean 'he casts it into the channel'?
+E11: He cuts it up limb by limb and throws it before the channel, and it rolls and goes down to the Kidron brook."
+E12: "Our Rabbis taught" [Tosefta Temurah 4:4]: "The suspensive guilt-offering, and the bird sin-offering that comes for a doubt, [and] unconsecrated animals that were slaughtered in the Temple court: Rabbi Yehudah says: they are to be buried; Rabbi Shimon says: they are to be burnt."
+E13: And if it is difficult for you what we have learned in the sixth chapter of Keritot [Mishnah Keritot 6:5]: "The bird sin-offering that comes for a doubt: if it became known to her after its neck was nipped, it is to be buried" — [which implies] that if it did not become known to her, it is never eaten — this is explained in the Gemara: our Mishnah [speaks] where it became known to her that she did not give birth; and by right it should be permitted for benefit, since, as its neck was nipped, the prohibition of unconsecrated animals slaughtered in the Temple court does not apply to it; and what is "it is to be buried"?
+E14: By rabbinic law; and the Mishnah was needed for its own sake, to forbid it for benefit, and not to teach us that if it did not become known to her it is eaten.
+E15: And moreover, in this the law follows Rabbi Yoḥanan, who said: it is forbidden to be eaten, a decree lest people say that the bird sin-offering that comes for a doubt is eaten.
+E16: And at the end of the Gemara of the [Kohut adds: Yerushalmi] chapter *Mi she-amar harei ani nazir ve-shama* [Yerushalmi Nazir 4:6]: "And nipping, is one liable for it on account of unconsecrated animals slaughtered in the Temple court?
+E17: But it was taught: one who stabs and one who tears [the organs] is not under [the law of] one who slaughters unconsecrated animals in the Temple court."
+E18: In chapter *Re'uhu beit din*, in the Gemara on "shofars" [Rosh Hashanah 26a]: "An accuser (*ḥote*) should not become an advocate."
+E19: Explanation: a man who sinned should not adorn himself.
+E20: In chapter *Amar lahem ha-memuneh*, in the Gemara on "he came to his bull" [Yoma 36b]: "And the Sages say: I have sinned (*ḥatati*), I have done iniquity, I have transgressed," and so is the law.
+E21: In Leviticus Rabbah, at the section "Forever, O Lord, your word stands" [Leviticus Rabbah 29] ⚠3, and at the end of the Gemara of Rosh Hashanah in the Yerushalmi [Yerushalmi Rosh Hashanah 4:8]: "Why is a sin-offering written for all the festivals, and for Shavuot a sin-offering is not written?
+E22: The Holy One, blessed be He, said: Since you have accepted my Torah, I account it to you as if you had not sinned."
+E23: "It is a burnt-offering, and the Merciful One said: perform on it the procedure of a sin-offering" — in the first chapter of Yoma, in the Gemara on "and he burns the incense" [Yoma 15a].
+E24: Explanation: this is the procedure of the sprinklings: each sprinkling that is put on the edge of a horn counts as two sprinklings.
+E25: And the law of the burnt-offering is two [sprinklings] on the edges of the horns, and they count as four; and the sin-offering's law is four applications on the four horns; therefore afterwards he puts two, which are two, by the procedure of a sin-offering — even though the blood of a sin-offering is thrown above its middle and the blood of a burnt-offering is thrown below the middle of the altar, as we have learned in the third chapter of Middot [Mishnah Middot 3:1]: "A line of red paint girds it in the middle, to separate between the upper bloods and the lower bloods."
+
+======== u7  (1 H, 2 E)
+H1: ☞ <<חט>> מוחטין את הפתילה ‹ביצ' ל"ב:› בעל הערוך גרס מוהטין ע"ש.
+
+E1: (Mussafia's entry) *Ḥat*: "They trim (*moḥatin*) the wick" [Beitzah 32b].
+E2: The author of the *Arukh* reads *mohatin*; see there.
+
+======== u8  (2 H, 4 E)
+H1: <<חֲטַב>> בר"ג דחגיג' ‹ג'. ועיין ברכו' ו' סע"א› את ה' האמרת היום ‹דברים כ"ו, י"ז› וה' האמירך היום ‹שם י"ח› אמר הקב"ה לישראל אתם עשיתוני חטיבה אחת בעולם הזה אף אני אעשה אתכם חטיבה אחת בעולם הבא, אתם עשיתוני חטיבה אחת בעולם הזה שמע ישראל ה' אלהינו ה' אחד ‹דברים ו', ד'› ואני אעשה אתכם חטיבה אחת בעולם הבא דכתיב ‹דה"א י"ז, כ"א› ומי כעמך ישראל גוי אחד בארץ.
+H2: — (א"ב תרג' את ה' האמרת: ית ה' חטבת).
+
+E1: *Ḥatav*: At the beginning of the Gemara of Chagigah [Chagigah 3a; and see Berakhot 6a]: "'You have avouched the Lord this day' [Deut 26:17], 'and the Lord has avouched you this day' [Deut 26:18].
+E2: The Holy One, blessed be He, said to Israel: You have made me a single entity (*ḥativah*) in this world, so I will make you a single entity in the world to come.
+E3: You have made me a single entity in this world: 'Hear, O Israel, the Lord is our God, the Lord is one' [Deut 6:4]; and I will make you a single entity in the world to come, as it is written: 'And who is like your people Israel, one nation in the earth' [1 Chr 17:21]."
+E4: — (Benjamin [Mussafia] adds: The Targum of "You have avouched the Lord": "You have singled out (*ḥatavt*) the Lord" [Onkelos Deuteronomy 26:17].)
+
+======== u9  (1 H, 2 E)
+H1: <<חטיטוּם>> בפ' הזהב בגמ' ר' יהודה אומ' המוכר ספר תורה ‹ב"מ נ"ח:› המוכר סום וסייף וחטיטום במלחמה אין להם אונאה מפני שיש בהם חיי נפש. פי' תריס.
+
+E1: *Ḥatitom*: In chapter *Ha-zahav*, in the Gemara on "Rabbi Yehudah says: one who sells a Torah scroll" [Bava Metzia 58b]: "One who sells a horse, a sword and a *ḥatitom* in wartime: they are not subject to [the law of] overcharging, because the saving of life depends on them."
+E2: Explanation: a shield.
+
+======== u10  (1 H, 3 E)
+H1: <<חַטְלִים>> בפ' כל קרבנות במנחות ‹פ"ח מ"ו דפ"ו:› מהיכן היו מביאין יין קרוחים וחטולים אלפא ליין. פי' מקומות הן.
+
+E1: *Ḥatlim*: In chapter *Kol korbanot* in Menachot [Mishnah Menachot 8:6; Menachot 86b]: "From where did they bring wine?
+E2: Keruḥim and Ḥatulim are first for wine."
+E3: Explanation: they are places.
+
+======== u11  (3 H, 3 E)
+H1: <<חֹטֶם>> בפ' במה בהמה ‹שבת פ"ה מ"א דף נ"א:› והנקה בחטם.
+H2: פי' נוקבין חוטמה ומשימין טבעת לתוכו ונותנין רצועה בתוך הטבעת ומנהיגין אותה בו.
+H3: ובסנדל 「פ"ו」 『צ"ל פכ"ו』 בכלים ‹מ"ד› נפסק עקיבו ניטל חוטמו או שנחלקו לשנים טהור.
+
+E1: *Ḥotem*: In chapter *Ba-meh behemah* [Mishnah Shabbat 5:1; Shabbat 51b]: "And the female camel with a nose-ring (*ḥotem*)."
+E2: Explanation: they pierce its nose and put a ring into it, and put a strap through the ring, and lead it by it.
+E3: And on the sandal, in chapter six [Kohut: read chapter twenty-six] of Kelim [Mishnah Kelim 26:4]: "[If] its heel was severed, [or] its nose-piece (*ḥotmo*) was removed, or it was split in two, it is clean."
+
+======== u12  (2 H, 2 E)
+H1: <<חָטַף>> בפ' ערבי פסחי' בגמ' ואפי' עני שבישראל ‹פסחי' ק"ט.› חוטפין מצות בלילי פסחי' בשביל תינוקות שלא ישנו.
+H2: פי' חוטפין קערה שבה המרור ומגביהין אותה ומגביהין המצות כמו שאנו עושים.
+
+E1: *Ḥataf*: In chapter *Arvei pesaḥim*, in the Gemara on "and even the poorest man in Israel" [Pesachim 109a]: "They snatch away the matzot on the nights of Passover for the sake of the children, so that they do not fall asleep."
+E2: Explanation: they snatch the dish in which the bitter herb is and lift it up, and they lift up the matzot, as we do.
+
+======== u13  (3 H, 3 E)
+H1: <<חֲטָפָא>> בכלי מתכות בכלים פי"ד ‹מ"א› והמחוסר חטפא טמא והמחוסר לטישה טהור.
+H2: פי' כלים עשויים ונגמר מלאכתן גרידא ואלו עדיין לא נגרדו.
+H3: — (א"ב הרמב"ם גרס הגפה).
+
+E1: *Ḥatafa*: [In the chapter on] metal vessels in Kelim, chapter fourteen [Mishnah Kelim 14:1]: "And one that lacks *ḥatafa* is unclean; and one that lacks polishing is clean."
+E2: Explanation: vessels that are made and their work finished [lacking only] scraping, and these have not yet been scraped.
+E3: — (Benjamin [Mussafia] adds: Maimonides reads *hagafah*.)
+
+======== u14  (1 H, 1 E)
+H1: <<חַטְפִיתָא>> תרג' ירו' 『א'』 את התחמס ואת השחף ‹ויקר' י"א, ט"ז; דברי' י"ד, ט"ו› 『וית חטפיתא וית ציפר שחפא』.
+
+E1: *Ḥatfita*: The Jerusalem Targum [Kohut adds: I] of "and the night-hawk and the sea-mew" [Lev 11:16; Deut 14:15]: [Kohut adds: "and the *ḥatfita* and the bird *shaḥfa*."] [Targum Pseudo-Jonathan Lev 11:16]
+
+======== u15  (3 H, 3 E)
+H1: <<חָטַר>> אבב חוטרא מילי ‹שבת ל"ב.› כבר פירשנו בע' בב.
+H2: גדרות צאן ‹במדב' ל"ב, ט"ז› תרג' חוטרי דעאן.
+H3: ארחי גדר ‹איוב י"ט, ח'› תרג' איסטרטי חטר.
+
+E1: *Ḥatar*: "At the gate, the stick (*ḥutra*); [inside the house,] words" [Shabbat 32a]; we have already explained it in the entry *Bab*.
+E2: "Sheepfolds" [Num 32:16], the Targum: "folds (*ḥutrei*) of sheep."
+E3: "He has fenced up my way" [Job 19:8], the Targum: "he has fenced (*ḥatar*) my roads."
+
+======== u16  (7 H, 6 E)
+H1: <<חֹטָר>> חומטריא חוטרא רעיא כבר פירשנו בע' אבוב רועה.
+H2: בפ' המניח את הכד בגמ' דסמוך זה בא בחביתו ‹ב"ק ל"א:› רב זביד אמר כי חוטרא דסמיותא.
+H3: פי' הסומא מגשש במטה שבידו הנה והנה לצדדין ולאמצע הדרך.
+H4: בפ' הקומץ רבה בגמ' ב' פרשיות ‹מנחו' כ"ט:› אמר רב אשי חזינא להו לספרי דוקני דחטרי ליה לגגיה 「דה'」 『וצ"ל דח'』 ותלו ליה לכרעיה 「דח'」 『צ"ל דה'』.
+H5: פי' זוקפין מעט מעט לגגו של ח' במקל כלומ' שמראה אותו חוטר שחי הוא ברום העולם ותלו ליה לכרעיה דה' הנקודה שבפנים שאינה מתאחזת לגג וכו'.
+H6: 「ד」בעינא חוטרא לידה וטרא לקבורה ‹כתובו' ס"ד. ועיי' יבמו' ס"ה:›.
+H7: — (א"ב תרג' ויאמר מטה ‹שמות ד', ב'› ואמר חוטרא).
+
+E1: *Ḥotar*: "The *ḥumtarya* is the shepherd's staff (*ḥutra*)": we have already explained it in the entry *Abuv ro'eh*.
+E2: In chapter *Ha-meniaḥ et ha-kad*, in the Gemara on "the one near him came with his barrel" [Bava Kamma 31b]: "Rav Zevid said: like the staff of the blind."
+E3: Explanation: the blind man gropes with the staff in his hand here and there, to the sides and to the middle of the road.
+E4: In chapter *Ha-kometz rabbah*, in the Gemara on "two sections" [Menachot 29b]: "Rav Ashi said: I have seen the exact scrolls, in which they make a staff (*de-ḥatrei*) for the roof of the *he* [Kohut: read *ḥet*] and suspend the leg of the *ḥet* [Kohut: read *he*]."
+E5: Explanation: they raise a little the roof of the *ḥet* with a stick, that is, it shows that He lives in the height of the world; and they suspend the leg of the *he*, the point that is inside, which is not attached to the roof, etc. "I want a staff for my hand and a spade for burial" [Ketubot 64b; and see Yevamot 65b].
+E6: — (Benjamin [Mussafia] adds: The Targum of "and he said: a rod" [Exod 4:2]: "and he said: a staff (*ḥutra*).")
+
+======== u17  (4 H, 4 E)
+H1: <<חטר>> בפ' העור והרוטב ‹חולין קכ"ב.› עור חטורת 『של』 גמל הרכה.
+H2: ובפ' ז' בבכורו' ‹מ"א דמ"ג.› ובעלי חטורת ר' יהודה מכשיר וחכמי' פוסלין.
+H3: פי' הוא גבנון של גמל.
+H4: על דבשת גמלים ‹ישעי' ל', ו'› תרג' על חטוראת גמליא.
+
+E1: *Ḥatar*: In chapter *Ha-or ve-ha-rotev* [Chullin 122a]: "The skin of the hump (*ḥatoret*) [Kohut adds: of] a young camel."
+E2: And in the seventh chapter of Bekhorot [Mishnah Bekhorot 7:1; Bekhorot 43a]: "And those with a hump: Rabbi Yehudah declares them fit and the Sages declare them unfit."
+E3: Explanation: it is the hump of a camel.
+E4: "Upon the bunches of camels" [Isa 30:6], the Targum: "upon the humps of camels."
+
+======== u18  (4 H, 4 E)
+H1: <<חַטְרָן>> בפ' שמונה שרצים בגמ' כוס עיקרין ‹שבת ק"י סע"ב› ואי לא ליתי דבר אחר חוטרנא.
+H2: פי' חזיר מנומר. ס"א 『ול"נ:
+H3: פ"א』 חזיר שיש לו חטורת.
+H4: — (א"ב חטוטרת כתוב).
+
+E1: *Ḥatran*: In chapter *Shemonah sheratzim*, in the Gemara on "a cup of roots" [Shabbat 110b]: "And if not, let him bring a *ḥutrana* of 'the other thing.'"
+E2: Explanation: a spotted swine.
+E3: Another version [Kohut: and it seems to me: another explanation]: a swine that has a hump.
+E4: — (Benjamin [Mussafia] adds: *ḥatoteret* is written ⚠4.)
+
+======== u19  (2 H, 6 E)
+H1: <<חַי>> בס"ג דפ"ק דשבת ‹י"ח:› האי קידרא חייתא שפיר דמי.
+H2: פי' רב האי גאון קידרא חייתא לאו חייתא ממש קרירתא שאילו צונן ממש אסורה להניחה בין השמשות כדרך שאמרו ‹שם בריש העמוד ועיי"ע עססיות› לא תמלא אשה קדרתה עססיות ותורמוסין 『וכו'』 אלא קדרתא חייתא זו היא שחמה ולא התחילה לבשל אבל אם התחילה לבשל ולא הגיעה לשיעור מאכל בן דרוסאי אסור להשהותה וזהו שאמ' בשיל ולא בשיל אסור ואם הגיע למאכל בן דרוסאי מותר להשהותה אעפ"י שלא בשלה כל צורכה דתניא ‹שם כ'. ל"ז:› חנניה אומ' כל שהוא כמאכל בן דרוסאי מותר לשהותו ע"ג כירה בשבת וזו היא דאמר ר' יוחנן שלא בשל כל צרכו אבל בשל כל צרכו מותר להשהותו גם כר' יוחנן, נמצא האסור בשני פנים צונן שלא חמו כל עקר וכשהתחילו לבשל ולא הגיעו למאכל בן דרוסאי ולא הניח בהן בשר חי, והמותר שני פנים שחממו ולא בשלו כל עיקר ושבשלו כמאכל בן דרוסאי ואפי' בשלו כל צרכו.
+
+E1: *Ḥai*: At the end of the Gemara of the first chapter of Shabbat [Shabbat 18b]: "This raw (*ḥayyta*) pot is permitted."
+E2: Rav Hai Gaon explained: the raw pot is not really raw, cold; for if it were really cold, it is forbidden to leave it at twilight, in the way they said [Shabbat 18b, at the top of the page; and see the entry *Assasiyot*]: "A woman may not fill her pot with lupin seeds [Kohut adds: etc.]."
+E3: Rather, the raw pot is one that is hot and has not begun to cook.
+E4: But if it has begun to cook and has not reached the measure of the food of Ben Derusai, it is forbidden to leave it; and this is what he said: "cooked and not cooked is forbidden."
+E5: And if it has reached the food of Ben Derusai, it is permitted to leave it, even though it has not been cooked as much as it needs; for it was taught [Shabbat 20a; 36b]: "Ḥananiah says: Whatever is like the food of Ben Derusai, it is permitted to leave it on the stove on the Sabbath"; and this is what Rabbi Yoḥanan said: "that was not cooked as much as it needs"; but [if] it was cooked as much as it needs, it is permitted to leave it also according to Rabbi Yoḥanan.
+E6: It follows that the forbidden is of two kinds: cold that was not heated at all, and when they began to cook and did not reach the food of Ben Derusai — and he did not put raw meat into them; and the permitted is of two kinds: that which was heated and not cooked at all, and that which was cooked like the food of Ben Derusai, and even [when] it was cooked as much as it needs.
+
+======== u20  (13 H, 24 E)
+H1: <<חַי>> בפסחים בפ' האשה בגמ' האומ' לבנו ‹פסחי' פ"ט› רבנן סברי מהיות משה ‹שמות י"ב, ד'› מחיותיה דשה כלומ' כיון שנשחט נעקר שם שה מעליו ור' שמעון סבר מחיותיה דשה מדבר שהוא חי ואי זה זה הדם שהוא הנפש תניא נמי הכי ‹שם› נמנין ומושכין ידיהן ממנו עד שישחט ר' שמעון אומ' נמנים עד שישחט ונמשכין עד שיזרק הדם.
+H2: פ"א רבנן סברי מהיות משה מחיותיה דשה כל זמן שחי השה יכולין למעט ור"ש דאמר עד שיזרק הדם יכולין למשוך סבר מהוויתיה דשה כל זמן שלא נזרק הדם היינו הוויתיה יכולין לימעט ולימשך.
+H3: בפ"ק דקידושי' בגמ' זוקקין ‹כ"ח.› הקורא לחברו עבד יהא בנידוי; ממזר סופג את הארבעים.
+H4: רשע יורד עמו לחייו.
+H5: ובפ' איזהו נשך בגמ' אין מקבלין ‹ע"א.› רשע יורד עמו לחייו.
+H6: פי' אם היה בעל מלאכה קובע חנות בצדו ‹ב"ב כ"א:› כמו שאמרו בפ' לא יחפור ‹שם› בר מבואה דאוקים ריחיא וכו' עד קא מפסקת לחיותאי וכי קרי ליה רשע בלא דינא פסקינן דינא דמוקים עליה ריחיא לכתחילה בריש פסיקתא דקרבני לחמי ‹פסיקת' דר"כ צד נ"ח. ומובא בילקו' תהלי' רמז תשס"א ובילק' משלי רמז תתקנ"ה ובשניהם בשם הפסיקת'› א"ר יצחק כתיב ‹במדב' כ"ח, ב'› את קרבני לחמי לאישי וכי יש לפניו אכילה ושתיה למוד ממשרתיו 『דכתיב』 ‹תהלי' ק"ד, ד'› 『משרתיו』 אש לוהט.
+H7: מהיכן ניזונין ר' יודן בשם ר' יצחק אמר מזיו שכינה דכתיב ‹משלי ט"ז, ט"ו› באור פני מלך חיים.
+H8: ר' יצחק בשם ר' חגי אמר ואתה מחיה את כולם ‹נחמי' ט', ו'›.
+H9: בסוף ב"מ ‹קי"ח:› 「מנין לירק חי」 『צ"ל מהיכן ירק זה חי』.
+H10: בסוף קינין ‹פ"ג מ"ו דכ"ה. עיי' זבחי' ס"ח.› זהו שאמ' כשהוא חי קולו אחד כשהוא מת קולו ז' כיצד קולו ז' וכו'.
+H11: ובפ' אחרון דנדה ‹ס"ד:› ב"ה אומ' עד שתחיה המכה.
+H12: פי' תינוקת כל דם שתראה אחר יציאת הבתולים עד ד' לילות סומכין אותו לבתולים ואמרינן דם טהור הוא אחר ד' לילות טמא עד שתחיה המכה עד שתתרפה מכת הבתולי' מן וישבו תחתם במחנה עד חיותם ‹הושע ה', ח'›.
+H13: בס"ג דתמיד ‹ל"ב.› מה יעביד איניש ויחיה א"ל ימית 『את』 עצמו כלומ' על דברי תורה אמ' להן מה יעביד איניש וימות א"ל יחיה את עצמו כלומ' שיגבה עצמו על דברי תורה ומבקש שררה מתקצרין ימיו.
+
+E1: *Ḥai*: In Pesachim, in chapter *Ha-ishah*, in the Gemara on "one who says to his son" [Pesachim 89a]: "The Rabbis hold: 'from being (*mi-hayot*) a lamb' [Exod 12:4] — from the life (*me-ḥayyuteih*) of the lamb," that is: once it is slaughtered, the name "lamb" is removed from it; "and Rabbi Shimon holds: from the life of the lamb" — speaking of what is alive; and which is this?
+E2: The blood, which is the life.
+E3: "It was taught so too [ibid.]: They may register and withdraw their hands from it until it is slaughtered.
+E4: Rabbi Shimon says: They may register until it is slaughtered and withdraw until the blood is sprinkled."
+E5: Another explanation: the Rabbis hold "from being a lamb" — from the life of the lamb: as long as the lamb is alive they may lessen [the number]; and Rabbi Shimon, who said "until the blood is sprinkled" they may withdraw, holds: from the being (*me-havayteih*) of the lamb: as long as the blood has not been sprinkled, this is its being, [and] they may lessen and withdraw.
+E6: In the first chapter of Kiddushin, in the Gemara on "they attach" [Kiddushin 28a]: "One who calls his fellow 'slave' shall be under a ban; 'bastard' — he receives the forty [lashes]; 'wicked man' — he may go down with him to his livelihood (*le-ḥayyav*)."
+E7: And in chapter *Eizehu neshekh*, in the Gemara on "they do not accept" [Bava Metzia 71a]: "'Wicked man' — he may go down with him to his livelihood."
+E8: Explanation: if he was a craftsman, he sets up a shop beside him, as they said in chapter *Lo yaḥpor* [Bava Batra 21b]: "A resident of an alley who set up a mill," etc., up to "you are cutting off my livelihood (*le-ḥayyutai*)."
+E9: And when he calls him "wicked man" — without a lawsuit we decide the law, that he may set up a mill against him from the outset.
+E10: At the beginning of the Pesikta of "My offering, my bread" [Pesikta de-Rav Kahana 6:1; cited in Yalkut Shimoni on Psalms 761 and on Proverbs 955, both in the name of the Pesikta]: "Rabbi Yitzḥak said: It is written: 'My offering, my bread for my fire-offerings' [Num 28:2].
+E11: And is there eating and drinking before Him?
+E12: Learn from his servants, [Kohut adds: as it is written:] '[Kohut adds: his servants] a flaming fire' [Ps 104:4].
+E13: From what are they nourished?
+E14: Rabbi Yudan said in the name of Rabbi Yitzḥak: From the radiance of the Shekhinah, as it is written: 'In the light of the king's face is life' [Prov 16:15].
+E15: Rabbi Yitzḥak said in the name of Rabbi Ḥaggai: 'And you give life to them all' [Neh 9:6]."
+E16: At the end of Bava Metzia [Bava Metzia 118b]: "From where does a vegetable live?"
+E17: [Kohut: read "From where does this vegetable live?"].
+E18: At the end of Kinnim [Mishnah Kinnim 3:6; and see Zevachim 68b]: "This is what they said: When it is alive its voice is one; when it is dead its voice is seven.
+E19: How is its voice seven?" etc. And in the last chapter of Niddah [Niddah 64b]: "The House of Hillel say: until the wound heals (*she-teḥayeh*)."
+E20: Explanation: a girl: all blood that she sees after the going out of the virginity, up to four nights, they attribute to the virginity and we say: it is clean blood; after four nights it is unclean; "until the wound heals" — until the wound of virginity is healed; from "and they abode in their places in the camp until they were healed (*ḥayotam*)" [Josh 5:8].
+E21: At the end of the Gemara of Tamid [Tamid 32a]: "What shall a man do to live?
+E22: They said to him: Let him kill himself" — that is, over the words of the Torah.
+E23: "He said to them: What shall a man do to die?
+E24: They said to him: Let him keep himself alive" — that is, that he exalts himself over the words of the Torah and seeks authority: his days are shortened.
+
+======== u21  (2 H, 4 E)
+H1: <<חַיָּה>> בפ' בהמה המקשה ‹חולי' ע"א.› חיה בכלל בהמה מניין דכתיב ‹דברי' י"ד, ד'› זאת הבהמה אשר תאכלו שור שה כשבים ושה עזים.
+H2: איל וצבי ויחמור ‹שם ה'›, בהמה בכלל חיה מניין דכתיב ‹ויקר' י"א, ב'› זאת החיה אשר תאכלו 「וכל בהמה מפרסת פרסה」 『צ"ל מכל בהמה אשר על הארץ כל מפרסת פרסה』.
+
+E1: *Ḥayyah*: In chapter *Behemah ha-makshah* [Chullin 71a]: "From where [do we learn] that a wild animal (*ḥayyah*) is included in 'cattle'?
+E2: As it is written: 'These are the cattle that you may eat: the ox, the sheep and the goat, the hart and the gazelle and the roebuck' [Deut 14:4–5].
+E3: From where [do we learn] that cattle are included in 'wild animal'?
+E4: As it is written: 'These are the living things (*ha-ḥayyah*) that you may eat' [Lev 11:2], and 'every beast that parts the hoof'" [Kohut: read "of all the beasts that are on the earth; whatever parts the hoof" (Lev 11:2–3)].

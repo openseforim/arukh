@@ -1,0 +1,260 @@
+# Part 10: the letter ח
+# Write the alignment to part-10.align.txt (see scripts/seg_align.py)
+
+======== u1  (12 H, 20 E)
+H1: <<חַבָּר>> בפ"ק דשבת בגמ' לא ישב אדם לפני הספר ‹שבת י"א רע"א› אמר רב תחת ישמעאל ולא תחת גוי.
+H2: תחת גוי ולא תחת חבר.
+H3: תחת חבר ולא תחת תלמיד חכם.
+H4: תחת ת"ח ולא תחת יתום ואלמנה.
+H5: פי' תחת ישמעאל ולא תחת גוי תחת סתם גוי ולא תחת חבר שהיו פרסיים קורין לכומרין חַבָּרִין והיו אותן חברין רעים מאוד ומצירין לישראל כדאמרינן בסוף כירה ‹שבת מ"ה רע"א› מהו לטלטולי שרגא דחנוכתא מקמי חברי בשבתא.
+H6: פי' שגזרו שלא להדליק נר שום אדם אלא לתועבותיהן ביום אידם והיו ישראל מדליקין בסתר ואם יראו חברים נר חנוכה ידעו שמדליקין בבתיהן.
+H7: ואמרינן בר"ג דביצה ‹ו'.› האידנא דאיכא חברי חיישינן.
+H8: פירוש שאומר לישראל כיון שאתם קוברין המת שלכם תקברו המת שלנו ביו"ט שלכם חיישינן ומשהינן למחר.
+H9: ואמרינן בס"ג דפ' הבא על יבמתו ‹יבמות ס"ג:› בגוי נבל אכעיסם ‹דברים ל"ב, כ"א› ר' יוחנן אמר אלו חברים 「אמר」 『אמרו』 ליה לר' יוחנן אתו חברי לבבל שגא מקבלי שוחדא תריץ יתיב גזרו על שלש משום שלש על בשר משום מתנות ועל המרחצאות משום טבילה קא מחטטי שכבי מפני ששמחים ביום אידם.
+H10: ואמרינן בר"ג דפ' המביא גט שני ‹גיטין ט"ז סע"ב והלאה› רבה בר בר חנה חלש על לגביה רב יהודה ורבנן לשיוליה ביה 『וכו'』 אדהכי אתא ההוא חברא ושקלא לשרגא מקמייהו אמר רחמנא אי בטולך אי בטולא דבר עשו.
+H11: למימרא דרומאי מעלו מפרסאי והתני ר' חייא ‹פסחים פ"ז:› אלהים הבין דרכה והוא ידע וגו' ‹איוב כ"ח, כ"ג› ידע הקב"ה בישראל שאינן יכולין לקבל גזרתן של רומיים עמד והגלן לבבל לא קשיא הא מקמי דאתו חברי לבבל הא בתר דאתו חברי לבבל שהיו מאז החברים האלה במדי ופרס לפיכך אמר רב ‹שבת הנ"ל› תחת גוי ולא תחת חבר תחת חבר ולא תחת ת"ח שאעפ"י שחבר מיצר הרבה יש לו אימת ממשלה והליסטין ופריצי העם יראין 「ממנו」 『ממנה』 אבל ת"ח לא כמפורש בע' אסי ואעפ"כ ת"ח טפי עדיף ויש לו אימה מיתום ואלמנה.
+H12: — (א"ב מדינה קרובה לארמניא נקראת בלשון העמים חבריא ואנשיה חברים).
+
+E1: *Ḥabbar*: In the first chapter of Shabbat, in the Gemara on "A man may not sit before the barber" [Shabbat 11a]: "Rav said: Under an Arab and not under a gentile; under a gentile and not under a *ḥabbar*; under a *ḥabbar* and not under a scholar; under a scholar and not under an orphan and a widow."
+E2: Explanation: "under an Arab and not under a gentile": [better] under an ordinary gentile than under a *ḥabbar*; for the Persians called their priests *ḥabbarin*, and those *ḥabbarin* were very wicked and oppressed Israel, as we say at the end of *Kirah* [Shabbat 45a]: "May one move the Hanukkah lamp on the Sabbath because of the *ḥabbarei*?"
+E3: Explanation: they decreed that no man should light a lamp except for their abominations on their festival day, and Israel would light in secret; and if the *ḥabbarim* saw a Hanukkah lamp, they would know that they lit in their houses.
+E4: And we say at the beginning of the Gemara of Beitzah [Beitzah 6a]: "Nowadays, when there are *ḥabbarei*, we are concerned."
+E5: Explanation: for they say to Israel: since you bury your dead, bury our dead on your festival day; [so] we are concerned and leave [the burial] until the next day.
+E6: And we say at the end of the Gemara of chapter *Ha-ba al yevimto* [Yevamot 63b]: "'With a vile nation I will anger them' [Deut 32:21]: Rabbi Yoḥanan said: These are the *ḥabbarim*.
+E7: They said [so Kohut; Nathan's text: he said] to Rabbi Yoḥanan: The *ḥabbarim* have come to Babylonia.
+E8: He reeled. [They said:] They take bribes.
+E9: He sat up straight.
+E10: They decreed against three things because of three things: against meat because of the [priestly] gifts, and against the bathhouses because of immersion; they dig up the dead because they rejoice on their festival day."
+E11: And we say at the beginning of the Gemara of chapter *Ha-mevi get* [the second] [Gittin 16b–17a]: "Rabbah bar bar Ḥanah fell ill; Rav Yehudah and the Sages went in to inquire about him [Kohut adds: etc.].
+E12: Meanwhile that *ḥabbar* came and took the lamp from before them.
+E13: He said: Merciful One!
+E14: Either in your shadow or in the shadow of the son of Esau.
+E15: That is to say, the Romans are better than the Persians?
+E16: But Rabbi Ḥiyya taught [Pesaḥim 87b]: 'God understands its way, and He knows' etc. [Job 28:23]: the Holy One, blessed be He, knew of Israel that they could not bear the decrees of the Romans; He arose and exiled them to Babylonia!
+E17: It is no difficulty: this was before the *ḥabbarim* came to Babylonia, that was after the *ḥabbarim* came to Babylonia."
+E18: For these *ḥabbarim* were from then on in Media and Persia.
+E19: Therefore Rav said [Shabbat 11a, as above]: "under a gentile and not under a *ḥabbar*; under a *ḥabbar* and not under a scholar": for although the *ḥabbar* oppresses much, he has the awe of a government, and the bandits and the lawless of the people fear it [so Kohut; Nathan's text: him]; but a scholar does not, as is explained in the entry *Asi*; and even so a scholar is better, and he has more awe than an orphan and a widow.
+E20: (Benjamin [Mussafia] adds: A land near Armenia is called in the language of the nations *Ḥabria*, and its people *ḥabbarim*.)
+
+======== u2  (4 H, 7 E)
+H1: <<חָבַר>> בפ' ד' מיתות בגמ' בעל אוב ‹סנהדר' ס"ה.› ובפ"ק דכריתות בגמ' המחלל את השבת ‹ג':› עולא אמר בעל אוב דקתני במקטר לשד והיינו מעשה רבה, מתקיף ליה רבא אם כן היינו עובד ע"ז אלא במקטר לשד שלא לשום ע"ז אלא על מנת לחברו שיבוא אליו ויקבץ שדים הרבה שיעשו רצונו ולא היינו ע"ז.
+H2: א"ל אביי מקטר לחבריא חובר חבר הוא ואינו אלא בלאו דכתיב ‹דברים י"ח, י'› ולא ימצא בך מעביר בנו ובתו וסמיך ליה ‹שם י"א› וחובר חבר א"ל התורה אמרה חבר זה המקטר לשד על מנת לחבר בסקילה ודאי היינו בעל אוב דכתיב ביה ‹שם כ', כ"ז› רגימה.
+H3: ואידך חובר חבר דאינו אלא בלאו היינו שמחברו שלא ע"י הקטר אלא ע"י ליחוש כדתניא חובר חבר אחד חבר גדול שמקבץ כתות של חיות גדולות ואחד חבר קטן שמקבץ חיות קטנות ואפי' נחשים ועקרבים חייב על לאו דלא ימצא.
+H4: אמר אביי חובר אפי' למצמד זיבורא ועקרבא שידחקו זה את זה ויהרגו זה את זה אסור ואי קא אתיין בתריה שרוצין להזיקו ומשום הכי מחברין שלא יזיקוהו שרי.
+
+E1: *Ḥavar*: In chapter *Arba mitot*, in the Gemara on "the necromancer (*ba'al ov*)" [Sanhedrin 65a], and in the first chapter of Keritot, in the Gemara on "One who desecrates the Sabbath" [Keritot 3b]: "Ulla said: The necromancer that [the Mishnah] teaches is one who burns incense to a demon, and this is a substantial act.
+E2: Rava objected to it: If so, this is one who worships idols!" — but [it means] one who burns incense to a demon not for the sake of idolatry but in order to bind (*le-ḥabbero*) him, that he come to him and gather many demons who will do his will; and this is not idolatry.
+E3: "Abaye said to him: One who burns incense to bind (*le-ḥabbaraya*) is a charmer (*ḥover ḥaver*), and he [transgresses] only a prohibition, as it is written: 'There shall not be found among you one who passes his son or his daughter' [Deut 18:10], and next to it: 'or a charmer (*ḥover ḥaver*)' [Deut 18:11].
+E4: He said to him: The Torah said 'charmer'; this one, who burns incense to a demon in order to bind, is [punished] by stoning."
+E5: Certainly this is the necromancer, of whom stoning is written [Lev 20:27].
+E6: And the other "charmer", who [transgresses] only a prohibition, is one who binds not by burning incense but by whispering, as it is taught: "A charmer: both a great charmer, who gathers bands of large beasts, and a small charmer, who gathers small beasts, and even snakes and scorpions, is liable for the prohibition 'There shall not be found'."
+E7: Abaye said: A charmer, even to hold together a wasp and a scorpion, so that they press on one another and kill one another, is forbidden; and if they were coming after him, running to harm him, and for this reason he binds them so that they do not harm him, it is permitted.
+
+======== u3  (5 H, 8 E)
+H1: <<חבר>> בר"פ החובל בחברו בגמ' צער ‹ב"ק פ"ד סע"ב ופ"ה רע"א› דכולי עלמי כויה בין דאית ביה חבורה ובין לית ביה חבורה משמע וחבורה חבורה ממש וכויה בינתים שמרחק.
+H2: כלל ופרט כלל ופרט המרוחקין זה מזה קא מיפלגי וכו'.
+H3: לא תתגודדו ‹דברים י"ד, א'› תרג' ירו' 『ב'』 חַבּוּרָן חַבּוּרָן.
+H4: בר"ג דפ' ח' שרצים ‹שבת ק"ז:› בעא מיניה לוי מרבי מנין לחבורה שאינה חוזרת שנאמ' ‹ירמיה י"ג, כ"ג› היהפוך כושי עורו ונמר חברבורותיו 『מאי חברבורותיו』 אילימא הך דקאי ריקמי ריקמי האי נמר גוונין מיבעי ליה אלא בכושי מה כושי שאינו חוזר אף חבורה שאינה חוזרת.
+H5: חבורה מלשון חברבורותיו ‹ירמיה שם› כגון יחת מוחתחתים ‹קהלת י"ב, ה'› יגל מגלגל מכלת מכלכל.
+
+E1: *Ḥabburah*: At the beginning of chapter *Ha-ḥovel ba-ḥavero*, in the Gemara on "pain" [Bava Kamma 84b–85a]: "According to all, *keviyah* (a burn) implies both one in which there is a *ḥabburah* (a bruise) and one in which there is no *ḥabburah*."
+E2: And *ḥabburah* is a real *ḥabburah*, and *keviyah* [stands] in between, which separates [them].
+E3: "About a general rule and a particular, a general rule and a particular that are distant from one another, they disagree," etc. "You shall not cut yourselves" [Deut 14:1]: the Targum Yerushalmi [Kohut adds: the second; Fragment Targum]: *ḥabburan ḥabburan*.
+E4: At the beginning of the Gemara of chapter *Shemonah sheratsim* [Shabbat 107b]: "Levi asked Rabbi: From where [is it known] that a *ḥabburah* is [one] that does not go away?
+E5: As it is said: 'Can the Cushite change his skin, or the leopard his spots (*ḥavarburotav*)?'
+E6: [Jer 13:23]. [Kohut adds: What are 'his spots'?] If you say those that stand in patches, patches — of this [the verse] should have said 'the leopard, his colours'.
+E7: Rather, as with the Cushite: just as the Cushite does not change, so a *ḥabburah* is one that does not go away."
+E8: *Ḥabburah* is from the word *ḥavarburotav* [Jer 13:23], like *yeḥat* — *meḥatḥatim* [Eccl 12:5], *yagel* — *megalgel*, *mekhalet* — *mekhalkel*.
+
+======== u4  (4 H, 14 E)
+H1: <<חֲבַרְבָּר>> בב"ר פ' פ"ג ‹ס"פ פ"ב› כלאים אימתי נבראו בימי ענה הה"ד ‹בראשית ל"ו, כ"ד› הוא ענה אשר מצא את הימם במדבר מה עשה הביא חמורה וזיוג לה סוס ויצא ממנה פרדה א"ל הקב"ה אני לא בראתי דבר המזיק הייך שאני בורא לך דבר המזיק הביא חבינה וזיוג לחרדון ויצא ממנה.
+H2: חברבר מעולם לא נשך אדם חברבר וחיה שבעטתו פרדה וחיה על מכת פרדה לבנה.
+H3: בפ' אין עומדין בבבלי ‹ברכות ל"ג.› וירו' בגמ' אפי' נחש ‹ירו' ברכות פ"ה ד"ט סע"א› אוי לו לחברבר שפגע בו ר' חנינא בן דוסא 『וכו'』 ומה עסקיה דהדין חברברא כד הוה נכית לבר נשא אי בר נשא קדים למיא חברברא מית ואי חברברא קדים למיא בר נשא מית אמרו לו תלמידיו ר' ולא הרגשת אמר להן יבא עלי ממה שהיה מתוך השדה לבי מכוון בתפלה אם הרגשתי.
+H4: א"ר יצחק בר ר' אלעזר ברא לו הקב"ה מעיין תחת כפות רגליו לקיים מה שנאמ' ‹תהלים קמ"ה, י"ט› רצון יראיו יעשה ‹וגם זה שם בירו'›.
+
+E1: *Ḥavarbar*: In Genesis Rabbah, section 83 [Kohut: end of section 82; Genesis Rabbah 82:15]: "Mixed breeds — when were they created?
+E2: In the days of Anah.
+E3: This is what is written: 'This is Anah who found the *yemim* in the wilderness' [Gen 36:24].
+E4: What did he do?
+E5: He brought a she-ass and mated a horse with her, and a mule came out of her.
+E6: The Holy One, blessed be He, said to him: I did not create a harmful thing; by your life, I will create for you a harmful thing.
+E7: He brought a *ḥavinah* [Kohut: read *ḥakhinah*, a kind of lizard] and mated it with a *ḥardon* (a lizard), and there came out of it a *ḥavarbar*.
+E8: Never has a *ḥavarbar* bitten a man and he lived; [nor one] whom a mule kicked and he lived — [this is said] of the blow of a white mule."
+E9: In chapter *Ein omedin*, in the Babylonian [Talmud] [Berakhot 33a], and in the Jerusalem [Talmud], in the Gemara on "even a snake" [Yerushalmi Berakhot 5:1]: "Woe to the *ḥavarbar* that met Rabbi Ḥanina ben Dosa [Kohut adds: etc.].
+E10: And what is the way of this *ḥavarbara*?
+E11: When it bites a man, if the man reaches water first, the *ḥavarbara* dies, and if the *ḥavarbara* reaches water first, the man dies.
+E12: His disciples said to him: Master, did you not feel it?
+E13: He said to them: May [harm] come upon me from what was in the field — my heart was directed in prayer — if I felt it.
+E14: Rabbi Yitsḥak bar Rabbi El'azar said: The Holy One, blessed be He, created for him a spring under the soles of his feet, to fulfil what is said: 'He will do the will of those who fear Him' [Ps 145:19]" [and this too is there in the Yerushalmi].
+
+======== u5  (2 H, 2 E)
+H1: ☞ <<חֲבַרְבַּר>> תרג' אך חשך ישופני ‹תהלים קל"ט, י"א› ברם חשך מחברבר עלי.
+H2: ובמקצת נוסח' תרג' ירו' 『ב'』 הכו בסנורים ‹בראשית י"ט, י"א› מחו בחברברי.
+
+E1: (Mussafia's entry) *Ḥavarbar*: The Targum of "Surely the darkness shall cover me" [Ps 139:11]: "but darkness *meḥavarbar* (darkens) upon me."
+E2: And in some copies of the Targum Yerushalmi [Kohut adds: the second; Fragment Targum], "they struck with blindness" [Gen 19:11]: *meḥu ba-ḥavarbarei* ⚠1.
+
+======== u6  (3 H, 3 E)
+H1: <<חבש>> בס"ג דפ' כירה ‹שבת מ"ה.› ובפ' אין צדין בגמ' בכור שנפל ‹ביצה כ"ו:› וכן אתה מוצא בפרסקין ובחבושין.
+H2: ובפ' אעפ"י שאמרו בגמ' ומניקה את בנה ‹כתובות ס':› אביי אמר אפי' קרא וחבושא.
+H3: פי' הן פרישין בלעז קוטני"י.
+
+E1: *Ḥavush*: At the end of the Gemara of chapter *Kirah* [Shabbat 45a], and in chapter *Ein tsadin*, in the Gemara on "a firstling that fell" [Beitzah 26b]: "And so you find with peaches and *ḥavushin*."
+E2: And in chapter *Af al pi she-ameru*, in the Gemara on "And she nurses her child" [Ketubbot 60b]: "Abaye said: even gourd and *ḥavusha*."
+E3: Explanation: these are *perishin*, in the vernacular [Italian] *cotogni* (quinces).
+
+======== u7  (6 H, 6 E)
+H1: <<חָבַשׁ>> בפ' אעפ"י שאמרו בגמ' מניקה את בנה ‹כתובות ס':› או שהיה בעלה חבוש בבית האסורים.
+H2: בבית הסהר ‹בראשית ל"ט, כ'› תרג' ירו' 『ב'』 בבית חבושיא.
+H3: בפרק אלו טרפות בגמ' נפלה מן הגג ‹חולין נ"ב.› כללא דמילתא כל דחביש חיישינן.
+H4: פי' כל דבר הקשור שכשנופל עליו עומד במקומו חיישינן.
+H5: ס"א כל דחביט חיישינן.
+H6: פי' כללא דמלתא כל דבר קשה דחביט חיישינן לריסוק אברים דבר רך או שריק לא חיישינן.
+
+E1: *Ḥavash*: In chapter *Af al pi she-ameru*, in the Gemara on "she nurses her child" [Ketubbot 60b]: "or her husband was bound (*ḥavush*) in prison."
+E2: "In the prison-house" [Gen 39:20]: the Targum Yerushalmi [Kohut adds: the second; Fragment Targum]: *be-veit ḥavushaya*.
+E3: In chapter *Elu terefot*, in the Gemara on "if it fell from the roof" [Ḥullin 52a]: "The rule of the matter: whatever is *ḥavish*, we are concerned."
+E4: Explanation: anything bound, such that when [the animal] falls upon it, it stays in its place: we are concerned.
+E5: Another version: "whatever is *ḥavit*, we are concerned."
+E6: Explanation: the rule of the matter: anything hard on which [the animal] is dashed, we are concerned about the crushing of limbs; [on] a soft thing, or [one on which it] slides, we are not concerned ⚠2.
+
+======== u8  (3 H, 3 E)
+H1: <<חבת>> בפ' שני דיומא ‹כ"ה.› הסולת והחביתין והיין.
+H2: ובפ' שתי הלחם ‹מנחות צ"ו.› חביתי כה"ג לישתן ועריכתן 『ואפייתן』 בפנים.
+H3: פי' כה"ג מקריב בכל יום עשירית האפה במחבת מחציתה בבקר ומחציתה בערב דכתיב ‹ויקר' ו', י"ג› זה קרבן אהרן ובניו.
+
+E1: *Ḥavitin*: In the second chapter of Yoma [Yoma 25a]: "the fine flour, and the *ḥavitin* (griddle-cakes), and the wine."
+E2: And in chapter *Shetei ha-leḥem* [Menaḥot 96a]: "The griddle-cakes of the High Priest: their kneading and their shaping [Kohut adds: and their baking] are within."
+E3: Explanation: the High Priest offers every day a tenth of an ephah on a griddle (*maḥavat*), half of it in the morning and half of it in the evening, as it is written: "This is the offering of Aaron and his sons" [Lev 6:13].
+
+======== u9  (1 H, 1 E)
+H1: ☞ <<חבית>> עיי"ע חבית למעלה.
+
+E1: (Mussafia's entry) *Ḥavit*: See the entry *Ḥavit* above.
+
+======== u10  (8 H, 11 E)
+H1: <<חַג>> במסכת חגיגה פי' גאון לשון חג כמו ריקוד וטיפוח בשמחה ובלש' ארמי חונא וכמוהו במקרא יחגו וינועו כשכור ‹תהלים ק"ז, כ"ז› ומעיקר זה 「אוכלין ושותין וחוגגין」 『צ"ל אכלים ושתים וחגגים』 ‹ש"א ל', ט"ז› וקרבן חגיגה שהיו חייבים להביא ביו"ט הוא שאמר הכתוב ‹דברים ט"ז, י'› ועשית חג שבועות לה' אלהיך מסת נדבת ידך וגו' ואמר רב האי גאון הכל חייבין בראייה שתי ראיות הן ראיית פנים דכתיב ‹שמות כ"ג, י"ז; ל"ד, כ"ג; דברים ט"ז, ט"ז› יראה כל זכורך וראיית קרבן דכתיב ‹שמות כ"ג, ט"ו; ל"ד, כ'› ולא יראו פני ריקם.
+H2: ומשנתנו ‹משנ' ב' פ"א דחגיגה› בראיית קרבן היא אמורה וראיה כולה לגבוה ועולה היא ובאה בי"ט ואינה באה אלא מן החולין וחגיגה היא שלמי שמחה מן ‹שמות י"ב, י"ד; ויקרא כ"ג, מ"א› וחגותם אותו חג לה'.
+H3: ובס"ג דפ"ק דחגיג' ‹י' רע"ב› ממאי דהאי וחגותם אותו חג לה' זביחה הוא דלמא חוגו חגא קאמר רחמנא.
+H4: כלומ' רקדו לפני וכולי.
+H5: ובפ"ק דסוכ' בגמ' זה הכלל ‹י"א סע"ב› חג הסכת תעשה לך ‹דברים ט"ז, י"ג› מקיש סוכה לחגיגה מה חגיגה דבר שאינו מקבל טומאה .
+H6: . אף סוכה דבר שאינו מקבל טומאה אי מה חגיג' בעלי חיים אף סוכה בעלי חיים ‹שם י"ב רע"א›.
+H7: בפ"ק דע"ז בגמ' יום תגלחת ‹י"א:› שאני חגתא דטייעי דלא קביעי.
+H8: פי' יום אידם של ערביים.
+
+E1: *Ḥag*: In Tractate Ḥagigah.
+E2: A Gaon explained: the word *ḥag* is like dancing and clapping in joy, and in Aramaic *ḥuna*; and like it in Scripture: "They reel (*yaḥoggu*) and stagger like a drunken man" [Ps 107:27]; and from this root: "eating and drinking and dancing (*ḥogegim*)" [Kohut: read *okhlim ve-shotim ve-ḥogegim*, as in 1 Sam 30:16].
+E3: And the festival offering (*ḥagigah*), which they were obliged to bring on the festival, is what Scripture says: "And you shall keep the festival (*ḥag*) of Weeks to the Lord your God, with a tribute of a freewill offering of your hand" etc. [Deut 16:10].
+E4: And Rav Hai Gaon said: "All are obliged in the appearance (*re'iyah*)": there are two appearances: the appearance of the face, as it is written: "all your males shall appear" [Exod 23:17; 34:23; Deut 16:16], and the appearance of an offering, as it is written: "and they shall not appear before Me empty" [Exod 23:15; 34:20].
+E5: And our Mishnah [Mishnah Ḥagigah 1:1–2] speaks of the appearance of an offering; and the appearance [offering] is wholly for the Most High, and it is a burnt offering, and it comes on the festival, and it comes only from unconsecrated property; and the *ḥagigah* is the peace offering of joy, from "And you shall keep it (*ve-ḥaggotem*) a festival to the Lord" [Exod 12:14; Lev 23:41].
+E6: And at the end of the Gemara of the first chapter of Ḥagigah [Ḥagigah 10b]: "From where [do we know] that this 'And you shall keep it a festival to the Lord' is a slaughtering?
+E7: Perhaps the Merciful One said: Celebrate a festival (*ḥogu ḥagga*)!"
+E8: That is to say: dance before Me, etc. And in the first chapter of Sukkah, in the Gemara on "This is the rule" [Sukkah 11b]: "'You shall make for yourself the festival of Sukkot' [Deut 16:13]: it compares the sukkah to the festival offering: just as the festival offering is a thing that does not receive impurity . . . so the sukkah is a thing that does not receive impurity.
+E9: If so: just as the festival offering is a living creature, so the sukkah is a living creature?"
+E10: [Sukkah 12a]. In the first chapter of Avodah Zarah, in the Gemara on "the day of shaving" [Avodah Zarah 11b]: "The festival (*ḥagga*) of the Tayyaye is different, for it is not fixed."
+E11: Explanation: the festival day of the Arabs.
+
+======== u11  (1 H, 1 E)
+H1: <<חָגָב>> חי כל שואה בשבת בפ' אמ' ר"ע ‹צ' רע"ב›.
+
+E1: *Ḥagav*: "A living [locust, *ḥagav*], any amount": in Shabbat, in chapter *Amar Rabbi Akiva* [Shabbat 90b; Mishnah Shabbat 9:7].
+
+======== u12  (3 H, 2 E)
+H1: <<חֲגַל>> בב"ר פי"ח ‹י"ז› אעשה לו עזר:
+H2: לכתר יומין אתו יסורין עלוי והות חגלת נגידה לה בכל קרתא.
+H3: ס"א בסיפא אתייסר והוה ציירה בידיה ומחזרא ליה על שקקיא דקרתא.
+
+E1: *Ḥagal*: In Genesis Rabbah, section 18 [Kohut: section 17; Genesis Rabbah 17:3], on "I will make him a helper": "After some days ⚠3 sufferings came upon him, and *ḥaglat* (she led him around), drawing him through the whole town."
+E2: Another version: "At the end he was afflicted, and she would bind him [on] her hands and take him around the markets of the town."
+
+======== u13  (3 H, 2 E)
+H1: ☞ <<חֲגָס>> תרג' שפנים עם לא עצום ‹משלי ל', כ"ו› חגסי דעמהון לא תקיף.
+H2: מחסה לשפנים ‹תהלים ק"ד, י"ח› לחגסי.
+H3: בעל הערוך גרים הגסי בע' גס.
+
+E1: (Mussafia's entry) *Ḥagas*: The Targum of "The rock-badgers are a people not mighty" [Prov 30:26]: "the *ḥagasei*, whose people is not strong"; "a refuge for the rock-badgers" [Ps 104:18]: "for the *ḥagasei*."
+E2: The author of the *Arukh* reads *hagasei* in the entry *Gas* ⚠4.
+
+======== u14  (2 H, 2 E)
+H1: <<חָגָר>> בריש גיטין ‹פ"א מ"א› מן הרקם ומן החגר.
+H2: בין קדש ובין שור ‹בראשית כ', א'› בין רקם ובין חגרא.
+
+E1: *Ḥagar*: At the beginning of Gittin [Mishnah Gittin 1:1]: "from Rekem and from Ḥeger."
+E2: "Between Kadesh and Shur" [Gen 20:1]: [Onkelos:] "between Rekem and Ḥagra."
+
+======== u15  (8 H, 8 E)
+H1: <<חָגַר>> 「בהזהב」 『צ"ל בהזב』 בפ"ג בזבין ‹מ"א› ישבו על הנסר על הספסל ועל הגשיש של מטה ועל הכלונס בזמן שהן מחגירין.
+H2: פי' כשהספסל או הנסר או הגשיש או הכלונס יושבות מד' פיאות ע"ג קרקע ואינן מטרפין ולא מתנענעין ולא מתנדנדין הן כהונן ואינן מחגירין וכשהן מתנדנדין שמן מחגירין כאדם חיגר שאינו יכול להניח שתי רגליו כאחת.
+H3: בפ"ק דחולין בגמ' חוץ ממגל קציר ‹י"ח רע"א› כדי שתחגור בה את הציפורן.
+H4: פי' חגירה מלשון פסח שהוא חִגֵר והוא כמו רגל המהלכת במישור כשמגעת בחריץ נחגרת.
+H5: וצריכה בדיקה אבשרא ואטופרא של אצבע ותלת רוחתא דסכינא שהן חידודה וצדדיה.
+H6: כבד פה וכבד לשון ‹שמות ד', י'› תר"י 『א'』 חגר פום וחגר ממלל.
+H7: ערל שפתים ‹שם ו', י"ב ופ' ל'› תרג' 『ירושלי'』 חגר ממלל.
+H8: — (א"ב תרג' עור או פסח ‹ויקרא כ"א, י"ח› עור או חגיר).
+
+E1: *Ḥagar*: In [the mishnah] "*Ha-zav*" [Kohut's correction; Nathan's text: *ba-hazahav*], in the third chapter of Zavim [Mishnah Zavim 3:1]: "If they sat on a plank, on a bench, on the frame of a bed, or on a pole, when they are *meḥagirin* (limping)."
+E2: Explanation: when the bench or the plank or the frame or the pole rests on [its] four corners on the ground, and they do not shake nor move nor sway, they are as is proper and are not *meḥagirin*; and when they sway, their name is *meḥagirin*, like a lame (*ḥiger*) man who cannot set his two feet down together.
+E3: In the first chapter of Ḥullin, in the Gemara on "except for a reaping sickle" [Ḥullin 18a]: "enough that the fingernail catches (*she-taḥgor*) on it."
+E4: Explanation: *ḥagirah* is from the word *pisseaḥ* (lame), that is *ḥiger*; and it is like a foot walking on level ground: when it comes to a groove, it is caught (*neḥgeret*).
+E5: And [the knife] needs examination on the flesh and on the nail of the finger, and on the three sides of the knife, which are its edge and its sides.
+E6: "Heavy of mouth and heavy of tongue" [Exod 4:10]: the Targum Yerushalmi [Kohut adds: the first; Pseudo-Jonathan]: "lame of mouth and lame of speech."
+E7: "Of uncircumcised lips" [Exod 6:12 and 6:30]: the Targum [Kohut adds: Yerushalmi]: "lame of speech" ⚠5.
+E8: (Benjamin [Mussafia] adds: The Targum of "blind or lame" [Lev 21:18]: "blind or *ḥagir*.")
+
+======== u16  (1 H, 1 E)
+H1: <<חגר>> בפ' עושין פסין ‹עירובין כ"ב סע"ב› ולשאר עושין לה חגירה גבוה י' טפחים.
+
+E1: *Ḥagirah*: In chapter *Osin passin* [Eruvin 22b]: "And for the rest, one makes for it a *ḥagirah* (enclosure) ten handbreadths high" ⚠6.
+
+======== u17  (3 H, 7 E)
+H1: <<חַד>> בר"ג דבכורות ‹ג'.› ובפ' השולח גט בגמ' המוכר עבדו ‹גיטין מ"ד.› שאני עבד דלא הדר ליה על כן לא קנסינן ליה כולא האי.
+H2: בהמה מאי טעמא דהדרה ליה ויבא הנאה לידו לקנסיה וי"א דהיינו טפי חד אחד כנגד הקרן שיחזור בידו וישלם הקנס.
+H3: בפ' תפלת השחר בגמ' ושל מוספין כל היום ‹ברכות כ"ח סע"א› חדא היא לך או חדת היא לך פי' רב האי שמועה זו שאמרתי לך אחת היא לך שלא שמעת אותה אלא פעם אחת ממני או מחודשת היא לך דשמעת קמי השתא והשתא איחדת לך בה טעמא א"ל חדתא לי דקמי השתא הוו אמרי לה כר' אלעזר והשתא כר' יוחנן.
+
+E1: *Ḥad*: At the beginning of the Gemara of Bekhorot [Bekhorot 3a], and in chapter *Ha-sholeaḥ get*, in the Gemara on "One who sells his slave" [Gittin 44a]: "A slave is different, for he does not come back to him; therefore we do not fine him so much.
+E2: A beast — what is the reason?
+E3: Because it comes back to him and benefit comes to his hand, let us fine him."
+E4: And some say that this is "more by one (*ḥad*)": one corresponding to the principal, which comes back into his hand, and he pays the fine.
+E5: In chapter *Tefillat ha-shaḥar*, in the Gemara on "and the additional [prayer] all day" [Berakhot 28a]: "Is it one (*ḥada*) to you, or is it new (*ḥadat*) to you?"
+E6: Rav Hai explained: this tradition that I told you, is it one to you, that you heard it only one time from me, or is it new to you, that you heard it before now, and now a reason for it has been made new to you?
+E7: "He said to him: It is new to me, for before now they said it according to Rabbi El'azar, and now according to Rabbi Yoḥanan."
+
+======== u18  (15 H, 14 E)
+H1: <<חד>> בפ' במה מדליקין בגמ' על ג' עבירות נשים מתות ‹שבת ל"ב.› נפל תורא חדדו סכיני.
+H2: ובמגילת איכה זכרה ירושלים .
+H3: . בנפל עמה ביד צר ואין עוזר לה ‹איכ' א', ז'› רבנן דתמן אמרי נפל תורא חדדין סכינוי.
+H4: ס"א מחרפין סכינוי רבנן דהכא אמרי נפל תורא סגין טבחוי.
+H5: בגמ' דפ' במה אשה ‹שבת ס"ג.› שני ת"ח המחדדין זה את זה בהלכה.
+H6: בר"ג דחולין ‹ח'.› חידודה קודם ללבונה.
+H7: ובגמ' דהשוחט בתוך המטבעת ‹שם י"ח:› ריש לקיש אכשר בחודא דכובעא.
+H8: פי' בחידוד הגולגולת שהיא למעלה מטבעת הגדולה.
+H9: בפ' אלו טרפות בגמ' סימני העוף ‹שם ס"ד.› שני ראשיה חדין שני ראשיה כדין ודאי טמאה.
+H10: בפ"ב בכלים ‹מ"ה› כסוי האלפס בזמן שהוא נקוב ויש לו חדוד טהור פי' שיוצא מן הכלי כמין קנה שיצאו ממנו המים ואעפ"י שאין ראיה לדבר זכר לדבר תחתיו חדודי חרש ‹איוב מ"א, כ"א›.
+H11: פ"ד בכלי' ‹מ"א› החרש שאינו יכול לעמוד מפני אזנו או שהיה בו חידוד והחידוד מכריעו טהור.
+H12: פי' אם הכלי חד מתחתיו אינו יכול לישב כמין כן ואם יש לו אזן גדול מונעו לעמוד.
+H13: בחלק בענין סנחריב ‹סנהד' צ"ד.› ויחד יתרו אמר רב שהעביר חרב חדה על בשרו כלומ' מל עצמו ושמואל אמר שנעשה בשרו חידודין חידודין.
+H14: פי' שהרעיש עצמו ונעשה קמטין מרוב צער שטבעו מצרים.
+H15: מענן ומנחש ‹דברי' י"ח, י'› אל מעננים דשופטים ‹שם פסוק י"ד›, לא תעוננו ‹ויקרי' י"ט, כ"ו› תרג' ירו' 『א'』 חדודי עיינין.
+
+E1: *Ḥad*: In chapter *Ba-meh madlikin*, in the Gemara on "For three transgressions women die" [Shabbat 32a]: "The ox has fallen — sharpen (*ḥaddedu*) the knives."
+E2: And in the Scroll of Lamentations, on "Jerusalem remembers . . . when her people fell into the hand of the foe, and none helped her" [Lam 1:7; Lamentations Rabbah 1:34]: "The Sages there say: The ox has fallen — they sharpen (*meḥaddedin*) its knives" — another version: they whet its knives — "the Sages here say: The ox has fallen — its slaughterers are many" ⚠7.
+E3: In the Gemara of chapter *Ba-meh ishah* [Shabbat 63a]: "Two scholars who sharpen (*ha-meḥaddedin*) one another in halakhah."
+E4: At the beginning of the Gemara of Ḥullin [Ḥullin 8a]: "Its sharpening (*ḥidudah*) comes before its whitening [in the fire]."
+E5: And in the Gemara of [chapter] *Ha-shoḥet be-tokh ha-tabba'at* [Ḥullin 18b]: "Resh Lakish declared fit [a slaughtering] at the point (*ḥuda*) of the skull."
+E6: Explanation: at the point of the skull, which is above the great ring.
+E7: In chapter *Elu terefot*, in the Gemara on "the signs of a bird" [Ḥullin 64a]: "[If] its two ends are pointed (*ḥaddin*), [or] its two ends are round, it is certainly impure."
+E8: In the second chapter of Kelim [Mishnah Kelim 2:5]: "The lid of a pot, when it is pierced and has a spout (*ḥidud*), is pure."
+E9: Explanation: that a kind of tube comes out of the vessel, through which the water goes out; and although there is no proof of the matter, there is a hint of the matter: "Sharp (*ḥadudei*) potsherds are under it" [Job 41:22].
+E10: The fourth chapter of Kelim [Mishnah Kelim 4:1]: "A potsherd that cannot stand because of its handle, or that had a point (*ḥidud*) and the point tips it over, is pure."
+E11: Explanation: if the vessel is sharp underneath, it cannot sit likewise ⚠8; and if it has a large handle, [this] prevents it from standing.
+E12: In *Ḥelek*, in the matter of Sennacherib [Sanhedrin 94a]: "'And Jethro rejoiced (*va-yiḥad*)' [Exod 18:9]: Rav said: that he passed a sharp (*ḥaddah*) sword over his flesh" — that is to say, he circumcised himself — "and Shemuel said: that his flesh became bumps (*ḥidudin*), bumps."
+E13: Explanation: that he trembled and became wrinkles from much grief, that the Egyptians had drowned.
+E14: "A soothsayer (*me'onen*) or an augur" [Deut 18:10]; "to soothsayers" in *Shofetim* [Deut 18:14]; "you shall not practise soothsaying (*te'onenu*)" [Lev 19:26]: the Targum Yerushalmi [Kohut adds: the first; Pseudo-Jonathan]: *ḥadudei einin* (sharp of eyes) ⚠9.
+
+======== u19  (2 H, 3 E)
+H1: <<חד>> בביצה בר"ג דפ' יו"ט ‹ט"ו:› חדות ה' היא מעוזכם ‹נחמי' ח', י'› אמר הקב"ה לישראל לוו עלי ושמחו היום וקיימו מצות חדוה דכתיב ‹דברי' ט"ז, י"ד› ושמחת בחגך והאמינו שאני מזמן לכם ברכה שתפרעו.
+H2: ובס"ג דפ' י' יוחסין ‹קידושי' פ"א רע"ב› א"ל מאן את א"ל אנא חדוותא דהדרי מיומא.
+
+E1: *Ḥad*: In Beitzah, at the beginning of the Gemara of chapter *Yom tov* [Beitzah 15b]: "'The joy (*ḥedvat*) of the Lord is your strength' [Neh 8:10]: The Holy One, blessed be He, said to Israel: Borrow on My account, and rejoice today, and fulfil the commandment of joy (*ḥedvah*), as it is written: 'And you shall rejoice in your festival' [Deut 16:14]; and believe that I prepare for you a blessing, so that you may repay."
+E2: And at the end of the Gemara of chapter *Asarah yuḥasin* [Kiddushin 81b]: "He said to her: Who are you?
+E3: She said to him: I am Ḥedvata (Joy), who has come back from [her] day" ⚠10.

@@ -1,0 +1,272 @@
+# Part 14: the letter ח
+# Write the alignment to part-14.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 2 E)
+H1: <<חֵיל>> בפ' ואלו הן הנחנקין בגמ' זקן ממרא ‹סנהדר' פ"ח:› ובשבתות ובימים טובים יושבים למדרש הגדול שבחיל.
+H2: ובפ"ק דכלי' ‹מ"ח› הר הבית מקודש ממנו שאין זבים וזבות נדות ויולדות נכנסין לשם החיל מקודש ממנו שאין גוים וטמאי מתים נכנסין לשם, עזרת נשים מקודש ממנו וכו'.
+H3: פי' מקום מוקף חומה בין הר הבית לעזרת הנשים.
+
+E1: *Ḥel*: In chapter *Ve-elu hen ha-neḥenakin*, in the Gemara on "A rebellious elder" [Sanhedrin 88b]: "And on Sabbaths and festivals they sit at the great house of study that is in the *ḥel*."
+E2: And in the first chapter of Kelim [Mishnah Kelim 1:8]: "The Temple Mount is holier than it, for men and women with a flux, menstruants and women after childbirth do not enter there; the *ḥel* is holier than it, for gentiles and those impure through the dead do not enter there; the Court of the Women is holier than it," etc. Explanation: a place surrounded by a wall, between the Temple Mount and the Court of the Women.
+
+======== u2  (1 H, 1 E)
+H1: ☞ <<חָיָס>> תרג' זבח פסח ‹שמות י"ב, כ"ז› דבח חיס, ומשואת רשעים ‹משלי ג', כ"ה› תרג' ומן חיסא דרשיעי; במקצת נוסחאות כתיב חיפא, וכן תרג' ושטף אף ‹שם כ"ז, ד'› עיי"ע חף.
+
+E1: (Mussafia's entry) *Ḥayas*: "The sacrifice of the Passover" [Exod 12:27]: the Targum renders *devaḥ ḥayis* [Onkelos]; and "the destruction of the wicked" [Prov 3:25]: the Targum renders *u-min ḥisa de-rashi'ei*; in some copies *ḥifa* is written; and so the Targum renders "and the flood of anger" [Prov 27:4] [*ḥifa*]; see the entry *Ḥaf*.
+
+======== u3  (2 H, 2 E)
+H1: <<חַיָּתָא>> עיי' בריש ערך פע.
+H2: — (א"ב משנת יומ' פ' בתרא ‹פ"ח מ"א דע"ג: ודע"ח סע"ב› והחיה תנעול את הסנדל. פי' יולדת אבל בלש' ארמי חייתה מילדת והיא נקראת בל' משנ' חכמה, תרג' ותאמר לה המילדת ‹בראשית ל"ה, י"ז› ואמרת לה חייתא).
+
+E1: *Ḥayyata*: See the beginning of the entry *Pa*.
+E2: (Benjamin [Mussafia] adds: The Mishnah of Yoma, the last chapter [Mishnah Yoma 8:1; Yoma 73b and 78b]: "and the *ḥayah* may wear the sandal." Explanation: a woman after childbirth; but in Aramaic *ḥayyeta* is a midwife, and in the language of the Mishnah she is called *ḥakhamah*. The Targum renders "and the midwife said to her" [Gen 35:17] as *ve-amrat lah ḥayyeta* [Pseudo-Jonathan].)
+
+======== u4  (3 H, 4 E)
+H1: <<חַךְ>> בס"ג דפ' מרובה ‹ב"ק פ"א רע"ב› ומחכין בימא של טבריא.
+H2: פי' שהיו כל השבטים צדין מימא של טבריא בחכין כדכתיב ‹ישעיה י"ט, ח'› כל משליכי ביאור חכה אבל לא ברשת.
+H3: בפ' אלו הן הנשרפין בגמ' מי שלקה ‹סנהדרי פ"א:› כדגים הנאחזים במצודה רעה ‹קהלת ט', י"ב› מאי מצודה רעה . . חכה.
+
+E1: *Ḥakh*: At the end of the Gemara of chapter *Merubbeh* [Bava Kamma 81b]: "and they fish with hooks (*meḥakkin*) in the Sea of Tiberias."
+E2: Explanation: that all the tribes would fish in the Sea of Tiberias with hooks (*ḥakkin*), as it is written, "all those who cast a hook (*ḥakkah*) into the Nile" [Isa 19:8], but not with a net.
+E3: In chapter *Elu hen ha-nisrafin*, in the Gemara on "One who was flogged" [Sanhedrin 81b]: "'Like fish that are caught in an evil net' [Eccl 9:12].
+E4: What is 'an evil net'? … A hook."
+
+======== u5  (5 H, 4 E)
+H1: <<חָךְ>> בס"ג דפ"ק דסנהדרין ‹י"ז:› מחייכו עלה במערבא ר' יוסי ב"ר חנינא.
+H2: בסוף הלכה קמא דפ' הדר עם הנכרי ‹עירובין ס"ח:› כי היכי דלא ליהוו מילי דרבנן כחוכא וטלולא.
+H3: בויק"ר בריש אחרי מות ‹פ"כ› ובפסיקתא דאחרי מות ‹צד קס"ט:› לשחוק אמרתי מהולל ‹קהלת ב', ב'› הן דחוכא מערבב מאי חדותא עבדא.
+H4: ס"א הן דגוחכא מערבב וכו'.
+H5: — (א"ב תרג' בשחוק שמשון ‹שופטים ט"ז, כ"ז› בחוכא דשמשון).
+
+E1: *Ḥakh*: At the end of the Gemara of the first chapter of Sanhedrin [Sanhedrin 17b]: "'They laugh at it (*meḥaykhu*) in the West': [this is] Rabbi Yose son of Rabbi Ḥanina."
+E2: At the end of the first halakhah of chapter *Ha-dar im ha-nokhri* [Eruvin 68b]: "so that the words of the Rabbis should not become a laughing-stock (*ḥukha*) and a mockery."
+E3: In Leviticus Rabbah, at the beginning of *Aḥarei mot* [Leviticus Rabbah 20:3], and in the Pesikta of *Aḥarei mot* [Pesikta de-Rav Kahana 26:2; ed. Buber 169b]: "'I said of laughter, it is mad' [Eccl 2:2]: if laughter (*ḥukha*) is confused, what does joy accomplish?"
+E4: Another version: "if laughter (*guḥkha*) is confused," etc. (Benjamin [Mussafia] adds: The Targum renders "at the sport of Samson" [Judg 16:27] as *be-ḥukha de-Shimshon*.)
+
+======== u6  (2 H, 2 E)
+H1: <<חַךְ>> בריש נדרים ‹פ"א מ"א› ר"ע חוכך בזה להחמיר.
+H2: פי' מקוה להחמיר ואוסר אבל לא מחמיר ממש לחייבו מלקות.
+
+E1: *Ḥakh*: At the beginning of Nedarim [Mishnah Nedarim 1:1]: "Rabbi Akiva was inclined (*ḥokhekh*) in this to be strict."
+E2: Explanation: he hopes to be strict and forbids it, but he is not really strict so as to make him liable to flogging.
+
+======== u7  (1 H, 2 E)
+H1: <<חֵךְ>> בילמדנו פ' קדושים תהיו ‹בתנח' ל"י› חכו ממתקים ‹שה"ש ה', ט"ז› אין חיך מתוק משל הקב"ה שהוא מצוה את ישראל להנאתן ולטובתן ונותן להן שכר עליהן כיצד מזהיר לישראל שלא יאכלו שקצים ורמשים וכן הדם שהוא מאכל לכלבים וכן נבלות וטרפות וכו'.
+
+E1: *Ḥekh*: In Yelamdenu, the section *Kedoshim tihyu* [Kohut: not in the Tanḥuma; Midrash Yelamdenu (Otzar Midrashim) 45, on Lev 20:2; cf. Yalkut Shimoni on the Torah 891]: "'His mouth (*ḥikko*) is most sweet' [Song 5:16]: there is no mouth (*ḥekh*) sweeter than that of the Holy One, blessed be He, who commands Israel for their benefit and for their good, and gives them reward for them.
+E2: How? He warns Israel not to eat creeping things and crawling things, and likewise the blood, which is food for dogs, and likewise carcasses and torn animals," etc.
+
+======== u8  (5 H, 5 E)
+H1: <<חֹךְ>> בס"ג דפ"ק דתעניות ‹י"ד.› ובפרק מרובה בגמ' אין מגדלין ‹ב"ק פ':› ושאר מיני פורעניות המתרגשות ובאות לעולם כגון החוך והגוב זבוב וצרעה.
+H2: ס"א כגון חיכוך וחגב.
+H3: פי' חיכוך שמחכך אותו.
+H4: בגמ' דפרק שני נזירים ‹נזיר נ"ט סע"א› בעא מיניה רב מר' חייא נזיר מהו בחיכוך.
+H5: פי' נזיר מהו לחוך עצמו אגב כשיתחכך משיר השיער.
+
+E1: *Ḥokh*: At the end of the Gemara of the first chapter of Ta'anit [Ta'anit 14a], and in chapter *Merubbeh*, in the Gemara on "One may not raise" [Bava Kamma 80b]: "and other kinds of calamities that come and befall the world, such as *ḥokh* and *gov*, fly and hornet."
+E2: Another version: "such as itch (*ḥikkukh*) and locust."
+E3: Explanation: *ḥikkukh*, which makes one scratch.
+E4: In the Gemara of chapter *Shenei nezirim* [Nazir 59a]: "Rav asked Rabbi Ḥiyya: May a nazirite scratch (*be-ḥikkukh*)?"
+E5: Explanation: may a nazirite scratch himself, since when he scratches he makes hair fall out?
+
+======== u9  (10 H, 13 E)
+H1: <<חָכָם>> בס"ג דפ' האומר התקבל גט ‹גיטין ס"ז.› ר' יהודה חכם לכשירצה.
+H2: פי' לכשיפתח שפתיו הוא ראש המדברים ‹עיין ברכות ס"ג: שבת ל"ג: מנחות ק"ג:›.
+H3: בפרק הרואה בגמרא מקום שנעקרה ממנו ע"ז ‹ברכות נ"ח. וכ"ה בתוספתא ברכות פ"ו ובמדר"ר פכ"א› הרואה אוכלוסי ישראל אומר ברוך חכם הרזים לפי שאין דעתם דומה זו לזו ואין פרצופותיהן דומין זה לזה.
+H4: בפ' תינוקת בגמ' הזב והזבה ‹נדה ע':› מתים שעתידין לחיות צריכין הזאה ג' וז' או לא אמר להן לכשיחיו נחכם להן א"ד אמר להן לכשיחיו משה רבינו יחיה עמהן.
+H5: בחלומות דמגילת איכה ‹פ' רבתי ד"ה תר כותאי› ההוא גברא חכים אימיה.
+H6: והאדם ידע את חוה אשתו ‹בראשית ד', א'› תרג' ירו' 『א'』 ואדם חכים ית חוה.
+H7: ונדעה אותם ‹שם י"ט, ה'› תר"י 『א'』 「ונחכים」 『צ"ל ונחכם』.
+H8: ולא הכירו ‹שם כ"ז, כ"ג› ולא חכים.
+H9: הכר נא ‹שם ל"ח, כ"ה› חכים כען.
+H10: ויצר אמר ליצרו לא הבין ‹ישעי' כ"ט, ט"ז› תרג' ולא חכימת לי.
+
+E1: *Ḥakham*: At the end of the Gemara of chapter *Ha-omer hitkabbel get* [Gittin 67a]: "Rabbi Judah is wise (*ḥakham*) when he wishes."
+E2: Explanation: when he opens his lips he is the head of the speakers [Kohut: see Berakhot 63b; Shabbat 33b; Menaḥot 103b].
+E3: In chapter *Ha-ro'eh*, in the Gemara on "A place from which idolatry was uprooted" [Berakhot 58a; Kohut: so also in the Tosefta, Berakhot 6 [Tosefta Berakhot 6:2], and in Numbers Rabbah 21 [Numbers Rabbah 21:2]]: "One who sees crowds of Israel says: Blessed is He who knows (*ḥakham*) the secrets, for their minds are not like one another and their faces are not like one another."
+E4: In chapter *Tinoket*, in the Gemara on "The man with a flux and the woman with a flux" [Niddah 70b]: "The dead who will come to life in the future: do they need sprinkling on the third and the seventh day, or not?
+E5: He said to them: When they come to life, we shall consider (*neḥakkem*) it for them.
+E6: Another version: He said to them: When they come to life, Moses our teacher will come to life with them."
+E7: In the dreams of the Scroll of Lamentations [Lamentations Rabbah 1:14; Kohut: the long section, at the words *tar kuta'ei*]: "That man knew (*ḥakkim*) his mother."
+E8: "And the man knew Eve his wife" [Gen 4:1]: the Targum Yerushalmi [Kohut adds: I] renders *ve-Adam ḥakkim yat Ḥavah*.
+E9: "That we may know them" [Gen 19:5]: the Targum Yerushalmi [Kohut adds: I] renders *ve-neḥakkim* [Kohut: read *ve-neḥakkem*].
+E10: "And he did not recognize him" [Gen 27:23]: *ve-la ḥakkim*.
+E11: "Recognize, pray" [Gen 38:25]: *ḥakkim ke'an* [Fragment Targum 38:26].
+E12: "Or shall the thing formed say of him that formed it, He has no understanding?"
+E13: [Isa 29:16]: the Targum renders *ve-la ḥakkimta li*.
+
+======== u10  (6 H, 9 E)
+H1: <<חַכָן>> בר"ג דפ' מי שמתו ‹ברכות י"ט.› ובס"ג דפ' הזהב ‹ב"מ נ"ט רע"ב› דתנן בפ"ה בכלים ‹מ"י› וזה תנורו של חכנאי ס"א של עכנאי.
+H2: פי' בגמ' הזהב ‹ב"מ שם› שהקיפוהו תשובות כעכנא שהוא מין נחש ומקפת ראשה לזנבה.
+H3: פי' חתכו לתנור חליות ונתן חול בין חוליא לחוליא כדי שלא תדבק חוליא עם חברתה ויחלים התנור ר' אליעזר מטהר כלומר מאחר שהחול בין חוליא לחוליא אינן מדובקת לעולם ורואין אותן כאלו מפורדות הן ואינו תנור כלל וחכמים מטמאין קסברי השתא מיהת תנור הוא וכלי הוא דהא לא איפרדו חליותיו ומשמש כדרכו וזהו תנורו של עכנאי.
+H4: — ובפסיקתא דכי תשא ‹י"ג:› חסד של אוה"ע עושין הוא להן 「כאריסה」 『צ"ל כאירסה』 של חכינה.
+H5: פי' ארס של נחש ובלעז וינינ"ו ובל' ישמעאל אלסם.
+H6: — (א"ב פי' הכינא בל"י מין נחש אשר מבשרו נעשה תרייקי).
+
+E1: *Ḥakhan*: At the beginning of the Gemara of chapter *Mi she-metu* [Berakhot 19a] and at the end of the Gemara of chapter *Ha-zahav* [Bava Metzia 59b], on what we learnt in the fifth chapter of Kelim [Mishnah Kelim 5:10]: "And this is the oven of *Ḥakhnai*"; another version: "of *Akhnai*."
+E2: It is explained in the Gemara of *Ha-zahav* [Bava Metzia 59b]: that they surrounded it with objections like an *akhna*, which is a kind of snake that encircles, its head to its tail.
+E3: Explanation: he cut the oven into rings and put sand between ring and ring, so that one ring should not stick to the next and the oven become one solid piece (*ve-yaḥlim*).
+E4: Rabbi Eliezer declares it pure, that is to say: since the sand is between ring and ring, they are never stuck together, and we regard them as if they were separate, and it is not an oven at all.
+E5: And the Sages declare it impure: they hold that at present it is in any case an oven and it is a vessel, for its rings have not come apart, and it serves in its usual way.
+E6: And this is the oven of *Akhnai*.
+E7: — And in the Pesikta of *Ki tissa* [Pesikta de-Rav Kahana 2:5; ed. Buber 13b]: "the kindness that the nations of the world do is to them like the venom (*ka-arisah*) [Kohut: read *ka-irsah*] of the *ḥakhinah*."
+E8: Explanation: the venom of a snake; in the vernacular [Italian] *venino* [Kohut: *veneno*, poison], and in Arabic *al-samm*.
+E9: (Benjamin [Mussafia] adds: Explanation: *ekhina* in Greek is a kind of snake from whose flesh theriac is made.)
+
+======== u11  (3 H, 3 E)
+H1: <<חכן>> ולחם עצלות לא תאכל ‹משלי ל"א, כ"ז› ולחמא חכיננית לא אכלה.
+H2: דברי נרגן כמתלהמים ‹שם י"ח, ח'› תרג' מילוי דחכיננא מראכנן ליה.
+H3: אמר עצל ארי בחוץ ‹שם כ"ב, י"ג› תרג' אמר עטלא בחכיננותיה אריא אית לברא.
+
+E1: *Ḥakhan*: "And she does not eat the bread of idleness" [Prov 31:27]: *ve-laḥma ḥakhinanit la akhla* [the Targum on disk reads *ḥakhinanut*].
+E2: "The words of a whisperer are like dainty morsels" [Prov 18:8]: the Targum renders *milloi de-ḥakhinana markhenan leih* [the Targum on disk reads *de-shigusha*].
+E3: "The sluggard says, There is a lion outside" [Prov 22:13]: the Targum renders *amar atla be-ḥakhinanuteih arya it le-vara*.
+
+======== u12  (6 H, 14 E)
+H1: <<חָכַר>> בפ"ו בדמאי ‹מ"ב› החוכר שדה מן הנכרי מעשר ונותן לו ר' יהודה אומר אף המקבל שדה אבותיו מן הגוי מעשר ונותן לו.
+H2: ובפ"ט בב"מ ‹ק"ג סע"ב› יבש המעיין נקצץ האילן אינו מנכה לו מחכירו.
+H3: פי' ארים הנוטע שדה חברו ויש לו 「חציה חוכר」 『צ"ל יציאה נקרא חוכר』 כמפורש בסוף גמר' דהשואל ‹שם ק"א.› בין עבדא ארעא בין לא עבדא ארעא חוכר נותן לבעל הקרקע כך וכך פירות קצובין וכן השוכר אלא שהשוכר פוסק עליה מעות והחוכר בפירות וכל מה שעושה השדה בין רב למעט הכל לחוכר ולשוכר דתניא בהדיא 『תוספתא רפ"ו』 במסכת דמאי מה בין שוכר לחוכר השוכר במעות והחוכר בפירות.
+H4: אבל המקבל אינו כן אלא המקבל שדה לזרוע ולקצור ולהעמיד כרי בעל הקרקע נוטל חלקו מן הפירות כפי תנאו רובע או חומש.
+H5: בפ' איזה נשך בגמ' דסמוך אין מושיבין ‹ב"מ ס"ח.› אמר רבא לית הלכתא 『לא』 כטרשי פפונאי.
+H6: פי' הוא טרשא דרב פפא המפורש למעלה בגמ' ואם לגורן ‹שם ס"ה.› ולא 「כטרשי」 『צ"ל כשטרי』 דמחוזנאי דזקפי לרווחא אקרנא כגון אדם שנותן לחברו קרן ק' זוז וא"ל עסקא זה יעלה בה רווח כ' זוז וכתב עליה שקבלתי מפלוני ק"כ זוזי להתעסק בסחורה מי יימא דליהוי רווחא, ולא כחכירי נרשאי דכתבי הכי משכן פלוני ארעא לפלוני והדר חכרה מיניה אימת קניא דאיקניא ליה והאידנא דכתבי הכי וקנינא מיניה ושהינן כמה עידנין והדר חכרה מיניה שפיר דמי ולאו מילתא היא.
+
+E1: *Ḥakhar*: In the sixth chapter of Demai [Mishnah Demai 6:2]: "One who leases (*ha-ḥokher*) a field from a gentile tithes and gives to him.
+E2: Rabbi Judah says: Also one who receives his ancestral field from a gentile tithes and gives to him."
+E3: And in the ninth chapter of Bava Metzia [Bava Metzia 103b]: "If the spring dried up or the tree was cut down, he does not deduct from his rent (*ḥakhiro*)."
+E4: Explanation: a tenant (*aris*) who plants his fellow's field and has "half of it: a *ḥokher*" [Kohut: read "an outlay (*yetzi'ah*); he is called a *ḥokher*"] ⚠1, as it is explained at the end of the Gemara of *Ha-sho'el* [Kohut: Bava Metzia 101a; the words are not found in the Bavli on disk]: "whether the land produces or the land does not produce," the *ḥokher* gives the owner of the land such-and-such fixed produce; and so the *sokher*, except that the *sokher* agrees on money for it and the *ḥokher* on produce; and all that the field yields, whether much or little, is all the *ḥokher*'s and the *sokher*'s; as it is taught explicitly in the tractate Demai [Kohut adds: Tosefta, beginning of chapter 6; Tosefta Demai 6:2]: "What is the difference between a *sokher* and a *ḥokher*?
+E5: The *sokher* pays in money and the *ḥokher* in produce."
+E6: But the *mekabbel* is not so; rather the *mekabbel* receives a field to sow, to reap and to make a heap, and the owner of the land takes his share of the produce according to his condition, a quarter or a fifth.
+E7: In chapter *Eizehu neshekh*, in the Gemara on [the Mishnah] next to "One may not set up" [Bava Metzia 68a]: "Rava said: The law is [Kohut adds: not] according to the *tarshei* of the Papuneans."
+E8: Explanation: this is the *tarsha* of Rav Papa explained above, in the Gemara on "And if for the threshing-floor" [Bava Metzia 65a].
+E9: "And not according to the *tarshei* [Kohut: read 'the deeds'] of the people of Meḥoza, who add the profit onto the capital": for instance, a man who gives his fellow a capital of a hundred *zuz* and says to him: this business will bring a profit of twenty *zuz* by it, and he writes about it: I have received from so-and-so a hundred and twenty *zuz* to trade with in merchandise.
+E10: Who says that there will be a profit?
+E11: "And not according to the leases (*ḥakhirei*) of the people of Neresh, who write thus: So-and-so pledged land to so-and-so, and then leased it (*ḥakhrah*) back from him."
+E12: When did he acquire it, that it should be acquired by him?
+E13: But now that they write thus: "and we acquired it from him and waited some time, and then he leased it back from him," it is permitted.
+E14: But this is nothing.
+
+======== u13  (2 H, 2 E)
+H1: ☞ <<חכר>> תרג' דרך רשעים באפלה ‹משלי ד', י"ט› וארחא דרשיעי חכירא.
+H2: בעל הערוך גרס הבירא ע"ש.
+
+E1: (Mussafia's entry) *Ḥakhar*: The Targum renders "The way of the wicked is as darkness" [Prov 4:19] as *ve-orḥa de-rashi'ei ḥakhira*.
+E2: The author of the *Arukh* reads *ḥavira*; see there.
+
+======== u14  (1 H, 5 E)
+H1: <<חכשרת>> בפ"ק דתעניות בסוף הלכה עד מתי שואלין ‹י'.› ר' אליעזר אומ' מתמתקין הן בעבים מנא ליה דכי אתא רב יצחק בר יוסף אמ' כתיב ‹תהלים י"ח, י"ב› חשכת מים וכתיב ‹ש"ב כ"ב, י"ב› חשרת מים שקיל כ"ף ושדי אר"ש קרי בה חכשרת כלומ' נכשרין ומתמתקין.
+
+E1: *Ḥakhsharat*: In the first chapter of Ta'anit, at the end of the halakhah "Until when does one ask" [Ta'anit 10a]: "Rabbi Eliezer says: they become sweet in the clouds.
+E2: From where does he learn it?
+E3: For when Rav Isaac son of Joseph came, he said: It is written, 'darkness (*ḥeshkhat*) of waters' [Ps 18:12], and it is written, 'gathering (*ḥashrat*) of waters' [2 Sam 22:12].
+E4: Take the *kaf* and put it beside the *resh*, and read it *ḥakhsharat*."
+E5: That is to say: they become fit (*nikhsharin*) and become sweet.
+
+======== u15  (13 H, 15 E)
+H1: <<חַל>> בפ"ק דשביעית ‹מ"ח› עד אימתי נקראו נטיעות ר' אלעזר בן עזריה אומ' עד שיחילו.
+H2: ירוש' ‹ספ"א דשביעית דל"ג ע"ג› מאי עד שיחילו עד שיפדו או שיעשו חולין מאליהן.
+H3: פי' עד שיפדו עד שנה רביעית דבני פדיה נינהו או עד שיעשו חולין מאליהן דהיינו שנה חמישית דאינן קדש השיב רבה בר יעקב כן היא מתניתא עד שיעשו חולין מאליהן.
+H4: בסוף דמאי ‹פ"ז מ"ד וש"נ› תשעה מעשר שני ומיחל ושותה.
+H5: בפ' בכל מערבין בגמ' ר' יהודה אומ' אם היה ‹עירובין ל"ז.›, ובפ' הוציאו לו בגמ' יצא ‹יומא נ"ו.› ובפ"ק דחולין ‹י"ד.› דתניא בסוף תוספתא דמאי ומיחל ושותה דברי ר"מ, ס"א מתחיל ושותה מיד.
+H6: פי' הלוקח יין מבין הכותים אומר ב' לוגין שאני עתיד להפריש תרומה הרי הן בתחתית הנוד וכן המעשר אחריהן והוא כגון נוד שיש בו ק' לוגין יין והוא בדרך ואין אצלו כלי אחר ושאר יין שבנוד חולין.
+H7: ורב האי פי' מוהל ושותה כמו ‹ישעי' א', כ"ב› סבאך מהול במים.
+H8: פי' לכשיבקע הנוד בערך בקע 『ג'』 —.
+H9: בר"פ כל שעה ‹פסחים כ"ב.› אותה אתה משליך לכלב ואי אתה משליך חולין שנשחטו בעזרה ור' יהודה אומר חולין שנשחטו בעזרה לאו דאורייתא.
+H10: בס"ג דפ' כשם שהמים בודקין ‹סוטה ל':› והכא בחולין הטבולין בחלה כחלה דמו קא מפלגי וכו'.
+H11: ובפ"ק דנדה בגמ' כיצד דיה שעתה ‹נדה ו':› עד שלא גילגלה העיסה כטומאת חולין נגהו ומותר לגרום טומאה לחולין שבארץ ישראל ושנילגלה תיעשה בטהרה חולין הטבולין לחלה כחלה דמו ואסור לגרום טומאה לחלה.
+H12: בר"ג דפ' כיצד העדים נעשים זוממין ‹מכות ב'.› המחלל אינו מתחלל הבא לחלל ולא חילל אינו דין שלא יתחלל.
+H13: פי' כה"ג שבא על אלמנה וחיללה הוא אינו מתחלל העד שבא לחלל והעיד עליו שהוא בן גרושה ונתכוון לחללו ולא חיללו אינו דין שלא יתחלל.
+
+E1: *Ḥal*: In the first chapter of Shevi'it [Mishnah Shevi'it 1:8]: "Until when are they called saplings?
+E2: Rabbi Eleazar son of Azariah says: until they become profane (*yeḥillu*)."
+E3: The Yerushalmi [Yerushalmi Shevi'it 1:6; Kohut: end of chapter 1, 33c]: "What is 'until they become profane'?
+E4: Until they are redeemed, or until they become profane of themselves."
+E5: Explanation: "until they are redeemed": until the fourth year, for they are subject to redemption; "or until they become profane of themselves": that is the fifth year, when they are not holy.
+E6: Rabbah son of Jacob answered: so is the Mishnah: until they become profane of themselves.
+E7: At the end of Demai [Mishnah Demai 7:4, and elsewhere]: "nine are second tithe; and he deconsecrates (*meḥel*) and drinks."
+E8: In chapter *Be-khol me'arvin*, in the Gemara on "Rabbi Judah says: If it was" [Eruvin 37a], and in chapter *Hotzi'u lo*, in the Gemara on "He went out" [Yoma 56a], and in the first chapter of Ḥullin [Ḥullin 14a], as it is taught at the end of the Tosefta of Demai [Tosefta Demai 8:5]: "and he deconsecrates and drinks: the words of Rabbi Meir"; another version: "he begins (*matḥil*) and drinks at once."
+E9: Explanation: one who buys wine from among the Samaritans says: two *log* that I will set aside as *terumah*, they are at the bottom of the skin, and so the tithe after them; and this is, for instance, a skin that holds a hundred *log* of wine, and he is on the road and has no other vessel with him, and the rest of the wine in the skin is profane.
+E10: And Rav Hai explained *mohel ve-shoteh*, like "your wine is mixed (*mahul*) with water" [Isa 1:22].
+E11: I have explained "when the skin bursts" in the entry *Baka* [Kohut adds: III].
+E12: At the beginning of chapter *Kol sha'ah* [Pesaḥim 22a]: "That you throw to the dog, and you do not throw profane animals that were slaughtered in the Temple court; and Rabbi Judah says: profane animals that were slaughtered in the Temple court are not forbidden by the Torah."
+E13: At the end of the Gemara of chapter *Ke-shem she-ha-mayim bodkin* [Sotah 30b]: "and here they differ about profane food prepared in the purity of *ḥallah*: whether it is like *ḥallah*," etc. And in the first chapter of Niddah, in the Gemara on "How is her time sufficient" [Niddah 6b]: "Before the dough is rolled, she deals with it in the impurity of profane food, and it is permitted to cause impurity to profane food in the Land of Israel; after it is rolled, it must be made in purity: profane food prepared for *ḥallah* is like *ḥallah*, and it is forbidden to cause impurity to *ḥallah*."
+E14: At the beginning of the Gemara of chapter *Keitzad ha-edim na'asim zomemin* [Makkot 2a]: "One who profanes (*ha-meḥallel*) is not profaned; one who came to profane and did not profane, is it not right that he should not be profaned?"
+E15: Explanation: a high priest who had relations with a widow and profaned her is himself not profaned; the witness who came to profane, and testified about him that he is the son of a divorced woman, and intended to profane him and did not profane him, is it not right that he should not be profaned?
+
+======== u16  (3 H, 3 E)
+H1: <<חָל>> בפ' המוציא יין ‹שבת פ':› זבל וחול דק .
+H2: . וחול גס. ובפ' כסוי הדם ‹חולין פ"ח.› ובפ' ערבי פסחי' בגמ' ואפי' ‹קי"ג.› אדחלא אכרעך זבינך זבון.
+H3: פי' בעוד אבק על רגליך קודם שתרחצם כשבאת מן הדרך זבינך זבון.
+
+E1: *Ḥal*: In chapter *Ha-motzi yayin* [Shabbat 80b]: "dung and fine sand (*ḥol*) … and coarse sand."
+E2: And in chapter *Kissui ha-dam* [Ḥullin 88a], and in chapter *Arvei Pesaḥim*, in the Gemara on "And even" [Pesaḥim 113a]: "While the sand (*ḥala*) is on your feet, sell what you have to sell."
+E3: Explanation: while the dust is on your feet, before you wash them, when you have come from the road, sell what you have to sell.
+
+======== u17  (4 H, 4 E)
+H1: <<חֹל>> בב"ר פ"כ ‹פי"ט ועיין מדר' שמואל פי"ב וילק' איוב רמז תתקי"ז› ותקח מפריו ותאכל ‹בראשית ג', ו'› הכל שמעו לה ואכלו חוץ מעוף אחד ושמו חול הה"ד ‹איוב כ"ט, י"ח› וכחול ארבה ימים.
+H2: אלף שנים הוא חי בסוף אלף שנים גופו כלה וכנפיו מתמרטים ומשתייר בו כביצה וחוזר ומגדל איברים וחי.
+H3: ובחלק בגמ' אנשי דור המבול ‹סנהדרין ק"ח:› יהא רעוא דתיקוש ותינוק ולא תמות היינו דאמר איוב ‹שם› ואומר עם קני אגוע וכחול ארבה ימים.
+H4: — (א"ב בנו"ג יהא רעוא דלא תמות).
+
+E1: *Ḥol*: In Genesis Rabbah, section 20 [Kohut: 19; Genesis Rabbah 19:5; and see Midrash Shmuel 12 and the Yalkut on Job, remez 917]: "'And she took of its fruit and ate' [Gen 3:6]: All listened to her and ate, except one bird, whose name is *ḥol*; this is what is written, 'and I shall multiply my days as the *ḥol*' [Job 29:18].
+E2: It lives a thousand years; at the end of a thousand years its body wastes away and its wings drop off, and there remains of it as much as an egg, and it grows limbs again and lives."
+E3: And in *Ḥelek*, in the Gemara on "The generation of the Flood" [Sanhedrin 108b]: "May it be [God's] will that you grow old and suckle and not die; this is what Job said, 'Then I said, I shall die with my nest, and I shall multiply my days as the *ḥol*' [Job 29:18]."
+E4: (Benjamin [Mussafia] adds: In our copies: "May it be [God's] will that you not die.")
+
+======== u18  (9 H, 11 E)
+H1: <<חָל>> בפ' שמנה שרצים בגמרא אבוברועה ‹שבת ק"ט:› ליתא אתרוגא חליתא.
+H2: ובפ"ק דמגילה בגמ' קראו את המגילה ‹ז':› אנא שדרי ליה חוליא איהו שדר לי חורפא.
+H3: ובס"ג דפ' אין מעמידין ‹ע"ז ל"ח:› בעו מניה מרב אסי הני אהיני שליקי דארמאי מאי חליי לא תבעי לך דודאי שרו מרירי לא תיבעי לך דודאי אסירי.
+H4: בס"ג דפרק השולח גט ‹גיטין מ"ז.› גמירי דיומא בתרא כל דבעי מינייהו עבדי ליה כי היכי דליחול אדמיה.
+H5: פי' כיון שעושין לו רצונו מתמתק דמו ויש להן בו טעם.
+H6: פ"א שימחול על דמו.
+H7: החדלתי את מתקי ‹שופטים ט', י"א› תרג' ית חליי.
+H8: מה מתוק מדבש ‹שם י"ד, י"ח› תרג' מה חלי מדבשא.
+H9: ותהי בפי כדבש למתוק ‹יחזקאל ג', ג'› תרגום כדבש חלי.
+
+E1: *Ḥal*: In chapter *Shemonah sheratzim*, in the Gemara on "*Avuv ro'eh*" [Shabbat 109b]: "Let him bring a sweet (*ḥalita*) citron."
+E2: And in the first chapter of Megillah, in the Gemara on "If they read the Megillah" [Megillah 7b]: "I sent him sweets (*ḥulya*), and he sent me spice."
+E3: And at the end of the Gemara of chapter *Ein ma'amidin* [Avodah Zarah 38b]: "They asked Rav Assi: These boiled dates of the Arameans, what is the law?
+E4: About the sweet (*ḥaleyi*) ones you need not ask, for certainly they are permitted; about the bitter ones you need not ask, for certainly they are forbidden."
+E5: At the end of the Gemara of chapter *Ha-sholeaḥ get* [Gittin 47a]: "We have a tradition that on the last day, whatever he asks of them they do for him, so that his blood may become sweet (*de-leḥul*)."
+E6: Explanation: since they do his will, his blood becomes sweet and they have a taste in it.
+E7: Another explanation: that he should forgive his blood.
+E8: "Shall I leave my sweetness" [Judg 9:11]: the Targum renders *yat ḥulyi*.
+E9: "What is sweeter than honey?"
+E10: [Judg 14:18]: the Targum renders *mah ḥali mi-devasha*.
+E11: "And it was in my mouth as honey for sweetness" [Ezek 3:3]: the Targum renders *ki-devash ḥali*.
+
+======== u19  (7 H, 10 E)
+H1: <<חל>> בסוף ביכורים ‹פ"ג מ"ג ומ"ד› החליל מכה לפניהם.
+H2: ובשואל אדם פכ"ג בשבת ‹שבת קנ"א.› גוי שהביא חלילין בשבת לא יספוד בהן ישראל.
+H3: פ"ה בסוכה ‹מ"א דף נ"א.› החליל חמשה וששה.
+H4: ובפרק השוכר את 「הפועלין」 『צ"ל האומנין』 ‹ב"מ פ"ו מ"א דע"ה סע"ב› חלילין לכלה או למת.
+H5: ובפ"ב בערכין ‹י' רע"א› אין פוחתין משני חלילין ולא מוסיפין על י"ב.
+H6: ובסוף קינין ‹פ"ג מ"ו דכ"ה.› שני שוקיו שני חלילין.
+H7: ובפ"ב בערכין בגמ' לא היה מכה באביב ‹ערכין י':› אמר רב פפא היינו חליל היינו אבוב ואמאי קרי ליה חליל דחלי קליה. פי' בע' אבוב.
+
+E1: *Ḥal*: At the end of Bikkurim [Mishnah Bikkurim 3:3 and 3:4]: "the flute (*ḥalil*) plays before them."
+E2: And in *Sho'el adam*, the twenty-third chapter of Shabbat [Shabbat 151a]: "A gentile who brought flutes (*ḥalilin*) on the Sabbath: an Israelite may not lament with them."
+E3: In the fifth chapter of Sukkah [Mishnah Sukkah 5:1; Sukkah 50a]: "The flute, five and six."
+E4: And in chapter *Ha-sokher et ha-po'alin* [Kohut: read *ha-umanin*] [Mishnah Bava Metzia 6:1; Bava Metzia 75b]: "flutes for a bride or for a dead man."
+E5: And in the second chapter of Arakhin [Mishnah Arakhin 2:3; Arakhin 10a]: "One does not have fewer than two flutes nor more than twelve."
+E6: And at the end of Kinnim [Mishnah Kinnim 3:6]: "its two legs, two flutes."
+E7: And in the second chapter of Arakhin, in the Gemara on "He did not play on the pipe" [Arakhin 10b]: "Rav Papa said: The *ḥalil* is the *abuv*.
+E8: And why is it called *ḥalil*?
+E9: Because its sound is sweet (*ḥali*)."
+E10: Explanation: in the entry *Abuv*.
+
+======== u20  (2 H, 2 E)
+H1: <<חַל>> בר"ג דפ' אין עומדין ‹ברכות ל"א.› יכול משבא לגולה החלה.
+H2: פי' התחיל לעשות כן.
+
+E1: *Ḥal*: At the beginning of the Gemara of chapter *Ein omedin* [Berakhot 31a]: "One might think: from when he went into exile it began (*heḥelah*)."
+E2: Explanation: he began to do so.
+
+======== u21  (3 H, 3 E)
+H1: <<חַל>> בס"ג דפ' תפלת השחר ‹ברכ' ל':› 『חד דאמר כדי』 「שתחולל」 『צ"ל שתתחונן』 דעתו עליו.
+H2: פי' כדי 「שתחונן」 『צ"ל שתתחונן』 דעתו עליו כדי שתסור אימה מלבו כי בעת שעובר לפני התיבה מתבהל מפני הצבור וכשמתחיל להתפלל ולכוון לבו להתחנן סרה אותה האימה מלבו דכתיב ‹דברים ג', כ"ג› ואתחנן ואתנפל ‹שם ט', י"ח›.
+H3: וחד אמר 『כדי שתתחולל דעתו עליו』 כשיעור שתסור האימה מלבו ויכוין לבו לחלות פני צורו שימחול על מה שפשע ומרד שזה יותר שיעור מן המתכוון לקבל פרס כי ענין ואתחנן כגון לקבל פרס הוא שהיה משה רבינו מתחנן אבל ענין ויחל ‹שמות ל"ב, י"א› הוא בקשת מחילה וצריך דברי בכיה בתחינה.
+
+E1: *Ḥal*: At the end of the Gemara of chapter *Tefillat ha-shaḥar* [Berakhot 30b]: "[Kohut adds: One said: so that] his mind may turn to entreaty (*she-titḥolel*) [Kohut: read: to supplication (*she-titḥonen*)] within him."
+E2: Explanation: so that his mind may turn to supplication (*she-teḥonen*) [Kohut: read *she-titḥonen*] within him, so that the dread may depart from his heart; for at the time that he passes before the ark he is alarmed before the congregation, and when he begins to pray and to direct his heart to supplicate (*le-hitḥanen*), that dread departs from his heart, as it is written, "And I besought (*va-etḥanan*)" [Deut 3:23], "And I fell down" [Deut 9:18].
+E3: "And one said: [Kohut adds: so that his mind may turn to entreaty (*she-titḥolel*) within him]": the measure of time for the dread to depart from his heart, and for him to direct his heart to entreat (*le-ḥallot*) the face of his Rock, that He forgive what he transgressed and rebelled; for this is a longer measure than that of one who intends to receive a reward; for the sense of "And I besought" is like receiving a reward, which Moses our teacher besought; but the sense of "And [Moses] entreated (*va-yeḥal*)" [Exod 32:11] is a request for forgiveness, and it needs words of weeping in supplication.

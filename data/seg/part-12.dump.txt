@@ -1,0 +1,176 @@
+# Part 12: the letter ח
+# Write the alignment to part-12.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 4 E)
+H1: <<חֲזִינָא>> בכלי מתכות פי"ד בכלי' ‹מ"ב› מקל שעשה בראשו מסמר כמין חזינא טמא.
+H2: פי' כל מקל שנותנין בראשו ברזל במינקת שמו זוג בט"ית ואם מסמר נועצין בראשו שמו בל' קודש חזינא, ומינקת הוא כמו כוס של ברזל ומכניסין בתוכו מקל של עץ וקורין אותו בלע"ז דשטולצ"ו.
+H3: — (א"ב פי' בל"י כשיל עיי"ע חצינא).
+
+E1: *Ḥazina*: In *Kelim*, chapter fourteen [Mishnah Kelim 14:2]: "A staff on whose top one made a nail like a *ḥazina* is impure."
+E2: Explanation: any staff on whose top they put iron in a socket — its name in Arabic (*ṭayyit*) ⚠1 is *zug*; and if they drive a nail into its top, its name in Hebrew is *ḥazina*.
+E3: And the socket (*minqet*) is like a cup of iron, and they insert into it a staff of wood; and they call it in the vernacular [Italian] *dshtoltso*.
+E4: — (Benjamin [Mussafia] adds: Explanation: in Greek, an axe (*kashil*); see the entry *ḥatsina*.)
+
+======== u2  (4 H, 15 E)
+H1: <<חֲזַק>> בפ"ק דקידושי' ‹כ"ו רע"א במשנ' וש"נ› נכסין שיש להן אחריות נקני' 『בכסף בשטר』 『ו』בחזקה, ואמרינן בגמ' ‹שם› דכת' ‹ירמי' מ', י'› ושבו בעריכם אשר תפשתם במה תפשתם בישיבה, ישיבת שכונה כגון דירה ביום ובלילה היא החזקה, ושאין להן אחריות פי' המטלטלין אין נקנין אלא במשיכה דכתיב ‹ויקר' כ"ה, י"ד› וכי תמכרו ממכר לעמיתך או קנה מיד עמיתך דבר הנקנה מיד ליד ‹שם› והוא המשיכה.
+H2: בפ' חבית בגמ' אין נוקבין ‹שבת קמ"ו רע"ב› ושוין שנוקבין בנקב ישן לכתחלה ואמר רב יהודה משמיה דשמואל אין מותר לפתוח נקב ישן אלא במקום העשוי לשמר פי' להוציא היין מן השמרים אבל לחזק אסור.
+H3: פי' היה הנקב בחבית וסתמו שלא יהא שותת וחלקו רב חסדא ורבה והלכתא כרבה דתניא מסייעתו ואילו דברי רבה רבה אמר למטה מן היין נמי זהו לשמר ומותר לפתחו והיכי דמי לחזק כגון שניקבה למטה מן השמרים דמוכחא מילתא שאין אדם עושה נקב בקרקעיתה של חבית להוציא יין ולא לשמר עשאו מפני כשמפנה החבית הופכה על פיה וזה הנקב כיון שסתמו נעשה סיתום זה בגופה של חבית ובטל מלהיות נקב וחשוב כפתח בית הנסתם כפירוץ פצימיו שנסתלק ממנו דין פתח לגמרי.
+H4: בפ' ואלו עוברין בפסחי' בגמ' בצק שבסידקי עריבה ‹פסחי' מ"ה.› אבל במקום שעשוי לחזק אינו חייב לבער פי' מקום שיש בו סדק או נקב ונתן זה הבצק שם לסתמו שנמצא עושה מלאכת עץ ובטל אעפ"י שהוא כזית — בחלק בענין סנחריב ‹סנהד' צ"ד.› חזקיה שחיזקו יה.
+
+E1: *Ḥazaq*: In the first chapter of Kiddushin [Kiddushin 26a, in the Mishnah; and elsewhere]: "Property that has security (*aḥrayut*) is acquired [Kohut adds: with money, with a document, and] with possession (*ḥazaqah*)."
+E2: And we say in the Gemara there [Kiddushin 26a]: for it is written [Jer 40:10], "and dwell in your cities that you have taken": by what did you take them?
+E3: By dwelling. Dwelling of residence, such as living there by day and by night, is the *ḥazaqah*.
+E4: "And those that have no security" — explanation: the movables — "are acquired only by pulling," as it is written [Lev 25:14], "And if you sell anything to your neighbor, or buy from the hand of your neighbor": a thing that is acquired from hand to hand [ibid.], and that is the pulling.
+E5: In chapter *Ḥavit*, in the Gemara on "One may not pierce" [Shabbat 146b]: "And they agree that one may open an old hole at the outset.
+E6: And Rav Yehudah said in the name of Shmuel: it is permitted to open an old hole only in a place that was made for the lees, but [one made] to strengthen (*le-ḥazeq*) is forbidden."
+E7: Explanation: the hole was in the barrel and he stopped it up so that it should not leak.
+E8: And Rav Ḥisda and Rabbah disagreed, and the halakhah is as Rabbah, because a *baraita* supports him.
+E9: And these are the words of Rabbah: Rabbah said: below the wine, too, that is "for the lees," and it is permitted to open it.
+E10: And what is the case of "to strengthen"?
+E11: For example, where it was pierced below the lees, for the matter is evident: a person does not make a hole in the bottom of a barrel to draw out wine, and he did not make it for the lees, because when he empties the barrel he turns it upside down.
+E12: And this hole, since he stopped it up, this stopping becomes part of the body of the barrel, and it ceases to be a hole; and it is reckoned like the doorway of a house that was blocked, like the breaking down of its doorposts, so that the law of a doorway has left it entirely.
+E13: In chapter *Ve-elu overin* in Pesaḥim, in the Gemara on "Dough that is in the cracks of a kneading trough" [Pesaḥim 45a]: "But in a place that is made to strengthen, one is not obliged to remove it."
+E14: Explanation: a place that has a crack or a hole, and he put this dough there to stop it up, so that it is found doing the work of wood and becomes void, even though it is the size of an olive.
+E15: — In *Ḥeleq*, on the matter of Sennacherib [Sanhedrin 94a]: "Ḥizqiyyah: that God (*Yah*) strengthened him."
+
+======== u3  (5 H, 10 E)
+H1: <<חָזַר>> בפ' ד' דמאי ‹מ"א› ובפ' בהמה המקשה בגמ' ר"ש ‹חולין ע"ה:› תרומת מעשר של דמאי שחזרה למקומה ר"ש שזורי אומר אף בחול שואלו ואוכלו על פיו.
+H2: בר"ג דפ' אעפ"י שאמרו ‹כתובות נ"ה סע"א› הלכה כר' שמעון שזורי במסוכן ובתרומת מעשר של דמאי, מסוכן דתנן ‹גיטין ס"ה סע"ב במשנ'› ר' שמעון שזורי אמר אף המסוכן.
+H3: פי' חולה שאמר לעדים כתבו אעפ"י שלא אמר תנו יכתבו ויתנו דאומדן דעת הוא דאין אדם משטה בשעת מיתה וזה שלא אמ' תנו החולי דחקו ולא השלים דבריו וכמו שאמר כתבו ותנו הוא וכן בתרומת מעשר של דמאי עם הארץ שהפריש מכרי של דמאי תרומת מעשר אחד ממאה וחזרה ונתערבה לו בכרי ההוא כלומ' נדמעה א"ר שמעון שזורי בזה אף בחול שואל ואוכל על פיו.
+H4: פי' אם אמר חזרתי ותקנתיו מותר שאילו לא רצה להוציא מתחילה לא היה מוציא תרומת מעשר אלא כיון שראינו שהוציא אומדן דעתא הוא ודאי כיון שאמר חזרתי ותקנתיו נאמן ותנינן בהדיא ר' ש"ז אומ' כשם שאימת שבת על ע"ה כך אימת דימוע עליו וכבר פירשנו בע' דמאי בענין אחר.
+H5: בר"ג דפ' השולח גט ‹גיטין ל"ב:› והא קיי"ל כר' יוחנן דאמר בר"ג האומ' לחברו ‹שם נ"ט.› צא וקדש לי אשה בא אחר וקידשה וחזרה בה מהו ר' יוחנן אומר חוזרת ור"ל אמר אינה חוזרת.
+
+E1: *Ḥazar*: In chapter four of Demai [Mishnah Demai 4:1], and in chapter *Behemah ha-maqshah*, in the Gemara on "Rabbi Shimon" [Ḥullin 75b]: "Terumat ma'aser of *demai* that returned (*ḥazrah*) to its place: Rabbi Shimon Shezuri says: even on a weekday he asks him and eats on his word."
+E2: At the beginning of the Gemara of chapter *Af al pi she-amru* [Ketubbot 55a]: "The halakhah is as Rabbi Shimon Shezuri in the case of one in danger, and in terumat ma'aser of *demai*."
+E3: "One in danger," as we learned [Gittin 65b, in the Mishnah]: "Rabbi Shimon Shezuri said: also one in danger."
+E4: Explanation: a sick man who said to the witnesses "write," even though he did not say "give": they write and they give, for it is an estimate of his intent, since a person does not jest at the time of death; and this one who did not say "give" — the illness pressed him and he did not finish his words, and it is as if he said "write and give."
+E5: And likewise in terumat ma'aser of *demai*: an *am ha-arets* who set apart from a heap of *demai* terumat ma'aser, one in a hundred, and it returned and became mixed for him into that heap, that is to say, it became *medumma*: Rabbi Shimon Shezuri said of this: even on a weekday one asks him and eats on his word.
+E6: Explanation: if he said, "I went back and put it in order," it is permitted; for if he had not wanted to set it apart from the outset, he would not have set apart terumat ma'aser; but since we saw that he set it apart, it is an estimate of his intent; certainly, since he said, "I went back and put it in order," he is believed.
+E7: And we learned it expressly [Tosefta Demai 5:3]: "Rabbi Shimon Shezuri says: just as the fear of the Sabbath is upon the *am ha-arets*, so the fear of *dimmu'a* is upon him."
+E8: And we have already explained it in the entry *demai* in another way.
+E9: At the beginning of the Gemara of chapter *Ha-sholeaḥ get* [Gittin 32b]: "But we hold as Rabbi Yoḥanan, who said" — at the beginning of the Gemara of chapter *Ha-omer le-ḥavero* [Kiddushin 59a; Kohut: ibid. (Gittin) 59a]: "'Go and betroth a woman for me': another came and betrothed her, and she retracted (*ḥazrah bah*), what is the law?
+E10: Rabbi Yoḥanan says: she retracts; and Resh Lakish said: she does not retract."
+
+======== u4  (14 H, 17 E)
+H1: <<חזר>> בפ' במה אשה יוצאה בג' לא יצא ‹שבת ס"ג:› ובס"ג דפ' מרובה ‹ב"ק פ"ג והובא בילק' בהעלתך רמז תשל"א ובילק' איוב רמז תת"ק› אמרה ליה שקילה טיבותך ושדיא אחיזרי כבר נד ולד.
+H2: פי' השיבתו האשה בשורת טובתך השליכה על הקוצים כבר הרגשתי שנעתק העובר שבמעי ממקומו והוא מתנודד ליפול.
+H3: ובפ' אין צדין בסוף גמר' ‹ביצה כ"ט:› דרש רבה בריה דרב הונא זוטי מנהרדעא שונין קמח ביו"ט אמר להו רב חמא פוקו ואמרו דשקיל טיבותיה וכו'.
+H4: פי' שְׁחַתָ דבריך הנעימים במקום קוצים וכי להוראתך אנו צריכין צא וראה כוברות סובבות בנהרדעא כל אחת ואחת כוברת בנפה ובכברה.
+H5: ובפ' איזהו נשך בגמ' כיצד לקח הימנו ‹ב"מ ס"ג:› אלא מעתה מותר ללוות סאה בסאה משום דמצי אמר ליה שקילא טיבותיה ושדיא אחיזרי דא"ל חטי דקדח באכלכאי.
+H6: ובס"ג דפ' נערה שנתפתתה ‹כתובות נ"ג רע"ב› כי אתא רבין אמר ר"ל ארוסה שמתה אין לה כתובה א"ל אביי זילו אמרו ליה שקילא טיבותיה ושדייה אחיזרי כבר תרגמי' רב הושעיא לשמעתיה בבבל.
+H7: ובפ' המביא כדי יין בגמ' אין 「מנהגין」 『צ"ל מנהיגין』 ‹ביצ' ל"ג.› חיזרא רב נחמן אסיר ורב ששת שרי.
+H8: פי' קוץ קשה שיכול לצלות בו בשר כמו בשפוד של ברזל.
+H9: בס"ג דפ"ק דברכות ‹י"ב רע"א› רב ששת כרע כי חיזרא.
+H10: פי' רב האי גאון חיזרא הוא אחד ממיני קוצים שמצוי בבבל וקורין אותו אלחזר וכריעה שלא יכרע מאמצע מתניו וראשו זקוף ועומד בברייתו ואפי' בשחותו מחציו אלא צריך שיכוף את ראשו כדי שיהיה כאגמון שראשו כפוף ואשר אמרו ‹ברכות כ"ח:› עד שיתפקקו כל חליות שבשדרה גם על העיקר הזה הוא שיכוף את ראשו ויהא צוארו מעוקם שיתפספקו חוליות שבו אף שיכרע עד שיתפקקו האחרות ולא שיכוף את עצמו כך:
+H11: [ציור] אלא כך: [ציור] ויראה איסר כנגד לבו.
+H12: והמיקל שאינו מהדר מנענע ראשו ויוצא ואפי' המנענע כופף צוארו.
+H13: אסכרא דמיא לחיזרא ‹ברכות ח'.› כבר פירשנו בע' גב 『ז'』.
+H14: בר"ג דפרק המקבל ‹ב"מ ק"ג:› וקני דחיזרא, ס"א חרזא כבר פירשנו בערך ארכבתא.
+
+E1: *Ḥazar*: In chapter *Ba-meh ishah yotsah*, in the Gemara on "He shall not go out" [Shabbat 63b], and at the end of the Gemara of chapter *Merubbah* [Bava Kamma 83a; Kohut: and it is brought in the Yalkut on *Be-ha'alotekha*, remez 731, and in the Yalkut on Job, remez 900]: "She said to him: Take your favor and throw it on the thorns (*aḥizrei*); the child has already moved and given way."
+E2: Explanation: the woman answered him: your good tidings, throw them on the thorns; I have already felt that the fetus in my womb has moved from its place and is swaying to fall.
+E3: And in chapter *Ein tsadin*, at the end of the Gemara [Beitzah 29b]: "Rabbah son of Rav Huna Zuta of Neharde'a expounded: one may sift flour [a second time] on a festival.
+E4: Rav Ḥama said to them: Go out and say to him: Take your favor," etc. Explanation: cast (*sheḥata*) your pleasant words onto a place of thorns; do we need your instruction?
+E5: Go out and see the sifting women who go about in Neharde'a, each one of them sifting with a sieve and with a riddle.
+E6: And in chapter *Eizehu neshekh*, in the Gemara on "How so?
+E7: He bought from him" [Bava Metzia 63b]: "But then, it should be permitted to borrow a *se'ah* for a *se'ah*, since he can say to him: Take your favor and throw it on the thorns, for he says to him: wheat that the worms have eaten into is in my granary."
+E8: And at the end of the Gemara of chapter *Na'arah she-nitpattetah* [Ketubbot 53b]: "When Ravin came, he said that Resh Lakish said: a betrothed woman who died has no *ketubbah*.
+E9: Abaye said to them: Go and say to him: Take your favor and throw it on the thorns; Rav Hosha'yah already explained his teaching in Babylonia."
+E10: And in chapter *Ha-meivi kaddei yayin*, in the Gemara on "One may not drive [an animal with a stick] [Kohut: read *manhigin* for *menahagin*]" [Beitzah 33a]: "A *ḥizra*: Rav Naḥman forbade, and Rav Sheshet permitted."
+E11: Explanation: a hard thorn on which one can roast meat as on a spit of iron.
+E12: At the end of the Gemara of the first chapter of Berakhot [Berakhot 12b; Kohut: 12a, top]: "Rav Sheshet bowed like a *ḥizra*."
+E13: Rav Hai Gaon explained: *ḥizra* is one of the kinds of thorns found in Babylonia, and they call it *al-ḥazar*; and the bowing is that he should not bow from the middle of his loins while his head stays erect and standing as it was made, even when he bends down from his middle; rather he must bend his head, so that he is like a bulrush whose head is bent.
+E14: And what they said [Berakhot 28b], "until all the vertebrae in the spine are loosened" — this too is on this principle: that he bend his head and his neck be crooked, so that its vertebrae are loosened ⚠2, and also that he bow until the other [vertebrae] are loosened; and not that he bend himself thus: ⚠3 [drawing], but thus: [drawing], and he should see an *issar* opposite his heart.
+E15: And the lenient one who is not exacting moves his head and fulfills his duty; and even the one who moves it bends his neck.
+E16: "*Askara* resembles a *ḥizra*" [Berakhot 8a]: we have already explained it in the entry *gav* [Kohut adds: 7, i.e. his seventh entry *gav*].
+E17: At the beginning of the Gemara of chapter *Ha-meqabbel* [Bava Metzia 103b]: "And canes of *ḥizra*"; another version: *ḥarza*; we have already explained it in the entry *arkhubta*.
+
+======== u5  (8 H, 7 E)
+H1: <<חזִר>> בפ' כל שעה ואלו ירקות שאדם יוצא בהן ידי חובתו בפסח בחזרת .
+H2: . בעולשין ‹פסחים ל"ט. במשנה, ושם בגמ'›.
+H3: ובפ' ערבי פסחים ‹שם קי"ד סע"א במשנה› הביאו לפניו מטבל בחזרת.
+H4: ובפ' כל הצלמין ‹ע"ז מ"ח:› ובחזרים לא בימות החמה ולא בימות הגשמים.
+H5: ובפ"ק בעוקצין ‹מ"ב› ושרשי החזרין והצנון והגפוס.
+H6: ובפ"ב ‹מ"ז› ובחזרין מפני שהן משמרין את האוכל.
+H7: ובפ"ק בכלאים ‹מ"ב› חזרת וחזרת גלין.
+H8: פי' חזרת לטוגא, חזרת גלין חסא מרה והיא חזרת שבשדות.
+
+E1: *Ḥazir* ⚠4: In chapter *Kol sha'ah*: "And these are the vegetables with which a person fulfills his duty on Passover: with lettuce (*ḥazeret*) … with endives" [Pesaḥim 39a, in the Mishnah, and in the Gemara there].
+E2: And in chapter *Arvei pesaḥim* [ibid. 114a, end, in the Mishnah]: "They brought before him; he dips the lettuce."
+E3: And in chapter *Kol ha-tselamim* [Avodah Zarah 48b]: "And with lettuces (*ḥazarim*), neither in the summer days nor in the rainy days."
+E4: And in the first chapter of Uqtsin [Mishnah Uqtsin 1:2]: "And the roots of lettuces, and of the radish, and of the *gafus* ⚠5."
+E5: And in the second chapter [Mishnah Uqtsin 2:7]: "And with lettuces, because they preserve the food."
+E6: And in the first chapter of Kil'ayim [Mishnah Kil'ayim 1:2]: "Lettuce and *ḥazeret galin*."
+E7: Explanation: *ḥazeret* is *lattuga*; *ḥazeret galin* is bitter lettuce, and it is the lettuce of the fields.
+
+======== u6  (5 H, 6 E)
+H1: <<חֲזָרָא>> בריש פרק אלו עוברין בפסחים ‹מ"ב:› זומא של צבעין הכא תרגימו מיא דחיזורא.
+H2: — (א"ב בנוסח' דידן כתוב דחורא).
+H3: ובס"ג דפ' הזהב ‹ב"מ ס' רע"ב› מאי אין משרבטין הכא תרגימו מיא דחיזרא.
+H4: פי' מים שהמחה בהן סובין ומשקין אותה ומנפחין את כריסה ונראית שמינה והיא כחושה זעירי אמר רב הונא מזקפתא.
+H5: פי' שמקרדין את הבהמה וזוקפין את שערה ולועזין אשטרישולרי.
+
+E1: *Ḥazara*: At the beginning of chapter *Elu overin* in Pesaḥim [Pesaḥim 42b]: "The *zoma* of the dyers: here they explained it as water of *ḥizura*."
+E2: — (Benjamin [Mussafia] adds: in our versions it is written *de-ḥiwwara*.) And at the end of the Gemara of chapter *Ha-zahav* [Bava Metzia 60b]: "What is 'one may not *mesharbetin*'?
+E3: Here they explained it as water of *ḥizra*."
+E4: Explanation: water in which one has dissolved bran; and they give it to the animal to drink, and they swell its belly, and it looks fat while it is lean.
+E5: "Ze'iri said that Rav Huna said: *mezaqqefta*."
+E6: Explanation: that they curry the animal and make its hair stand up; and they call it in the vernacular [Italian] *ashtrisholari*.
+
+======== u7  (3 H, 3 E)
+H1: <<חֲזוּר>> רמון גם תמר ותפוח ‹יואל א', י"ב› תרג' רימונין אף דקלין וחיזורין.
+H2: בב"ר בריש ויגש אליו פ' צ"ד ‹צ"ג› תפוחי זהב במשכיות כסף ‹משלי כ"ה, י"א› תרג' אנקלוס 『וצ"ל עקילס』 חיזורין דדהב בגו דסקרין דכסף.
+H3: — (א"ב תרג' ירו' 『ב'』 ויעשו פעמוני זהב טהור ‹שמות ל"ט, כ"ה› ועבדו חזורין דדהב).
+
+E1: *Ḥazur*: "The pomegranate, the palm tree also, and the apple tree" [Joel 1:12]: the Targum: "pomegranates, also palms and *ḥizurin*."
+E2: In Genesis Rabbah, at the beginning of *Va-yiggash elav*, section 94 [Genesis Rabbah 93:3; Kohut: 93]: "'Apples of gold in settings of silver' [Prov 25:11]: Onqelos [Kohut: read Aquila] translated: *ḥizurin* of gold in *disqarin* of silver."
+E3: — (Benjamin [Mussafia] adds: the Jerusalem Targum [Kohut adds: second] [Pseudo-Jonathan]: "And they made bells of pure gold" [Exod 39:25]: "And they made *ḥazurin* of gold.")
+
+======== u8  (2 H, 2 E)
+H1: <<חזרר>> בריש כלאי' ‹פ"א מ"ד› התפוח והחזרר אעפ"י שדומין זה לזה כלאים זה בזה, וראש המשנה ‹שם› הפרישין והעוזררין וכן בריש מעשרות ‹פ"א מ"ג› הפרישין והעזררין, אלו הדומין לפרישין.
+H2: פי' חזרר מין תפוח כמו התרג' חיזור.
+
+E1: *Ḥazrar*: At the beginning of Kil'ayim [Mishnah Kil'ayim 1:4]: "The apple and the *ḥazrar*, even though they resemble each other, are *kil'ayim* with each other"; and the beginning of the Mishnah [ibid.]: "the *perishin* and the *uzrarin*"; and likewise at the beginning of Ma'asrot [Mishnah Ma'asrot 1:3]: "the *perishin* and the *uzrarin*": these are the ones that resemble *perishin*.
+E2: Explanation: *ḥazrar* is a kind of apple, like the Targum's *ḥizur*.
+
+======== u9  (2 H, 3 E)
+H1: <<חָח>> בסוף רפואות דמי שאחזו ‹גיטין ע'.› מאי דרדרא אמר אביי מוריקא דחוחי.
+H2: פי' כרכום שגדל בין החוחים.
+
+E1: *Ḥaḥ*: At the end of the remedies of *Mi she-aḥazo* [Gittin 70a]: "What is *dardara*?
+E2: Abaye said: the yellow of thistles (*ḥuḥei*)."
+E3: Explanation: saffron that grows among the thistles.
+
+======== u10  (2 H, 1 E)
+H1: <<חָח>> בויק"ר זוב דמה ‹פי"ט› ויתנהו בסוגר בחחים ‹יחזקאל י"ט, ד'› בחיים כתיב .
+H2: . חי שלשלוה אלא שהיה מעונג ומת בידם.
+
+E1: *Ḥaḥ*: In Leviticus Rabbah, *Zov damah*, section 19 [Leviticus Rabbah 19:6]: "'And they put him in a cage with hooks (*ba-ḥaḥim*)' [Ezek 19:9; Kohut: 19:4]: *ba-ḥayyim* (alive) is written … alive they lowered him; but he was delicate and died in their hands."
+
+======== u11  (6 H, 10 E)
+H1: <<חָט>> בר"ג דמי שמתו ‹ברכות י"ט.› דתנן בפ' סדר תעניות ‹י"ט. וכן שם כ"ג.› אבל מה אעשה לך ואתה מתחטא לפני המקום כבן שמתחטא לפני אביו.
+H2: כי הילדים רכים ‹בראשי' ל"ג, י"ג› תרג' ירו' 『א'』 ארום טלייא מתחטיין וכתרגום ונקרב את קרבן ה' ‹במדבר ל"א, נ'› מפרנקיתא ומחטיתא.
+H3: בפסיק' דעשר תעשר ‹צ"ו:› ר' יהושע דמסכנין בשם ר' לוי בזכות ב' דברים ישראל מתחטין 『צ"ל מתחטאין』 לפני המקום בזכות שבת ובזכות מעשרות בזכות שבת דכתיב ‹ישעי' נ"ח, י"ג› אם תשיב משבת רגליך מה כתיב בתריה אז תתענג על ה' ‹שם י"ד›, בזכות מעשרות דכתיב ‹דברים כ"ו, י"א› ושמחת בכל הטוב.
+H4: בהגדה פ"א דמגילה ‹י"ב.› בהט אבנים שמתחוטטות על בעליהן.
+H5: פי' ענין עינוג. פ"א של רבינו גרשם שמקריבן אצלו כמו הטה.
+H6: פ"א של ר"ח מחטיאות בעליהן כלומר מי שנמצאת בידו מתחייב למלכות שאינן ראויין להדיוט אלא למלכות בלבד וכן בעליהן כיון שנמצאת בידיהן נסים ובורחים שמתיראין מן המלכות.
+
+E1: *Ḥat*: At the beginning of the Gemara of chapter *Mi she-meto* [Berakhot 19a], for we learned in chapter *Seder ta'aniyot* [Mishnah Ta'anit 3:8; Kohut: Ta'anit 19a, and likewise there 23a]: "But what shall I do to you, for you behave like a pampered child (*mitḥatte*) before the Omnipresent, like a son who behaves like a pampered child before his father."
+E2: "That the children are tender" [Gen 33:13]: the Jerusalem Targum [Kohut adds: first] [Pseudo-Jonathan; the text on disk reads *ḥattin*]: "for the children are pampered (*mitḥattayin*)"; and as the Targum of "And we have brought the offering of the Lord" [Num 31:50]: "*me-farnaqita u-meḥattita*" [Pseudo-Jonathan on the verse: *ḥattayta mefarneqta*].
+E3: In the Pesiqta of *Aser te'aser* [Pesiqta de-Rav Kahana 10:2; Kohut: p. 96b]: "Rabbi Yehoshua of Sikhnin in the name of Rabbi Levi: by the merit of two things Israel behave as pampered children (*mitḥattin* [Kohut: read *mitḥatte'in*]) before the Omnipresent: by the merit of the Sabbath and by the merit of the tithes.
+E4: By the merit of the Sabbath, as it is written [Isa 58:13], 'If you turn away your foot from the Sabbath'; what is written after it?
+E5: 'Then you shall delight yourself in the Lord' [ibid. 14].
+E6: By the merit of the tithes, as it is written [Deut 26:11], 'And you shall rejoice in all the good.'"
+E7: In the aggadah of the first chapter of Megillah [Megillah 12a]: "*Bahat*: stones that are pampered (*mitḥotetot*) over their owners."
+E8: Explanation: a matter of delight.
+E9: Another explanation, of Rabbenu Gershom: that he brings them near to him, like "incline" (*hatteh*).
+E10: Another explanation, of Rabbenu Ḥananel: they make their owners sin (*maḥti'ot*); that is to say, whoever has it found in his hand becomes liable to the kingdom, for they are not fit for a commoner but for the kingdom alone; and likewise their owners, once it is found in their hands, flee and run away, for they fear the kingdom.
+
+======== u12  (2 H, 4 E)
+H1: <<חָט>> בס"ג דפ' הוציאו לו ‹יומא ס"א.› ור' אלעזר סבר חיטוי אחד אמרתי לך ולא שני חיטויין.
+H2: ובר"ג דפרק השוחט אחד בעוף ‹חולין כ"ז.› ושחט את בן הבקר ‹ויקרא א', ה'› מקום ששח חטיהו ומאי משמע דהאי חטיהו לישנא דדיכוי הוא דכתיב ‹תהלים נ"א, ט'› תחטאני באזוב ואטהר.
+
+E1: *Ḥat*: At the end of the Gemara of chapter *Hotsi'u lo* [Yoma 61a]: "And Rabbi Eleazar holds: one purification (*ḥittuy*) I told you, and not two purifications."
+E2: And at the beginning of the Gemara of chapter *Ha-shoḥet eḥad ba-of* [Ḥullin 27a]: "'And he shall slaughter the young bullock' [Lev 1:5]: in the place where it bends, purify it (*ḥattehu*).
+E3: And how is it implied that this *ḥattehu* is a term of cleansing?
+E4: For it is written [Ps 51:9]: 'Purify me (*teḥatte'eni*) with hyssop and I shall be clean.'"

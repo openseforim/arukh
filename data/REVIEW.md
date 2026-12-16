@@ -177,3 +177,47 @@ compare the printed page numbers with the leaves before the parts of a letter ar
   marked there.
 - Kohut's quotation marks „…" around the words that Nathan takes from Rabbenu Ḥananel and Rabbenu Gershom are not
   kept (they clash with the gershayim). They are Kohut's source criticism: a later layer could show them.
+
+
+# Parts 9–15 (the letter ח, first third), 16-Dec-2026
+
+ח is pp. 328–523 of vol. 3 (leaves 1161–1356): 433 entries in Sefaria's list, three times ז. This run: leaves
+1161–1230, 152 entries (Sefaria 2–150), one Opus agent per part for the text and the translation, a second one for
+the review and the sentence alignment (its brief: `data/work/REVIEW-BRIEF.md`, not in git; the short reports:
+`data/work/reports/`). About 3.5 million subagent tokens (makers 1.5 million, reviewers 2.1 million), about 70% of
+one 5-hour limit with the session's own work.
+
+| Part | Leaves | Entries | First … last | Faults corrected by the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 9 | 1161–1171 | 22 + heading | חב … חבר | 12 (Hebrew 4, sense 2, references 4) | 12 |
+| 10 | 1172–1180 | 19 | חבר … חד | 17 (Hebrew 3, sense 5, form 9) | 10 |
+| 11 | 1181–1190 | 33 | חד … חזן | 31 (Hebrew 13, of them 9 headword points; words 2; sense 3; references 4; form 9) | 2 |
+| 12 | 1191–1200 | 12 | חזינא … חט | 16 (Hebrew 8, sense 3, references 1, form 4) | 5 |
+| 13 | 1201–1210 | 21 | חט … חיה | 13 (Hebrew 3, sense 2, references 7, form 1) | 4 |
+| 14 | 1211–1220 | 21 | חיל … חל | 14 (Hebrew 1, sense 5, references 5, form 3) | 1 |
+| 15 | 1221–1230 | 24 | חל … חלז | 41 (Hebrew 27, words 3, sense 3, references 4, form 4) | 9 |
+
+- **Kohut's notes fill whole pages in ח** (חזן, חזק, חייב): a part of ten leaves has 12 to 33 entries. Part 10 starts
+  in the middle of leaf 1172 (its first leaf in `PARTS` is 1172); part 12 starts on leaf 1193, with the marks of
+  1191–1193 on its first block.
+- **Open: part 15 needs a second reading.** The maker wrote Sefaria's wording in place of the print's in the long
+  entry חלד (the weasel and the pit; 17 places). The reviewer read that entry, all headwords and all doubtful places
+  word by word, and the other rows only at full-page size. Read rows 1–20 and 22–24 again against the scan.
+- **Lesson for the brief:** headword points must be read on close crops (part 11: 9 of 33 were wrong from full-page
+  views); the maker must not type from Sefaria's text and "check" afterwards.
+- **Misprints of the print are kept** with a ⚠ note or a bracket in the English: שואה (part 10), חזרר is right
+  against the Mishnah prints' חזרד (part 12), והגפוס, שיתפספקו (12), בע' נף for גף (13), חחיל → written החיל, ושנילגלה
+  (14), השוטנן (15). ג and נ, ט and מ, ב and כ look alike in this type.
+- **Headwords follow the points of the print**, also where two entries of one word differ (חֶזִיז, חַזִיז in part 11).
+  A headword without points stays without (חד, חבר, חדַת).
+- **Kohut's „…" marks** (part 13, leaf 1209) around words that he found in Rabbenu Ḥananel: not kept, as in ז.
+- **Sefaria rows left out on purpose:** 17 (Mussafia's note, in Kohut at the end of חבל), 104 (inside Kohut's חֹטָר),
+  145 (the last sentence of חלבנה). Kohut's own entries without a Sefaria number: חט "scabs" (13), three חל entries
+  and חלד "או שהחליד" (15), חבק (9).
+- **Nathan and the commentaries** (for `RAPOPORT-NOTES.md`): word for word from Rabbenu Ḥananel, without his name,
+  in at least 14 more entries: חברי (Beitzah 6a), חבר (Shabbat 154b, about 60 words), חזק (Shabbat 146b), חזר
+  (Beitzah 29b; Pesaḥim 45a), חט (Yoma 15a, about 50 words; Megillah 12a, named), חֹטָר (Bava Kamma 31b), חי (Pesaḥim
+  89a), חל (Makkot 2a; Pesaḥim 113a; Pesaḥim 14b, about 100 words), חזיז (Ta'anit 9b), חדק (Shabbat 46a). **New: the
+  commentary printed as Rabbenu Gershom's does appear**: חבר (Keritot 3b, three places), חט (Bekhorot 35a), close in
+  חי (Tamid 32a); same readings in Ḥullin 59b. The Rif's wording in חבש (Ḥullin 52a). Kohut found "ולא חבלוני" in
+  no verse: it is Dan 6:23.

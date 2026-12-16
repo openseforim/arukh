@@ -24,9 +24,9 @@ def scan_url(stem):
 VOLUMES = [
     # ו and ז, checked. The PDF lacks pp. 313-320 (leaves 1146-1153): these are read from the archive.org images
     # (<scans>/img/leaf_NNNN.jpg). After the gap the PDF page index is 8 lower. The PDF also has ד, ה and ח: not
-    # checked there (ח starts on p. 328, leaf 1161).
+    # checked there. ח = pp. 328-523 (leaves 1161-1356): the page numbers were checked on every tenth page, 16-Dec-2026.
     {"vol": 3, "pdf": 51750, "leaves": (1084, 1145), "index_offset": 831, "page_offset": 833},
-    {"vol": 3, "pdf": 51750, "leaves": (1154, 1161), "index_offset": 839, "page_offset": 833},
+    {"vol": 3, "pdf": 51750, "leaves": (1154, 1357), "index_offset": 839, "page_offset": 833},
 ]
 
 
@@ -53,7 +53,11 @@ LETTER_NAME = {h: n for h, n, _ in LETTERS}
 PARTS = {
     1: ("ו", 3, 1086),
     2: ("ז", 3, 1095), 3: ("ז", 3, 1105), 4: ("ז", 3, 1115), 5: ("ז", 3, 1125), 6: ("ז", 3, 1135), 7: ("ז", 3, 1144), 8: ("ז", 3, 1154),
+    9: ("ח", 3, 1161), 10: ("ח", 3, 1172), 11: ("ח", 3, 1181), 12: ("ח", 3, 1191), 13: ("ח", 3, 1201), 14: ("ח", 3, 1211),
+    15: ("ח", 3, 1221),
 }
+# Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
+PARTIAL = {"ח": "to the entry חלז, vol. 3 p. 397"}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
@@ -79,7 +83,9 @@ def letter_runs(letters):
 
 _done = letters_done()
 _rest = [h for h, _, _ in LETTERS if h not in _done]
-REST = ("The letters " + letter_runs(_rest)) if _rest else ""
+_whole = [h for h in _done if h not in PARTIAL]
+REST = "; ".join(x for x in [("The letters " + letter_runs(_rest)) if _rest else "",
+                             ", ".join(f"the rest of {h} (the reader has it {w})" for h, w in PARTIAL.items())] if x)
 _first = min(k for k, v in PARTS.items() if v[0] == _done[0])   # where "Start reading" goes
 
 ABOUT = """Nathan ben Jehiel of Rome (c. 1035–1106) finished his <i>Arukh</i> in 1101: a dictionary of the words
@@ -139,7 +145,8 @@ WORK = {"schema": 1, "slug": "arukh", "order": 40, "kind": "translation",
         "title": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*", "short_title": "*Arukh*", "title_he": TITLE_HE,
         "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
         "source_lang": "Hebrew and Aramaic",
-        "status_label": (f"In progress · {len(_done)} of 22 letters ({letter_runs(_done)})" if _rest else "Complete"),
+        "status_label": (f"In progress · {len(_whole)} of 22 letters ({letter_runs(_whole)})"
+                         + (f", part of {letter_runs(list(PARTIAL))}" if PARTIAL else "") if (_rest or PARTIAL) else "Complete"),
         "start": f"part-{_first:02d}.html", "start_label": f"The letter {LETTER_NAME[_done[0]]}",
         "summary": "The first great dictionary of the Talmud and the Midrash, in the text of Kohut's critical "
                    "edition, with an English translation.",

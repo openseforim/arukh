@@ -1,0 +1,327 @@
+# Part 15: the letter ח
+# Write the alignment to part-15.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 4 E)
+H1: <<חִל>> בפ' אעפ"י שאמרו בגמרא הטיילין ‹כתובות ס"ב.› אמרו ליה רבנן וכי מאחר דחיל מר כולי האי למה ליה למר למסמכיה כלומ' כיון שאתה גבור כולי האי.
+H2: יש לאל ידי ‹בראשי' ל"א, כ"ט› תרג' אית חילא בידי.
+H3: — (א"ב אין כתוב).
+
+E1: *Ḥil*: In chapter *Af al pi she-amru*, in the Gemara on "the idlers (*ha-tayyalin*)" [Ketubot 62a]: "The Rabbis said to him: Since the master is so strong (*daḥil*), why does the master need to lean on them?"
+E2: That is to say: since you are so strong.
+E3: "It is in the power of my hand" [Gen 31:29]: the Targum renders "there is strength (*ḥeila*) in my hand."
+E4: (Benjamin [Mussafia] adds: it is not written.) ⚠1
+
+======== u2  (1 H, 2 E)
+H1: <<חל>> בר"ג דפ"ב ביומ' ‹כ"ב: הובא בילק' שמואל ריש רמז קכ"א› ובפ' כיצד הרגל בגמ' ואם 「נהגים」 『צ"ל נהגית』 ‹ב"ק כ' רע"ב› כמה לא חלי ולא מרגיש גברא דמריה סייעיה. פי' ענין חולי.
+
+E1: *Ḥal*: At the beginning of the Gemara of the second chapter of Yoma [Yoma 22b; cited in Yalkut Shimoni on Samuel, beginning of remez 121], and in chapter *Keitsad ha-regel*, in the Gemara on "and if she benefited" ⚠2 [Bava Kamma 20b]: "How little does a man whose Master helps him suffer (*ḥalei*) or feel."
+E2: Explanation: a matter of sickness (*ḥoli*).
+
+======== u3  (3 H, 3 E)
+H1: <<חל>> בס"ג דפ' החליל ‹סוכה נ"ה:› מי שהיה מקריב פרים היום לא היה מקריב למחר אלא חוזרין חלילה.
+H2: ובזבחים בגמ' ר' אליעזר אמר אף האשם ‹זבחים י' רע"ב› א"ל ר' יהושע חזרנו חלילה.
+H3: פי' סביב. — (א"ב פי' הלילה בל"י זה אחר זה או הם ביניהם).
+
+E1: *Ḥal*: At the end of the Gemara of chapter *He-ḥalil* [Sukkah 55b]: "One who offered bullocks today would not offer tomorrow; rather they went round in turn (*ḥalilah*)."
+E2: And in Zevaḥim, in the Gemara on "Rabbi Eliezer says: Also the guilt offering" [Zevaḥim 10b]: "Rabbi Joshua said to him: We have gone round in a circle (*ḥalilah*)."
+E3: Explanation: around. (Benjamin [Mussafia] adds: Explanation: *halilah* [Greek *allēlōn*], in Greek, one after the other, or "they among themselves.")
+
+======== u4  (3 H, 3 E)
+H1: <<חַל>> בפ' גיד הנשה בגמ' שולח אדם ‹חולין צ"ה רע"ב› אתא ההוא גברא קא מחליל רישא במיא.
+H2: ובפ' כל הבשר בגמ' הכחל ‹שם קי"ג.› הא דחלליה בי טבחא הא דלא חלליה בי טבחא.
+H3: פי' שרחץ הקצב. ורחצת וסכת ‹רות ג', ג'› תרג' ותחלילי במיא ותסוכי בושמין.
+
+E1: *Ḥal*: In chapter *Gid ha-nasheh*, in the Gemara on "A man may send" [Ḥullin 95b]: "A certain man came, rinsing (*meḥalil*) his head in water." ⚠3 And in chapter *Kol ha-basar*, in the Gemara on "The udder" [Ḥullin 113a]: "This is where the butcher rinsed it (*ḥalleih*); that is where the butcher did not rinse it."
+E2: Explanation: the butcher washed it.
+E3: "Wash and anoint yourself" [Ruth 3:3]: the Targum renders "rinse (*ve-tiḥallili*) in water and anoint yourself with spices."
+
+======== u5  (10 H, 10 E)
+H1: <<חל>> בפ"ק דשבת בסוף הלכה לא ישב אדם לפני הספר ‹שבת י"א.› אין מספיקין לכתוב חללה של רשות.
+H2: בפ' הזהב בגמ' מי שפרע ‹ב"מ מ"ט סע"א› אי יהבין ליה כל חללי דעלמא לא מחליף בדיבוריה.
+H3: בר"ג דפ' במה בהמה ‹שבת נ"ב:› במתניתא תנא במחוללין.
+H4: פי' שלא היו הטבעות דבוקין אלא היו מרווחין שנעשו חלולין נבובין ומים נכנסים בהם ואין שם לחלוחות חציצה.
+H5: בר"ג דפ' במה אשה ‹שם נ"ז.› תיכי חלילאתא.
+H6: פי' כעין אזור חלול 「שקולטת」 『נ"ל שקולעת』 בה שערה.
+H7: ובס"ג דפ' במה אשה ‹שם ס"ו:› וליציירינהו בחללא דבי צוארא.
+H8: פי' ויקשרם באותו בגד שלוקח מבית הצואר כשפותחו 「ומחלחלו」 『צ"ל ומחללו』.
+H9: ובפ"ג במעש' שני ‹מ"ז› בתי הבדים שפתחיהן לחוץ וחללן לפנים.
+H10: מלש' נבוב לוחות ‹שמות כ"ז, ח'› תרג' חליל לוחין.
+
+E1: *Ḥal*: In the first chapter of Shabbat, at the end of the halakhah "A man may not sit before the barber" [Shabbat 11a]: "They would not suffice to write out the extent (*ḥallah*) of the [ruler's] authority."
+E2: In chapter *Ha-zahav*, in the Gemara on "He who punished" [Bava Metzia 49a]: "If they gave him all the hollow spaces (*ḥallei*) of the world, he would not go back on his word."
+E3: At the beginning of the Gemara of chapter *Ba-meh behemah* [Shabbat 52b]: "In a baraita it is taught: with loose (*meḥullalin*) [rings]."
+E4: Explanation: the rings were not tight-fitting but loose, so that they were made hollow, open, and water entered into them, and there is no interposition of moisture there.
+E5: At the beginning of the Gemara of chapter *Ba-meh ishah* [Shabbat 57a]: "hollow (*ḥalilata*) bands (*tikhei*)."
+E6: Explanation: like a hollow girdle in which she braids [so Kohut; Nathan's text: "catches"] her hair.
+E7: And at the end of the Gemara of chapter *Ba-meh ishah* [Shabbat 66b]: "Let him tie them in the hollow (*ḥalla*) of the neck opening."
+E8: Explanation: let him tie them in that cloth which he takes from the neck opening when he opens it and hollows it [so Kohut; Nathan's text: "shakes it"].
+E9: And in the third chapter of Ma'aser Sheni [Mishnah Ma'aser Sheni 3:7]: "Olive presses whose doors open outward and whose hollow (*ḥallan*) is inward."
+E10: From the expression "hollow with boards" [Ex 27:8; the Targum's words are those of Onkelos on Ex 38:7]: the Targum renders "hollow (*ḥalil*) of boards."
+
+======== u6  (7 H, 10 E)
+H1: <<חַל>> באלו כלים פ"י בכלים ‹מ"ג› מגופת החבית המחולחלת ואינה נשמטת פי' כסוי שאינו קבוע בפי הכלי בהידוק 「כן」 שמו מחולחל כדכתי' ‹אסתר שם› ותתחלחל המלכה מאוד.
+H2: ובכוורת בפ"ט באהילות ‹מ"ג› בד"א בזמן שהוא כלי מחולחלת.
+H3: ובהמניח פ"ד במקואות ‹מ"ג› היו צרורות מתחלחלין לתוכו פסולין פי' מתרועעין.
+H4: בריש טבול יום ‹פ"א מ"א› וקולית של מים המחולחלת.
+H5: ובשק פ"ג במכשירין ‹מ"ו› אם פקק את הצינור או חלחל לתוכן.
+H6: פי' פירשם בגג ליפול עליהן מים.
+H7: בפ' הרואה בגמ' על הרעמים ‹ברכות נ"ט.› רב אשי אמר עננא חלחולי מחלחל ואתי זיקא ומנשב על פומא ודמי כזיקא על פום דנא.
+
+E1: *Ḥal*: In *Elu kelim*, the tenth chapter of Kelim [Mishnah Kelim 10:3]: "The stopper of a jar that is loose (*meḥulḥelet*) and does not slip out."
+E2: Explanation: a cover that is not fixed in the mouth of the vessel by pressure is called *meḥulḥal* ⚠4, as it is written [Esther 4:4]: "And the queen trembled (*va-titḥalḥal*) greatly."
+E3: And in *Kaveret*, the ninth chapter of Oholot [Mishnah Oholot 9:3]: "When is this said?
+E4: When it is a loose (*meḥulḥelet*) vessel."
+E5: And in *Ha-manniaḥ*, the fourth chapter of Mikva'ot [Mishnah Mikvaot 4:3]: "If pebbles were rattling (*mitḥalḥelin*) inside it, they render [the pool] unfit."
+E6: Explanation: knocking about.
+E7: At the beginning of Tevul Yom [Mishnah Tevul Yom 1:1]: "and the bubble of water that is loose (*meḥulḥelet*)."
+E8: And in *Sak*, the third chapter of Makhshirin [Mishnah Makhshirin 3:6]: "If he stopped up the gutter, or spread them out (*ḥilḥel*) into it."
+E9: Explanation: he spread them out on the roof so that water would fall on them.
+E10: In chapter *Ha-ro'eh*, in the Gemara on "Over thunder" [Berakhot 59a]: "Rav Ashi said: The cloud is hollow (*ḥalḥulei meḥalḥel*), and a wind comes and blows across its mouth, and it is like a wind across the mouth of a jar."
+
+======== u7  (1 H, 2 E)
+H1: <<חל>> ובפרק אלו טרפות בסוף הלכה ניקבה הקיבה ‹חולין נ' סע"א› אמר זעירי חלחולת שניקבה כשרה הואיל ויריכים מעמידין אותה. פי' היא כרכשא.
+
+E1: *Ḥal*: And in chapter *Elu terefot*, at the end of the halakhah "If the abomasum was perforated" [Ḥullin 50a]: "Ze'iri said: A rectum (*ḥalḥolet*) that was perforated is fit, since the thighs hold it in place."
+E2: Explanation: it is the *karkesha*.
+
+======== u8  (3 H, 5 E)
+H1: <<חל>> בפ"ק דסוטה בגמ' ומאיימין עליה ‹ז':› אם יש שם מכה מחלחל ויורד.
+H2: בהלכה קמא דפ' העור והרוטב ‹חולין קי"ט סע"ב וק"כ רע"א› ומי איכא שומר על גבי שומר חלחולי מחלחל.
+H3: פי' העור הוא שומר הבשר ומגין עליו והשער על העור וכי יש שומר ע"ג שומר ופריקו כל שערא בגומתה בוקעת ויוצאה וזה פי' חלחולי מחלחלא.
+
+E1: *Ḥal*: In the first chapter of Sotah, in the Gemara on "And they intimidate her" [Sotah 7b]: "If there is a wound there, it penetrates (*meḥalḥel*) and goes down."
+E2: In the first halakhah of chapter *Ha-or ve-ha-rotev* [Ḥullin 119b and 120a]: "And is there a guard upon a guard?
+E3: — It penetrates (*ḥalḥulei meḥalḥel*)."
+E4: Explanation: the skin is a guard of the flesh and protects it, and the hair is upon the skin; and is there a guard upon a guard?
+E5: And they answered: every hair splits through in its pit and comes out; and this is the explanation of "it penetrates."
+
+======== u9  (2 H, 4 E)
+H1: <<חל>> בויק"ר בריש אחרי מות ‹רפ"כ› ובפסיקת' דאחרי מות ‹דף ק"ע.› אמרתי להוללים אל תהולו ‹תהלי' ע"ה, ה'› 『להוללים』 למערבביא אלו שלבן מלא חולחליות רעות.
+H2: ובפרש' רפאני ה' בזאת תהיה ‹לפנינו רפי"ז› כי קנאתי בהוללים ‹תהלים ע"ג, ג'› אלו שלבן מלא חולחליות רעות. פי' מחשבות רעות.
+
+E1: *Ḥal*: In Leviticus Rabbah, at the beginning of *Aḥarei mot* [Leviticus Rabbah 20:2], and in the Pesikta of *Aḥarei mot* [Pesikta de-Rav Kahana 26:3]: "'I said to the boasters (*holelim*): Boast not' [Ps 75:5].
+E2: To the boasters: to the confounders, those whose heart is full of evil turmoils (*ḥulḥaliyyot*)."
+E3: And in the section "Heal me, O Lord", "This shall be" [Leviticus Rabbah 17:1]: "'For I was envious of the boasters' [Ps 73:3]: those whose heart is full of evil turmoils."
+E4: Explanation: evil thoughts.
+
+======== u10  (3 H, 7 E)
+H1: <<חל>> בפ"ק דפסחים בגמ' הוסיף ר"ע ‹י"ד סע"א› אמר רב יהודה הכא בנר של מתכת עסקינן דרחמנא אמ' ‹במדבר י"ט, ט"ז› חרב הרי הוא כחלל פי' מדהוה ליה למכתב בחלל בלא חרב כדכתיב ‹שם פסוק י"ח› 「וכל」 『צ"ל ועל』 הנגע בעצם או בחלל שמעינן כי לא בא בחלל חרב אלא ללמד כי החרב הרי הוא כחלל.
+H2: ותניא בספרי דבי רב ‹ספרי חקת פ' קכ"ז› בחלל חרב בא הכתוב ולימד על החרב שהיא מטמאה טמאת שבעה והנוגע בה טמא טמאת ז' הא למדנו לכלים ולאדם וגומר.
+H3: וגרסינן בתחילת שחיטת חולין ‹ב':› בענין טמא השוחט בקדשים האי טמא דאיטמי במאי אילימא דאיטמי במת בחלל חרב אמרה רחמנא חרב הרי הוא כחלל ואב הטומאה הוא דטמייה לסכין תזיל סכין תטמייה לבשר נתברר 『כי』 כל כלי המתכות הנוגעין בטמא מת נעשין אבות וכשנוגעין במת עצמו נעשין אבי אבות וכל כלי מתכות שנגעו בטמא מת הרי הן כאותה טומאה עצמה.
+
+E1: *Ḥal*: In the first chapter of Pesaḥim, in the Gemara on "Rabbi Akiva added" [Pesaḥim 14a]: "Rav Judah said: Here we deal with a lamp of metal, for the Torah said [Num 19:16]: 'slain by the sword' — the sword is like the slain (*ḥalal*)."
+E2: Explanation: since it should have written "the slain" without "sword," as it is written [Num 19:18] "and on [so Kohut; Nathan's text: "and all"] one who touches the bone or the slain," we learn that "slain by the sword" came only to teach that the sword is like the slain.
+E3: And it is taught in Sifre de-Vei Rav [Sifrei Bamidbar 127:1]: "'Slain by the sword': Scripture came and taught about the sword that it imparts seven-day impurity, and one who touches it is impure with seven-day impurity.
+E4: Thus we have learned it for vessels and for a man," and so on.
+E5: And we read at the beginning of the slaughtering of Ḥullin [Ḥullin 2b], in the matter of an impure man who slaughters holy offerings: "This impure man, by what was he made impure?
+E6: If you say he was made impure by a corpse — 'slain by the sword,' the Torah said: the sword is like the slain, and it is a father of impurity that made the knife impure; let the knife go and make the flesh impure!"
+E7: It has become clear that all metal vessels that touch one impure by a corpse become fathers [of impurity], and when they touch the corpse itself they become fathers of fathers; and all metal vessels that touched one impure by a corpse are like that same impurity itself.
+
+======== u11  (2 H, 2 E)
+H1: <<חִל>> ומקבות והגרזן ‹מ"א ו', ז'› תרג' וארזיבין וחלילין.
+H2: היתפאר הגרזן ‹ישעי' י', ט"ו› תרג' האפשר דישתבח חוללא.
+
+E1: *Ḥil*: "And the hammers and the axe" [1 Kgs 6:7]: the Targum renders "and the hammers and the chisels (*ḥalilin*)."
+E2: "Shall the axe boast" [Isa 10:15]: the Targum renders "Is it possible that the chisel (*ḥolela*) should boast?"
+
+======== u12  (1 H, 4 E)
+H1: <<חַל>> בפסיקתא דשמעו ‹פסי' דר"כ קי"ח.› מי גרם לי שאהא מפרשת שתי חלות בסוריא על שלא הפרשתי חלה אחת כתיקונה בארץ ישראל סבורה הייתי שאני מקבלת שכר על שתים ואיני מקבלת שכר אלא על אחת כך מנהג בארץ ישראל להפריש בצק מראשית העיסה לשום חלה ולברך עליה ולשורפה באש ומפריש חלה אחרת ונותנה לכהן.
+
+E1: *Ḥal*: In the Pesikta of *Shim'u* [Pesikta de-Rav Kahana 14:4]: "Who caused me to separate two ḥallot in Syria?
+E2: Because I did not separate one ḥallah properly in the Land of Israel.
+E3: I thought I would receive a reward for two, and I receive a reward only for one."
+E4: Such is the custom in the Land of Israel: to separate dough from the first of the dough as ḥallah, to make the blessing over it and to burn it in the fire; and one separates another ḥallah and gives it to a priest.
+
+======== u13  (3 H, 5 E)
+H1: <<חל>> בריש עירובי' ‹ג':› ובר"ג דפ' כל גגות ‹שם צ"ג.› דתנן בכלאים פ' קרחת הכרם ‹פ"ד מ"א› ב"ש אומרים עשרים וארבע אמות וכו' עד ‹שם מ"ב› איזהו מחול הכרם בין פרס לגדר אם אין שם י"ב אמה לא יביא זרע אחר לשם.
+H2: בפ' אלו מגלחין ירוש' בגמ' אין קורעין ‹ירושלמי מ"ק פרק ג' דף פ"ג סוף ע"ב וכן הוא בירושלמי מגילה פרק ב' דף ע"ג: ועיין עוד בסוף הערך› בויק"ר בויהי ביום השמיני בס"פ 「א'」 『צ"ל י"א』 עתיד הקב"ה לעשות 「ראש」 חולה לצדיקים לעתיד לבוא הה"ד ‹תהלי' מ"ח, י"ד› שיתו לבכם לחילה לחולה 『כתוב』 צדיקים מכאן ומכאן והקב"ה הוא באמצע.
+H3: פי' מחול בלע"ז דנצא.
+
+E1: *Ḥal*: At the beginning of Eruvin [Eruvin 3b] and at the beginning of the Gemara of chapter *Kol gaggot* [Eruvin 93a], as we learned in Kilayim, chapter *Karaḥat ha-kerem* [Mishnah Kilayim 4:1]: "The School of Shammai say: twenty-four cubits," etc., up to [Mishnah Kilayim 4:2]: "What is the dancing-ring (*meḥol*) of the vineyard?
+E2: Between the vineyard ⚠5 and the fence: if there are not twelve cubits there, he may not bring another seed there."
+E3: In chapter *Elu megallḥin* of the Yerushalmi, in the Gemara on "They do not tear" [Yerushalmi Moed Katan 3:7; so also Yerushalmi Megillah 2:4].
+E4: In Leviticus Rabbah, on "And it came to pass on the eighth day," at the end of section eleven [so Kohut; Nathan's text: "one"] [Leviticus Rabbah 11:9]: "The Holy One, blessed be He, will in the time to come make [Nathan's text: the head of; Kohut deletes it] a dance-ring (*ḥolah*) for the righteous, as it is written [Ps 48:14]: 'Mark well her ramparts (*le-ḥeilah*)': *la-ḥolah* [Kohut adds: is written]; the righteous on this side and on that side, and the Holy One, blessed be He, in the middle."
+E5: Explanation: *maḥol*, in the vernacular [Italian] *danza* ⚠6.
+
+======== u14  (5 H, 4 E)
+H1: <<חַל>> בר"ג דפ' כיצד צולין ‹פסחי' ע"ד סע"ב› ומ"ש מחלא מתמהא.
+H2: פי' תמד שלא החמיץ כל צרכו וכל מידי דבטיל וקאים קרי ליה ארמית מתמהא.
+H3: ובר"ג דפ' השוכר את הפועלים ‹ב"מ פ"ג:› חלא בר חמרא ובר"ג דפ' כל הבשר ‹חולי' ק"ה.› אנא להא מילתא לגבי אבא חלא בר חמרא.
+H4: ובפ' העור והרוטב בגמ' הרוטב ‹חולי' ק"כ.› חלא דקריש.
+H5: — (א"ב תרג' חמץ יין וחמץ שכר ‹במד' ו', ג'› חל דחמר חדת וחל דחמר עתיק).
+
+E1: *Ḥal*: At the beginning of the Gemara of chapter *Keitsad tsolin* [Pesaḥim 74b]: "And how is it different from *matmaha* vinegar (*ḥala*)?" ⚠7 Explanation: *temed* that has not become fully sour; and whatever is idle and stands [unchanged] is called in Aramaic *matmaha*.
+E2: And at the beginning of the Gemara of chapter *Ha-sokher et ha-po'alim* [Bava Metzia 83b]: "vinegar son of wine."
+E3: And at the beginning of the Gemara of chapter *Kol ha-basar* [Ḥullin 105a]: "In this matter I am, compared with my father, vinegar son of wine."
+E4: And in chapter *Ha-or ve-ha-rotev*, in the Gemara on "The gravy" [Ḥullin 120a]: "congealed *ḥala*." ⚠8 (Benjamin [Mussafia] adds: "vinegar of wine and vinegar of strong drink" [Num 6:3]: the Targum renders "vinegar (*ḥal*) of new wine and vinegar of old wine.")
+
+======== u15  (4 H, 9 E)
+H1: <<חָלָב>> בפ' אעפ"י שאמרו בגמ' ומניקה ‹כתובו' ס'.› יכול יהא חלב מהלכי שתים טמא ודין הוא ומה בהמה שהקל במגעה פי' בהמה טמאה שאם נגעה בחייה במת אינה מטמאה החמיר בחלבה לאוסרו דתניא ‹בכורו' ו':› גמל גמל שתי פעמים אם אינו ענין לבשרה תנהו ענין לחלבה שהו אסור כבשר מהלכי ב' כגון האדם שהחמיר במגעו שאם נגע במת נטמא ומטמא אחרים אינו דין שנחמיר בחלבו ת"ל ‹ויק' י"א, ד'› אך את זה זה אסור ואין חלב מהלכי שתים אסור.
+H2: ד"א בהמה טמאה שהקל במגעה וכו'.
+H3: פי' הנוגע בנבלת בהמה טמאה טמאתו טומאת ערב והנוגע באדם מת טמאתו טומאת שבעה נמצא מגע בהמה קל ומגע אדם חמור חלב אינו שוה בכל שהוא בנקבות ולא בזכרים והדם שוה בכל בנקבות ובזכרים.
+H4: ובסוף מכשירין ‹פ"ו מ"ז› ובב"ר בר"פ אלה תולדות נח ‹פ"ל› חלב הזכר טהור — ובס"ג דפ' המצניע ‹שבת צ"ה.› ת"ר החולב והמחבץ והמגבן כגרוגרת אתא שאיל בי מדרשא א"ל חולב חייב משום מפרק והוא המוציא חלב מן הדד מחבץ חייב משום בורר והוא המטיל מסו בתוך החלב ומתאסף הטוב ונשאר הפסולת למטה שהוא כמו מים מגבן חייב משום בונה והוא הלוקח הקפוי ומשימו בתוך הקב.
+
+E1: *Ḥalav*: In chapter *Af al pi she-amru*, in the Gemara on "And one who nurses" [Ketubot 60a]: "I might think that the milk of a two-footed creature is impure, and it is a matter of reasoning: if a beast, which [Scripture] treated leniently as to its touch" — explanation: an impure beast that touched a corpse while alive does not become impure — "it treated stringently as to its milk," to forbid it, as it is taught [Bekhorot 6b]: "'The camel' 'the camel' twice: if it is not needed for its flesh, apply it to its milk," that it is forbidden like the flesh — "then a two-footed creature, such as man, which [Scripture] treated stringently as to its touch," for if he touched a corpse he becomes impure and makes others impure, "is it not reasonable that we should be stringent with its milk?
+E2: Scripture says [Lev 11:4]: 'But this': this is forbidden, and the milk of a two-footed creature is not forbidden.
+E3: Another explanation: An impure beast, which [Scripture] treated leniently as to its touch," etc. Explanation: one who touches the carcass of an impure beast — his impurity is an impurity until evening; and one who touches a dead man — his impurity is a seven-day impurity.
+E4: So the touch of a beast is lenient and the touch of a man is stringent.
+E5: Milk is not the same in all, for it is in females and not in males; and blood is the same in all, in females and in males.
+E6: And at the end of Makhshirin [Mishnah Makhshirin 6:7], and in Genesis Rabbah at the beginning of the section "These are the generations of Noah" [Genesis Rabbah 30:8]: "The milk of a male is pure."
+E7: And at the end of the Gemara of chapter *Ha-matsni'a* [Shabbat 95a]: "Our Rabbis taught: One who milks, one who curdles, and one who makes cheese, [the measure is] the size of a dried fig."
+E8: He came and asked in the house of study.
+E9: They said to him: One who milks is liable because of "unloading" — that is, one who draws out milk from the teat; one who curdles is liable because of "selecting" — that is, one who puts rennet into the milk, and the good part gathers and the waste remains below, which is like water; one who makes cheese is liable because of "building" — that is, one who takes the curds and puts them into the basket.
+
+======== u16  (4 H, 4 E)
+H1: <<חֵלֶב>> בפ' העור והרוטב בגמ' נשחטה הבהמה ‹חולין קכ"ח.› חלב שחוטה בכפרים צריך מחשבה ואין צריך הכשר שכבר הוכשר בשחיטה.
+H2: פי' אין מטמאין טומאת אוכלים בכפרים אא"כ חישבו להאכילו לנכרי דבלא מחשבה אין מטמא טומאת אוכלין שאין אוכלין אותו גוים בכפרים דמתי' מעט הם ואינן דחוקין מבשר לפיכך צריך מחשבה.
+H3: בר"ג דפ' היה מביא ‹סוט' ט"ו.› בדין הוא שתהא חטאת חלב טעונה נסכים.
+H4: פי' לפי שהאוכל חלב בשגגה מביא חטאת ולא האוכל חלב דוקא אלא כל העושה אחת מכל עבירות האמורות בתורה שחייבין על זדונן כרת והן ל"ו המנויין בריש מסכת כריתות ‹ב'.› חייבין על שגגתן חטאת וחטאת אינה טעונה נסכים.
+
+E1: *Ḥelev*: In chapter *Ha-or ve-ha-rotev*, in the Gemara on "If the beast was slaughtered" [Ḥullin 128a]: "The fat (*ḥelev*) of a slaughtered beast in the villages needs intention, and does not need preparation, for it has already been prepared by the slaughter."
+E2: Explanation: it does not take on the impurity of foods in the villages unless they intended to feed it to a gentile, for without intention it does not take on the impurity of foods, since gentiles do not eat it in the villages, for they are few ⚠9 and are not in want of meat; therefore it needs intention.
+E3: At the beginning of the Gemara of chapter *Hayah mevi* [Sotah 15a]: "By rights the sin offering for fat should require libations."
+E4: Explanation: because one who eats fat unwittingly brings a sin offering; and not only one who eats fat, but anyone who commits one of all the transgressions stated in the Torah for whose deliberate commission one is liable to *karet* — and these are the thirty-six listed at the beginning of tractate Keritot [Keritot 2a] — is liable to a sin offering for their unwitting commission; and a sin offering does not require libations.
+
+======== u17  (1 H, 2 E)
+H1: <<חֶלְבּוֹן>> מבחוץ וחלמון מבפנים ‹חולי' ס"ד. ע"ז מ' סע"א.› בע' חלמון פי' חלבון הוא הלובן של ביצה.
+
+E1: *Ḥelbon*: "The white (*ḥelbon*) outside and the yolk inside" [Ḥullin 64a; Avodah Zarah 40a]: in the entry *ḥelmon*.
+E2: Explanation: *ḥelbon* is the white of an egg.
+
+======== u18  (3 H, 3 E)
+H1: <<חֶלְבְּנָה>> בפ"ק דכריתות בגמ' המפטם את הקטרת ‹ו':› א"ר שמעון חסידאה כל תענית שאין בה מפושעי ישראל אינה תענית שהרי חלבנה ריחה רע ומנאה הכתוב מסממני הקטרת.
+H2: אביי אמר מהכא ואגדתו על ארץ יסדה ‹עמוס ט', ו'›.
+H3: חלבניתא דובשניתא ‹גיטין ס"ט סע"א› בע' דבש.
+
+E1: *Ḥelbenah*: In the first chapter of Keritot, in the Gemara on "One who compounds the incense" [Keritot 6b]: "Rabbi Simeon the Pious said: Any fast in which there are none of the sinners of Israel is not a fast, for galbanum (*ḥelbenah*) has a bad smell, and Scripture counted it among the spices of the incense.
+E2: Abaye said: From here: 'and has founded His band (*agudato*) upon the earth' [Amos 9:6]."
+E3: *Ḥelbanita dubshanita* [Gittin 69a]: in the entry *devash*.
+
+======== u19  (3 H, 3 E)
+H1: <<חַלְבִּץ>> בפ"ז בשביעית ‹מ"ב› הערקבלין והחלביצין.
+H2: פי' זרע כמין ביצים ויוצאין כמו פירול"א.
+H3: איכא דאמרי ביצי נץ החלב והוא פרח לבן.
+
+E1: *Ḥalbits*: In the seventh chapter of Shevi'it [Mishnah Sheviit 7:2]: "the *arkablin* and the *ḥalbitsin*."
+E2: Explanation: a seed like eggs (*betsim*), and they come out like *pirola*.
+E3: Some say: the eggs of the milk-blossom, and it is a white flower.
+
+======== u20  (4 H, 8 E)
+H1: <<חֲלַגְלָגוֹת>> בפ"ק דיומ' ‹י"ח רע"ב› השום והשחלים וחלגלגות.
+H2: בפ' לולב הגזול ‹סוכ' ל"ט:› דתנן בשביעית פ"ט ‹מ"א› הפיגם והירבוזין 「השוטנן」 『צ"ל השוטין』 וחלגלוגות.
+H3: בפ' ראוהו ב"ד בגמ' כל השופרות ‹ר"ה כ"ו:› ובסוף הקורא את המגילה למפרע בגמ' סירוגין ‹מגילה י"ח.› מאי חלגלגות שמעוה לאמתיה דבי רבי דקאמ' לההוא גברא דהוה קא מבדר פרפחיניה עד מתי אתה מפזר חלגלגותיך.
+H4: ירו' בפרק אחרון דפיאה ‹פ"ח דכ"א רע"א› פעפועין וגודגדניות וחלגלוגות מערבין בהן בעון קומי היידן אינון אמר לון קקולי והגדקוקי ופרפחיני פי' בלשון ערבי אלפרפחין ובלעז פורקקלי.
+
+E1: *Ḥalaglagot*: In the first chapter of Yoma [Yoma 18b]: "the garlic, the cress, and the *ḥalaglagot*."
+E2: In chapter *Lulav ha-gazul* [Sukkah 39b], as we learned in Shevi'it, the ninth chapter [Mishnah Sheviit 9:1]: "the rue, the wild [so Kohut; Nathan's text: *ha-shotnan*] amaranth, and the *ḥalaglogot*."
+E3: In chapter *Re'uhu beit din*, in the Gemara on "All shofars" [Rosh Hashanah 26b], and at the end of *Ha-kore et ha-megillah le-mafre'a*, in the Gemara on "with gaps" [Megillah 18a]: "What are *ḥalaglagot*?
+E4: They heard Rabbi's maidservant say to a certain man who was scattering his purslane (*parpeḥinei*): How long will you scatter your *ḥalaglagot*?"
+E5: Yerushalmi, in the last chapter of Pe'ah [Yerushalmi Peah 8:4]: "*Pa'pu'in*, *gudgedaniyot* and *ḥalaglogot*: one may make an *eruv* with them.
+E6: They asked before him: Which are they?
+E7: He said to them: *kakulei*, *ha-gadkukei* and *parpeḥinei*."
+E8: Explanation: in Arabic *al-farfaḥin*, and in the vernacular [Italian] *porcacchie*.
+
+======== u21  (6 H, 63 E)
+H1: <<חלד>> בפ"ח בכלאים ‹מ"ח› הקופד וחולדת הסנאין חיה.
+H2: ובפרק מרובה בגמרא אין מגדלין ‹ב"ק פ'.› רשב"א אומר מגדלין כלבים כופריים וחתולות וקופים וחולדת הסנאין מפני שעשויין לנקר את הבית.
+H3: פירוש בלעז מרטורילא. — (א"ב כבר פי' בע' גלאקסינון).
+H4: ירוש' בר"פ ה' שרצים ‹ירו' שבת פי"ד ד"יד רע"ג הובא בילק' תהלי' רמז תשנ"ז ועיי' עוד אפס קצהו בחול קכ"ז.› כתיב ‹תהלי' מ"ט, ב'› שמעו זאת כל העמים האזינו כל יושבי חלד ר' אחא א"ר אבהו ורבנן חד אמר למה הוא מושל כל באי העולם כחולדה אלא לפי שכל מה שיש ביבשת יש בים והרבה מינין יש בים מה שאין כן ביבשה ואין חולדה בים וחרנא אמר למה הוא מושל כל באי העולם כחולדה אלא מה חולדה זו גוררת ומנחת ואינה יודעת למי מנחת כך כל באי העולם גוררין ומניחין ואינן יודעין למי מניחין יצבור ולא ידע מי אספם.
+H5: בפ"ק דתעניות בגמ' עד מתי שואלין ‹ח'.› א"ר חנינא בא וראה כמה גדולים בעלי אמנה מנא לן מחולדה ובור ומה המאמין בחולדה ובור כך המאמין בהקב"ה על אחת כמה וכמה.
+H6: פי' מעשה בנערה שהיתה הולכת לבית אביה והיתה מקושטת בכלי כסף וזהב וגם יפת תואר ותעת בדרך והלכה בלא יישוב כיון שהגיע חצי יום צמאה ולא 「היה」 『היתה』 לה לוייה ראתה באר וחבל של דלי תלוי עליה אחזה בחבל ונשתלשלה וירדה 『לבאר』 לאחר ששתת בקשה לעלות ולא יכלה היתה בוכה וצועקת עבר עליה אדם אחד ושמע קולה ועמד על הבאר והציץ בה ולא היה יכול להבחין 『לה』 אמר לה מי את מבני אדם או מבני המזיקין אמרה לו מבני אדם אני אמר לה שמא מן הרוחות את ומתנכרת עלי א"ל לאו אמר לה השבעי לי שמבני אדם את נשבעה לו אמר לה מה טיבך ספרה לו כל המעשה א"ל אם אני מעלך תנשאי לי אמרה לו הין העלה כיון שהעלה ביקש להיזקק לה מיד אמרה לו מאיזה עם אתה א"ל מישראל אני וממקום פלוני אני וכהן 『אני』 אמרה לו אף אני 『ממקום פלוני』 ממשפחת פלוני בני אדם ידועים ונקובי שם אמר' לו עם קדוש כמותך שבחר בך הקב"ה וקידשך מכל ישראל אתה מבקש לעשות כבהמה בלא כתובה ובלא קידושין בוא אחרי אצל אבי ואמי ואני מתארסת לך נתנו ברית זה לזו וזו לזה אמ' לה מי יהיה עד ביני וביניך והיתה חולדה אחת עוברת כנגדן אמרה לו השמים וחולדה זו ובאר זה יהיו עדים שאין אנו מכזבים זה בזה הלכו כל אחד לדרכו ואותה הנערה עמדה באמונתה וכל מי שהיה תובעה היתה ממאנת עליו כיון שהחזיקו בה התחילה לנהוג עצמה כשוטה ונכפה ומקרעת בגדיה ובגדי כל מי שהיה נוגע בה עד שנמנעו בני אדם ממנה והיא היתה משמרת בריתה לאותו האיש והוא כיון שעבר מכנגד פניה תקפו יצרו ושכח והלך לעירו ונפנה למלאכתו ונשא אשה אחרת ונתעברה וילדה בן זכר כשהגיע לג' חדשים חנקתו חולדה ועוד נתעברה וילדה זכר ונפל לבור אמרה לו אשתו אם כדרך כל אדם היו מתים בניך הייתי אומרת צידוק הדין עכשיו שמתו מיתה משונה אין זה בלא דבר אלא ספר לי מה מעשיך גילה לה כל המעשה נתגרשה ממנו אמרה לו לך אצל חלקך שנתן לך הקב"ה הלך ושאל בעירה אמרו לו נכפת היא כל מי שתובעה כך וכך עושה לו הלך אצל אביה 「פירש」 『סיפר』 לו כל המעשה אמר לו אני מקבל כל מום שבה העמיד עליו עדים בא אצלה התחילה לעשות כמנהגה סיפר לה מעשה חולדה ובור אמרה לו אף אני בבריתי עמדתי מיד נתיישבה דעתה ופרו ורבו בבנים ובנכסים ועליה אמר הכתוב עיני בנאמני ארץ ‹תהלי' ק"א, ו'›.
+
+E1: *Ḥeled*: In the eighth chapter of Kilayim [Mishnah Kilayim 8:5]: "The hedgehog and the marten (*ḥuldat ha-sena'in*) are wild animals."
+E2: And in chapter *Merubbah*, in the Gemara on "One may not raise" [Bava Kamma 80b]: "Rabbi Simeon ben Eleazar says: One may raise village dogs, cats, monkeys and martens, because they serve to clean the house."
+E3: Explanation: in the vernacular [Italian] *martorella*.
+E4: (Benjamin [Mussafia] adds: I have already explained it in the entry *galaksinon*.) Yerushalmi, at the beginning of chapter *Shemonah sheratsim* [Yerushalmi Shabbat 14:1; cited in Yalkut Shimoni on Psalms, remez 757]: "It is written [Ps 49:2]: 'Hear this, all you peoples; give ear, all you inhabitants of the world (*ḥeled*).'
+E5: Rabbi Aḥa said in the name of Rabbi Abbahu, and the Rabbis: One said: Why does he compare all who come into the world to the weasel (*ḥuldah*)?
+E6: Because whatever is on dry land is in the sea, and there are many kinds in the sea that are not on dry land, and there is no weasel in the sea.
+E7: And the other said: Why does he compare all who come into the world to the weasel?
+E8: Just as this weasel drags things away and stores them and does not know for whom it stores them, so all who come into the world drag things away and store them and do not know for whom they store them: 'He heaps up and does not know who will gather them.'"
+E9: In the first chapter of Ta'aniyot, in the Gemara on "Until when do they ask" [Ta'anit 8a]: "Rabbi Ḥanina said: Come and see how great are the people of faith.
+E10: How do we know it?
+E11: From the weasel and the pit.
+E12: If one who trusts in a weasel and a pit [is vindicated], how much more so one who trusts in the Holy One, blessed be He."
+E13: Explanation: It happened that a girl was going to her father's house; she was adorned with ornaments of silver and gold and was also beautiful.
+E14: She went astray on the way and walked where there was no settlement.
+E15: When midday came she was thirsty, and she had no escort [so Kohut].
+E16: She saw a well with the rope of a bucket hanging over it; she took hold of the rope, let herself down and went down [Kohut adds: into the well].
+E17: After she had drunk she wanted to come up and could not.
+E18: She was weeping and crying out.
+E19: A man passed by and heard her voice; he stood at the well and looked into it, but he could not make [Kohut adds: her] out.
+E20: He said to her: "Who are you: of human beings or of the demons?"
+E21: She said to him: "I am of human beings."
+E22: He said to her: "Perhaps you are of the spirits and are disguising yourself before me?"
+E23: She said to him: "No." He said to her: "Swear to me that you are of human beings."
+E24: She swore to him.
+E25: He said to her: "What is your story?"
+E26: She told him the whole story.
+E27: He said to her: "If I bring you up, will you marry me?"
+E28: She said to him: "Yes."
+E29: He brought her up.
+E30: As soon as he brought her up he wanted to lie with her.
+E31: At once she said to him: "Of what people are you?"
+E32: He said to her: "I am of Israel, from such-and-such a place, and [Kohut adds: I am] a priest."
+E33: She said to him: "I too am [Kohut adds: from such-and-such a place,] of such-and-such a family, known people of name."
+E34: She said to him: "A holy people like you, whom the Holy One, blessed be He, chose and sanctified above all Israel — you seek to act like a beast, without a marriage contract and without betrothal?
+E35: Come after me to my father and my mother, and I will be betrothed to you."
+E36: They gave a covenant to one another.
+E37: He said to her: "Who will be witness between me and you?"
+E38: And a weasel was passing before them.
+E39: She said to him: "The heavens and this weasel and this well shall be witnesses that we do not deceive one another."
+E40: Each went on his way.
+E41: That girl stood by her faith, and whenever anyone asked for her hand she refused him.
+E42: When they pressed her, she began to behave like a madwoman and an epileptic, and tore her clothes and the clothes of anyone who touched her, until people kept away from her.
+E43: And she kept her covenant with that man.
+E44: But he, as soon as he passed from before her, his inclination overcame him and he forgot.
+E45: He went to his city, turned to his work and married another woman.
+E46: She conceived and bore a male child; when he reached three months a weasel strangled him.
+E47: She conceived again and bore a male, and he fell into a pit.
+E48: His wife said to him: "If your sons had died in the way of all men, I would say: [This is] the justification of the judgment.
+E49: Now that they died a strange death, this is not without cause.
+E50: Tell me what you have done."
+E51: He revealed to her the whole story.
+E52: She was divorced from him.
+E53: She said to him: "Go to your portion which the Holy One, blessed be He, gave you."
+E54: He went and asked in her city.
+E55: They said to him: "She is an epileptic; whoever asks for her, she does such-and-such to him."
+E56: He went to her father and told [so Kohut; Nathan's text: "explained to"] him the whole story.
+E57: He said to him: "I accept every blemish that is in her."
+E58: He set witnesses over it.
+E59: He came to her; she began to act as was her custom.
+E60: He told her the story of the weasel and the pit.
+E61: She said to him: "I too have stood by my covenant."
+E62: At once her mind was settled, and they were fruitful and multiplied in children and in property.
+E63: And of her Scripture said: "My eyes are upon the faithful of the land" [Ps 101:6].
+
+======== u22  (4 H, 6 E)
+H1: <<חָלַד>> או שהחליד הסכין תחת השני ופסקו בפ' ב' בחולין ‹ל"ב.› ובפ"ק בגמ' השוחט מן העורף ‹כ':› קסבר מאי חלדה כחולדה הדרה בעיקרי בתים דמיכסי הכא הא קא מיגלי.
+H2: וכבר פירשנו דין חלדה בע' גרם 『ד'』.
+H3: ובפ' לא יחפור בגמ' מרחיקין את הזרעין ‹ב"ב י"ט:› מפני שמחלידין את הקרקע ומעלין עפר תיחוח.
+H4: פי' ר"ח ז"ל יונקין בה הקרקע כחולדה שדרה בעיקרי בתים.
+
+E1: *Ḥalad*: "Or if he thrust (*heḥlid*) the knife under the second [organ] and cut it" in the second chapter of Ḥullin [Mishnah Ḥullin 2:4; Ḥullin 32a].
+E2: And in the first chapter, in the Gemara on "One who slaughters from the nape" [Ḥullin 20b]: "He holds: What is *ḥaladah*?
+E3: Like the weasel (*ḥuldah*), which lives in the foundations of houses, which are covered; here it is exposed."
+E4: And we have already explained the law of *ḥaladah* in the entry *geram* [Kohut adds: sense 4].
+E5: And in chapter *Lo yaḥpor*, in the Gemara on "One keeps seeds away" [Bava Batra 19b]: "because they burrow (*maḥlidin*) into the ground and bring up loose earth."
+E6: Rabbenu Ḥananel, of blessed memory, explained: they suck the [strength of the] ground, like the weasel that lives in the foundations of houses.
+
+======== u23  (6 H, 6 E)
+H1: <<חלד>> בר"ג דפרק במה בהמה ‹שבת נ"ב:› ובשלימא דא ודא אחת היא והתנן בהסיף והסכין בפי"ג בכלים ‹מ"ה› מחט שהעלתה חלודה אם מעכבת התפירה טהורה.
+H2: ובהרוטב בפ"ג בטהרו' ‹מ"ה› מחט שנמצאת מלאה חלודה או שבורה טהורה שכל הטומאות כשעת מציאתן.
+H3: פי' בלעז רוגיני ובלש' ישמעאל 「צדיד」 『צ"ל צדיה』 והוא שעולה על הברזל לאחר זמן.
+H4: — ובב"ר פ"פ ‹ע"ט וכ"ה בירו' שביעי' פ"ט דל"ח ע"ד ובילק' וישלח רמז קל"ג ועיי' בסוף הערך› ויחן את פני העיר:
+H5: עד שהעלה גופן חלודה.
+H6: — (א"ב פי' בל"י צואה ודבר מלוכלך).
+
+E1: *Ḥeled*: At the beginning of the Gemara of chapter *Ba-meh behemah* [Shabbat 52b]: "And for a whole one, this and that are one.
+E2: But we learned" in *Ha-sayif ve-ha-sakkin*, in the thirteenth chapter of Kelim [Mishnah Kelim 13:5]: "A needle on which rust (*ḥaludah*) has come up: if it hinders the sewing, it is pure."
+E3: And in *Ha-rotev*, in the third chapter of Toharot [Mishnah Tahorot 3:5]: "A needle that is found full of rust or broken is pure, for all impurities [are judged] as at the time they are found."
+E4: Explanation: in the vernacular [Italian] *ruggine*, and in Arabic *ṣada'* [so Kohut; Nathan's text: *ṣadid*]; and it is what comes up on iron after a time.
+E5: And in Genesis Rabbah, section eighty [Genesis Rabbah 79:6; so also Yerushalmi Sheviit 9:1 and Yalkut Shimoni on Torah 133], on "and he encamped before the city": "until their bodies broke out in rust (*ḥaludah*)."
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek, filth and something soiled [*kēlis*].)
+
+======== u24  (1 H, 1 E)
+H1: ☞ <<חָלַז>> תרג' שני בפסוק בימים ההם כשבת ‹א', ג'› וחלזת חילוזא.
+
+E1: (Mussafia's entry) *Ḥalaz*: The second Targum on the verse "In those days, when [the king] sat" [Esther 1:2; Kohut: 1:3]: *ve-ḥalzat ḥiluza*.

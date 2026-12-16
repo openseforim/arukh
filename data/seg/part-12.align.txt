@@ -1,0 +1,12 @@
+# Part 12: The letter Chet (leaves 1191-1200). Row left as one paragraph (one piece on a side): u10.
+u1: H1=E1 | H2=E2-3 | H3=E4
+u2: H1=E1-4 | H2=E5-6 | H3=E7-12 | H4=E13-15
+u3: H1=E1 | H2=E2-3 | H3=E4-5 | H4=E6-8 | H5=E9-10
+u4: H1=E1 | H2=E2 | H3-4=E3-5 | H5=E6-7 | H6=E8-9 | H7=E10 | H8=E11 | H9=E12 | H10-11=E13-14 | H12=E15 | H13=E16 | H14=E17
+u5: H1-2=E1 | H3=E2 | H4=E3 | H5=E4 | H6=E5 | H7=E6 | H8=E7
+u6: H1=E1 | H2-3=E2-3 | H4=E4-5 | H5=E6
+u7: H1=E1 | H2=E2 | H3=E3
+u8: H1=E1 | H2=E2
+u9: H1=E1-2 | H2=E3
+u11: H1=E1 | H2=E2 | H3=E3-6 | H4=E7 | H5=E8-9 | H6=E10
+u12: H1=E1 | H2=E2-4

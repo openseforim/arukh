@@ -71,3 +71,36 @@ A doubt about the group of an item is said in its line.
 | Rashi and Tosafot on the whole Bavli (fetched the same day by another session) | 16-Dec-2026 | 4 זאטוטי: Rashi and Tosafot on Megillah 9a; 3 זהב: Rashi on Ḥullin 22b; 8 זרוע: Rashi on Bava Metzia 114b, "לאו כהן מר" |
 | Targum Neofiti (`Targum\Targum Neofiti.json`) | 16-Dec-2026 | nothing: the file has Genesis 1 only (see group A) |
 | Fetched ahead (63 files): Halakhot Gedolot; the minor tractates (Avot de-Rabbi Natan in both recensions, Semaḥot, Kallah, Derekh Erets and the others); Midrash Mishlei, Midrash Shemuel, Aggadat Bereshit, Bereshit Rabbati, Tanna de-Vei Eliyahu, Seder Olam Zuta, Mishnat Rabbi Eliezer, Midrash Lekaḥ Tov, Otzar Midrashim, *Sifrei Aggadah* on Esther, "Midrash Yelamdenu" (selections from *Yalkut Talmud Torah*); Midrash Tannaim, Sifrei Zuta; Rav Nissim Gaon on three tractates; Rabbenu Ḥananel on the Torah; Megillat Ta'anit, Ben Sira and the other Apocrypha | 16-Dec-2026 | chosen from the works that Rapoport's *Toladot* names and from what a dictionary of the Talmud and Midrash is likely to quote, before they are met. First searches: the two finds in group C (Sifrei, Zimri). Not found in them: זיטייטוס in an Esther midrash, the *Yelamdenu* sayings of 5 זמיון and 6 זן |
+
+
+## Added from the letter ח, parts 9–15 (16-Dec-2026)
+
+**A. Known works not on Sefaria**
+- Rav Hai Gaon's explanations, cited by name: 10 חג (on Ḥagigah; also an unnamed Gaon, "חג כמו ריקוד"), 10 חד
+  (Berakhot 28a), 12 חזר (חיזרא, Berakhot), 14 חל ("מוהל ושותה"). Collected in Lewin's *Otsar ha-Geonim*: not on
+  Sefaria, no free typed text found (16-Dec-2026).
+- A full Palestinian Targum (Neofiti; Sefaria has Genesis 1 only). Nathan's "Targum Yerushalmi" readings that are in
+  neither Pseudo-Jonathan nor the Fragment Targum on disk: 10 חברבר (Gen 19:11 "מחו בחברברי"), 10 חגר (Exod 6:12, 6:30
+  "חגר ממלל"), 10 חד (Lev 19:26 "חדודי עיינין"), 11 חז (Lev 21:20 "חזוייה חשיך"), 14 חכם (Gen 4:1, 19:5, 27:23, forms
+  with חכים), 9 חב (Lev 20:20 חביבאה), 12 חט (Num 31:50, Gen 33:13).
+- Rabbenu Ḥananel on Berakhot (14 חל, by Kohut's note), on Bava Batra (15 חלד, "פי' ר"ח") and on Ketubot (15, Kohut's
+  footnote); the Mainz commentary ("פי' מגנצא") on Menaḥot 18a (9 חב) and Rabbenu Gershom on Megillah (12 חט): the
+  printed commentaries have no text there, or do not exist for the tractate. Rav Nissim on Eruvin 42b (9 חבט).
+- Buber's page numbers of the Pesikta (every part): Sefaria's text is Mandelbaum's edition, without Buber's leaves.
+
+**B. Works that scholars do not have**
+- *Yelamdenu* on *Kedoshim* (14 חך): found in Otzar Midrashim, "Midrash Yelamdenu" 45; Kohut: not in the Tanḥuma.
+
+**C. On the disk, but Nathan's words are not in our text**
+- Targum to Prov 30:26 and Ps 104:18 חגסי (10; disk חנסי, לטפזיא); Targum Prov 18:8 דחכיננא (14; disk דשגושא).
+- Ḥullin 52a "כל דחביש / דחביט" (10 חבש; the Rif has the wording); Genesis Rabbah 17:3 "חגלת נגידה" (10 חגל);
+  Genesis Rabbah 48:16 שרי (11 חדל); Lamentations Rabbah חבוטא (9 חבט; 1:4 has בני מעיה).
+- Leviticus Rabbah 29, the sin-offering of Shavuot (13 חט): only in Yerushalmi Rosh Hashanah 4:8.
+- Bavli readings: Ḥullin 93a חוורתא / "חמשה חוטי אית בחיותא" (11, 13); Ḥullin 47b "כחזוותא דאופתא" (11); Kiddushin
+  39a "לא חיורתי" (11); Pesaḥim 42b דחיזרא (11); Ḥullin 95a "מחליל רישא", Ḥullin 120a "חלא דקריש", Bava Metzia 83b
+  "חלא בר חמרא" (15); Bava Kamma 81a חובו, Bava Metzia 80b בשחבסו (9); Zevaḥim 68b שנחטטה (13; Nathan's own entry גף
+  gives it as "another version"); Kilayim 6:4 חזיז (11); Menaḥot 8:6 "קרוחים וחטולים" (13).
+
+**D. Fetched since:** *Hafla'ah she-ba-Arakhin* on the *Arukh*, *Maḥberet Menaḥem*, *Otsar La'azei Rashi*, *Midrash
+Aggadah*, *Sekhel Tov*, *Seder Olam Rabbah*, Rashbam, Ri Migash (`fetch_sefaria_texts.py arukh-het`). The list of all
+Hebrew texts of Sefaria's export: `corpora\sefaria\export_index.txt`.

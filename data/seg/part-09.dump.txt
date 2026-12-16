@@ -1,0 +1,394 @@
+# Part 9: the letter ח
+# Write the alignment to part-09.align.txt (see scripts/seg_align.py)
+
+======== u2  (10 H, 15 E)
+H1: <<חַב>> בפ' הוציאו לו בגמ' היה מהלך בהיכל ‹יומ' נ"ב רע"א› חביבין ישראל שלא הצריכן הכתוב לשליח.
+H2: פי' הלא תראה כי כל השנה 「הצריכן」 『צ"ל הצריכו』 הקדוש ברוך הוא לכהן במקום שליח הקשת רימונים בתוך הפעמונים כי בשעה שיבא אל הקדש לובש המעיל שהוא כשליח פלוני רוצה להכנס כדכתיב ‹שמות כ"ח, ל"ה› והיה על אהרן לשרת ונשמע קולו בבאו אל הקדש וגו'.
+H3: ועכשיו ביום הכפורים בבואו לפני לפנים לא הצריכו לזה המעיל לפיכך לא חיישינן להא דקאמר רב יהודה.
+H4: ובר"ג דפ' הקומץ שני ‹מנחו' י"ח.› אמר ר' כשהלכתי להרצות מדותי אצל ר' אלעזר בן שמוע ואמרי לה למצות מדותיו של ר' אלעזר בן שמוע מצאתי יוסף הבבלי יושב לפניו והיה חביב לפניו עד לאחת.
+H5: פי' להרצות מדותי לדקדק הלכותי למצות מדותיו לראות ולדקדק הלכותיו והיה חביב עליו עד לאחת כל מה שהשיבו היה חביב לו עד אחת שפירש לו שלא היה חביב צהבו פניו מרוב שמחה דנראה לו מה פורש.
+H6: בפי' מגנצא כתיב עד אחת בלא למ"ד.
+H7: בס"ג דפ"א בפסחים ‹כ'.› דאיתכשר בחיבת הקודש.
+H8: ובמנחות פ' המנחה והנסכים בר"ג ‹מנחו' ק"ב:› כל העומד 『ליזרק כזרוק דמי כל העומד』 לישרף כשרוף דמי נותר ופרה אמאי מטמא טומאת אוכלין עפרא בעלמא הוא א"ל חיבת הקודש מכשרתן.
+H9: פי' חיבת הקודש משויא להו לשאינן מוכשרין כמוכשרין ולשאינן ראויין לאכילה כראויין לאכילה.
+H10: ובר"ג דאעפ"י שאמרו ‹כתובו' נ"ז.› חיבת חופה קונה או חיבת ביאה קונה.
+
+E1: *Ḥav*: In chapter *Hotsi'u lo*, in the Gemara on "He was walking in the Sanctuary" [Yoma 52a]: "Israel is beloved (*ḥavivin*), for Scripture did not require a messenger for them."
+E2: Explanation: Do you not see that all the year the Holy One, blessed be He, required for the priest, in place of a messenger, the bells among the pomegranates?
+E3: For at the time when he comes into the sanctuary he wears the robe, which is like a messenger [saying]: So-and-so wishes to enter, as it is written: "And it shall be upon Aaron to minister, and its sound shall be heard when he goes into the holy place," etc. [Exod 28:35].
+E4: But now, on the Day of Atonement, when he comes into the innermost chamber, He did not require this robe for him; therefore we are not concerned with what Rav Yehudah says.
+E5: And at the beginning of the Gemara of the second chapter *Ha-kometz* [Menaḥot 18a]: "Rabbi said: When I went to have my rulings examined before R. Eleazar b. Shammua — and some say: to examine the rulings of R. Eleazar b. Shammua — I found Joseph the Babylonian sitting before him, and he was very dear (*ḥaviv*) to him, to the utmost (*ad le-aḥat*)."
+E6: Explanation: "to have my rulings examined": to make my laws exact; "to examine his rulings": to see and make his laws exact.
+E7: "And he was dear to him to the utmost": all that he answered him was dear to him to the utmost; [the one thing] that he explained to him which was not dear [to him], his face shone with much joy, because what was explained seemed [right] to him ⚠1.
+E8: In the commentary of Mainz it is written *ad aḥat*, without the *lamed*.
+E9: At the end of the Gemara of the first chapter of Pesaḥim [Pesaḥim 20a]: "that it became fit [to receive impurity] through the dearness (*ḥibbat*) of the holy."
+E10: And in Menaḥot, in chapter *Ha-minḥah ve-ha-nesakhim*, at the beginning of the Gemara [Menaḥot 102b]: "Whatever stands [Kohut adds: to be sprinkled is as if sprinkled; whatever stands] to be burned is as if burned.
+E11: Why do the leftover [sacrifice] and the [red] heifer impart the impurity of food?
+E12: It is mere dust!
+E13: He said to him: The dearness of the holy makes them fit."
+E14: Explanation: the dearness of the holy makes those that were not made fit [to receive impurity] like those made fit, and those not fit to eat like those fit to eat.
+E15: And at the beginning of the Gemara of [chapter] *Af al pi she-ameru* [Ketubbot 56a]: "Does the dearness of the canopy acquire, or does the dearness of intercourse acquire?"
+
+======== u3  (18 H, 20 E)
+H1: <<חָב>> בפ' ב' בכתובו' בגמ' עיר שכבשוה כרקום ‹כתובו' כ"ז.› אם יש שם 「מחבואות」 『צ"ל מחבואה』 אחת מצלת על כל הכוהנות כולן.
+H2: ובפ"ז בפיאה ‹מ"ב› משתהלך המחבא.
+H3: פי' שיבדוק המחבויין כדכתיב ‹ש"א כ"ג כ"ג› מכל המחבאים אשר יתחבא שם.
+H4: בפ' כל המנחות ‹ס"ג.› 「ובספרי」 『ובספרא』 ‹פרש' י', פרק י"ב› מה בין מחבת למרחשת שהמרחשת יש לה כיסוי והמחבת אין לה כסוי דברי ר' יוסי הגלילי ר' חנניא בן גמליאל אומר מרחשת עמוקה ומעשיה רוחשין מחבת צפה ומעשיה קשין.
+H5: פי' מחבת צפה אין לה בית קבול אלא חלקה דכתיב ‹ויק' ב', ה'› על המחבת.
+H6: גמרא ‹מנחו' שם› מ"ט 『דר' יוסי』 אילימא מרחשת משום דאתיא ארחושי הלב דכתיב ‹תהלי' מ"ה, ב'› רחש לבי דבר טוב כלומ' הרהורי הלב מחבת דאתיא אמחבואי הלב כדאמרי אינשי קא מבחבוחי 「כלומר שנגע בפיו הדבור」 『צ"ל כלומ' שנובע כלומ' דבור פה』 אימא איפכא מחבת דאתיא אמחבואי הלב כדכתיב ‹בראשי' ל"א, כ"ז› למה נחבאת לברח.
+H7: מרחשת דאתיא ארחושי הפה כדאמרי אינשי קא מרחשן שיפוותיה.
+H8: פ"א רוחשין: רותחין, מעשיה קשין:
+H9: יש בה מים מועטין.
+H10: ובפ' בנות כותים ‹נדה ל"ט.› אם היתה במחבא והגיע שעת וסתה ולא בדקה טהורה שחרדה מסלקת את הדמים.
+H11: ובפ' לולב הגזול בגמ' הלוקח לולב ‹סוכ' מ'.› ובפ' הגוזל עצים בגמ' נתן צמר לצבע ‹ב"ק ק"א סע"ב› עלי קנים ועלי גפנים שגבבן בחיבה על פני השדה לקטן לאכילה.
+H12: פי' גבבן בחיבה שלקטן לשומרן באוצר לקטן לאכילה למאכל בהמתו יש בהן משום קדושת שביעית שמתבערין בשביעית דאסורין לאחר שיצא שביעית, לקטן לעצים לשרוף אין בהן משום קדושת שביעית ומותרין אפי' לאחר שיצא שביעית.
+H13: ובס"ג דפ' מרובה ‹ב"ק פ"א סע"א› ושאר כל האילנות מן חובו של אילן ולא מן חודו.
+H14: פי' מענפין שבצדדין שמחבין האילן ולא מחודו עיקר לבו של אילן.
+H15: השב ידך אל חיקך ‹שמות ד', ו'› תר"י 『א'』 עאל כען ידך בחובך.
+H16: ותחבק חק נכריה ‹משלי ה', כ'› תרג' ולא תחבק חובא דאחריתא.
+H17: היחתה איש אש בחיקו ‹שם ו', כ"ז› תרג' אין סאים בר נשא נורא בחוביה נורא בעוביה.
+H18: — (א"ב בנוסח' דידן כתוב בעוביה).
+
+E1: *Ḥav*: In the second chapter of Ketubbot, in the Gemara on "A city that was captured by a siege" [Ketubbot 27a]: "If there is a single hiding place (*maḥbo'ah*) there, it saves all the priests' wives."
+E2: And in the seventh chapter of Pe'ah [Mishnah Pe'ah 7:2]: "Once the searcher (*ha-maḥbe*) has gone."
+E3: Explanation: that he search the hidden places, as it is written: "Of all the hiding places (*ha-maḥba'im*) where he hides himself" [1 Sam 23:23].
+E4: In chapter *Kol ha-minḥot* [Menaḥot 63a] and in the Sifra [Sifra, Vayikra, Dibbura de-Nedavah 12:7]: "What is the difference between the pan (*maḥavat*) and the deep pan (*marḥeshet*)?
+E5: The *marḥeshet* has a lid and the *maḥavat* has no lid — the words of R. Yose the Galilean.
+E6: R. Ḥanania b. Gamaliel says: The *marḥeshet* is deep and its contents are spongy (*roḥashin*); the *maḥavat* is flat and its contents are hard."
+E7: Explanation: a flat *maḥavat* has no hollow to hold anything but is smooth, as it is written: "Upon the pan" [Lev 2:5].
+E8: The Gemara [Menaḥot 63a]: "What is the reason [Kohut adds: of R. Yose]?
+E9: If we say: *marḥeshet*, because it comes from the stirrings (*ruḥashei*) of the heart, as it is written: 'My heart is stirring (*raḥash*) with a good matter' [Ps 45:2]" — that is, the thoughts of the heart — "and *maḥavat*, because it comes from the hidden things (*maḥbo'ei*) of the heart, as people say: 'He is bubbling (*mevaḥbeḥi*)'" ⚠2 — that is [Kohut's reading], that it gushes, that is, speech of the mouth — "say the reverse: *maḥavat* comes from the hidden things of the heart, as it is written: 'Why did you hide yourself (*neḥbeta*) to flee?'
+E10: [Gen 31:27]; *marḥeshet* comes from the stirrings of the mouth, as people say: 'His lips are moving (*marḥashan*).'"
+E11: Another explanation: *roḥashin*: boiling; "its contents are hard": it has little water in it.
+E12: And in chapter *Benot kutim* [Niddah 39a]: "If she was in hiding (*maḥbe*) and the time of her period came and she did not examine herself, she is pure, for fear holds back the blood."
+E13: And in chapter *Lulav ha-gazul*, in the Gemara on "One who buys a lulav" [Sukkah 40a], and in chapter *Ha-gozel etsim*, in the Gemara on "One who gave wool to a dyer" [Bava Kamma 101b]: "Leaves of reeds and leaves of vines that one gathered into a heap (*be-ḥibbah*) on the face of the field: if he gathered them for food …" Explanation: "gathered them into a heap": that he gathered them to keep them in a storehouse; "he gathered them for food": for food for his beast — they have the holiness of the seventh year, so that they must be removed in the seventh year and are forbidden after the seventh year has gone out; if he gathered them as wood to burn, they have no holiness of the seventh year and are permitted even after the seventh year has gone out.
+E14: And at the end of the Gemara of chapter *Merubbah* [Bava Kamma 81a]: "And all other trees, from the bosom (*ḥuvo*) of the tree and not from its tip."
+E15: Explanation: from the branches at the sides, which the tree holds in its bosom (*meḥabbin*), and not from its tip, the very heart of the tree.
+E16: "Put your hand back into your bosom" [Exod 4:7]: the Targum Yerushalmi [Kohut adds: I] renders "Put now your hand into your bosom (*be-ḥubakh*)" [Fragment Targum, Exod 4:7].
+E17: "And embrace the bosom of a stranger" [Prov 5:20]: the Targum renders "and do not embrace the bosom (*ḥuva*) of another."
+E18: "Can a man take fire in his bosom?"
+E19: [Prov 6:27]: the Targum renders "If a man puts fire in his bosom (*be-ḥubeih*), fire in his bosom (*be-ubbeih*)" ⚠3.
+E20: — (Benjamin [Mussafia] adds: in our version it is written *be-ubbeih*.)
+
+======== u4  (1 H, 1 E)
+H1: ☞ <<חָב>> חטא העם ‹שמות ל"ב, ל"א› תרג' חב עמא.
+
+E1: (Mussafia's entry) *Ḥav*: "The people have sinned" [Exod 32:31]: the Targum renders "the people have sinned (*ḥav*)."
+
+======== u5  (7 H, 7 E)
+H1: <<חָבִיב>> בר"ג דפ' השוכר את האומנין ‹ב"מ ע"ו:› א"ל רב חביבי אמר אי לאו דאנא הואי וכו'.
+H2: ובפ' חזקת הבתים בגמ' כל חזקה ‹ב"ב מ"א:› אמר רב 「יהודה」 הוה קאימנא קמיה דחביבי.
+H3: ובפ' השוחט אחד בעוף בגמ' נפלה סכין ‹חולין ל"ב.› אמר להו רב לא הוה בדיחנא ביה בחביבי דאישייליה.
+H4: פי' דודי. דוד אהרן ‹ויק' י', ד'› תר"י 『א'』 חביבא דאהרן.
+H5: ואיש אשר ישכב את דודתו ‹שם כ', כ'› תרג' חביבאה.
+H6: דודתך היא ‹שם י"ח, י"ד›.
+H7: — (א"ב כן תרג' דוד אהרן ותרג' יוכבד דודתו ‹שמות ו', כ'› חביבתיה, אבל תרג' אשר ישכב את דודתו בנוסחאות שלנו אתת אחבוי, דודתך היא: אתת אחבוך).
+
+E1: *Ḥaviv*: At the beginning of the Gemara of chapter *Ha-sokher et ha-umanin* [Bava Metzi'a 76b]: "Rav said: My uncle (*ḥavivi*) said: If it had not been I," etc. And in chapter *Ḥezkat ha-battim*, in the Gemara on "Every presumption of ownership" [Bava Batra 41b]: "Rav said: I was standing before my uncle."
+E2: And in chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "A knife fell" [Ḥullin 32a]: "Rav said to them: I was not on easy terms with my uncle, that I should ask him."
+E3: Explanation: my uncle (*dodi*).
+E4: "Aaron's uncle" [Lev 10:4]: the Targum Yerushalmi [Kohut adds: I] renders "Aaron's *ḥaviva*" [Pseudo-Jonathan, Lev 10:4].
+E5: "And a man who lies with his aunt" [Lev 20:20]: the Targum renders *ḥaviva'ah*.
+E6: "She is your aunt" [Lev 18:14].
+E7: — (Benjamin [Mussafia] adds: so the Targum renders "Aaron's uncle", and the Targum renders "Jochebed his aunt" [Exod 6:20] *ḥavivteih*; but the Targum of "who lies with his aunt" in our copies is *itat aḥuvoi* [the wife of his father's brother]; "she is your aunt": *itat aḥuvukh*.)
+
+======== u6  (1 H, 1 E)
+H1: <<חבה>> בפ' אלו טרפות בגמ' סימני העוף ‹חולין ס"ב:› שמנה ספקות הן חובה סוגה והרנוגה.
+
+E1: *Ḥovah*: In chapter *Elu terefot*, in the Gemara on "The signs of a bird" [Ḥullin 62b]: "There are eight doubtful ones: *ḥovah*, *sugah* and *harnugah*."
+
+======== u7  (1 H, 3 E)
+H1: <<חבה>> בס"ג דפ' מרובה ‹ב"ק פ'.› א"ל רב אדא בר אהבה לרב הונא דידך מאי א"ל דידי קא מנטרא להו חובה. פי' שם אשתו.
+
+E1: *Ḥovah*: At the end of the Gemara of chapter *Merubbah* [Bava Kamma 80a]: "Rav Adda bar Ahavah said to Rav Huna: What about yours?
+E2: He said to him: Mine — Ḥovah guards them."
+E3: Explanation: the name of his wife.
+
+======== u8  (20 H, 24 E)
+H1: <<חָבַט>> בפ' לולב וערבה ‹סוכ' מ"ה.› חריות של דקל היו מלקטין וחובטין על גבי המזבח ואותו היום נקרא יום חיבוט חריות.
+H2: בריש מדות ‹פ"א מ"ב› וכל משמר שאינו עומד ואומר לו איש הר הבית שלום עליך נכר שהוא ישן חובטו במקלו ורשות היא לו לשרוף את כסותו.
+H3: ובסוף פרק ג' דפרה ‹מי"א› חובטין אותה במקלות וכוברין אותה בכברות.
+H4: בפ' המוציא יין בגמ' סיד ‹שבת פ':› נראין דברי ר' יהודה בחבוט פי' סיד טרוף.
+H5: בר"ג דפ' מי שהוציאוהו ‹עירובי' מ"ב:› הואיל ותקרת הבית חובטת.
+H6: פי' ר' ניסים כגון שהבית פתוח משני צדדין וכלתה מדתו במקצת הבית תחת התקרה כגון שהבית כולו מקורה הרי הוא כד' אמות ומטלטל בתוכו בכולו ואם תאמר הרי הוא פתוח לצד מערבית וכאלו פרוץ למקום האסור לו קמ"ל רב הונא דתקרת הבית חוטבת ראה כאילו תקרה יורדת וסותמת צד מערבי.
+H7: בפ' שור שנגח את הפרה בגמ' החופר בור ‹ב"ק נ':› בור שחייבו עליו תורה להבלו ולא לחבטו.
+H8: פי' שמת מחמת הבל וחמימות שבתוך הבור ולא מחמת המכה שנפל בקרקעית הבור.
+H9: בר"ג דחולין ‹ח'.› הבלא קדים או חבטא קדים.
+H10: פי' חמימות קדים או פציעת המכה.
+H11: בר"ג דפ' הבית והעלייה ‹ב"מ קט"ז רע"ב› אי בחבטא נפל אי בחבסא נפל.
+H12: פי' שחבטתם הרוח והפילתם ממעלה למטה ונשתברו.
+H13: ובפסקתא דפרה ‹צד ל"ה: ל"ו.› אמר ליה חבוט חבטך דהיא טבא בקילטא.
+H14: פי' רמי ואחבטך שיפה להלקותך בשביל פעם אחרת.
+H15: וחבטא בהפקר קני בס"ג דפ' הבית והעלייה ‹ב"מ קי"ח.› כבר פירשנו בע' בט 『ב'』.
+H16: בפ' אלו נערות בסוף הלכה הבא על אחותו ‹כתובו' ל"ו:› אמר ר' זירא מפני שנחבטת על גב קרקע כולהו נמי מחבטא.
+H17: בסוף הלכה ראשונה דכתובו' ‹י'.› ההוא דאתא לקמיה דרב נחמן א"ל פתח פתוח מצאתי אמר להו רב נחמן אסבוה כופרי מברכתא חביטא ליה.
+H18: פי' גאון כופרי עצים לחין הנלקחין מן חריות של דקל מברכתא נברכת של כובסין ונעשה כנוי לאותו מקום וכן הוא אומר הכוהו והלקוהו בכופרי, כי כבר חבט בנברכת כלומ' ידע את הנשים.
+H19: סבירא לן מקור ונברכת אחד הן לכן כינהו מברכתא כלומ' על מקור חבט עצמו.
+H20: ס"א מברכתא שם מקום כדאמרינן בעירובין ‹מ"ז:› הנהו דכרי 『דאתו למברכתא』 וכו' כלומ' נהוג הוא בנשי עירו שהיא מברכתא.
+
+E1: *Ḥavat*: In chapter *Lulav va-aravah* [Sukkah 45a]: "They used to gather palm branches and beat them (*ḥovtin*) on the altar, and that day was called the day of the beating of the palm branches."
+E2: At the beginning of Middot [Mishnah Middot 1:2]: "And any guard who does not stand up and say to him, 'Man of the Temple Mount, peace be with you' — it is known that he is asleep; he beats him with his stick, and he has permission to burn his garment."
+E3: And at the end of the third chapter of Parah [Mishnah Parah 3:11]: "They beat it with sticks and sift it with sieves."
+E4: In chapter *Ha-motsi yayin*, in the Gemara on "lime" [Shabbat 80b]: "The words of R. Yehudah appear [right] in the case of beaten (*ḥavut*) [lime]."
+E5: Explanation: stirred lime.
+E6: At the beginning of the Gemara of chapter *Mi she-hotsi'uhu* [Eruvin 42b]: "Since the roof of the house beats down (*ḥovtet*)."
+E7: Rabbenu Nissim explained: for example, the house is open on two sides, and his measure ran out in part of the house under the roof; for example, where the whole house is roofed, it is as four cubits, and he may carry in the whole of it.
+E8: And if you say: but it is open to the western side, and it is as if breached toward the place forbidden to him — Rav Huna teaches us that the roof of the house beats down: it is regarded as if the roof comes down and closes the western side.
+E9: In chapter *Shor she-nagaḥ et ha-parah*, in the Gemara on "One who digs a pit" [Bava Kamma 50b]: "A pit for which the Torah made him liable for its foul air, and not for its impact (*ḥavto*)."
+E10: Explanation: that it died because of the foul air and the heat inside the pit, and not because of the blow when it fell to the bottom of the pit.
+E11: At the beginning of the Gemara of Ḥullin [Ḥullin 8a]: "Does the heat come first, or does the blow (*ḥavta*) come first?"
+E12: Explanation: does the heat come first, or the bruise of the blow?
+E13: At the beginning of the Gemara of chapter *Ha-bayit ve-ha-aliyyah* [Bava Metzi'a 116b]: "Whether it fell by a blow (*be-ḥavta*), whether it fell by crushing (*be-ḥavsa*)."
+E14: Explanation: that the wind struck them and threw them from above to below, and they broke.
+E15: And in the Pesikta of Parah [Pesikta de-Rav Kahana 4:3]: "He said to him: Beat, and I will beat you (*ḥavot ḥavtakh*), for it is good in the *kilta*."
+E16: Explanation: throw, and I will beat you, for it is good to flog you for another time ⚠4.
+E17: "And *ḥavta* acquires ownerless property," at the end of the Gemara of chapter *Ha-bayit ve-ha-aliyyah* [Bava Metzi'a 118a]: we have already explained it in the entry *Bat* [Kohut adds: 2].
+E18: In chapter *Elu na'arot*, at the end of the passage "One who has intercourse with his sister" [Ketubbot 36b]: "R. Zeira said: Because she is jolted (*neḥbetet*) on the ground.
+E19: — All of them too are jolted!"
+E20: At the end of the first section of Ketubbot [Ketubbot 10a]: "A certain man came before Rav Naḥman; he said to him: I found an open opening.
+E21: Rav Naḥman said to them: Beat him with palm whips (*kufrei*); the *mevarkhta* has beaten him (*ḥavita*)."
+E22: The Gaon explained: *kufrei*: green sticks taken from palm branches; *mevarkhta*: the pool (*nivrekhet*) of the washers, and it became a euphemism for that place; and so he says: strike him and flog him with *kufrei*, for he has already beaten in the pool, that is to say, he has known women.
+E23: We hold that the source and the pool are one; therefore he called it *mevarkhta*, that is to say, he has beaten himself on the source ⚠5.
+E24: Another version: *Mevarkhta* is the name of a place, as we say in Eruvin [Eruvin 47b]: "Those rams [Kohut adds: that came to Mevarkhta]," etc.; that is to say, he is used to the women of his town, which is Mevarkhta.
+
+======== u9  (2 H, 2 E)
+H1: <<חָבֶט>> בפ' אחרון דמקואות ‹פ"י מ"ג› אלו שאין צריכין שיבא בהן המים קישרי העניים והנימין וחבט של סנדל.
+H2: פי' אזנים שיש לרצועות של סנדל.
+
+E1: *Ḥevet*: In the last chapter of Mikva'ot [Mishnah Mikva'ot 10:3]: "These are the ones into which the water need not enter: the knots of the poor, and the fringes, and the *ḥevet* of a sandal."
+E2: Explanation: the loops that the straps of a sandal have.
+
+======== u10  (3 H, 3 E)
+H1: <<חָבֶט>> במגילת איכה שרתי במדינות ‹לפנינו אי' בפ' רבתי› נסב חבוטא ומעיא יהב קדם אתתיה.
+H2: ס"א נסב קרביא ומעיא.
+H3: — (א"ב בנוסחאות כתוב נסב בני מעיא).
+
+E1: *Ḥevet*: In Lamentations Rabbah, on "Princess among the provinces" [Lam 1:1; Lamentations Rabbah 1:4]: "He took the belly (*ḥavuta*) and the intestines and gave them before his wife" ⚠6.
+E2: Another version: "He took the innards and the intestines."
+E3: — (Benjamin [Mussafia] adds: in the copies it is written: "He took the intestines.")
+
+======== u11  (6 H, 7 E)
+H1: <<חָבִית>> בפ"ב בכלים ‹מ"ב› הפכים הגלילים והחביונות שיעור קרקרותיהן כל שהן.
+H2: פי' חביות קטנות אית דאמרי והאביונות מלשון ‹איוב ל"ב, י"ט› כאובות חדשים.
+H3: בס"פ ב' במקואות ‹מ"י› ר' אליעזר אמר היורד בפי חביה.
+H4: פי' המנקין הבורות והביבין מוציאין המים והטיט בחביה ומריקין לחוץ ופיה צר ושמה חביה.
+H5: בפ' כלל גדול בגמ' הלש והאופה ‹שבת ע"ד:› מאן דעביד חביתא חייב ז' חטאות.
+H6: פי' משום חופר החרסית וכששוחקו משום טוחן וכשמשליך צרורות וחרסים שבו משום בורר וכשלשו היינו הלש וכשמחתך היינו מחתך ועיקר מלאכה בניין וגמר מלאכה והשואתה מכה בפטיש.
+
+E1: *Ḥavit*: In the second chapter of Kelim [Mishnah Kelim 2:2]: "The Galilean flasks and the small jars (*ḥavyonot*): the measure of their bottoms is any amount."
+E2: Explanation: small jars (*ḥaviyot*).
+E3: Some say *ve-ha-avyonot*, from the language of "like new wineskins (*ke-ovot*)" [Job 32:19].
+E4: At the end of the second chapter of Mikva'ot [Mishnah Mikva'ot 2:10]: "R. Eliezer says: one who goes down into the mouth of a *ḥaviyah*."
+E5: Explanation: those who clean the pits and the drains take out the water and the mud in a *ḥaviyah* and empty it outside; its mouth is narrow, and its name is *ḥaviyah*.
+E6: In chapter *Kelal gadol*, in the Gemara on "One who kneads and one who bakes" [Shabbat 74b]: "One who makes a jar (*ḥavita*) is liable for seven sin-offerings."
+E7: Explanation: on account of digging, [for] the clay; and when he grinds it, on account of grinding; and when he throws out the pebbles and potsherds in it, on account of selecting; and when he kneads it, that is kneading; and when he cuts it, that is cutting; and the main work is building; and the finishing of the work and its smoothing is striking with a hammer.
+
+======== u12  (9 H, 8 E)
+H1: <<חָבַל>> בפ' ר"א אומ' האורג בגמ' כל המקלקלין פטורין ‹שבת ק"ו.› ובפ' המניח את הכד בגמ' יש חייב ‹ב"ק ל"ד סע"ב› תני ר' אבהו קמיה דר' יוחנן כל המקלקלין פטורין חוץ מחובל ומבעיר.
+H2: חובל בצריך הדם לכלבו.
+H3: מבעיר בצריך לאפרו לכסות בו צואה.
+H4: — ובפ' נערה המאורסה בגמ' בוגרת ‹נדרי' ע"ד סע"ב› חבל עליך בן עזאי שלא שמשת את ר"ע.
+H5: (א"ב פי' חבל בל"י ווי תרג' אללי לי ‹איוב י', ט"ו› חבל עלי).
+H6: בכלי מתכות פי"ד בכלים ‹מ"ב› מאמתי היא טהרתו ב"ש אומרים משיחבל.
+H7: פי' מלשון ולא חבלוני.
+H8: בס"פ כיצד העדים ‹מכו' פ"א מ"י דף ז'.› סנהדרין ההורגת אחד בשבוע נקראת חבלנית.
+H9: ולאחד קראתי חובלים ‹זכרי' י"א ז'› אלו תלמידי חכמים שבבבל שמחבלין זה לזה בר"ג דפ' דיני ממונות 『בשלשה』 זה בורר ‹סנהדרין כ"ד.›.
+
+E1: *Ḥaval*: In chapter *R. Eliezer omer ha-oreg*, in the Gemara on "All who spoil are exempt" [Shabbat 106a], and in chapter *Ha-maniaḥ et ha-kad*, in the Gemara on "There is one who is liable" [Bava Kamma 34b]: "R. Abbahu taught before R. Yoḥanan: All who spoil are exempt, except for one who wounds (*ḥovel*) and one who kindles."
+E2: One who wounds — when he needs the blood for his dog; one who kindles — when he needs its ash to cover excrement with it.
+E3: — And in chapter *Na'arah ha-me'orasah*, in the Gemara on "A grown woman" [Nedarim 74b]: "Woe (*ḥaval*) upon you, Ben Azzai, that you did not attend R. Akiva!"
+E4: (Benjamin [Mussafia] adds: the meaning of *ḥaval* in Greek is "woe" ⚠7; the Targum of "woe is me" [Job 10:15] is "*ḥaval* upon me.") About metal vessels, in the fourteenth chapter of Kelim [Mishnah Kelim 14:2]: "From when is its purification?
+E5: The School of Shammai say: from when it is ruined (*mi-she-yeḥabbel*)."
+E6: Explanation: from the language of "and they have not hurt me (*ḥabbeluni*)" [Dan 6:23].
+E7: At the end of chapter *Keitsad ha-edim* [Mishnah Makkot 1:10; Makkot 7a]: "A Sanhedrin that puts one man to death in a septennium is called destructive (*ḥovlanit*)."
+E8: "And the other I called Binders (*ḥovelim*)" [Zech 11:7]: these are the scholars in Babylonia, who injure (*meḥabbelin*) one another [in debate] — at the beginning of the Gemara of chapter *Dinei mamonot* [Kohut adds: *bi-sheloshah*], on "This one chooses" [Sanhedrin 24a].
+
+======== u13  (2 H, 2 E)
+H1: <<חֲבַל>> בר"ג דפרק לא יחפור ‹ב"ב י"ח.› חבלא קשה לכותל.
+H2: פי' חמות חבל היינו הבל שבערך ה"א.
+
+E1: *Ḥaval*: At the beginning of the Gemara of chapter *Lo yaḥpor* [Bava Batra 18a]: "*Ḥavla* is harmful to a wall" ⚠8.
+E2: Explanation: heat; *ḥaval* is *hevel* [vapor], which is in the entry [beginning] with *he*.
+
+======== u14  (11 H, 9 E)
+H1: <<חָבָל>> בפרק קמא דב"ק בגמ' הכשרתי ‹י' סע"א› והאיכא מרבה בחבילות.
+H2: פי' מרבה חבילי עצים לחזק בהן הדליקה.
+H3: בר"ג דביצה ‹ג':› דתנן בסוף ערלה ‹פ"ג מ"ו› מי שהיו לו חבילי תלתן של כלאי כרם.
+H4: בר"ג דפ' השוכר את הפועלים ‹ב"מ פ"ד סע"ב› הקפתנו חבילות תשובות שאין בהן ממש.
+H5: ובפ' איזהו נשך בגמ' אין פוסקין ‹ב"מ ע"ב סע"ב› ת"ר המוליך חבילה ממקום למקום וכו'.
+H6: פירוש אדם שמוליך סחורה ממקום הזול למקום היוקר ברשות מוכר מותר ‹שם ע"ג רע"א› אם אחריות הסחורה על המוכר עד אותו מקום מותר.
+H7: ובפ' השוכר את האומנין בגמ' שוכר עליהן או מטען ‹שם ע"ח.› כי תניא ההיא כשבאת חבילה לידו.
+H8: פי' כגון שהביא הפועל חבילתו של בגדיו ושל כלי אומנתו ונתנה לבעל הבית וא"ל הרי ערבוני עמך שאין אני חוזר בי וקבל בעל הבית את החבילה וסמכה דעתו שהוא עושה מלאכתו ופטר את הפועלין האחרים וסמך עליו ולאחר מכן חזר בו שוכר עליו עד מ' ונ' זוז.
+H9: בפ' האומר לחברו צא וקדש לי בגמ' האומר לאשה קדשתיך ‹קידוש' ס"ה:› שנים שבאו ממדינת הים והאשה עמהן וחבילה עמהן וכו'.
+H10: בסוף השידה פי"ח בכלים ‹מ"ט והובא בסוכה ט"ז רע"א› המטה מטמאת חבילה ומטהרת חבילה.
+H11: ובר"ג דערבי פסחים ‹ק"ב: וכ"ה בברכות מ"ט. סוטה ח'.› אין עושין מצוות חבילות חבילות.
+
+E1: *Ḥaval*: In the first chapter of Bava Kamma, in the Gemara on "I made it fit" [Bava Kamma 10a]: "But there is the one who adds bundles (*ḥavilot*)."
+E2: Explanation: one who adds bundles of wood to strengthen the fire with them.
+E3: At the beginning of the Gemara of Beitzah [Beitzah 3b], as we learned at the end of Orlah [Mishnah Orlah 3:6]: "One who had bundles of fenugreek of mixed seeds of the vineyard."
+E4: At the beginning of the Gemara of chapter *Ha-sokher et ha-po'alim* [Bava Metzi'a 84b]: "You have surrounded us with bundles of answers that have no substance."
+E5: And in chapter *Eizehu neshekh*, in the Gemara on "They do not fix a price" [Bava Metzi'a 72b]: "Our Rabbis taught: One who carries a bundle from place to place," etc. Explanation: a man who carries merchandise from the place where it is cheap to the place where it is dear, with the seller's permission — it is permitted [Bava Metzi'a 73a]: if the responsibility for the merchandise is on the seller up to that place, it is permitted.
+E6: And in chapter *Ha-sokher et ha-umanin*, in the Gemara on "He hires [others] against them, or deceives them" [Bava Metzi'a 78a]: "When that is taught, it is where the bundle came into his hand."
+E7: Explanation: for example, the worker brought his bundle of clothes and of the tools of his craft and gave it to the householder, and said to him: Here is my pledge with you that I will not go back on my word; and the householder took the bundle and relied on it that he would do his work, and dismissed the other workers and relied on him; and after that he went back on his word: he hires against him up to forty or fifty zuz.
+E8: In chapter *Ha-omer le-ḥavero tse ve-kaddesh li*, in the Gemara on "One who says to a woman: I have betrothed you" [Kiddushin 65b]: "Two who came from overseas, and a woman with them and a bundle with them," etc. At the end of *Ha-shiddah*, the eighteenth chapter of Kelim [Mishnah Kelim 18:9; Sukkah 16a]: "The bed becomes impure as a bundle and becomes pure as a bundle."
+E9: And at the beginning of the Gemara of *Arvei pesaḥim* [Pesaḥim 102b; Berakhot 49a; Sotah 8a]: "One does not perform commandments in bundles."
+
+======== u15  (3 H, 4 E)
+H1: <<חֶבֶל>> בריש סוטה ‹ז':› ומביא חבל מצרי וקושרו למעלה מדדיה.
+H2: ובס"ג דפ' מרובה מדת ‹ב"ק פ"א רע"ב› ולא עוד אלא שנטל מלא חבל בדרום.
+H3: בב"ר פ"נ ‹מ"ט› חלילה לך, ובויק"ר בצו פ' אהבת צדק ‹ריש פ"י וכן בילק' תהלים רמז תש"ן ונ"ב ב"ר פמ"ח וצ"ל מ"ט› את תפיס חבילה בתרין רישי בעית דינא ובעית עלמא אם לית את מתיר ציבחר לית עלמא יכיל קאים.
+
+E1: *Ḥevel*: At the beginning of Sotah [Sotah 7b]: "And he brings an Egyptian rope (*ḥevel*) and ties it above her breasts."
+E2: And at the end of the Gemara of chapter *Merubbah* ⚠9 [Bava Kamma 81b]: "And not only that, but he took a full rope's length (*ḥevel*) in the south."
+E3: In Genesis Rabbah, section 50 [Genesis Rabbah 49:9], on "Far be it from You" [Gen 18:25], and in Leviticus Rabbah, in *Tsav*, in the section on "You love righteousness" [Ps 45:8; Leviticus Rabbah 10:1; Yalkut Shimoni on Psalms, remez 750]: "You hold the rope (*ḥavila*) by both ends: you want judgment and you want the world.
+E4: If you do not give way a little, the world cannot stand."
+
+======== u16  (2 H, 4 E)
+H1: <<חָבַל>> בילמדנו בפ' אלה פקודי המשכן משכן העדות ‹הנחו' פקודי סי' ה'› למה משכן משכן שני פעמים ‹שמות ל"ח, כ"א› שנתמשכן על ידיהם הוא שאנשי כנסת הגדולה אמרו חבל חבלנו לך ‹נחמיה א', ז'› הרי שנתמשכן ב' פעמים.
+H2: — (א"ב תרג' לא תשימון עליו נשך ‹שמות כ"ב, כ"ד› לא תשוון עלוהי חיבוליא).
+
+E1: *Ḥaval*: In the Yelamdenu, on the section "These are the accounts of the Tabernacle, the Tabernacle of the Testimony" [Tanḥuma, Pekudei 5]: "Why 'Tabernacle (*mishkan*), Tabernacle' twice [Exod 38:21]?
+E2: Because it was taken in pledge (*nitmashken*) through them.
+E3: That is what the Men of the Great Assembly said: 'We have dealt very corruptly (*ḥavol ḥavalnu*) against You' [Neh 1:7]: thus it was taken in pledge twice."
+E4: — (Benjamin [Mussafia] adds: the Targum of "you shall not lay interest (*neshekh*) upon him" [Exod 22:24] is "you shall not lay *ḥivulya* upon him.")
+
+======== u17  (4 H, 6 E)
+H1: <<חָבַס>> בר"ג דפ' הבית והעליה ‹ב"מ קט"ז:› אי בחבטא נפל אי בחבסא נפל.
+H2: פי' שנתרעע הכותל וכבדו העליונות ונשתברו התחתונות.
+H3: ובריש השוכר את האומנין בגמ' דסמוך כל האומנין ‹שם פ' רע"ב› אמר אביי בשחבסו לאלתר.
+H4: פי' שברו מיד. ובפ' אלו טרפות בגמ' נשתברו רוב צלעותיה ‹חולין נ"ב.› ובריש הפרק ‹שם מ"ב:› הגולגלת שנחבסה ברובה טרפה. פי' נכווצה ונשברה.
+
+E1: *Ḥavas*: At the beginning of the Gemara of chapter *Ha-bayit ve-ha-aliyyah* [Bava Metzi'a 116b]: "Whether it fell by a blow, whether it fell by crushing (*be-ḥavsa*)."
+E2: Explanation: that the wall became weak and the upper [stones] were heavy and the lower ones broke.
+E3: And at the beginning of *Ha-sokher et ha-umanin*, in the Gemara near "All craftsmen" [Bava Metzi'a 80b]: "Abaye said: When they crushed it (*she-ḥavsu*) at once."
+E4: Explanation: they broke it at once.
+E5: And in chapter *Elu terefot*, in the Gemara on "Most of its ribs were broken" [Ḥullin 52a], and at the beginning of the chapter [Ḥullin 42b]: "A skull that was crushed (*she-neḥbesah*) for the most part is *terefah*."
+E6: Explanation: it was pressed together and broken.
+
+======== u18  (4 H, 6 E)
+H1: <<חָבַץ>> בס"ג דפ' המצניע ‹שבת צ"ה. ותוספתא שבת פ"י› ת"ר החולב והמחבץ והמגבן כגרוגרות.
+H2: ובפרק השוכר את הפועלין בגמ' ואלו האוכלין ‹ב"מ פ"ט. וכן בירו' מעשרות פ"ב ד"נ רע"א› יצא החולב והמחבץ והמגבן שאינן גידולי קרקע.
+H3: ובמגילת איכה ‹פסיקת' רבתי ד"ה חד מאתינס ד'› חד מן תינס א"ל לינוקא מירושלם זבין לי ביעין וחובצין א"ל לינוקא הי ביעתא מן תרנגולא חיורתא א"ל ינוקא הדין חובצא דעיזא חיורתא.
+H4: פי' מחבץ מפיק חמאה מחלב כדכתיב ‹משלי ל', ל"ג› כי מיץ חלב יוציא חמאה.
+
+E1: *Ḥavats*: At the end of the Gemara of chapter *Ha-matsni'a* [Shabbat 95a; Tosefta Shabbat 10]: "Our Rabbis taught: One who milks, one who curdles (*ha-meḥabbets*) and one who makes cheese — [the measure is] the size of a dried fig."
+E2: And in chapter *Ha-sokher et ha-po'alim*, in the Gemara on "And these may eat" [Bava Metzi'a 89a; Yerushalmi Ma'asrot 2]: "Excluded are one who milks, one who curdles and one who makes cheese, which are not growths of the soil."
+E3: And in the Scroll of Lamentations [Lamentations Rabbah 1:9]: "A man of Athens said to a child of Jerusalem: Buy me eggs and curds (*ḥuvtsin*).
+E4: He said to the child: Which egg is from a white hen?
+E5: The child said: This curd (*ḥuvtsa*) — from a white goat?"
+E6: Explanation: *meḥabbets*: one who brings butter out of milk, as it is written: "For the churning of milk brings out butter" [Prov 30:33].
+
+======== u19  (5 H, 4 E)
+H1: <<חבץ>> בפ' כיצד מברכין בגמ' חוץ מן היין ‹ברכות ל"ו:› חביץ קידרא הוא אברושך ומפורש במקומו בגמ' חוץ מן היין ‹שם ל"ז.›.
+H2: ובפ' אלו מנחות נקמצות בגמ' ר"ש אומר ‹מנחות ע"ה: וכן ברכות ל"ז:› אמר רב יוסף האי חביצא אי אית ביה פירורין כזית וכו'.
+H3: פי' פירר הפת בקערה ושפך המרק עליהן.
+H4: במשקין בפ"ב בטבול יום ‹מ"ד› ואם חיבץ כל מקום שהלך השמן פסול.
+H5: פי' כשיתערב הלחם במקפה ויעשה אחד כמו ‹ברכות הנ"ל› חביץ קדרא.
+
+E1: *Ḥavits*: In chapter *Keitsad mevarekhin*, in the Gemara on "Except for wine" [Berakhot 36b]: "*Ḥavits* of the pot is *avrushakh*," and it is explained in its place, in the Gemara on "Except for wine" [Berakhot 37a].
+E2: And in chapter *Elu menaḥot nikmatsot*, in the Gemara on "R. Shimon says" [Menaḥot 75b; Berakhot 37b]: "Rav Yosef said: This *ḥavitsa*, if there are crumbs the size of an olive in it," etc. Explanation: he crumbled the bread in a bowl and poured the broth over them.
+E3: Of liquids, in the second chapter of Tevul Yom [Mishnah Tevul Yom 2:4]: "And if he stirred (*ḥibbets*), every place to which the oil went is unfit."
+E4: Explanation: when the bread is mixed with the porridge and it is made one, like [Berakhot, as above] "*ḥavits* of the pot."
+
+======== u20  (4 H, 5 E)
+H1: <<חָבַץ>> בפ' השואל את הפרה בגמ' השואל פרה מחברו ושלחה לו ‹ב"מ צ"ט רע"ב› האי מאן דגזל חיבוצא דתמרי ואית ביה חמשין תמרי.
+H2: ובר"ג דפ' האשה שנפלו לה נכסים ‹כתובו' פ' רע"א› חיבוצא דתמרי מאי תיקו.
+H3: פי' חיבוצא של תמרים הוא עיגול של תמרים כמו עיגול של דבילה.
+H4: אלו שלש חבץ א' של גבינה, ב' של פת, ג' של תמרים כולן לשון קיבוץ.
+
+E1: *Ḥavats*: In chapter *Ha-sho'el et ha-parah*, in the Gemara on "One who borrows a cow from his fellow and he sent it to him" [Bava Metzi'a 99b]: "One who robs a cake (*ḥivutsa*) of dates that has fifty dates in it."
+E2: And at the beginning of the Gemara of chapter *Ha-ishah she-naflu lah nekhasim* [Ketubbot 80a]: "A cake of dates — what [is the law]?
+E3: Let it stand [unresolved]."
+E4: Explanation: a *ḥivutsa* of dates is a round cake of dates, like a round cake of pressed figs.
+E5: These are three [kinds of] *ḥavats*: first, of cheese; second, of bread; third, of dates; all of them are the language of gathering together.
+
+======== u21  (3 H, 6 E)
+H1: <<חַבָּק>> בהמפרק בפ' י"ט בכלים ‹מ"ג› שירי מזרן ז' טפחים כדי לעשות חבק לחמור.
+H2: פי' כלי שמשימין על משאוי החמור ומשימין בה קוצה ומגביא גילי בשביל שלא יפשרו אם יפול עליו מטר, וי"א שהוא כמו נמטא ועוד משימין אותו על החמור כשנוטל הסרגא ממנו והוא מזיע שלא יצטנן.
+H3: בפ' במה אשה בגמ' כירית טהורה ‹שבת ס"ד רע"א› מנין לרבות את הקילקי ואת החבק ת"ל או שק ‹ויקרא י"א, ל"ב› פירשנו בע' קלקי.
+
+E1: *Ḥabbak*: In *Ha-mefarek*, the nineteenth chapter of Kelim [Mishnah Kelim 19:3]: "Remnants of a mattress, seven handbreadths, enough to make a *ḥevek* for a donkey."
+E2: Explanation: a thing that they put on the donkey's load, and they put on it *kotsah* and *magbia gili* ⚠10, so that they do not spoil ⚠11 if rain falls on it.
+E3: And some say that it is like felt (*namta*); and moreover they put it on the donkey when the saddle (*sarga*) is taken off it and it sweats, so that it does not catch cold.
+E4: In chapter *Ba-meh ishah*, in the Gemara on "A *kirit* is pure" [Shabbat 64a]: "From where [do we learn] to include the *kilki* and the *ḥevek*?
+E5: Scripture says: 'or sack' [Lev 11:32]."
+E6: We have explained it in the entry *Kalki*.
+
+======== u22  (3 H, 5 E)
+H1: <<חֵבֶק>> בפ' הרואה כתם 「מתניתין」 『צ"ל בגמרא』 על שוקה ועל פרסותיה מבפנים טמאה ‹נדה נ"ח.› מבפנים ועד היכא אמרי דבי ר' ינאי עד מקום חבק.
+H2: פי' כשנמצאת דם על שוקה ועל פרסותיה באותן הצדדים שמדבקין זה עם זה הן מבפנים וכשנועלין האנפליא יש לה לולאות ומחברין אותן לולאות באמצע השוק פעמים מבפנים ופעמים מאחור וזהו מקום חבק.
+H3: פ"א עד מקום חבק עד מקום שמחבק ירכה על שוקה כשכופפת ירכה ואותו מקום חבק עצמו הוי כלפנים כנגד התורפה ואם נמצא דם במקום חבק טמא אם נמצא דם על שוקה וירכה מבפנים.
+
+E1: *Ḥevek*: In chapter *Ha-ro'ah ketem* — [Kohut: read "in the Gemara" for "the Mishnah"]: "On her shank and on her heel, on the inside, she is impure" [Niddah 58a].
+E2: "On the inside — up to where?
+E3: They said in the school of R. Yannai: up to the place of the *ḥevek*."
+E4: Explanation: when blood was found on her shank and on her heel, on those sides that touch one another, these are on the inside; and when they put on the felt shoe (*anpalya*), it has loops, and they join those loops in the middle of the shank, sometimes on the inside and sometimes behind; and that is the place of the *ḥevek*.
+E5: Another explanation: "up to the place of the *ḥevek*": up to the place where her thigh clasps (*meḥabbek*) her shank when she bends her thigh; and that place of the *ḥevek* itself counts as inside, facing the private parts; and if blood is found at the place of the *ḥevek* she is impure, if blood is found on her shank and her thigh on the inside.
+
+======== u23  (25 H, 40 E)
+H1: <<חבר>> בס"ג דפ' יו"ט של ר"ה ‹ל"ד:› לא אמרו אלא בחבר עיר אבל שלא בחבר עיר לא.
+H2: ובפ' בני העיר בגמ' וכן במותריהן ‹מגילה כ"ז.› במה דברי' אמורי' בשאין שם חבר עיר אבל יש שם חבר עיר תנתן לחבר עיר וכ"ש דעניי דידי ועניי דידכו עלי סמיכי.
+H3: בפ' תפלת השחר בגמ' ר' אליעזר בן עזרי' אמר ‹ברכות ל'.› אין תפלת המוספין אלא בחבר עיר וכו'.
+H4: פי' גאון ז"ל גדול העיר אשר יועדו עליו כל הזקנים שנאמר ‹בראשית י"ד, ג'› כל אלה חברו.
+H5: פירוש אחר צבור מקום שמתחבין בני העיר להתפלל בו ר' יהודה אומ' משמו של ר' אלעזר כ"מ שיש חבר עיר שמתפללין בו תפילת המוספין היחיד פטור אבל מקום שאין שם צבור מתפללין בו תפילת המוספין היחיד חייב להתפלל תפילת המוספין וזהו פי' יחיד שלא בחבר עיר איכא בינייהו.
+H6: בפרק חומר בקודש בגמרא חומר בתרומה ‹חגיגה כ"ה.› ובפרק קמא דנדה בגמ' כיצד דיה שעתה ‹נדה ו':› והאמר עולא חבריא מדכן בגלילא.
+H7: פירוש חברים אוכלין חולין בטהרה.
+H8: 「ובפ'」 『צ"ל בס"פ』 שתי מדות ‹מנחות צ"ג סוף ע"ב› שאחד מניף לכל החוברין ואין אחד סומך לכל החוברין.
+H9: ובריש גמרא דתמורה ‹ב'.› הכתיב קרבנו ההוא מיבעי ליה לרבות כל בעלי חוברין לסמיכה ור' יהודה כל בעלי חוברין לסמיכה לית ליה.
+H10: פירוש אחד מניף חזה ושוק שבשלמים בשבילו ובשביל חברו.
+H11: בר"ג דפרק אין צדין ‹ביצה כ"ה.› נפלין חברין ברברבאתא.
+H12: פי' רב הונא ורב חסדא חברים של רב נחמן והיה קורא לרב הונא הונא חברין וכן לרב חסדא ולרבה בר רב הונא בר חברין ברברבאתא:
+H13: בקושיות גדולות. בפ' במה אשה בגמ' ולא בכוכליאר ‹שבת ס"ג רע"א, ילק' ישעי' סוף רמז רס"ד› בחבר טוב או בחבר רע.
+H14: פי' באשה טובה או באשה רעה.
+H15: בר"ג דפ' היו בודקין אותו בז' חקירות ‹סנהדרין מ"א.› חבר אינו צריך התראה.
+H16: פי' מפני מה מתרין שלא יאמר הרוצח לא הייתי יודע שההורג נהרג אלו הייתי יודע לא הייתי הורגו וחבר אינו צריך שלא יכול לומר לא הייתי יודע.
+H17: בר"ג דפ' מי שהחשיך ‹שבת קנ"ד:› מאי לאו בחבר גואלקי.
+H18: פי' אביי אשכחיה לרבא דקא משפשף לבריה אגבא דחמרא ‹שם› שיפשוף כדאמרינן ‹יומא פ"ח.› ואם מבערב ישפשף כלומר יוליך ויביא ידו על גופו כדי שיסור מעליו טינוף הקרי.
+H19: כן רבא היה מעלה ומוריד בנו כעין שיפשוף על גב החמור מן הצד לא על גופו של חמור כעין רכיבה אלא היה מושיבו על גב החמור והתינוק מגנדר ונחית ואביו מחזיק בו ומחזירו שלא יפול לארץ א"ל אביי משתמש מר בבעלי חיים כלומר המשתמש בבעלי חיים עובר משום הא דתנן ‹ביצה ל"ו:› ולא רוכבין ע"ג בהמה השיבו רבא אינו על שדרו של חמור אלא בצדי החמור אני משפשף וצדדין לא גזרו רבנן מדתנן ‹שבת שם› מתיר חבלים והשקים נופלים מאי לאו בחבר גואלקי ולא גזרו רבנן.
+H20: פי' חבר גואלקי כשטוענין הבהמה מביאין שק וטוענין אותו מצד האחד ושק האחר מצד השני ומביא חבל וקושרן ומחברן ומשרבבן בצידי וכשמבקשין לפרק משואן מגביה השקין לרפרף קשר החבל להיות נוח להתיר ומתיר ומניח השקים והן יורדין מצידי הבהמה ונופלין לארץ נמצא מגביה ומוריד השקים בצידי החמור כאשר אגביה אני את בני ע"ג החמור והוא יורד בדרך שיפשוף א"ל אביי אינו אומר מתיר החבלים בחבר גואלקי אלא באבר גואלקי כדתנן ‹עירובין פ"ה מ"א דף נ"ב:› כיצד מאברין את הערים ומפרישינן ליה ‹שם נ"ג. ע"ש› מלשון אבר כן מוסיף כמו אבר בגואלקא והוא למעלה כדאמרינן בפ' לא יחפור ‹ב"ב כ"ד:› באברורי הוו יתבי ופי' אברורי למעלה מן המשאוי כגון שהיה צד המשאוי האחד כבד והשני קל ורצונו להשוות המשאוי שלא יהא מטרטן ומוסיף על הצד הקל להשוות המשקל שלא יהא אחד מהן מכריע ועליו אמרה משנתינו מתיר חבלים וקשרים והשקים נופלים שהקשר למעלה הוא ואין צריך להגביה שק ולא להוריד אלא כשמתיר החבל נופלין אבר גואלקי נמצאו גואלקי על צידי הבהמה ואבר זה על גואלקי נמצא אבר זה צדי צדדים.
+H21: אי נמי בגואלקי דגואלקי עצמן אינן קשורין בחבלים אלא כמנהג שהיה לאורחין המהלכין בדרכים שעושין בראשי השקים כמין קרסים ולולאות מן החבלים ומכניס הקרסים בלולאות, אי נמי לולאות בלבד ומכניס בהן עץ ומחברן וכשרוצה לפרקן מושך העץ ההוא והן נופלין ונקרא העץ ההוא לכתא ואינו מגיע לצדדין ואותו האבר נמי שמוסיפין על המשאוי הוא צידי צדדין והוא מותר אבל הצדדין אסורין.
+H22: בפרק אין עומדין להתפלל בגמרא מודים מודים ‹ברכות ל"ד רע"א› ובפ' הקורא את המגילה עומד בגמ' מודים מודים ‹מגילה כ"ה.› חברותא כלפי שמיא.
+H23: כלומ' כאדם שאמר לחברו עד השתא לא כיון ועכשיו בעי לכווני.
+H24: בכלי מתכות פי"ד בכלים ‹מ"ב› מאימתי היא טהרתו ב"ש אמרו משיחבל וב"ה אמרו משיחבר.
+H25: פי' מלשון ויחבר ‹שמות ל"ו, י' והלאה›.
+
+E1: *Ḥaver*: At the end of the Gemara of chapter *Yom tov shel rosh ha-shanah* [Rosh Hashanah 34b]: "They said this only in [a place with] a *ḥever ir* [a town congregation], but not where there is no *ḥever ir*."
+E2: And in chapter *Benei ha-ir*, in the Gemara on "And likewise their surplus" [Megillah 27b]: "When is this said?
+E3: When there is no *ḥever ir* there; but if there is a *ḥever ir* there, it is given to the *ḥever ir*; and all the more so, since the poor of mine and the poor of yours rely on me."
+E4: In chapter *Tefillat ha-shaḥar*, in the Gemara on "R. Eleazar b. Azariah said" [Berakhot 30a]: "There is no additional prayer except in a *ḥever ir*," etc. The Gaon of blessed memory explained: the great man of the town, to whom all the elders gather, as it is said: "All these were joined (*ḥaveru*)" [Gen 14:3].
+E5: Another explanation: a congregation — a place where the people of the town gather to pray in it.
+E6: "R. Yehudah says in the name of R. Eleazar: In any place where there is a *ḥever ir* in which they pray the additional prayer, the individual is exempt; but a place where there is no congregation in which they pray the additional prayer, the individual is obliged to pray the additional prayer."
+E7: And this is the meaning of "an individual not in a *ḥever ir* — there is [a difference] between them."
+E8: In chapter *Ḥomer ba-kodesh*, in the Gemara on "There is more stringency in terumah" [Ḥagigah 25a], and in the first chapter of Niddah, in the Gemara on "How is it that her time suffices her?"
+E9: [Niddah 6b]: "But Ulla said: The associates (*ḥavraya*) declare [them] clean in Galilee."
+E10: Explanation: associates who eat ordinary food in purity.
+E11: [Kohut: read "at the end of chapter" for "in chapter"] *Shetei middot* [Menaḥot 93b]: "For one waves for all the partners (*ḥoverin*), but one does not lay hands for all the partners."
+E12: And at the beginning of the Gemara of Temurah [Temurah 2a]: "But it is written 'his offering' — that is needed to include all partners for the laying on of hands; and R. Yehudah does not hold [that] all partners [lay hands]."
+E13: Explanation: one waves the breast and the thigh of the peace-offerings for himself and for his partner.
+E14: At the beginning of the Gemara of chapter *Ein tsadin* [Beitzah 25a]: "Associates (*ḥavrin*) have fallen into great matters (*be-ravrevata*)" ⚠12.
+E15: Explanation: Rav Huna and Rav Ḥisda were associates of Rav Naḥman, and he used to call Rav Huna "Huna, our associate," and so Rav Ḥisda; and Rabbah son of Rav Huna, "son of associates"; *be-ravrevata*: into great difficulties.
+E16: In chapter *Ba-meh ishah*, in the Gemara on "Nor with a *kokhliar*" [Shabbat 63a; Yalkut Shimoni on Isaiah, remez 397]: "With a good companion (*ḥaver*) or with a bad companion."
+E17: Explanation: with a good wife or with a bad wife.
+E18: At the beginning of the Gemara of chapter *Hayu bodekin oto be-sheva ḥakirot* [Sanhedrin 41a]: "A *ḥaver* [a learned man] does not need warning."
+E19: Explanation: why do they warn?
+E20: So that the killer should not say: I did not know that the killer is killed; had I known, I would not have killed him.
+E21: And a *ḥaver* does not need it, for he cannot say: I did not know.
+E22: At the beginning of the Gemara of chapter *Mi she-heḥshikh* [Shabbat 154b]: "Is it not with a joining (*ḥever*) of *gavalkei* [pack-sacks]?"
+E23: Explanation: "Abaye found Rava rubbing (*meshafshef*) his son on the back of a donkey" [Shabbat 154b].
+E24: Rubbing (*shifshuf*), as we say [Yoma 88a]: "And if from the evening, let him rub himself": that is to say, let him move his hand to and fro on his body, so that the uncleanness of the emission be removed from him.
+E25: So Rava was raising and lowering his son, in the manner of rubbing, on the back of the donkey from the side, not on the body of the donkey in the manner of riding; rather, he would set him on the back of the donkey, and the child would roll and come down, and his father would hold him and bring him back so that he should not fall to the ground.
+E26: Abaye said to him: Does the master make use of a living creature?
+E27: That is to say, one who makes use of a living creature transgresses on account of what we learned [Beitzah 36b]: "And one does not ride on an animal."
+E28: Rava answered him: It is not on the donkey's spine but on the sides of the donkey that I rub, and the Rabbis did not decree about the sides; as we learned [Shabbat 154b]: "He unties the ropes and the sacks fall" — is it not with a joining of *gavalkei*, and the Rabbis did not decree?
+E29: Explanation: a joining of *gavalkei*: when they load the animal, they bring a sack and load it on one side, and the other sack on the second side, and he brings a rope and ties them and joins them and lets them hang down on the sides; and when they want to unload its burden, he lifts the sacks to loosen the knot of the rope, so that it be easy to untie, and he unties it and lets go of the sacks, and they go down from the sides of the animal and fall to the ground.
+E30: It turns out that he lifts and lowers the sacks at the sides of the donkey, as I lift my son on the back of the donkey and he comes down in the manner of rubbing.
+E31: Abaye said to him: It does not say "he unties the ropes" of a joining of *gavalkei*, but of an *ever* [addition] of *gavalkei*, as we learned [Mishnah Eruvin 5:1; Eruvin 52b]: "How does one extend (*me'abberin*) the towns?"
+E32: And we explain it [Eruvin 53a] from the language of *ever* [limb]: so he adds, like a limb, on the pack (*gavalka*), and it is on top; as we say in chapter *Lo yaḥpor* [Bava Batra 24b]: "they were sitting on the *avrurei*," and the explanation of *avrurei*: above the load.
+E33: For example, one side of the load was heavy and the other light, and he wants to even the load so that it does not sway, and he adds on the light side to even the weight, so that neither of them outweighs; and of it our Mishnah said: "He unties ropes and knots, and the sacks fall," for the knot is on top, and he does not need to lift a sack or to lower it; but when he unties the rope, the *ever* of the *gavalkei* falls.
+E34: The *gavalkei* are found on the sides of the animal, and this *ever* is on the *gavalkei*; this *ever* is found to be the side of the sides.
+E35: Or else: with *gavalkei* whose *gavalkei* themselves are not tied with ropes, but according to the custom that the travellers who go on the roads had, who make at the tops of the sacks a kind of hooks and loops of ropes and put the hooks into the loops; or else loops only, and he puts a stick into them and joins them, and when he wants to unload them he pulls out that stick and they fall; and that stick is called *lakhta*, and it does not reach the sides; and that *ever* too, which they add on the load, is the side of the sides, and it is permitted; but the sides are forbidden.
+E36: In chapter *Ein omedin le-hitpallel*, in the Gemara on "*Modim*, *modim*" [Berakhot 34a], and in chapter *Ha-kore et ha-megillah omed*, in the Gemara on "*Modim*, *modim*" [Megillah 25a]: "Is there familiarity (*ḥavruta*) toward Heaven?"
+E37: That is to say, like a man who said to his fellow: Until now he did not intend, and now he wants to intend.
+E38: About metal vessels, in the fourteenth chapter of Kelim [Mishnah Kelim 14:2]: "From when is its purification?
+E39: The School of Shammai said: from when it is ruined (*mi-she-yeḥabbel*); and the School of Hillel said: from when it is joined (*mi-she-yeḥabber*)."
+E40: Explanation: from the language of "and he joined (*va-yeḥabber*)" [Exod 36:10 and on].

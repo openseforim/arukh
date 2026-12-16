@@ -7,8 +7,8 @@ Writes, for each leaf of the range (leaf = the leaf number of the archive.org it
   <scans>/hb/leaf_<leaf>_hb.png     the page at the PDF's own resolution (grey), for reading and for scripts/crop.py
   data/work/hb_text/l<leaf>.txt     the text layer of the PDF: a draft only (data/work/ is not committed)
   data/pages.json                   leaf -> printed page number
-<scans> is openseforim-scans/scans/arukh beside the reader's folder. The PDFs (Hebrewbooks_org_<id>.pdf) are in the
-Downloads folder by default. Which PDF has which leaves: VOLUMES in scripts/config.py. A file that is there is kept."""
+<scans> is openseforim-scans/scans/arukh beside the reader's folder. The PDFs (Hebrewbooks_org_<id>.pdf) are read from
+<scans>/pdf if that folder is there, else from the Downloads folder. Which PDF has which leaves: VOLUMES in scripts/config.py. A file that is there is kept."""
 import json
 import sys
 from pathlib import Path
@@ -21,8 +21,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
 
 first, last = int(sys.argv[1]), int(sys.argv[2])
-pdf_dir = Path(sys.argv[3]) if len(sys.argv) > 3 else Path.home() / "Downloads"
 hb = ROOT.parent / "openseforim-scans" / "scans" / "arukh" / "hb"
+_kept = hb.parent / "pdf"      # the copy of the PDFs beside the scans (kept since 16-Dec-2026)
+pdf_dir = Path(sys.argv[3]) if len(sys.argv) > 3 else (_kept if _kept.exists() else Path.home() / "Downloads")
 txt = ROOT / "data" / "work" / "hb_text"
 for d in (hb, txt):
     d.mkdir(parents=True, exist_ok=True)

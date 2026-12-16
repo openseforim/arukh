@@ -177,7 +177,7 @@ def part_page(num):
         if head:
             h = h.lstrip("# ").strip()
         starts = TOK.findall(h)
-        pg = ([cur] if cur and not h.lstrip().startswith("{page:") else []) + starts
+        pg = ([cur] if cur and not h.lstrip("☞ ").startswith("{page:") else []) + starts
         cur = starts[-1] if starts else cur
         nums = [page_label(s) for s in pg] if pg else []
         hw = re.search(r"<<(.+?)>>", h)

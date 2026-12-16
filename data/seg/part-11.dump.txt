@@ -1,0 +1,396 @@
+# Part 11: the letter ח
+# Write the alignment to part-11.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 3 E)
+H1: <<חד>> בר"ג דפ"ק דשבת ‹י"ג.› מנשק להו לאחתיה אבי חדייהו.
+H2: פי' על חזה שלהן.
+H3: וחזה התנופה ‹שמות כ"ט, כ"ז; במדב' י"ח, י"ח› תרג' וחדיא דארמותא.
+
+E1: *Ḥad*: At the beginning of the Gemara of the first chapter of Shabbat [Shabbat 13a]: "He would kiss his sisters on their breasts (*ḥadayhu*)."
+E2: Explanation: on their chest.
+E3: And "the breast of the wave-offering" [Exod 29:27; Num 18:18]: the Targum renders *ve-ḥadya de-armuta*.
+
+======== u2  (5 H, 5 E)
+H1: <<חַדְיַיב>> בר"ג דפ' י' יוחסין ‹קידושין ע"ב.› לחלח זו חילוון חבור זה חדייב.
+H2: בב"ר פל"ח ‹רפל"ז› אשכנז וריפת ותוגרמה אסייא וחדייב וגרמניא.
+H3: חרן וכנה ועדן ‹יחזק' כ"ז, כ"ג› תרג' חרן ונציבין חדייב.
+H4: תרג' אשכנז חדייב ממלכות אררט מני ואשכנז ‹ירמי' נ"א, כ"ז›.
+H5: — (א"ב כן נקראת מדינה אשר מלך בה מונבז המלך והדייב שמה עיי"ע הדייב).
+
+E1: *Ḥadyav*: At the beginning of the Gemara of chapter *Asarah yuḥasin* [Kiddushin 72a]: "Halah is Ḥilvon; Habor is Ḥadyav [Adiabene]."
+E2: In Genesis Rabbah, section 38 [Kohut: beginning of section 37; Genesis Rabbah 37:1]: "'Ashkenaz and Riphath and Togarmah' [Gen 10:3]: Asia, Ḥadyav and Germania."
+E3: "Haran and Canneh and Eden" [Ezek 27:23]: the Targum renders "Haran and Nisibis, Ḥadyav."
+E4: The Targum renders Ashkenaz as Ḥadyav: "the kingdoms of Ararat, Minni and Ashkenaz" [Jer 51:27].
+E5: (Benjamin [Mussafia] adds: So is called the land where King Monobaz reigned, and its name is Hadyav; see the entry *Hadyav*.)
+
+======== u3  (1 H, 1 E)
+H1: <<חָדַל>> להיות לשרה ‹בראשי' י"ח, י"א› בב"ר פמ"ט ‹ס"פ מ"ח› שְׁרִי המד"א וכי תחדל לנדור ‹דברי' כ"ג, כ"ג›, פסק המד"א ‹במדב' ט', י"ג› וחדל לעשות הפסח.
+
+E1: *Ḥadal*: "[It had] ceased to be with Sarah [after the manner of women]" [Gen 18:11]: in Genesis Rabbah, section 49 [Kohut: end of section 48; Genesis Rabbah 48:16]: *sheri* ("it left off") ⚠1, as it says, "But if you refrain from vowing" [Deut 23:23]; *pasak* ("it stopped"), as it says, "and refrains from keeping the Passover" [Num 9:13].
+
+======== u4  (4 H, 4 E)
+H1: <<חָדַס>> בפ"ב בב"ק ‹מ"א די"ז סע"א› או מי שהיה מחדס ושיבר את הכלי משלם חצי נזק.
+H2: ובגמ' בריש הפ' ‹שם י"ז:› ת"ר תרנגולין שהיו מהדסין ע"ג עיסה או ע"ג פירות וטינפו.
+H3: פי' ענין דריסה כמו דיחוס שפירשנו בע' דחס.
+H4: — (א"ב בנוסח' דידן כתוב מהדס).
+
+E1: *Ḥadas*: In the second chapter of Bava Kamma [Mishnah Bava Kamma 2:1; Bava Kamma 17a, end]: "Or if it was stamping (*meḥaddes*) and broke the vessel, he pays half damages."
+E2: And in the Gemara at the beginning of the chapter [Bava Kamma 17b]: "Our Rabbis taught: Hens that were stamping on dough or on fruit and soiled them."
+E3: Explanation: a word for treading, like *diḥus*, which we explained in the entry *Daḥas*.
+E4: (Benjamin [Mussafia] adds: In our texts it is written *mehaddes*.)
+
+======== u5  (1 H, 1 E)
+H1: ☞ <<חַדְסַר>> תרג' לעשתי עשרה יריעות ‹שמות כ"ו, ז'› לחדסרי יריען.
+
+E1: (Mussafia's entry) *Ḥadsar*: "Eleven curtains" [Exod 26:7]: the Targum renders *le-ḥadasrei yeri'an* [Pseudo-Jonathan; Onkelos has *ḥada asrei*].
+
+======== u6  (7 H, 9 E)
+H1: <<חָדַק>> בפ' כל הכלים בגמ' האבן שבקרויה ‹שבת קכ"ה:› כיון דחדקה שויה דופן קרויה.
+H2: ובפ"ג בכלים ‹מ"ה› וכן בחידוק קרויה.
+H3: פי' כמין עגול מן עץ או מן מתכת שנותנין על הטפיח שהוא קרויה ולמה נקרא חידוק מפני שהוא דוחק וצר הכלי כמו שאומ' לענין ספר תורה כשהוא מחדקו ‹מגילה ל"ב.›.
+H4: בפ' המוציא יין בגמ' המוציא חבל ‹שבת ע"ח:› כיון דחדיק במנא לא עבדי אינשי.
+H5: פי' כיון דחבל קשה הוא נכנס ויוצא בנקב של נפה ושל כברה אוכל בנקב של עץ עד שנפרץ אבל גמי רך ואינו אוכל בעץ.
+H6: ובפ' אחרון דעירובין בגמ' דלת שבמוקצה ‹עירו' ק"א.› דבר אחר טובם כחדק ‹מיכה ז', ד'› שמחדקין את אומות העולם לגיהנם שנא' ‹שם ד', י"ג› קומי ודושי בת ציון.
+H7: חידוק זה הוא כמו הדוק שפירשנו בע' הדק.
+
+E1: *Ḥadak*: In chapter *Kol ha-kelim*, in the Gemara on "The stone in the gourd" [Shabbat 125b]: "Since he has fastened it tight (*ḥadkah*), he has made it a wall of the gourd."
+E2: And in the third chapter of Kelim [Mishnah Kelim 3:5]: "And so with the band (*ḥidduk*) of the gourd."
+E3: Explanation: a kind of ring of wood or of metal that is put on the jug, which is the gourd.
+E4: And why is it called *ḥidduk*?
+E5: Because it presses and narrows the vessel, as it is said of a Torah scroll: "when he binds it tight (*meḥaddeko*)" [Megillah 32a].
+E6: In chapter *Ha-motsi yayin*, in the Gemara on "One who carries out a rope" [Shabbat 78b]: "Since it fits tight (*ḥadik*) in the vessel, people do not do it."
+E7: Explanation: since a rope is hard, it goes in and out of the hole of a sieve or of a riddle, and wears away the hole in the wood until it breaks through; but a reed is soft and does not wear away the wood.
+E8: And in the last chapter of Eruvin, in the Gemara on "A door in a backyard" [Eruvin 101a]: "Another explanation: 'The best of them is as a brier (*ḥedek*)' [Micah 7:4]: for they thrust (*meḥaddekin*) the nations of the world into Gehenna, as it is said [Micah 4:13]: 'Arise and thresh, O daughter of Zion.'"
+E9: This *ḥidduk* is like *hidduk*, which we explained in the entry *Hadak*.
+
+======== u7  (4 H, 5 E)
+H1: <<חֶדֶק>> בס"ג דפ' כירה ‹שבת מ"ו.› מאי חליות כעין חליות דאית ביה חִידְקֵי חִידְקֵי.
+H2: פירוש שאין יוצאין זה מזה אבל נראין כשהן פרודין ואינן פרודין ונראה המעמידה או מטלטלה כבונה הלכך דחליות בין גדולה בין קטנה אסירה וכו'.
+H3: בפ' אלו טרפות בגמ' סימני חיה ‹חולי' נ"ט:› חדוקות בעינן.
+H4: — (א"ב בנוסח' דידן כתוב חרוקות).
+
+E1: *Ḥedek*: At the end of the Gemara of chapter *Kirah* [Shabbat 46a]: "What are *ḥulyot*?
+E2: Like vertebrae, for it has notches upon notches (*ḥidkei ḥidkei*)."
+E3: Explanation: they do not come apart from one another, but they look separate, and they are not separate; and one who sets it up or moves it looks like one who builds.
+E4: Therefore one made of joints, whether large or small, is forbidden, etc. In chapter *Elu terefot*, in the Gemara on "The signs of a wild animal" [Ḥullin 59b]: "We require [horns] that are *ḥadukot*."
+E5: (Benjamin [Mussafia] adds: In our texts it is written *ḥarukot* ["notched"].)
+
+======== u8  (3 H, 4 E)
+H1: <<חֶדֶק>> בפ' המוציא תפילין ‹עירובי' ק"א רע"א במשנה› הדלת שבמוקצה וחדקין שבפרצה.
+H2: גמרא ‹עירו' ק"א.› ת"ר סוכי קוצים וחבילי קוצים שתיקנן בפרצה שבחצר ש"מ חדקין שבפרצה קוצין הן.
+H3: ועוד מדאמר ליה ‹שם› ההוא מינא לר' יהושע בן 「חנינא」 『חנניה』 חדקאה דכתיב בכו ‹מיכה ז', ד'› טובם כחדק כלומ' אתה הטוב והגדול דומה לקוץ.
+
+E1: *Ḥedek*: In chapter *Ha-motsi tefillin* [Eruvin 101a, the Mishnah]: "The door in a backyard, and the thorns (*ḥadakin*) in a breach."
+E2: Gemara [Eruvin 101a]: "Our Rabbis taught: Thorn branches and bundles of thorns that one set in a breach of the courtyard"; learn from this that the *ḥadakin* in a breach are thorns.
+E3: And further, from what a certain heretic said to Rabbi Joshua ben Ḥanina [Kohut: read Ḥananiah] [Eruvin 101a]: "Thorny one (*ḥadka'ah*)!
+E4: For it is written of you: 'The best of them is as a brier' [Micah 7:4]", that is: you, the good and the great, are like a thorn.
+
+======== u9  (1 H, 1 E)
+H1: <<חֶדֶר>> בכל היד פ"ב בנדה ‹י"ז וירו' נדה פ"ב ד"נ.› החדר והפרוזדור והעליה.
+
+E1: *Ḥeder*: In *Kol ha-yad*, the second chapter of Niddah [Niddah 17b; Kohut: Yerushalmi Niddah, chapter 2, 50a; Yerushalmi Niddah 2:5; Mishnah Niddah 2:5]: "The chamber, the vestibule and the upper chamber."
+
+======== u10  (2 H, 2 E)
+H1: <<חדרונא>> למינה תרג' ירו' 『א'』 והצב למינהו ‹ויקר' י"א, כ"ט›.
+H2: — (א"ב בנוסח' דידן כתוב חרדונא).
+
+E1: *Ḥadruna*: *Ḥadruna le-minah* ("the *ḥadruna* after its kind") is how the Targum Yerushalmi [Kohut adds: I; it is Pseudo-Jonathan] renders "and the great lizard after its kind" [Lev 11:29].
+E2: (Benjamin [Mussafia] adds: In our texts it is written *ḥardona*.)
+
+======== u11  (2 H, 2 E)
+H1: <<חַדְרָךְ>> בפסיקתא דרני עקרה ‹צד קמ"ג.› בארץ חדרך ‹זכרי' ט', א'› מהו חדרך .
+H2: . זה מלך המשיח שהוא חד לאומות ורך לישראל וכו'.
+
+E1: *Ḥadrakh*: In the Pesikta, *Roni akarah* [Kohut: p. 143a; Pesikta de-Rav Kahana 20:7]: "'In the land of Hadrach' [Zech 9:1]: What is Hadrach? . .
+E2: This is the King Messiah, who is sharp (*ḥad*) to the nations and gentle (*rakh*) to Israel," etc.
+
+======== u12  (4 H, 8 E)
+H1: <<חֹדֶשׁ>> בביצה בר"ג דפ' יו"ט ‹ט"ז.› איזהו חג שהחדש מתכסה בו הוי אומר זה ראש השנה.
+H2: פי' אין מזכירין בר"ה ובראשי חדשיכם לא בתפלה ולא בזולתה.
+H3: פ"א איזה חג שהלבנה מתכסה בו ואינה נראית הוי אומ' זה ר"ה שבכל שאר חגים נראית הלבנה וראיה בערך כס 『ב'』.
+H4: ומנא לן דלבנה נקראת חדש דתנן ‹ר"ה כ"ב.› מי שראה את החדש ואינו יכול להלך ברגליו.
+
+E1: *Ḥodesh*: In Beitzah, at the beginning of the Gemara of chapter *Yom tov* [Beitzah 16a]: "Which is the festival on which the month (*ha-ḥodesh*) is covered?
+E2: Say: this is Rosh Hashanah."
+E3: Explanation: on Rosh Hashanah one does not mention "and on your new moons", neither in the prayer nor elsewhere.
+E4: Another explanation: which is the festival on which the moon is covered and is not seen?
+E5: Say: this is Rosh Hashanah; for on all the other festivals the moon is seen.
+E6: The proof is in the entry *Kas* [Kohut adds: II].
+E7: And from where do we know that the moon is called *ḥodesh*?
+E8: For we have learned [Rosh Hashanah 22a]: "One who saw the moon (*ha-ḥodesh*) and cannot walk on his feet."
+
+======== u13  (10 H, 16 E)
+H1: <<חָדָשׁ>> בפ"ב דכתובו' בגמ' וכן שני אנשים ‹כתובו' כ"ד.› למימרא מאי דר' יהודה חייש לגומלין ורבנן לא חיישי לגומלין והא אפכא שמעינן להו דתנן בפ"ד דדמאי ‹מ"ז› החמרין שנכנסו לעיר למכור תבואה ואמ' אחד מהן שלי חדש ולא התירו העומר.
+H2: שלי אינו מתוקן. פי' אינו מעושר אין נאמנין דחיישינן לגומלין שמא התנו זה עם זה שהאחד יאמר כן על חבירו במקום זה וחבירו יאמר עליו כן במקום אחר וכו'.
+H3: בספרא באמור אל הכהנים ‹פרש' י' סוף פרק י"א› בסמוך וספרתם ג' דברים תלויין בארץ ונוהגין בארץ ובחו"ל החדש והערלה והכלאים.
+H4: החדש אסור מן התורה בכל מקום, והערלה הלכה והכלאים מדברי סופרים.
+H5: ובפ"ק דקידושין בגמ' כל מצוה ‹ל"ח.› ומה חדש שאין איסורו איסור הנאה ואין איסורו איסור עולם.
+H6: פי' חדש שאין איסורו איסור עולם אלא עד שיקריב העומר בלבד ואפי' קודם העומר מותר בהנאה.
+H7: מאי טעמא לא תאכלו כתיב באכילה אסור בהנאה מותר ויש היתר לאיסורו כי הוא עצמו החדש שאסור לאכלו קודם לעומר מותר לאכלו לאחר העומר.
+H8: כלאים החמור שאיסורו איסור עולם שאין כלאים מותרים לעולם והן איסורי הנאה שנאמר ‹דברים כ"ב, ט'› פן תקדש תוקד אש ואין היתר לאיסור כלאים לעולם לא לזרעים ולא לכרם ואעפ"י שתלש הזרעים והוא הדין לערלה בשנים שאסור בהנאה ואין היתר לאיסורו, פי' לאותו פרי שטענו האילן בשני ערלה אין לו היתר אכילה אבל האילן עצמו שהיה פריו ערל אחר שלש שנים מותר הוא ופריו.
+H9: בפ' שני ביומ' ‹כ"ו.› פיים השלישי חדשים לקטרת בואו והפיסו.
+H10: פי' בגמ' ‹שם› תנא מעולם לא שנה אדם בה לפיכך נקראו חדשים.
+
+E1: *Ḥadash*: In the second chapter of Ketubbot, in the Gemara on "And so two men" [Ketubbot 24a]: "Is this to say that Rabbi Judah is concerned about a mutual favour (*gomlin*), and the Rabbis are not concerned about a mutual favour?
+E2: But we have heard them say the opposite!
+E3: For we have learned in the fourth chapter of Demai [Mishnah Demai 4:7]: Donkey drivers who came into a town to sell grain, and one of them said: Mine is new (*ḥadash*)" (and the *omer* had not yet permitted it) "mine is not prepared."
+E4: Explanation: it is not tithed.
+E5: They are not believed, for we are concerned about a mutual favour: perhaps they agreed with each other that the one would say so of his fellow in this place, and his fellow would say so of him in another place, etc. In the Sifra, on "Speak to the priests" [Kohut: section 10, end of chapter 11; Sifra, Emor 10:11], next to "And you shall count": "Three things depend on the land and are kept in the land and outside the land: new produce, *orlah* and mixed kinds.
+E6: New produce is forbidden by the Torah everywhere; *orlah* is a halakhah [given to Moses]; and mixed kinds are of the words of the scribes."
+E7: And in the first chapter of Kiddushin, in the Gemara on "Every commandment" [Kiddushin 38a]: "And just as new produce, whose prohibition is not a prohibition of benefit and whose prohibition is not a permanent prohibition . . ."
+E8: Explanation: new produce, whose prohibition is not permanent but only until he offers the *omer*; and even before the *omer* it is permitted for benefit.
+E9: What is the reason?
+E10: "You shall not eat" is written: eating is forbidden, benefit is permitted.
+E11: And its prohibition has a release, for the same new produce that is forbidden to eat before the *omer* is permitted to eat after the *omer*.
+E12: Mixed kinds are the graver: their prohibition is permanent, for mixed kinds are never permitted; and they are forbidden for benefit, as it is said [Deut 22:9]: "lest it be forfeited (*tikdash*)", [read] "it be burned with fire (*tukad esh*)"; and the prohibition of mixed kinds never has a release, neither for seeds nor for a vineyard, even if he uprooted the seeds.
+E13: And the same is true of *orlah* in its years: it is forbidden for benefit and its prohibition has no release.
+E14: Explanation: the fruit that the tree bore in the years of *orlah* never becomes permitted for eating; but the tree itself, whose fruit was *orlah*, is permitted after three years, it and its fruit.
+E15: In the second chapter of Yoma [Yoma 26a]: "The third lot: Newcomers (*ḥadashim*) to the incense, come and cast lots!"
+E16: Explanation: in the Gemara [ibid.]: "It was taught: No man ever did it twice"; therefore they are called new.
+
+======== u14  (3 H, 4 E)
+H1: <<חדַת>> בפ' הוציאו לו בגמ' יצא והניחו ‹יומ' נ"ה:› תקלין חדתין ועתיקין.
+H2: תקלין חדתין שבכל שנה ושנה ועתיקין היא שלא שקל אשתקד שקל לשנה הבאה כלומ' חדתין של שנה זו עתיקין של שנה שעברה, זו המשנ' בפ"ו בשקלים ‹מ"ה›.
+H3: — (א"ב תרג' שיר חדש ‹תהלי' קמ"ד ט'; קמ"ט, א'› שבח חדת).
+
+E1: *Ḥadat*: In chapter *Hotsi'u lo*, in the Gemara on "He went out and set it down" [Yoma 55b]: "New *shekels* and old ones (*taklin ḥadatin ve-atikin*)."
+E2: New *shekels*: those of each and every year; and old: one who did not pay the shekel last year pays it in the coming year; that is, new ones are of this year, old ones of the year past.
+E3: This is the Mishnah in the sixth chapter of Shekalim [Mishnah Shekalim 6:5].
+E4: (Benjamin [Mussafia] adds: The Targum renders "a new song" [Ps 144:9; 149:1] as *shevaḥ ḥadat*.)
+
+======== u15  (2 H, 5 E)
+H1: <<חַו>> בפ' הגוזל ומאכיל בגמ' ואם מחמת הגזלן ‹ב"ק קט"ז:› ההוא גברא דאחוי אכריא דחיטי דריש גלותא אתא לקמיה דרב נחמן חייביה לשלומי ומסקנא ‹שם קי"ז:› מתניתין ידענא דתנן אם מחמת הגזלן חייב להעמיד לו שדה אחרת וקיי"ל בדאחוי אחוי אבל אם אנסוהו והראה פטור דתניא ישראל שאנסוהו גוים והראה ממון חברו פטור ואם נטל ונתן ביד חייב.
+H2: — (א"ב פי' אחוי כמו אחזי, הראה).
+
+E1: *Ḥav*: In chapter *Ha-gozel u-ma'akhil*, in the Gemara on "And if because of the robber" [Bava Kamma 116b]: "A certain man showed (*de-aḥavei*) a heap of wheat of the Exilarch.
+E2: He came before Rav Naḥman, and he obligated him to pay."
+E3: And the conclusion [ibid. 117b]: "I know a Mishnah, for we have learned: If it is because of the robber, he must give him another field."
+E4: And we hold that this is where he showed it of his own will; but if they compelled him and he showed it, he is exempt, as it is taught: "An Israelite whom gentiles compelled, and he showed his fellow's money, is exempt; but if he took it and handed it over, he is liable."
+E5: (Benjamin [Mussafia] adds: *Aḥavei* means like *aḥzei*, "he showed".)
+
+======== u16  (1 H, 1 E)
+H1: <<חוֹטָף>> אפרתי שם אדם בערוגה פ"ג בכלאים ‹מ"ז›.
+
+E1: *Ḥotaf*: [Rabbi Yose ben ha-]*Ḥotaf Efrati* is the name of a man, in [the Mishnah on] the garden bed, in the third chapter of Kilayim [Mishnah Kilayim 3:7].
+
+======== u17  (3 H, 6 E)
+H1: <<חַוִי>> בפ' אמר ר"ע בגמ' מניין לערוגה ‹שבת פ"ה.› אלה בני שעיר החורי ‹בראשי' ל"ו, כ"א› יושבי הארץ אטו כ"ע יושבי רקיע נינהו אלא שהיו בקיאים בישובה של ארץ.
+H2: חורי שמריחין את הארץ, חוי ‹שם פסוק ב'› שטועמים את הארץ כחויא.
+H3: פי' נחש. — (א"ב תרג' נחש נחשת ‹במדב' כ"א, ט'› חויא דנחש).
+
+E1: *Ḥavi*: In chapter *Amar Rabbi Akiva*, in the Gemara on "From where [do we know] of a garden bed" [Shabbat 85a]: "'These are the sons of Seir the Horite, the inhabitants of the land' [Gen 36:20; Kohut prints 36:21].
+E2: Are all other people inhabitants of heaven?
+E3: Rather, they were expert in the settlement of the land.
+E4: Horite (*ḥori*): for they smelled the land; Hivite (*ḥivi*) [ibid. verse 2]: for they tasted the land like a snake (*ḥivya*)."
+E5: Explanation: a snake.
+E6: (Benjamin [Mussafia] adds: The Targum renders "a serpent of brass" [Num 21:9] as *ḥivya di-neḥash*.)
+
+======== u18  (3 H, 5 E)
+H1: <<חווק>> בפ' חזקת הבתים 『בגמ' המרזב』 ‹ב"ב נ"ח.› סולם המצרי אין לו חזקה היכי דמי סולם המצרי כל שאין לו ד' חווקים.
+H2: ביוק"ר אמור אל הכהנים פ' לעולם ה' ‹פכ"ט› שרה של בבל עולה ע' חווקים ושל מדי עולה נ"ב חווקים.
+H3: פי' מעלות. — (א"ב בנוסח' דידן כתוב עווקים).
+
+E1: *Ḥavak*: In chapter *Ḥezkat ha-battim* [Kohut adds: in the Gemara on "The gutter"] [Kohut: 58a; Bava Batra 58b–59a]: "An Egyptian ladder has no presumption of ownership.
+E2: What is an Egyptian ladder?
+E3: Any that has not four rungs (*ḥavakim*)."
+E4: In Leviticus Rabbah, *Emor el ha-kohanim*, the section "Forever, O Lord" [Leviticus Rabbah 29:2]: "The prince of Babylon went up seventy rungs, and that of Media went up fifty-two rungs."
+E5: Explanation: steps. (Benjamin [Mussafia] adds: In our texts it is written *avakim*.)
+
+======== u19  (19 H, 25 E)
+H1: <<חוור>> בר"ג דפ' תפלת השחר ‹ברכו' כ"ח רע"א› אהדרו ליה תמני סרי חיוורתא.
+H2: פי' שיבה. בפ' גיד הנשה בגמ' ונוהג בשליל ‹חולין צ"ג.› אמר רב יהודה אמר שמואל חוורתא דתותי מתני אסיר.
+H3: פי' הלובן שבתוך הכוליא והן חוטי דאינון גו כוליתא ושם המקום חרץ דאמרינן בפ' אלו טרפות ‹חולי' נ"ה.› גבי כליות והוא דמטי לקותא במקום חרץ ואמר ר"ח ז"ל שמענו מרבותינו כי חלב שהוא בראש הכסלים הוא חיוורתא דתותי מתני וקרום מפריד בין זה חיורא ובין השומן שהוא תחת זה החיורא והעליון אסור והתחתון מותר.
+H4: בסוף הלכה קמא דפ' כסוי הדם ‹חולין פ"ד רע"ב› ילבש כלי פשתן כיתנא רומיתא כלי זכוכיתא חיורתי.
+H5: בפ' הערל בגמ' אמר ר' יהושע ‹יבמו' פ' רע"א› מתיב רב מרי 「מיהא」 『מהא』 דתנן בבכורות בפ' על אלו מומין ‹בכורו' ל"ח:› חוורור והמים קבועין אי זה הוא חוורור קבוע כל ששהא שמונים יום.
+H6: פי' סנורים. תר"י 『א'』 בסנורים ‹בראשי' י"ט, י"א› בחיוורוריא ובלעז קטארט"א.
+H7: בר"ג דפ' כיצד צולין ‹פסחי' ע"ד:› בחיוריתא דקריר.
+H8: ובגיטין בהגדה דהנזקין ‹גיטין נ"ו:› סמידא ליכא חיוריתא איכא.
+H9: פי' קמח עב פסולת של סמידא.
+H10: בחלק בענין משיח ‹סנהד' צ"ח סע"ב› חיורא דבי 「ר'」 『רב』 שמו.
+H11: פי' נגוע חלאים גדולים.
+H12: חיורא נגע, מצורעת כשלג ‹שמות ד', ו'› תרג' חיורא כתלגא, רב כלומ' גדול.
+H13: בר"ג דפ' מי שאחזו קורדייקוס ‹גיטין ס"ח.› אנא מיכל אכלי וטעמי ביה טעמא דחיורא א"ל חיורא לא קא עבדינן האידנא אמר להו בדקו בדוכתיה דאמר רב חסדא חיורא באוכמא לקותיה.
+H14: ובנזיר בפ' ב"ש ‹ל"א:› אוכמא בחיורא לקיא חיורא באוכמא לקיא כבר פירשנו בע' אכם.
+H15: ואמר רב חסדא ‹נזיר שם› אוכמא למשכיה סומקא לבשריה חיורא לרדיא.
+H16: מחורתא 「כדשנין」 『כדשנינן』 מעיקרא ‹פסחי' נ"ח: ועוד זולתו›.
+H17: בפ"ק דקידושין בגמ' כל מצוה שאינה תלויה ‹ל"ט.› אמר להו לא חיורתי כלומ' אינה מלובנת ומבוררת לכם.
+H18: בס"ג דנזיר ‹ס"ג.› ובפ' כיצד צולין בגמ' הפסח שנזרק ‹פסחי' פ"א:› טומאת התהום היכא כתיבא אמר ר' אלעזר אמר קרא ‹במדב' ו', ט'› וכי ימות מת עליו במחוורת לו.
+H19: — (א"ב תרג' עיניך יראו זרות ‹משלי כ"ג, ל"ג› ויחורון עינך בנכריתא).
+
+E1: *Ḥavar*: At the beginning of the Gemara of chapter *Tefillat ha-shaḥar* [Berakhot 28a]: "They turned eighteen rows of white [hair] (*ḥivvarta*) on him."
+E2: Explanation: grey hair.
+E3: In chapter *Gid ha-nasheh*, in the Gemara on "And it applies to a fetus" [Ḥullin 93a]: "Rav Judah said in the name of Samuel: The white (*ḥivvarta*) under the loins is forbidden" [the printed Talmud: "the fat (*tarba*) under the loins"].
+E4: Explanation: the whiteness inside the kidney; these are the threads that are within the kidney, and the name of the place is *ḥarits*, as we say in chapter *Elu terefot* [Ḥullin 55a] concerning the kidneys: "And that is when the disease reaches the place of the *ḥarits*."
+E5: And Rabbenu Ḥananel, of blessed memory, said: We have heard from our teachers that the fat at the top of the flanks is "the white under the loins", and a membrane separates between this white and the fat that is under this white; the upper is forbidden and the lower is permitted.
+E6: At the end of the first halakhah of chapter *Kisui ha-dam* [Ḥullin 84b]: "He should wear linen garments — Roman linen; glass vessels — white glass (*ḥivvarti*)."
+E7: In chapter *He-arel*, in the Gemara on "Rabbi Joshua said" [Yevamot 80a]: "Rav Mari raised an objection from what [Kohut corrects the spelling] we have learned" in Bekhorot, chapter *Al elu mumin* [Bekhorot 38b]: "A *ḥavarvar* and permanent water [in the eye]: which is a permanent *ḥavarvar*?
+E8: Any that has lasted eighty days."
+E9: Explanation: blindness. The Targum Yerushalmi [Kohut adds: I; it is Pseudo-Jonathan] renders "with blindness" [Gen 19:11] *be-ḥivvaruraya*, and in the vernacular [Italian] *cataratta*.
+E10: At the beginning of the Gemara of chapter *Ketsad tsolin* [Pesaḥim 74b]: "with white flour (*ḥivvarita*) that is cold" [the printed Talmud: *de-sherir*, "that is firm"; Rabbenu Ḥananel reads *de-karir*, as here].
+E11: And in Gittin, in the aggadah of *Ha-nizakin* [Kohut: 56b; Gittin 56a]: "There is no fine flour (*semida*); there is white flour (*ḥivvarita*)."
+E12: Explanation: coarse flour, the waste of fine flour.
+E13: In *Ḥelek*, on the Messiah [Sanhedrin 98b]: "'The leper of the house of Rabbi' [Kohut: read Rav] is his name."
+E14: Explanation: stricken with great diseases.
+E15: *Ḥivvara* is the plague [of leprosy]: "leprous as snow" [Exod 4:6]: the Targum renders *ḥivvara ke-talga*; and *rav*, that is, great.
+E16: At the beginning of the Gemara of chapter *Mi she-aḥazo kurdeyakos* [Gittin 68a]: "I eat, and I taste in it the taste of white [meat].
+E17: They said to him: We do not do white [meat] now.
+E18: He said to them: Examine its place, for Rav Ḥisda said: White in black is its blemish."
+E19: And in Nazir, chapter *Bet Shammai* [Nazir 31b]: "Black on white is blemished, white on black is blemished"; we have already explained it in the entry *Akham*.
+E20: And Rav Ḥisda said [Nazir 31b]: "Black for its hide, red for its meat, white for ploughing."
+E21: "Rather, it is clear (*meḥavarta*), as we answered at first" [Kohut corrects the spelling] [Kohut: Pesaḥim 58b, and elsewhere; the phrase is at Pesaḥim 55b].
+E22: In the first chapter of Kiddushin, in the Gemara on "Every commandment that does not depend [on the land]" [Kiddushin 39a]: "He said to them: It is not clear (*ḥivvarti*)," that is, it is not made bright and clear to you.
+E23: At the end of the Gemara of Nazir [Nazir 63a], and in chapter *Ketsad tsolin*, in the Gemara on "A Passover offering whose blood was sprinkled" [Pesaḥim 81b]: "Where is the unknown impurity (*tumat ha-tehom*) written?
+E24: Rabbi Elazar said: The verse says [Num 6:9]: 'And if any man die by him': where it is clear (*be-meḥavveret*) to him."
+E25: (Benjamin [Mussafia] adds: The Targum renders "Your eyes shall behold strange women" [Prov 23:33] as *ve-yeḥavvarun einakh be-nukhrita*.)
+
+======== u20  (1 H, 2 E)
+H1: ☞ <<חיור>> מסכ' סנה' פ' חלק ‹סנהדרי' צ"ח.› אית לך בר חיור גווני פירש"י מאה גוונים.
+
+E1: (Mussafia's entry) *Ḥiyyur*: Tractate Sanhedrin, chapter *Ḥelek* [Sanhedrin 98a]: "Have you a horse of *ḥiyyur* colours?"
+E2: Rashi explains: a hundred colours.
+
+======== u21  (1 H, 1 E)
+H1: ☞ <<חורא>> מיא דחורא ‹פסחי' מ"ב:› בעל הערוך גרס דחיזרא ע"ש.
+
+E1: (Mussafia's entry) *Ḥura*: *Mayya de-ḥura* [Pesaḥim 42b]: the author of the *Arukh* reads *de-ḥizra*; see there.
+
+======== u22  (2 H, 2 E)
+H1: <<חוורולין>> בפ' כל שעה בגמ' ואלו ירקות ‹פסחי' ל"ט.› ר' יהודה אומר אף חוורולין וחזרת גלין וכיוצא בהן.
+H2: — (א"ב בנוסח' דידן כתוב אף חזרת יולין מין ירק מר).
+
+E1: *Ḥavrolin*: In chapter *Kol sha'ah*, in the Gemara on "And these are the herbs" [Pesaḥim 39a]: "Rabbi Judah says: Also *ḥavrolin*, and field lettuce (*ḥazeret gallin*), and the like."
+E2: (Benjamin [Mussafia] adds: In our texts it is written: "also *ḥazeret yulin*", a kind of bitter herb.)
+
+======== u23  (1 H, 1 E)
+H1: ☞ <<חַוָּרִיתָא>> תרג' ואת החסידה האנפה ‹ויקר' י"א, י"ט› חוריתא ואבו.
+
+E1: (Mussafia's entry) *Ḥavvarita*: "And the stork, the heron" [Lev 11:19]: the Targum renders *ḥavvarita ve-avu*.
+
+======== u24  (5 H, 5 E)
+H1: <<חז>> בפ"ק דשבת ‹י"ט סע"ב במשנה› ומחזין את האור במדורת בית המוקד.
+H2: פי' מלש' נאחז בסבך ‹בראשי' כ"ב, י"ג›.
+H3: — (א"ב בנוסח' כתוב ומאחזין).
+H4: בפ' המקבל בגמ' המקבל שדה מחברו ולא עשת ‹ב"מ ק"ח:› היכי דמי סוכה שכוחה רע אמר ריש לקיש כל שנחבית בחזיונה.
+H5: פי' באחיזתה כשאוחזו אדם מתחבא האמיר בתוך ידו כלומ' נבלע ונקף בכף ידו ואצבעותיו ונמצא גודלו נוגע באצבעו והסוכה בתוך כף ידו ואצבעותיו מובלעות.
+
+E1: *Ḥaz*: In the first chapter of Shabbat [Shabbat 19b, end, the Mishnah]: "And they kindle (*meḥazzin*) the fire in the pyre of the Chamber of the Hearth."
+E2: Explanation: from the term "caught (*ne'eḥaz*) in the thicket" [Gen 22:13].
+E3: (Benjamin [Mussafia] adds: In the text it is written *u-ma'aḥazin*.) In chapter *Ha-mekabbel*, in the Gemara on "One who leases a field from his fellow and did not work it" [Kohut: 108b; Bava Metzia 105b]: "What is a branch whose strength is weak?
+E4: Resh Lakish said: Any that is hidden in his grip (*be-ḥizyonah*)."
+E5: Explanation: in its grasping: when a man grasps it, the top of the branch is hidden inside his hand; that is, it is swallowed and enclosed in the palm of his hand and his fingers, and his thumb is found touching his finger, and the branch is inside the palm of his hand, with his fingers wrapped over it.
+
+======== u25  (15 H, 15 E)
+H1: <<חז>> בפ"ב בתמיד ‹כ"ט.› סידר את המערכה הגדולה מזרחה וחזיתה מזרחה.
+H2: פי' פני המערכה למזרח.
+H3: תרג' וירא ישראל ‹שמו' י"ד, ל"א› וחזא.
+H4: ובפ"ג בפרה ‹מ"ח› ומפתחין בה חלונות וחזיתה מערבה.
+H5: פי' פני המערכה של עצים ומראיתה למערב למקדש שהמקדש בהר הזתים במערב היה כדאמרן.
+H6: בפ' השותפין ‹ב"ב ב'.› ועושה חזית מבחוץ.
+H7: וכתיב ‹מ"א ז', ה'› 『ו』מול מחזה אל מחזה.
+H8: מרוח אשך ‹ויקר' כ"א, כ'› תרג' ירו' 『ב'』 חזוייה חשיך.
+H9: ומפורש בע' אשך. — (א"ב בנוסחאו' שלנו אין גיר' זו כי אם דחסר כוליא).
+H10: — בס"פ ערבי פסחי' ‹ק"ה:› אנא לא חכימא אנא ולא חוזאה אנא.
+H11: בפרק אלו טרפות בגמ' הריאה ‹חולין מ"ו סע"ב› חזוותא חזוותא כשרה.
+H12: איכא דאמרי ‹שם מ"ז רע"ב› כחזוותא דאופתא.
+H13: בר"ג דפרק אלו מציאות ‹ב"מ כ"א סע"ב› אמר רבי אבהו הואיל וחזותו מוכיח עליו אע"ג דנתרין זיתא מידע ידיע דוכתא דאינש אינש.
+H14: פי' שני זיתים היינו טעמא דלא הוי יאוש הואיל וחזותו מוכיח עליו כלומר מראיהן של זתים מוכיח עליהן דיש שהן לבנות ויש אדומות ויש שחורות וידוע שדה של מי מגדלת לבנות ושל מי מגדלת שחורות הלכך לא מיאשי בעליהן דסברי כולהו מכירין את שלי.
+H15: ספר אחד הואיל וזיתו מוכיח עליו כלומ' והזתים של כל אדם ידועין לכל פי' כענין של מעלה.
+
+E1: *Ḥaz*: In the second chapter of Tamid [Mishnah Tamid 2:4; Tamid 29a]: "He arranged the large pile on the east, and its front (*ḥazitah*) was to the east."
+E2: Explanation: the face of the pile was to the east.
+E3: The Targum renders "And Israel saw" [Exod 14:31] *va-ḥaza*.
+E4: And in the third chapter of Parah [Mishnah Parah 3:8]: "And they open windows in it, and its front is to the west."
+E5: Explanation: the face of the pile of wood and its appearance were to the west, toward the Temple, for the Temple was to the west of the Mount of Olives, as we have said.
+E6: In chapter *Ha-shutafin* [Bava Batra 2a]: "And he makes the face (*ḥazit*) on the outside."
+E7: And it is written [1 Kings 7:5]: "[Kohut adds: and] light (*meḥezah*) was against light."
+E8: "Or crushed testicles" [Lev 21:20]: the Targum Yerushalmi [Kohut adds: II; it is the Fragment Targum] renders *ḥazuyeh ḥashikh* ("his appearance is dark"); it is explained in the entry *Ashakh*.
+E9: (Benjamin [Mussafia] adds: In our texts this reading is not found, only *de-ḥaser kolya*.) At the end of chapter *Arvei pesaḥim* [Pesaḥim 105b]: "I am not a sage, and I am not a seer (*ḥoza'ah*)."
+E10: In chapter *Elu terefot*, in the Gemara on "The lung" [Ḥullin 46b, end]: "[A lung with] spots upon spots (*ḥazvata ḥazvata*) is fit."
+E11: Some say [Ḥullin 47b, beginning]: "like the look of a split log (*ufta*)" [the printed Talmud: "some say: in appearance (*be-ḥazuta*)"].
+E12: At the beginning of the Gemara of chapter *Elu metsi'ot* [Bava Metzia 21b, end]: "Rabbi Abbahu said: Since its appearance (*ḥazuto*) is evidence for it; even though the olives fall off, it is known whose place is whose."
+E13: Explanation: [olives] are different; this is the reason that there is no giving up hope: since its appearance is evidence for it, that is, the look of the olives is evidence for them, for some are white, some red and some black, and it is known whose field grows white ones and whose grows black ones.
+E14: Therefore their owners do not give up hope, for each of them thinks: everyone recognizes mine.
+E15: One book [reads]: "since its olive is evidence for it", that is, the olives of every man are known to all; the explanation is as above.
+
+======== u26  (4 H, 4 E)
+H1: ☞ <<חז>> מסכת שבת פ' אמ' ר"ע ‹צ'.› פלפלת כ"ש למאי חזי.
+H2: ובדניאל ‹ג', י"ט› די חזי למיזא.
+H3: ותרג' יעשה עולה כמשפט ‹ויק' ה', י'› יעבד עולתה כדחזי.
+H4: פי' בלש' תרג' כמו ראוי בלש' הקדש.
+
+E1: (Mussafia's entry) *Ḥaz*: Tractate Shabbat, chapter *Amar Rabbi Akiva* [Shabbat 90a]: "Pepper, any amount: what is it fit (*ḥazei*) for?"
+E2: And in Daniel [Dan 3:19]: "than it was wont (*ḥazei*) to be heated."
+E3: And the Targum renders "he shall make a burnt-offering according to the ordinance" [Lev 5:10] *ya'bed alateh ki-de-ḥazei*.
+E4: Explanation: in the language of the Targum it is like *ra'uy* ("fit") in Hebrew.
+
+======== u27  (4 H, 4 E)
+H1: <<חָזָז>> בפ' לולב הגזול ‹סוכ' פ"ג מ"ו דל"ד:› עלתה חזזית על רובו.
+H2: בספ"ו דבכורות ‹מ"א.› ובעל גרב ובעל יבלת ובעל חזזית.
+H3: וברפואות דפ' מי שאחזו ‹גיטין ע' רע"א› לחזזיתא ליתי שב חיטי ארזנייתא.
+H4: או גרב או ילפת ‹ויק' כ"א, כ'; כ"ב, כ"ב› תרג' או גרבן או חֲזָזָן.
+
+E1: *Ḥazaz*: In chapter *Lulav ha-gazul* [Mishnah Sukkah 3:6; Sukkah 34b]: "If a scab (*ḥazazit*) came up on most of it."
+E2: At the end of the sixth chapter of Bekhorot [Bekhorot 41a]: "And one with a scurvy, one with a wart and one with a scab (*ḥazazit*)."
+E3: And in the remedies of chapter *Mi she-aḥazo* [Gittin 70a, beginning]: "For a scab (*ḥazazita*), let him bring seven grains of *arzanaita* wheat" ⚠2.
+E4: "Or scurvy or scab" [Lev 21:20; 22:22]: the Targum renders *o garban o ḥazazan*.
+
+======== u28  (2 H, 4 E)
+H1: <<חֶזִיז>> בפ"ק בתעניות בסוף הלכה עד מתי הן שואלין ‹ט':› ה' עושה 「חזיזין」 『חזיזים』 ‹זכרי' י', א'› מאי חזיזים אמר רב יהודה פורחות.
+H2: פי' עבים דקים נקראו חזיזין והיינו ‹תענית שם› עיבא קלישתא דתותי עיבא סמיכתא ונקראו פורחות. ומפורש בע' אֵד.
+
+E1: *Ḥeziz*: In the first chapter of Ta'aniyot, at the end of the halakhah "Until when do they ask" [Ta'anit 9b]: "'The Lord makes the *ḥazizim*' [Zech 10:1] [Kohut corrects the spelling]: What are *ḥazizim*?
+E2: Rav Judah said: *Poreḥot*."
+E3: Explanation: thin clouds are called *ḥazizin*, and that is [Ta'anit 9b]: "a thin cloud under a thick cloud"; and they are called *poreḥot* ("flying ones").
+E4: And it is explained in the entry *Ed*.
+
+======== u29  (1 H, 2 E)
+H1: <<חַזִיז>> בפ"ו בכלאים ‹מ"ד› מעשה שהלך ר' יהושע אצל ר' ישמעאל לכפר חזיז. פי' שם מקום.
+
+E1: *Ḥaziz*: In the sixth chapter of Kilayim [Mishnah Kilayim 6:4]: "It once happened that Rabbi Joshua went to Rabbi Yishma'el, to Kefar Ḥaziz" [the printed Mishnah: Kefar Aziz].
+E2: Explanation: the name of a place.
+
+======== u30  (1 H, 1 E)
+H1: ☞ <<חַזִיז>> אוכל חזיז מן התלם ‹תעני' ה'.› בעל הערוך גרס חזין עיי' למטה.
+
+E1: (Mussafia's entry) *Ḥaziz*: "He eats *ḥaziz* from the furrow" [Ta'anit 5a]: the author of the *Arukh* reads *ḥazin*; see below.
+
+======== u31  (2 H, 3 E)
+H1: <<חָזַם>> בפ"ג בדמאי ‹מ"ב› הרוצה לחזום עלי ירק.
+H2: פי' לשלף העשבים הרעים, ויש אומרים לעשותן אגודות בלשון ישמעאל קורין לאגודה: חזמה.
+
+E1: *Ḥazam*: In the third chapter of Demai [Mishnah Demai 3:2]: "One who wishes to *ḥazom* leaves of vegetables."
+E2: Explanation: to pull out the bad weeds.
+E3: And some say: to make them into bundles; in Arabic a bundle is called *ḥazma* [Arabic *ḥuzma*].
+
+======== u32  (7 H, 8 E)
+H1: <<חַזִין>> בפ"ק דתעניות בגמ' ר' יוסי אמר ‹תענית ה'.› שור כשהוא זורע הולך ובוכה ובחזירתו אוכל חזין מן התלם.
+H2: בפ' אעפ"י בגמ' מניקה את בנה ‹כתובו' ס':› דברים הרעים לחלב כגון מאי אמר רב כהנא כשות וחזין דגים קטנים ואדמה.
+H3: ובפ' הכונס צאן לדיר בגמ' כיצד משלמת ‹ב"ק נ"ח סע"ב› אכלה חזין רבי יוסי הגלילי אומר נידון במשוייר שבו.
+H4: ובס"ג דב"ק ‹קי"ט:› כשות וחזין אין בהן משום גזל ובאתרא דקפדי יש בהן משום גזל.
+H5: ובר"ג דפ' בכל מערבין ‹כ"ח.› כשות וחזין מערבין בהן ומברכין עליהן בורא פרי האדמה.
+H6: פי' חזין דדברא דזרעי ליה אדעתא דשערי דלא גמרי פירי שהכל, ודגנונייתא דזרעי ליה אדעתא דחזין והוא גמר פירי בורא פרי האדמה.
+H7: — (א"ב בנוסחאות דידן כתוב חזיז).
+
+E1: *Ḥazin*: In the first chapter of Ta'aniyot, in the Gemara on "Rabbi Yose said" [Ta'anit 5a]: "An ox, when it sows, goes and weeps, and on its return it eats *ḥazin* from the furrow."
+E2: In chapter *Af al pi*, in the Gemara on "She nurses her child" [Ketubbot 60b]: "Things that are bad for the milk; such as what?
+E3: Rav Kahana said: dodder (*kashut*) and *ḥazin*, small fish and earth."
+E4: And in chapter *Ha-kones tson la-dir*, in the Gemara on "How does it pay" [Bava Kamma 58b, end]: "If it ate *ḥazin*, Rabbi Yose the Galilean says: it is judged by what remains of it."
+E5: And at the end of the Gemara of Bava Kamma [Bava Kamma 119b]: "Dodder and *ḥazin* are not subject to [the law of] robbery; and in a place where people mind, they are subject to robbery."
+E6: And at the beginning of the Gemara of chapter *Ba-kol me'arvin* [Eruvin 28a]: "Dodder and *ḥazin*: one may make an *eruv* with them, and one blesses over them 'who creates the fruit of the ground'."
+E7: Explanation: *ḥazin* of the field, which they sow with the intention of [using it as] barley, and which does not ripen into fruit: [its blessing is] *she-ha-kol*; and *dagnunita*, which they sow with the intention of [using it as] *ḥazin*, and which ripens into fruit: "who creates the fruit of the ground".
+E8: (Benjamin [Mussafia] adds: In our texts it is written *ḥaziz*.)
+
+======== u33  (6 H, 6 E)
+H1: <<חַזָּן>> בפ"ק דשבת ‹י"א.› באמת החזן רואה מהיכן תינוקות קורין.
+H2: פי' הוא שליח ציבור.
+H3: ותרג' רואה: חוזה שהוא צריך לראות היאך יקרא והיאך קורא בני אדם לקרות בתורה.
+H4: בגמ' דפ' ב' ביומ' ‹כ"ד:› דתנן בפ"ה בתמיד ‹מ"ג› 『מסרום』 לחזנים היו מפשיטין את בגדיהן.
+H5: בס"ג דפ' השוכר את הפועלי' ‹ב"מ צ"ג:› התם בחזני מתא.
+H6: פי' שומרי מדינות שחייבין לשמור שמירתא יתירתא.
+
+E1: *Ḥazzan*: In the first chapter of Shabbat [Shabbat 11a]: "In truth [they said]: the *ḥazzan* sees where the children are reading."
+E2: Explanation: he is the prayer leader.
+E3: And the Targum of "sees" is *ḥazeh*, for he must see how he [the child] reads, and how he calls people up to read in the Torah.
+E4: In the Gemara of the second chapter of Yoma [Yoma 24b], for we have learned in the fifth chapter of Tamid [Mishnah Tamid 5:3]: "[Kohut adds: They handed them over] to the attendants (*ḥazzanim*); they would strip them of their garments."
+E5: At the end of the Gemara of chapter *Ha-sokher et ha-po'alim* [Bava Metzia 93b]: "There it is about the town watchmen (*ḥazzanei mata*)."
+E6: Explanation: the guards of the towns, who are bound to keep an extra watch.
