@@ -1,14 +1,50 @@
 {
-  "1": {"he": "כל מה שהשיבו היה חביב לו עד אחת שפירש לו שלא היה חביב צהבו פניו מרוב שמחה דנראה לו מה פורש", "note": "Obscure sentence. Kohut prints שלא היה חביב; Sefaria's print has שפירש לו היה חביב ('when he explained a thing to him that was dear, his face shone'). Rendered as printed, with the sense supplied in brackets."},
-  "2": {"he": "כדאמרי אינשי קא מבחבוחי 「כלומר שנגע בפיו הדבור」 『צ\"ל כלומ' שנובע כלומ' דבור פה』", "note": "The Bavli (Menaḥot 63a) reads מחבת דאתיא אמחבואי הפה כדאמרי אינשי מנבח נבוחי; Sefaria's Arukh has קא מנבח נביחי. Kohut prints מבחבוחי and replaces Nathan's gloss 'that the speech touched his mouth' by 'that it gushes, that is, speech of the mouth'; the English follows Kohut. Note also that Nathan (and Kohut) read אמחבואי הלב in the first clause, where the Bavli has הפה."},
-  "3": {"he": "נורא בחוביה נורא בעוביה", "note": "The Targum (Prov 6:27) has נורא בעוביה with the variant בחוביה; Kohut prints both forms one after the other (Sefaria's Arukh has only בחוביה). Probably a variant written into the text; translated as printed."},
-  "4": {"he": "חבוט חבטך דהיא טבא בקילטא. פי' רמי ואחבטך", "note": "Pesikta de-Rav Kahana 4:3 (Parah) has חבוט חבטך; Sefaria's Arukh has בקולטא. קילטא is not identified (a basket or a measure?); רמי is taken as Aramaic 'throw'. Sense uncertain."},
-  "5": {"he": "סבירא לן מקור ונברכת אחד הן", "note": "Kohut prints סבירא לן ('we hold'); Sefaria's Arukh has ס\"א ('another version'). Translated as printed."},
-  "6": {"he": "נסב חבוטא ומעיא", "note": "Sefaria's Lamentations Rabbah (1:4, the story of the Athenian) reads נסב בני מעיה ויהב קדם אתתיה, the reading that Mussafia reports from his copies; the word חבוטא is not in the text on disk."},
-  "7": {"he": "פי' חבל בל\"י ווי", "note": "Mussafia calls ḥaval Greek; Kohut's note (left out) rejects this. The word is Aramaic/Hebrew 'woe, alas'."},
-  "8": {"he": "חבלא קשה לכותל", "note": "The Bavli on disk (Bava Batra 18a) reads הבלא קשה לכותל ('heat is harmful to a wall'), as Kohut's note says of the prints. Nathan reads חבלא and explains it as הבל (heat), so the sense is the same."},
-  "9": {"he": "ובס\"ג דפ' מרובה מדת", "note": "The word מדת after the chapter name is unexplained (perhaps a stray word, or 'the measure', anticipating 'a full rope'). Not in Sefaria's Arukh; left untranslated."},
-  "10": {"he": "ומשימין בה קוצה ומגביא גילי", "note": "Obscure words, perhaps vernacular; Sefaria's Arukh has the same (ומגביא גילי). Left in transliteration."},
-  "11": {"he": "שלא יפשרו", "note": "The print reads יפשרו; Sefaria's Arukh has יפסדו ('spoil'), and Kohut's footnote cites R. Shimshon's quotation of the Arukh with יפסדו. Translated 'spoil'."},
-  "12": {"he": "נפלין חברין ברברבאתא", "note": "The Bavli (Beitzah 25a) has נפל חברין ברברבתא. Nathan explains it as Rav Naḥman's name for his colleagues; 'great matters / great difficulties' follows his explanation."}
+ "1": {
+  "he": "כל מה שהשיבו היה חביב לו עד אחת שפירש לו שלא היה חביב צהבו פניו מרוב שמחה דנראה לו מה פורש",
+  "note": "Obscure sentence. Kohut prints שלא היה חביב; Sefaria's print has שפירש לו היה חביב ('when he explained a thing to him that was dear, his face shone'). Rendered as printed, with the sense supplied in brackets."
+ },
+ "2": {
+  "he": "כדאמרי אינשי קא מבחבוחי 「כלומר שנגע בפיו הדבור」 『צ\"ל כלומ' שנובע כלומ' דבור פה』",
+  "note": "The Bavli (Menaḥot 63a) reads מחבת דאתיא אמחבואי הפה כדאמרי אינשי מנבח נבוחי; Sefaria's Arukh has קא מנבח נביחי. Kohut prints מבחבוחי and replaces Nathan's gloss 'that the speech touched his mouth' by 'that it gushes, that is, speech of the mouth'; the English follows Kohut. Note also that Nathan (and Kohut) read אמחבואי הלב in the first clause, where the Bavli has הפה."
+ },
+ "3": {
+  "he": "נורא בחוביה נורא בעוביה",
+  "note": "The Targum (Prov 6:27) has נורא בעוביה with the variant בחוביה; Kohut prints both forms one after the other (Sefaria's Arukh has only בחוביה). Probably a variant written into the text; translated as printed."
+ },
+ "4": {
+  "he": "חבוט חבטך דהיא טבא בקילטא. פי' רמי ואחבטך",
+  "note": "Not a vernacular word but the Aramaic of the Midrash: Pesikta de-Rav Kahana 4:3 has דהיא טבא בקלטה, and Genesis Rabbah 7:2 has the pair 'חבוט חבטך דהיא טבא בקולטא ורצוף רצפך דהיא טבא באולפנא' (a beating that is good for 'kolta' beside one that is good for learning); Kohelet Rabbah 7:23 בקלטא. So קילטא is something like 'taking in, retaining'. Nathan's own gloss ('to flog you for another time') is translated; the sense of the word itself stays uncertain."
+ },
+ "5": {
+  "he": "סבירא לן מקור ונברכת אחד הן",
+  "note": "Kohut prints סבירא לן ('we hold'); Sefaria's Arukh has ס\"א ('another version'). Translated as printed."
+ },
+ "6": {
+  "he": "נסב חבוטא ומעיא",
+  "note": "Sefaria's Lamentations Rabbah (1:4, the story of the Athenian) reads נסב בני מעיה ויהב קדם אתתיה, the reading that Mussafia reports from his copies; the word חבוטא is not in the text on disk."
+ },
+ "7": {
+  "he": "פי' חבל בל\"י ווי",
+  "note": "Mussafia calls ḥaval Greek; Kohut's note (left out) rejects this. The word is Aramaic/Hebrew 'woe, alas'."
+ },
+ "8": {
+  "he": "חבלא קשה לכותל",
+  "note": "The Bavli on disk (Bava Batra 18a) reads הבלא קשה לכותל ('heat is harmful to a wall'), as Kohut's note says of the prints. Nathan reads חבלא and explains it as הבל (heat), so the sense is the same."
+ },
+ "9": {
+  "he": "ובס\"ג דפ' מרובה מדת",
+  "note": "The word מדת after the chapter name is unexplained (perhaps a stray word, or 'the measure', anticipating 'a full rope'). Not in Sefaria's Arukh; left untranslated."
+ },
+ "10": {
+  "he": "ומשימין בה קוצה ומגביא גילי",
+  "note": "מגביא גילי is alum: Menaḥot 42b has מגביא גילא among the things for testing the blue dye, and Rashi there gives the French 'alum' (found 16-Dec-2026 after an outside review). Alum dissolves in water, which fits 'so that they do not spoil if rain falls'. קוצה, the other thing carried, is not identified."
+ },
+ "11": {
+  "he": "שלא יפשרו",
+  "note": "The print reads יפשרו; Sefaria's Arukh has יפסדו ('spoil'), and Kohut's footnote cites R. Shimshon's quotation of the Arukh with יפסדו. Translated 'spoil'."
+ },
+ "12": {
+  "he": "נפלין חברין ברברבאתא",
+  "note": "The Bavli (Beitzah 25a) has נפל חברין ברברבתא. Nathan explains it as Rav Naḥman's name for his colleagues; 'great matters / great difficulties' follows his explanation."
+ }
 }

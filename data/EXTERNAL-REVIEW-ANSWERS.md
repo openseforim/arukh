@@ -1,0 +1,110 @@
+# Outside review, round 1: answers of Gemini to `EXTERNAL-REVIEW-QUESTIONS.md`, and what we did with them
+
+16-Dec-2026. The owner gave the questions file to a Gemini model with web search and saved its answer
+(`C:\Users\ezrab\Desktop\gemini 4 neon hight Analyzed EXTERNAL-REVIEW-QUESTIONS..txt`, 288 lines). This file records
+each answer in short form, how far we could check it, and the change made.
+
+**How the answers were weighed.** The model says itself that it could not open Blondheim, Cuomo, Epstein, Lewin,
+the Comprehensive Aramaic Lexicon, *Dikdukei Soferim* or Krauss's *Additamenta*. So an answer counts here in one of
+three ways:
+
+- **Confirmed on disk:** we found the passage it names in `corpora\sefaria` with `tools\corpus_find.py`.
+- **Plausible, not checked:** it rests on a dictionary or a study that neither the model nor we opened. Not used in
+  the reader's text; kept here as a lead.
+- **Not confirmed:** we looked for what it names and did not find it.
+
+Where the model writes "verified" or "confirmed" for a book it could not open, we read that as "plausible".
+
+## 1. Corrections made in the reader (all confirmed on disk)
+
+| Place | Before | Now | Evidence |
+|---|---|---|---|
+| 9.21 חַבָּק | "*kotsah* and *magbia gili*", left in transliteration as "obscure, perhaps vernacular" | "*kotsah* and alum (*magbia gili*)" | Menaḥot 42b מגביא גילא; Rashi there: "ובלשון צרפת אלום". Alum dissolves in water, which fits "so that they do not spoil if rain falls". קוצה is still not identified |
+| 3.12 זהר | "a scarlet thread that Dumah … has spun" (Dumah as a name; our note cited Rashi wrongly) | "that a woman of ill repute (*dumah*) [Kohut adds: daughter of a woman of ill repute] has spun" | Rashi on Gittin 69b: "אשה חשודה בת חשודה"; Sotah 27a uses דומה and בת דומה so |
+| 13.1 חָט | "five threads in the *ḥiyuta*" (our note: perhaps the kidney or the spleen) | "five threads in the animal (*ḥeyuta*)" | Ḥullin 93a counts the five threads of the flank and then five in all ("three on account of the fat and two on account of the blood"). Probable, not certain: the note says so |
+| 19.5 חָמַס | "*Turmesin* in the vernacular [Italian]" | "in the vernacular [the Gaon's word for a foreign tongue]" | The words stand inside "כתב גאון …": the gloss is the Gaon's, not Nathan's Roman vernacular |
+| 9.8 חָבַט (note only) | קילטא "not identified (a basket or a measure?)" | Not a vernacular word: the Aramaic of the Midrash | Pesikta de-Rav Kahana 4:3 בקלטה; Genesis Rabbah 7:2 "דהיא טבא בקולטא … דהיא טבא באולפנא"; Kohelet Rabbah 7:23 |
+
+## 2. Errors in our own questions that the review found (confirmed in our text)
+
+- **F2** joined two entries. "התחיל לזמרה להן" is from the Pesikta of *Zakhor* (Kohut: Buber 27b), on Amalek; it is
+  not *Yelamdenu*. The *Yelamdenu* passage is in the next entry זמר, on Zimri.
+- **F4:** "מניין לזרוע שהוא יד" is the Tosefta (Shabbat, ch. 9), not *Yelamdenu*. The *Yelamdenu* of the entry זרוע
+  begins after it ("ובילמדנו ריש פנחס …").
+- **A4, A5, A12** are not Italian glosses of Nathan (see the table above).
+- **A9:** the reader already had *porcacchie* (purslane) for פורקקלי. On disk: Rashi on Megillah 18a glosses the
+  same word פרפחיני with "פיקקלי בלעז", and on Rosh Hashanah 26b "ירק שקורין עורקקלי" (the *Otsar La'azei Rashi*
+  reads Rashi's word as French *polpier*).
+- **E12** is the Targum to Proverbs and Psalms, not a Targum Yerushalmi of the Torah; Neofiti cannot have it.
+- **D5:** Kohut's reference is Berakhot 12a; Sefaria's text has the passage on 12b (the reader gives both).
+
+## 3. Confirmed on disk, no change of text needed
+
+- **C4:** Nathan's "פי' מגנצא" at Menaḥot 18a ("עד אחת" without ל). Tosafot on Menaḥot 18a has both traditions:
+  "במגילת סתרים דרבינו נסים גריס עד לאחת … וי"מ עד אחת עד הנפש שנקראת יחידה". So the Mainz reading is known from
+  outside the *Arukh*.
+- **B1:** the Arabic glosses marked בטיית stand in entries on Seder Tohorot: זן (Kelim 26:3, "הזון והבורכייר"), חזינא
+  (Kelim 14:2), חמט (bread joined in the oven; חמיטה). This fits a source in the Geonic commentary on Tohorot. The
+  fourth (חמר, "נקרא בטיית חמאר") is a general entry. Epstein's edition is still to be opened for the three places.
+- **G10:** "מיא דחיזרא" is the reading of Bava Metzia 60b; so Nathan's דחיזרא at Pesaḥim 42b has a parallel.
+- **H5:** the saying with קונעתך is in Yalkut Shimoni on Nach, remez 687 (we had it). It is not in the Esther
+  midrashim on disk (Abba Gorion, Panim Aḥerim).
+
+## 4. Looked for and not confirmed
+
+- **H6:** "זרתא מתיחא לקיבליה" in Genesis Rabbah 63:5: not found in Sefaria's Genesis Rabbah. It is in Yalkut Shimoni
+  on Nach, remez 776 ("זריתיה מתיחא לקיבליה").
+- **G5:** a parallel "אי בחבטא נפל אי בחבסא נפל" at Bava Metzia 116b: not in the Bavli on disk.
+
+## 5. Plausible, not checked: leads for the next round
+
+**Italian glosses (to check in Blondheim, *Notes on the Italian Words in the Aruch Completum*, 1933, and in L.
+Ferretti Cuomo's study of the *Arukh*'s vernacular glosses):**
+
+| # | Gloss | Proposal |
+|---|---|---|
+| A1 | וטיב "read backwards" | ביטו, a Romance word for the male member |
+| A3 | ייזבא | *zizziba*, jujube (Italian *giuggiola*) |
+| A7 | וינינ"ו | *venino*, an old form of *veleno* (said to be in the *Tesoro della Lingua Italiana delle Origini*) |
+| A8 | דנטא / רוט"ה | *rota*, a round dance, fits the image of the righteous in a ring |
+| A13 | לזרו פודולינטו | *lasero pudolento*, "stinking laser" = asafoetida. Kohut's *laserpitium* leaves the second word out. A strong proposal |
+| A14 | קטארט"א | *cataratta* in the eye sense came into Latin with Constantine the African (d. 1087): Nathan would be an early witness |
+| A2, A6, A10, A11 | רידא, דשטולצ"ו, קרטקא, קומפלינו | not solved |
+
+**Other leads:**
+- **A15:** Mussafia's בל"ר = Latin, as we render it.
+- **C1:** the Vilna Rabbenu Ḥananel was printed mainly from a Vatican manuscript (the model says Vat. ebr. 127), and
+  its editors filled gaps from the *Arukh*, Tosafot and the *Shitah Mekubbetzet*. **This is the control that our
+  42 entries in `data/sources/overlap.csv` still need**: the introductions of D. Metzger's edition (Makhon Lev
+  Sameaḥ) list the witnesses for each tractate.
+- **C2:** the study of the "Rabbenu Gershom" commentary is by **Abraham** Epstein (Steinschneider Festschrift, 1896,
+  pp. 115–143), not J. N. Epstein; then A. Grossman, *Ḥakhmei Ashkenaz ha-Rishonim*, and I. Ta-Shma. Our questions
+  file named the wrong Epstein.
+- **C3:** Kohut's introduction is said to state that Nathan copies Rabbenu Ḥananel without naming him. If so, our
+  finding repeats Kohut in principle and adds the list of places. To check in vol. 1.
+- **E13:** S. Speier, "היחס שבין ערוך ובין תרגום ניאופיטי 1", *Leshonenu* 31 (1966–67) and 34 (1970), is said to list
+  about 250 agreements of Nathan's "Targum Yerushalmi" with Neofiti. **If the article is as described, it answers
+  group E as a whole**, and it is the first thing to get. The figure and the page numbers are not checked.
+- **E6, E7, E10:** said to be Neofiti's usual wording (חגר ממלל; חדודי עיינין; חכם for "know"). Not checked in the
+  text of Neofiti.
+- **G3:** Lieberman, *Tosefta ki-Feshutah* on Shabbat ch. 7, is said to treat Nathan's "seven kinds" as a joining of
+  the Tosefta's wording with the Bavli's (Sanhedrin 65b). This agrees with the second reading in
+  `RAPOPORT-NOTES.md`, point 5.
+- **G13:** "פת חיטין" at Horayot 13b is said to be a known variant (Masoret ha-Shas).
+- **I1–I6:** quinces and damsons; טפקי = paving slabs; כוורדיקא = Middle Persian for a cooked dish; ארזנייתא = a
+  coarse wheat; חליטר = a baker or seller of cooked food (from חלט with a Latin ending); "בחליטין" in Genesis Rabbah
+  42:2 is a crux, not "scalded cakes". All from dictionaries (Sokoloff, Löw, Krauss) that were not opened.
+- **J1:** the Paris manuscripts of the *Arukh* are said to be BnF hébreu 1218–1221, one of them online on Gallica.
+  Which is Kohut's "Paris manuscript", and the dates given, are not checked.
+- **J2:** Krauss's *Additamenta* (Vienna 1937) was not opened; the question stands.
+- **D1–D8, F1–F7, H1–H4, H7, G1–G2, G4, G6–G9, G11–G12, G14:** the model gives the place to look (volume of *Otsar
+  ha-Geonim*, page of Theodor–Albeck, volume of *Dikdukei Soferim*) and no finding.
+
+## 6. What to get first (from the review's own list, with our order)
+
+1. **Speier's two articles in *Leshonenu*** (group E in one step).
+2. **Blondheim 1933** (the Italian glosses; a scan may be online).
+3. **Metzger's introductions to Rabbenu Ḥananel** (the control for the overlap table).
+4. ***Dikdukei Soferim*** for the readings of group G (public domain, scans on HebrewBooks).
+5. **Epstein's Geonic commentary on Tohorot** (already a candidate of ours) for the בטיית glosses, and Lewin's
+   *Otsar ha-Geonim* for group D.

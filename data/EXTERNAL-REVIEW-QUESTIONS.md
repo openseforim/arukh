@@ -15,6 +15,10 @@ review; the headword beside it decides.
 
 **Books named below are suggestions from memory, not checked:** verify the title before you rely on it.
 
+**Round 1 (16-Dec-2026):** a first set of answers, with what was checked and what was changed, is in
+`EXTERNAL-REVIEW-ANSWERS.md`. Items settled there are marked **[settled]** below; items it corrected are marked
+**[corrected]**. Everything else is still open.
+
 ---
 
 ## A. Nathan's vernacular (Italian) glosses that we could not identify
@@ -28,15 +32,15 @@ judéo-romans*; Kohut's own index volume).
 | A1 | 1.6 וַטְיַב | "בלע' כן שם האבר להפך" | Nathan says the vernacular name of the member is the word "read backwards". Which word? |
 | A2 | 2.2 זאזא | "עץ ששמו רידא" (first print: דירא) | A tree. Not identified |
 | A3 | 8.4 זַרְדְּתָא | "פי' ייזבא" | Kohut: service tree or jujube; Rashi: hawthorn. Is ייזבא Italian (*giuggiola*?) or Aramaic? |
-| A4 | 9.4 חָבַט | "דהיא טבא בקילטא" | קילטא (Sefaria: קולטא): a basket, a measure? |
-| A5 | 9.10 חַבָּק | "ומשימין בה קוצה ומגביא גילי" | Three obscure words; Sefaria has the same |
+| A4 | 9.4 חָבַט | "דהיא טבא בקילטא" | **[corrected]** Not a gloss of Nathan: the Aramaic of the Pesikta (4:3) and of Genesis Rabbah 7:2. Open: what קילטא means there |
+| A5 | 9.21 חַבָּק | "ומשימין בה קוצה ומגביא גילי" | **[settled in part]** מגביא גילי = alum (Menaḥot 42b, Rashi). Open: קוצה |
 | A6 | 12.1 חֲזִינָא | "דשטולצ"ו" (Sefaria: רושטול"נו) | Not identified |
 | A7 | 14.10 חַכָן | "וינינ"ו" (Sefaria: וילי"נן) | Kohut: *veneno*, poison. Is *venino* an attested form? |
 | A8 | 15.13 חל | "דנטא" (Sefaria: רוט"ה) | We read *danza*; Sefaria's form looks like *rota* (a round dance). Which did Nathan write? |
-| A9 | 15.20 | "ובלע"ז פורקקלי" | Not identified |
+| A9 | 15.20 | "ובלע"ז פורקקלי" | **[settled]** *porcacchie*, purslane (the reader had it; Rashi has the same gloss on Megillah 18a) |
 | A10 | 17.1 חלף | "קרטקא" (MS: קטרטא) | Kohut thinks of *cortex* / *corteccia* or *carta* |
 | A11 | 18.22 חמט | "קומפלינו" | Kohut reads *complico* and says Nathan misunderstood Rav Hai's Arabic *ḥamīṭa* |
-| A12 | 19.5 חָמַס | "טורמסין בלעז עוגה" | A lumpy cake called *turmos*? |
+| A12 | 19.5 חָמַס | "טורמסין בלעז עוגה" | **[corrected]** The words are the Gaon's, not Nathan's. Open: which language, and the word *turmos* |
 | A13 | 18.10 חִלְתִּית | "לזרו פודולינטו" | Kohut corrects to *laserpitium*. What do the manuscripts read? |
 | A14 | 11 חוור | "קטארט"א" | We give *cataratta* after Kohut. Attested in this sense (a white film on the eye)? |
 
@@ -69,12 +73,13 @@ was itself made up, in places, from the *Arukh*.
 - **C2.** The printed "Rabbenu Gershom" on Bekhorot 7b says in the edition that its text was filled in from the
   *Arukh*. Where else in that commentary (Bekhorot, Ḥullin, Keritot, Bava Batra, Ta'anit, Tamid, Menaḥot, Arakhin,
   Temurah, Me'ilah, Makkot) is this so? And which of these commentaries are held today to be Rabbenu Gershom's own,
-  and which the "Mainz commentary"? (Epstein, "Der Gerschom Meor ha-Golah zugeschriebene Talmud-Commentar"; later
-  work of A. Grossman.)
+  and which the "Mainz commentary"? (**Abraham** Epstein, "Der Gerschom Meor ha-Golah zugeschriebene Talmud-Commentar",
+  Steinschneider Festschrift 1896; later work of A. Grossman and I. Ta-Shma.)
 - **C3.** What did Kohut himself say, in the introduction to *Aruch Completum*, about Nathan's use of Rabbenu
   Ḥananel's written commentary? Do our 42 entries add to his list, or repeat it?
 - **C4.** Nathan names "פי' מגנצא" (9.2, on Menaḥot 18a) and "ר' ניסים" (9.8, on Eruvin 42b). Neither is in the
-  printed commentaries. Are they known from elsewhere?
+  printed commentaries. Are they known from elsewhere? **[settled for Menaḥot 18a:** Tosafot there has both
+  readings, Rav Nissim's and "some explain"**]**; the Eruvin place is open.
 
 ## D. Rav Hai Gaon and other Geonim: find the passage
 
@@ -87,7 +92,7 @@ gathers such citations by tractate (often from the *Arukh* itself: say so if the
 | D2 | 7 זק, זר | Rav Hai's explanations | Berakhot 54a, 58b; Shabbat 155a |
 | D3 | 10.10 חַג | "ואמר רב האי גאון הכל חייבין בראייה…"; "פי' גאון לשון חג כמו ריקוד" | Ḥagigah 2a, 10b |
 | D4 | 10.17 חַד | "פי' רב האי" | Berakhot 28a |
-| D5 | 12.4 חזר | "פי' רב האי גאון חיזרא" | Berakhot 12b / 28b |
+| D5 | 12.4 חזר | "פי' רב האי גאון חיזרא" | Berakhot 12a in Kohut (12b in Sefaria's text) |
 | D6 | 14.15 חַל | "ורב האי פי' מוהל ושותה" | Eruvin 37a? |
 | D7 | 19.5 חמס | the Gaon's "סרמיטין לשון סירמוט" (Sefaria: סירטוט) | ? |
 | D8 | 4 זין | "this is the explanation of a Gaon" | Bava Batra 4a |
@@ -112,10 +117,11 @@ marginal glosses, the Genizah fragments of the Palestinian Targum (Klein) and th
 | E9 | 12.11 חט | Num 31:50; Gen 33:13 | מפרנקיתא ומחטיתא; מתחטיין | חטייתא מפרנקתא; חטין |
 | E10 | 14.9 חכם | Gen 4:1; 19:5; 27:23 | ואדם חכים ית חוה; ונחכם; ולא חכים | ידע |
 | E11 | 16.2, 16.4 חלזון | Lev 21:20; Deut 28:42 | חלזונא | דחילזון; חלנונא |
-| E12 | 10.13 חגס; 14.11 חכן | Prov 30:26, Ps 104:18; Prov 18:8 | חגסי; דחכיננא | חנסי, לטפזיא; דשגושא |
+| E12 | 10.13 חגס; 14.11 חכן | Prov 30:26, Ps 104:18; Prov 18:8 | חגסי; דחכיננא | חנסי, לטפזיא; דשגושא. **[corrected]** These are the Targum to the Writings, not a Targum of the Torah: look in the editions of Targum Proverbs and Psalms, not in Neofiti |
 
 **E13.** If Neofiti or its margins have a good share of these, that is evidence on which Palestinian Targum was
-read in Rome about 1100. Has this been studied (for example in the editions of Neofiti's glosses)?
+read in Rome about 1100. Has this been studied (for example in the editions of Neofiti's glosses)? **[lead:** S.
+Speier, "היחס שבין ערוך ובין תרגום ניאופיטי 1", *Leshonenu* 31 and 34; not yet opened**]**
 
 ## F. Passages of the lost *Yelamdenu*
 
@@ -127,9 +133,9 @@ the *Arukh*'s Yelamdenu citations in the introduction to his Tanḥuma.
 | # | Entry | Section named by Nathan | Key words |
 |---|---|---|---|
 | F1 | 5 זמיון | end of *Aḥarei mot* | זמיון |
-| F2 | 5.28 זמר | (Zimri) | "התחיל לזמרה להן" |
+| F2 | 5 זמר (the entry on Zimri) | (none) | **[corrected]** "למה נקרא שמו זמרי … עד שהזמיר בשרו כביצה מוזרת". ("התחיל לזמרה להן" is another entry, from the Pesikta of *Zakhor*, not *Yelamdenu*) |
 | F3 | 6.1 זן | *Ve-attah tetsavveh*; *Va-etḥannan* | "אהרן התיר זוני שלו והעמידו בבימה" |
-| F4 | 8 זרוע | beginning of *Pinḥas* | "מניין לזרוע שהוא יד" |
+| F4 | 8 זרוע | beginning of *Pinḥas* | **[corrected]** "אתה למדת סניגורא על בני בלשונך טול את הלחי …" ("מניין לזרוע שהוא יד" is the Tosefta) |
 | F5 | 14.7 חך | *Kedoshim* | found only in Otzar Midrashim, "Yelamdenu" 45 |
 | F6 | 19.5 חמס | "ותדבר מרים ואהרן" | אסטסינות (the list of women's traits; cf. Genesis Rabbah 45:5) |
 | F7 | 20.1 חמש | beginning of *Emor* | (Kohut: not in the Tanḥuma) |
@@ -183,7 +189,9 @@ Archäologie*), Sokoloff's dictionaries and Kohut's own note (which the reader l
 - **I5.** 16.6 חלט: "בחלוטין" (Genesis Rabbah 42:2 בחליטין): scalded cakes?
 - **I6.** 16.9 חליטר: Mussafia calls it Greek, "those in charge of the dishes"; Kohut: Persian, a confectioner.
 - **I7.** 13.1 חט: Nathan's "חיותא" in "five threads are in the ḥayuta": the kidney, the spleen, the womb?
-- **I8.** 3.12 זהר: "חוטא דזהוריתא דשדתיה דומה בת דומה": is Dumah a name?
+  **[settled as probable:** the plain word for "the animal"**]**
+- **I8.** 3.12 זהר: "חוטא דזהוריתא דשדתיה דומה בת דומה": is Dumah a name? **[settled:** no; Rashi: a suspected
+  woman, daughter of a suspected woman**]**
 
 ## J. Two points on the edition itself
 

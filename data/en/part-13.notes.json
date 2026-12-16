@@ -1,6 +1,18 @@
 {
-  "1": {"he": "חמשה חוטי אית בחיותא", "note": "The Bavli (Chullin 93a) reads חמשא חוטי הוו ... דטחלי ודכפלי ודכוליתא, with no word חיותא; Kohut's note 8 says the word is not in his texts either. Nathan's חיותא may be the kidney or the spleen; the meaning is not certain, so the word is transliterated."},
-  "2": {"he": "שנחטטה עינה ‹זבחים ס\"ח רע\"ב› בע' נף", "note": "Kohut's print has בע' נף (clear on the 600-dpi page); Sefaria's text has בערך גף. The entry גף (Sefaria, Letter Gimel 306) quotes Zevachim 68b, שיבשה גפה ונסמית עינה, with the variant (ס\"א שנחטטה): so the cross-reference is to גף, and נף is a misprint. The Bavli on disk reads שנסמית."},
-  "3": {"he": "בויק\"ר פ' לעולם ה' דברך נצב ‹פ' כ\"ט›", "note": "Leviticus Rabbah 29:1 opens with Ps 119:89, but the words about the sin-offering at Shavuot were not found in Sefaria's Leviticus Rabbah; they are in Yerushalmi Rosh Hashanah 4:8."},
-  "4": {"he": "(א\"ב חטוטרת כתוב)", "note": "Mussafia's short remark: the word is spelled חטוטרת (as in Mishnah Bekhorot 7:1 on disk), not חטורת as in Nathan's text."}
+ "1": {
+  "he": "חמשה חוטי אית בחיותא",
+  "note": "The Bavli (Chullin 93a) reads חמשא חוטי הוו, with no word חיותא; Kohut's note 8 says the word is not in his texts either. The passage first counts the five threads of the flank and then gives a count of five 'three on account of the fat and two on account of the blood': so חיותא is most likely the plain Aramaic word for the animal (five in the animal as a whole), not the name of an organ. Probable, not certain (an outside review proposed it, 16-Dec-2026)."
+ },
+ "2": {
+  "he": "שנחטטה עינה ‹זבחים ס\"ח רע\"ב› בע' נף",
+  "note": "Kohut's print has בע' נף (clear on the 600-dpi page); Sefaria's text has בערך גף. The entry גף (Sefaria, Letter Gimel 306) quotes Zevachim 68b, שיבשה גפה ונסמית עינה, with the variant (ס\"א שנחטטה): so the cross-reference is to גף, and נף is a misprint. The Bavli on disk reads שנסמית."
+ },
+ "3": {
+  "he": "בויק\"ר פ' לעולם ה' דברך נצב ‹פ' כ\"ט›",
+  "note": "Leviticus Rabbah 29:1 opens with Ps 119:89, but the words about the sin-offering at Shavuot were not found in Sefaria's Leviticus Rabbah; they are in Yerushalmi Rosh Hashanah 4:8."
+ },
+ "4": {
+  "he": "(א\"ב חטוטרת כתוב)",
+  "note": "Mussafia's short remark: the word is spelled חטוטרת (as in Mishnah Bekhorot 7:1 on disk), not חטורת as in Nathan's text."
+ }
 }
