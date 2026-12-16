@@ -203,3 +203,12 @@ output. It must show:
 - every entry block starting with `*Transliteration*:` (or `(Mussafia's entry) *…*:`);
 - no short reference forms (`[b. `, `[m. `, `[y. `), and balanced `‹ ›` and parentheses;
 - the Sefaria rows pointing at entries that exist, each headword beside Sefaria's.
+
+**The search tool (since 16-Dec-2026): use it, do not write your own search script.**
+`py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\tools\corpus_find.py" "<phrase>" [--in Bavli] [--work "Rabbeinu Chananel on Shabbat"] [--loose] [--near 2]`
+prints Sefaria's address of every place of the phrase in the texts on disk, with the words around it (`--in`: a
+folder of `corpora\sefaria`; `--work`: a part of a file name; `--loose`: ignore ו and י; `--near N`: N words may
+stand between; `--list <name>`: the files on disk). For the commentaries: after your files are written,
+`py -3.13 -I scripts\overlap.py NN` lists the runs of 7 words or more that an entry shares with Rabbenu Ḥananel,
+Rabbenu Gershom, Rashi or the Rif and that are not in the Talmud text; read each run beside the commentary and
+report it.
