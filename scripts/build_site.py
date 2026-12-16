@@ -302,7 +302,7 @@ def main():
         groups.append({"title": f"{h} · The letter {name}", "open": True,
                        "desc": f"{n} entries · Kohut, vol. {inf[0]['vol']}, pp. {pp}",
                        "sections": [{"label": "", "items": [
-                           {"href": f"part-{k:02d}.html", "n": i["seq"], "title": f'<span lang="he" dir="rtl">{e(i["first"])}</span> – <span lang="he" dir="rtl">{e(i["last"])}</span>'}
+                           {"href": f"part-{k:02d}.html", "n": i["seq"], "title": f'<span lang="he" dir="rtl">{e(i["first"])}</span>&lrm; – <span lang="he" dir="rtl">{e(i["last"])}</span>'}
                            for k, i in zip(ks, inf)]}]})
         items = "\n".join(f'<li><a href="part-{p:02d}.html#{sl}"><span lang="he" dir="rtl">{e(hw)}</span> '
                             f'<i>{e(t)}</i></a></li>' for p, sl, hw, t in ENTRIES if p in ks)
