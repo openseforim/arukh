@@ -12,7 +12,7 @@ goes on from ז to ת, and א–ה come last. A long letter is in several parts 
 |---|---|---|---|
 | ו | 1 | vol. 3, pp. 253–261 | Translated, reviewed twice (15-Dec-2026) |
 | ז | 2–8 | vol. 3, pp. 262–327 | Translated and reviewed (16-Dec-2026) |
-| ח | 9–15 (to the entry חלז) | vol. 3, pp. 328–397 of 328–523 | Parts 9–15 translated and reviewed (16-Dec-2026); part 15 needs a second reading of the Hebrew (see `data/REVIEW.md`). Next: from p. 398 (leaf 1231), about 13 more parts. The PDF has no gap in ח (page numbers checked on every tenth page) |
+| ח | 9–15 (to the entry חלז) | vol. 3, pp. 328–397 of 328–523 | Parts 9–15 translated and reviewed (16-Dec-2026). Next: from p. 398 (leaf 1231), about 13 more parts. The PDF has no gap in ח (page numbers checked on every tenth page) |
 | ט–ת | | vols. 4–8 | Not started |
 | א–ה | | vols. 1–3 | Not started |
 

@@ -200,9 +200,10 @@ one 5-hour limit with the session's own work.
 - **Kohut's notes fill whole pages in ח** (חזן, חזק, חייב): a part of ten leaves has 12 to 33 entries. Part 10 starts
   in the middle of leaf 1172 (its first leaf in `PARTS` is 1172); part 12 starts on leaf 1193, with the marks of
   1191–1193 on its first block.
-- **Open: part 15 needs a second reading.** The maker wrote Sefaria's wording in place of the print's in the long
+- **Part 15 had a second reading of the Hebrew** (16-Dec-2026, a third agent: rows 1–20 and 22–24 word by word; 6
+  corrections, 2 of them Sefaria's wording, none of sense). The cause: The maker wrote Sefaria's wording in place of the print's in the long
   entry חלד (the weasel and the pit; 17 places). The reviewer read that entry, all headwords and all doubtful places
-  word by word, and the other rows only at full-page size. Read rows 1–20 and 22–24 again against the scan.
+  word by word, and the other rows only at full-page size; the second reading closed that gap.
 - **Lesson for the brief:** headword points must be read on close crops (part 11: 9 of 33 were wrong from full-page
   views); the maker must not type from Sefaria's text and "check" afterwards.
 - **Misprints of the print are kept** with a ⚠ note or a bracket in the English: שואה (part 10), חזרר is right
