@@ -1,0 +1,217 @@
+# Part 21: the letter ח
+# Write the alignment to part-21.align.txt (see scripts/seg_align.py)
+
+======== u1  (1 H, 1 E)
+H1: <<חָנֵף>> בס"ג דפ' ואלו נאמרין בכל לשון ‹סוט' מ"ב.› כת לצים כת חנפים כת שקרים כת מספרי לשון הרע וכו'.
+
+E1: *Ḥanef*: At the end of the Gemara of chapter *Ve-elu ne'emarin be-khol lashon* [Sotah 42a]: "The company of scoffers, the company of flatterers (*ḥanefim*), the company of liars, the company of slanderers," etc.
+
+======== u2  (5 H, 10 E)
+H1: <<חָנַק>> בר"ג דפ' במה אשה ‹שבת נ"ז רע"ב› 『הכא』 בקטלא עסיקינן האשה חונקת את עצמה כדי שתראה כבעלת בשר.
+H2: כי מעולם שברתי עלך נתקתי מוסרותיך ‹ירמי' ב', כ'› תרג' פסקית חנקיכון, התפתחי מוסרי צוארך ‹ישעי' נ"ב, ב'› תרגום איתפסקו חנקי צואריכון.
+H3: בס"ג דפ' במה אשה ‹שבת ס"ו:› מותר ליחנק בשבת, פי' מי שחש בכריסו אוחזין אותו בעקבי וורידין שלו למעלה מכתיפיו בעיקר צוארו וכובשין עד שיבלטו עיניו ויבטל שעה אחת ודומה לחנוק ומתרפא.
+H4: פ"א מי שיש לו כאב בראשו ממשמשין בוורידים שלו ונראה כמו שיחנק, פ"א מי שנפל לו עצם בגרונו אוחז אותו אדם א' ברגליו וא' אוחזו בלחייו וממתיחין אותו עד שישוב העצם למקומו, פ"א מכניסין אצבע לתוך פיו ודוליהו.
+H5: בפ' ערבי פסחים בגמ' ואפי' מן התמחוי ‹פסחי' קי"ב סע"א› אם בקשת להחנק התלה באילן גדול פי' אם רצית לשאול בדבר איסור כלומ' שאתה צריך לדון דין חמור בדין נפשות שאל לחכם גדול ועשה כהוראתו.
+
+E1: *Ḥanak*: At the beginning of the Gemara of chapter *Ba-meh ishah* [Shabbat 57b]: "[Kohut adds: Here] we are dealing with a *katla* [a tight neck ornament]: a woman strangles (*ḥoneket*) herself so that she will look fleshy."
+E2: "For of old I have broken your yoke and burst your bands" [Jer 2:20], the Targum: "I cut off your neck-bands (*ḥanakeikhon*)" [Targum Jonathan Jeremiah 2:20].
+E3: "Loose yourself from the bands of your neck" [Isa 52:2], the Targum: "the neck-bands (*ḥanakei*) of your necks are cut off" [Targum Jonathan Isaiah 52:2].
+E4: At the end of the Gemara of chapter *Ba-meh ishah* [Shabbat 66b]: "It is permitted to choke (*leiḥanek*) on the Sabbath."
+E5: Explanation: one who has a pain in his belly: they hold him by the ends ⚠1 of his veins, above his shoulders, at the base of his neck, and press until his eyes bulge out, and he loses [consciousness] for a moment and is like one strangled, and he is healed.
+E6: Another explanation: one who has a pain in his head: they rub his veins, and he looks as if he were strangled.
+E7: Another explanation: one into whose throat a bone has fallen: one person holds him by his legs and another holds him by his jaws, and they stretch him until the bone returns to its place.
+E8: Another explanation: they put a finger into his mouth and draw it [the bone] up.
+E9: In chapter *Arvei pesaḥim*, in the Gemara on "and even from the charity plate" [Pesachim 112a]: "If you wish to be strangled (*le-heḥanek*), hang yourself on a big tree."
+E10: Explanation: if you wish to ask about a matter of prohibition — that is, that you must judge a severe judgment in capital cases — ask a great sage and act according to his ruling.
+
+======== u3  (4 H, 6 E)
+H1: <<חָנוּת>> בס"ג דפ' האומר התקבל גט ‹גיטין ס"ז.› ר' שמעון חנות מיוזנת, פי' מה חנות מקושטת מכל מיני סחורה אף הוא היה מלא מכל מיני חכמה.
+H2: ס"א מזוינת ופי' נאה.
+H3: — בפ"ק דשבת בגמ' י"ח דבר ‹שבת ט"ו סע"א› ובפ"ק דע"ז בגמ' וקרטיסים ‹ע"ז ח' סע"ב› ארבעים שנה קודם שחרב הבית גלתה סנדרי וישבה לה בחנות למאי הלכתא וכו', עד אמרו מוטב נקום ונגלי ממקום דכתיב ביה ‹דברים י"ז, י'› ועשית על פי הדבר אשר יגידו לך מן המקום 『ההוא』 מלמד שהמקום גורם ‹ע"ז שם בסוף העמוד וש"נ›.
+H4: פי' מקום חוץ מלשכת הגזית היה בהר הבית ושמו חנויות כדגרסינן בפ' יו"ט של ר"ה בגמ' בראשונה היו מקבלין ‹ר"ה ל"א סע"א› וכנגדן גלתה סנדרי מלשכת הגזית לחניות ומחניות לירושלים ומירושלים ליבנה 『וכו'』.
+
+E1: *Ḥanut*: At the end of the Gemara of chapter *Ha-omer hitkabbel get* [Gittin 67a]: "Rabbi Shimon ⚠2 is a well-stocked (*meyuzenet*) shop."
+E2: Explanation: as a shop is adorned with every kind of merchandise, so he was full of every kind of wisdom.
+E3: Another version: *mezuyenet*, and it means "beautiful."
+E4: — In the first chapter of Shabbat, in the Gemara on "eighteen things" [Shabbat 15a], and in the first chapter of Avodah Zarah, in the Gemara on "and the *kratesim*" [Avodah Zarah 8b]: "Forty years before the Temple was destroyed the Sanhedrin went into exile and sat in the *Ḥanut*.
+E5: For what law [is this said]?" etc., up to: "They said: It is better that we arise and go into exile from the place of which it is written: 'And you shall do according to the word that they tell you from the place [Kohut adds: that]' [Deut 17:10] — this teaches that the place causes [it]" [Avodah Zarah 8b, at the end of the page, and elsewhere].
+E6: Explanation: a place outside the Chamber of Hewn Stone, on the Temple Mount, and its name was *Ḥanuyot*; as we read in chapter *Yom tov shel Rosh Hashanah*, in the Gemara on "at first they used to accept" [Rosh Hashanah 31a]: "And corresponding to them the Sanhedrin went into exile: from the Chamber of Hewn Stone to the *Ḥaniyot*, and from the *Ḥaniyot* to Jerusalem, and from Jerusalem to Yavneh, [Kohut adds: etc.]"
+
+======== u4  (2 H, 8 E)
+H1: <<חַס>> בפ' כל שעה ‹פסחי' ל"ט.› בחזרת ובעולשין, חזרת חסא מאי חסא דחס רחמנא עלן ‹שם› ולמה נמשלה מצרים במרור לומר לך מה מרור זה תחילתו רך וסופו קשה אף מצרים תחילתן רך וסופן קשה ש"מ חזרת חסא ומרור אחד הן.
+H2: התורה חסה על ממונן של ישראל שנאמ' ‹במדבר כ', ח'› והשקית את העדה ואת בעירם ‹מנחות ע"ו:›.
+
+E1: *Ḥas*: In chapter *Kol sha'ah* [Mishnah Pesachim 2:6; Pesachim 39a]: "With *ḥazeret* and with endives.
+E2: *Ḥazeret* is *ḥasa*.
+E3: What is *ḥasa*?
+E4: That the Merciful One had pity (*ḥas*) on us [ibid.].
+E5: And why was Egypt likened to bitter herb?
+E6: To tell you: as this bitter herb, its beginning is soft and its end is hard, so Egypt: their beginning soft and their end hard.
+E7: Learn from this: *ḥazeret*, *ḥasa* and *maror* are one."
+E8: "The Torah has pity (*ḥasah*) on the money of Israel, as it is said: 'So you shall give the congregation and their cattle drink' [Num 20:8]" [Menachot 76b].
+
+======== u5  (6 H, 8 E)
+H1: <<חָסַד>> בפ' היה נוטל את מנחתה ‹סוט' ג', ד' דף כ'.› הוא היה אומר חסיד שוטה וכו'.
+H2: 『פי' בגמ'』 ‹שם כ"א:› היכי דמי חסיד שוטה כגון דטבעה איתתא בנהרא ואמר לאו אורח ארעא לאסתכולי בה ואצולה.
+H3: ירושלמי ‹סוט' פ"ג די"ט רע"ג› ראה תינוק שטבע בנהר אמר אחלץ תפילי ואצילנו עד שחלץ תפליו מת התינוק.
+H4: בב"ר פרש' פ"ז ‹לפנינו פ' פ"ו› ויקנהו פוטיפר:
+H5: לא יעזוב את חסידיו ‹תהלים ל"ז, כ"ח› חסידו כתיב ואיזה זה יוסף.
+H6: ובילמדנו פ' כי ימוך ‹בתנחו' לי'› ואתה עשית חסד עם כל בני ישראל וכי עם כל בני ישראל עשה והלה לא עשה חסד אלא עם משה בלבד שנאמ' ‹שמות ב', כ'› קראן לו ויאכל לחם אלא כל העושה עם אחד מגדולי ישראל חסד כאילו עושה עם כל ישראל — בר"פ ב' בכתובו' בגמ' אם יש עדים ‹י"ז.› ובי"ה אומרי' כלה נאה וחסודה.
+
+E1: *Ḥasad*: In chapter *Hayah notel et minḥatah* [Mishnah Sotah 3:4; Sotah 20a]: "He used to say: a pious (*ḥasid*) fool," etc. [Kohut adds: Explanation, in the Gemara] [Sotah 21b]: "What is a pious fool?
+E2: For example: a woman is drowning in the river, and he says: It is not proper to look at her and save her."
+E3: The Yerushalmi [Yerushalmi Sotah 3:4]: "He saw a child drowning in a river; he said: I will take off my tefillin and save him; by the time he had taken off his tefillin the child died."
+E4: In Genesis Rabbah, section 87 [Kohut: in our editions section 86; Genesis Rabbah 86:3], on "and Potiphar bought him" [Gen 39:1]: "'He will not forsake his pious ones (*ḥasidav*)' [Ps 37:28] — 'his pious one' is written; and who is this?
+E5: Joseph." And in the Yelamdenu, in the section *Ki yamukh* [Kohut: it is not in the Tanhuma] ⚠3: "'And you showed kindness (*ḥesed*) to all the children of Israel' [1 Sam 15:6] — and did he show [it] to all the children of Israel?
+E6: But he showed kindness only to Moses alone, as it is said: 'Call him, that he may eat bread' [Exod 2:20]?
+E7: Rather, whoever shows kindness to one of the great men of Israel, it is as if he does it to all Israel."
+E8: — At the beginning of the second chapter of Ketubot, in the Gemara on "if there are witnesses" [Ketubot 17a]: "And the House of Hillel say: a beautiful and graceful (*ḥasudah*) bride."
+
+======== u6  (2 H, 2 E)
+H1: <<חסד>> בגמ' בפ' שמנה שרצים ‹שבת ק"ח סע"ב› יד לחסודה תקצץ.
+H2: פי' מקום שמקיז דם.
+
+E1: *Ḥasad*: In the Gemara, in chapter *Shemonah sheratzim* [Shabbat 108b]: "A hand [that touches] the *ḥasudah* should be cut off."
+E2: Explanation: the place where one lets blood.
+
+======== u7  (1 H, 3 E)
+H1: ☞ <<חַסְחוּס>> תר"י 『א'』 ונתתה על תנוך אזן ‹שמות כ"ט, כ'› ותתן על חסחוס, תרג' בדל אזן ‹עמוס ג', י"ב› חסחוס דאודן ובעל הערוך גורס סחוס ע"ש.
+
+E1: (Mussafia's entry) *Ḥasḥus*: The Targum Yerushalmi [Kohut adds: I] of "And you shall put it on the tip of the ear" [Exod 29:20]: "and you shall put it on the *ḥasḥus*" [Targum Pseudo-Jonathan Exod 29:20].
+E2: The Targum of "or a piece of an ear" [Amos 3:12]: "the *ḥasḥus* of the ear" [Targum Jonathan Amos 3:12].
+E3: And the author of the *Arukh* reads *saḥus*; see there.
+
+======== u8  (1 H, 1 E)
+H1: ☞ <<חסיין>> תרג' ירו' דקות בשר חסיין בבשריהון.
+
+E1: (Mussafia's entry) *Ḥasyin*: The Jerusalem Targum of "thin of flesh" [Gen 41:19]: "*ḥasyin* in their flesh" [Targum Pseudo-Jonathan Gen 41:19].
+
+======== u9  (3 H, 6 E)
+H1: <<חַסִית>> בפ"ט בתרומות ‹מ"ז› המנכש עם הנכרי בחסיות, ובפ"י ‹מ"י› 『אבל』 חסית של חולין עם חסית של תרומה, ובס"ג דפ' הנודר מן הירק ‹נדרי' נ"ח רע"ב› דתניא המנכש עם הנכרי בחסיות אוכל מהן עראי ומעשרין ודאי בע' דבר 『א'』 פי' כבר.
+H2: ובמגילת איכה כלו בדמעות עיני:
+H3: ששה דמעות הן שלש יפות לעין דמעת חסית קטנה ס"א שום, דמעת הקילורית ודמעת החרדל ושל שחוק יפה מכולם, ושלש רעות הן לעין דמעת הקרר ודמעת העשן ודמעת הבכיה ושל 「תשחור」 『תשחורת』 קשה מכולן, מעשה באשה אחת שהיה לה בן תשחורת ומת וכו'.
+
+E1: *Ḥasit*: In the ninth chapter of Terumot [Mishnah Terumot 9:7]: "One who weeds with a gentile among the *ḥasiyot*."
+E2: And in the tenth chapter [Mishnah Terumot 10:10]: "[Kohut adds: But] *ḥasit* of unconsecrated produce with *ḥasit* of terumah."
+E3: And at the end of the Gemara of chapter *Ha-noder min ha-yarak* [Nedarim 58b]: "For it was taught: One who weeds with a gentile among the *ḥasiyot* may eat of them a casual meal, and he tithes them as certain [untithed produce]" — in the entry *Davar* [Kohut adds: I] it has already been explained.
+E4: And in Megillat Eikhah, on "My eyes fail with tears" [Lam 2:11]: "There are six tears: three are good for the eye: the tear of the small *ḥasit* — another version: garlic —, the tear of the eye-salve, and the tear of mustard; and that of laughter is the best of them all.
+E5: And three are bad for the eye: the tear of cold (*ha-korer*) ⚠4, the tear of smoke, and the tear of weeping; and that of (*tashḥur*; Kohut: read *tashḥoret*) [a young person] is the hardest of them all.
+E6: It happened that a woman had a young son (*ben tashḥoret*), and he died," etc. [Lamentations Rabbah 2:15].
+
+======== u10  (11 H, 12 E)
+H1: <<חָסַךְ>> 「בפ"ק」 『צ"ל פ"ז』 בדמאי ‹מ"ג› רשב"ג אומ' לא יחסוך מפני שממעט במלאכתו של בעל הבית.
+H2: פי' רבינו דניאל ב"ר יחיאל ישיע"ם לא יפחות גרוגרת מאכילתו ליתנה תרומת מעשר מפני שממעט מלאכתו של בעל הבית שאין לו כח לעשות מלאכה כשאינו אוכל הרבה.
+H3: ותניא ‹נ"ל שכיון לתוספתא ב"מ רפ"ח› לא ישכיר אדם עצמו וירעיב עצמו מפני שממעט ממלאכתו של בעל הבית וכן מפורש בירושלמי ‹דמאי פ"ז דכ"ו רע"ג›.
+H4: בריש כלים ‹פ"א מ"ב› 「וחסוכי כלים」 וחסוכי בגדים במגע.
+H5: ובר"ג דפ' בכל מערבין ‹כ"ח.› חסוכי בנים לא יאכלו.
+H6: פירוש לשון חיסור כמו לא חשכת את בנך ‹בראשית כ"ב, ט"ז›.
+H7: בפ' ואלו עוברין בפסח בסוף הלכה כיצד מפרישין חלה ‹פסחים מ"ח סע"א› אמר רב פפא ש"מ גריען חיטי חסיכתא 『מחיטי מעלייתא』, פירוש דקות ורעות כדמתרגמינן חסיכתא ובישתא ‹אונקל' לבראשית מ"א כ', כ"ז›.
+H8: בפ' איזהו נשך בגמ' מפרין ‹ב"מ ע'.› א"ל כי הא אפי' בדקנני נמי שרי למעבד דהא קא מקבלי עלייה חסכא דנחשא.
+H9: פי' בספרים דכמה דמקלי נחשא בצרי דמיה.
+H10: בפ' הקומץ רבה בגמ' ז' קני מנורה ‹מנחו' כ"ט.› עשר מנורות עשה שלמה וכל אחת ואחת הביא לה אלף ככר זהב והכניסוהו אלף פעמים לכור והעמידוהו על ככר אחד ומי חסיך כולי האי וכו'.
+H11: כמעט קט ‹יחזק' ט"ז, מ"ז› תרגומו חסוך הוה חוביך.
+
+E1: *Ḥasakh*: (In the first chapter; Kohut: read: in the seventh chapter) of Demai [Mishnah Demai 7:3]: "Rabban Shimon ben Gamliel says: He should not withhold (*yaḥsokh*), because he lessens the work of the householder."
+E2: Rabbenu Daniel son of Rabbi Yeḥiel, may he rest in peace ⚠5, explained: he should not take off a dried fig from his eating in order to give it as terumah of the tithe, because he lessens the work of the householder, for he has no strength to do work when he does not eat much.
+E3: And it was taught [Kohut: I think he meant the Tosefta, Bava Metzia, beginning of chapter 8; Tosefta Bava Metzia 8:2]: "A man should not hire himself out and starve himself, because he lessens [his part] of the work of the householder"; and so it is explained in the Yerushalmi [Yerushalmi Demai 7:3].
+E4: At the beginning of Kelim [Mishnah Kelim 1:2]: "(and those lacking vessels; Kohut: delete) and those lacking (*ḥasukhei*) garments, by touch."
+E5: And at the beginning of the Gemara of chapter *Ba-kol me'arvin* [Eruvin 28a]: "Those deprived (*ḥasukhei*) of children should not eat [them]."
+E6: Explanation: an expression of lack, as "you have not withheld (*ḥasakhta*) your son" [Gen 22:16].
+E7: In chapter *Ve-elu overin be-fesaḥ*, at the end of the halakhah "How do they set apart ḥallah" [Pesachim 48a]: "Rav Pappa said: Learn from this: thin (*ḥasikhta*) wheat is inferior [Kohut adds: to good wheat]."
+E8: Explanation: thin and bad, as we translate [thin and bad]: *ḥasikhta u-vishta* [Onkelos Gen 41:20; 41:27].
+E9: In chapter *Eizehu neshekh*, in the Gemara on *mafrin* [Bava Metzia 70a]: "He said to him: Like this, even with *dakanani* it is also permitted to do so, since they take upon themselves the loss (*ḥaskha*) of the copper."
+E10: Explanation, [found] in the books: for the more the copper is burnt, the less its value.
+E11: In chapter *Ha-kometz rabbah*, in the Gemara on "the seven branches of the lampstand" [Menachot 29a]: "Solomon made ten lampstands, and for each one he brought a thousand talents of gold, and they put it into the furnace a thousand times and brought it down to one talent.
+E12: And would it diminish (*ḥasikh*) so much?" etc. "As if that were a very little thing" [Ezek 16:47], its Targum: "your sins were few (*ḥasukh*)" [Targum Jonathan Ezekiel 16:47].
+
+======== u11  (1 H, 1 E)
+H1: <<חָסַל>> עד יגמל הנער ‹ש"א א', כ"ב› 『תרג'』 עד דאיתחסיל 『רביא』, עד גמלך ‹שם פסוק כ"ג›, עד גמלה ‹שם›.
+
+E1: *Ḥasal*: "Until the child is weaned" [1 Sam 1:22], [Kohut adds: the Targum:] "until [Kohut adds: the child] is weaned (*de-itḥasil*)" [Targum Jonathan 1 Sam 1:22]; "until you have weaned him" [1 Sam 1:23]; "until she weaned him" [ibid.].
+
+======== u12  (2 H, 3 E)
+H1: <<חָסַל>> תר"י 『ב'』 ויתם הכסף ‹בראשי' מ"ז, ט"ו› וחסיל כספא, תרג' 『ירושלמי ב'』 עד תמם ‹דברים ל"א, כ"ד› עד זמן דחסילו.
+H2: והוא ל"מ יחסלנו הארבה ‹דברים כ"ח, ל"ח› ותרג' יחסליניה גובאי.
+
+E1: *Ḥasal*: The Targum Yerushalmi [Kohut adds: II] of "And the money was spent" [Gen 47:15]: "and the money was finished (*ve-ḥasil*)" [Fragment Targum Gen 47:15].
+E2: The Targum [Kohut adds: Yerushalmi II] of "until they were finished" [Deut 31:24]: "until the time that they were finished (*de-ḥasilu*)" [Fragment Targum Deut 31:24].
+E3: And it is a biblical expression: "for the locust shall consume it (*yaḥsellennu*)" [Deut 28:38], and its Targum: "the locusts shall consume it (*yaḥseleineh*)" [Onkelos Deut 28:38].
+
+======== u13  (12 H, 31 E)
+H1: <<חָסַם>> בפ' במה בהמה בגמ' חמור יוצא ‹שבת נ"ג.› ולא פרה בחסום שבפיה.
+H2: בפ' השוכר את הפועלין בגמ' אוכל פועל קישות ‹ב"מ צ"ב.› 『כנפשך』 ‹דברי' כ"ג, כ"ה› מה נפשך אם חסמת פטור אף פועל אם חסמת מותר.
+H3: פי' מה נפשך כשאתה עומד בכרמך אם אי אתה אוכל פטור אף פועל אם עשית עמו תנאי על מנת כן אני משכירך ואתן לך כך וכך שלא תאכל פטור.
+H4: פרק י"ו בכלי' ‹מ"ז› המלקוט של בקר והחסום שלו:
+H5: פי' כמו מצודה קטנה של חבלים שחוסמין בה פי השור והגמל.
+H6: הסלים של עץ משיחסום ‹כלי' שם מ"ב› ויקנב פי' מלשון לא תחסום ‹דברי' כ"ה, ד'› כיון שגומר אדם הקופה או הסל וגומר שפתו היא 「חסמה」 『צ"ל חסימה』 וכן פי' הא דתנן בהכרים 「פ"ב」 『צ"ל פ"כ』 ‹מ"ב› בכלים חומר בשירי כלי נצרים מבתחילתן תחילתן אין מקבלין טומאה עד שיתחסמו.
+H7: ובהסיף והסכין פי"ג בכלי' ‹מ"ד› המעצד והאיזמל והמפסלת והמקדח שנפגמו טמאין ניטל חסומן טהורין.
+H8: פי' בפי החרב ובפי הסכין ופי הקרדום ובחודו של מקדח נותנין ברזל טוב ששמו צר בל' קודש וחוסמין פיהן בו שיהא חד לחתוך יפה ובלע"ז נקרא 「אצר"ו」 『צ"ל אצירו』 ובל' ישמעאל 「דבר」 『צ"ל דכר』 והוא איצטמא לפרזלא דגרסינן בברכות ‹ס"ב:›.
+H9: בפ' המביא כדי יין ‹ביצ' ל"ד.› אין מלבנין את הרעפין מאי קא עביד ברעפים חדשים עסיקינן .
+H10: . . מפני שצריך לחסמן, פי' לסתום נקביהן.
+H11: בויק"ר אחרי מות פרש' כשושנה ‹פכ"ג ושהש"ר פ' כשושנה› ר' אלעזר חסמא אזל לחד אתר אמרון ליה חכים ר' למיפרס על שמע חכים ר' למיקרב אמר לאו אמרון ליה על מגן קרין לך רבי נתכרכמו פניו והלך אצל ר"ע אמר לו מה לך פניך חלניות תני ליה א"ל צבי רבי דייליף א"ל אין מאן דייליף אזל לתמן אמרון ליה חכים ר' למיפרס על שמע אמר להון אין חכים ר' למיקרב אמר להון אין אמרון הא חסים אליעזר והוה קרו ליה אלעזר חסמא.
+H12: בב"ר פי"ג והשקה את כל פני האדמה א"ר אלעזר ב"ר שמעון אין הארץ שותה אלא לפי חסומה — חזיה דהוה קא מחסם, כבר פי' בע' חסם.
+
+E1: *Ḥasam*: In chapter *Ba-meh behemah*, in the Gemara on "the ass goes out" [Shabbat 53a]: "Nor a cow with the muzzle (*ḥasum*) that is on its mouth."
+E2: In chapter *Ha-sokher et ha-po'alim*, in the Gemara on "a worker may eat cucumber" [Bava Metzia 92a]: "[Kohut adds: 'As yourself' (Deut 23:25):] As for yourself: if you muzzled [yourself], you are exempt; so a worker: if you muzzled [him], it is permitted ⚠6."
+E3: Explanation: as for yourself: when you stand in your vineyard, if you do not eat, you are exempt; so a worker: if you made a condition with him, "on this condition I hire you, and I will give you so-and-so much, that you will not eat," you are exempt.
+E4: The sixteenth chapter of Kelim [Mishnah Kelim 16:7]: "The *melkot* of cattle and its muzzle (*ha-ḥasum*)."
+E5: Explanation: like a small net of ropes with which they muzzle (*ḥosmin*) the mouth of the ox and the camel.
+E6: "Baskets of wood, from when he finishes the rim (*mi-she-yaḥsom*) [Mishnah Kelim 16:2] and trims [the ends]."
+E7: Explanation: from the expression "You shall not muzzle (*taḥsom*)" [Deut 25:4]: when a person finishes the basket or the box and finishes its rim, that is the (*ḥasmah*; Kohut: read *ḥasimah*) [closing].
+E8: And so is explained what we have learned in [the chapter] *Ha-kerim*, (the second chapter; Kohut: read the twentieth chapter) of Kelim [Mishnah Kelim 20:2]: "There is greater stringency in the remnants of wicker vessels than in their beginning: at their beginning they do not receive uncleanness until their rims are finished (*she-yitḥasmu*)."
+E9: And in [the chapter] *Ha-sayif ve-ha-sakkin*, the thirteenth chapter of Kelim [Mishnah Kelim 13:4]: "The adze, the scalpel, the chisel and the drill that were notched are unclean; [if] their *ḥasum* was removed, they are clean."
+E10: Explanation: on the edge of the sword, on the edge of the knife, and on the edge of the axe, and on the point of the drill they put good iron whose name in Hebrew is *tzur*, and they temper (*ḥosmin*) their edge with it so that it will be sharp to cut well; in the vernacular [Italian] it is called (*atzro*; Kohut: read *atziro*) [steel], and in Arabic (*davar*; Kohut: read *dakar*), and it is the *itztema* for iron, as we read in Berakhot [Berakhot 62b].
+E11: In chapter *Ha-mevi kaddei yayin* [Beitzah 34a]: "One may not heat the tiles white.
+E12: What is he doing?
+E13: We deal with new tiles … because one must temper them (*le-ḥasman*)."
+E14: Explanation: to close their pores.
+E15: In Leviticus Rabbah, *Aḥarei mot*, in the section "As a lily" [Leviticus Rabbah 23:4; and Song of Songs Rabbah, at "As a lily"; Song of Songs Rabbah 2:2:4]: "Rabbi Elazar Ḥisma went to a certain place.
+E16: They said to him: Does the master know how to lead the Shema (*le-mifras al shema*)?
+E17: Does the master know how to pass before [the ark] (*le-mikrav*)?
+E18: He said: No. They said to him: For nothing do they call you 'Rabbi'!
+E19: His face grew pale, and he went to Rabbi Akiva.
+E20: He said to him: Why is your face pale?
+E21: He told him [what had happened].
+E22: He said to him: Does the master wish to learn?
+E23: He said to him: Yes, [as] one who learns ⚠7.
+E24: He went there.
+E25: They said to him: Does the master know how to lead the Shema?
+E26: He said to them: Yes.
+E27: Does the master know how to pass before [the ark]?
+E28: He said to them: Yes.
+E29: They said: Eliezer has become strong (*ḥasim*) ⚠8; and they used to call him Elazar Ḥisma."
+E30: In Genesis Rabbah, section 13, on "and watered the whole face of the ground" [Gen 2:6]: "Rabbi Elazar son of Rabbi Shimon said: The earth drinks only according to its density (*ḥasumah*)" [Genesis Rabbah 13:17].
+E31: — "He saw that he was hesitating (*meḥassem*)" [Bava Metzia 23b]: I have already explained it in the entry *Ḥasam* ⚠9.
+
+======== u14  (2 H, 2 E)
+H1: <<חֹסֶן>> בפ' במה מדליקין ‹שבת פ"ב מ"א דף כ':› לא בחוסן ולא בכלך.
+H2: פי' פשתן שאינו מתוקן ולכך נקרא חוסן שהוא קשה כמו חסון מלשון והיה החסון לנעורת ‹ישעיה א', ל"א›.
+
+E1: *Ḥosen*: In chapter *Ba-meh madlikin* [Mishnah Shabbat 2:1; Shabbat 20b]: "Not with *ḥosen* and not with *kalakh*."
+E2: Explanation: flax that is not prepared; and therefore it is called *ḥosen*, because it is hard, like *ḥason*, from the expression "And the strong (*he-ḥason*) shall be as tow" [Isa 1:31].
+
+======== u15  (3 H, 3 E)
+H1: <<חסן>> נהרסו ממגורות ‹יואל א', י"ז› תרגום אתפגרו חסניא.
+H2: ובכל כלי עץ שנחלק פי"ו ‹מ"ה› בכלים:
+H3: פטיליא טמאה וחסינה טהורה, פי' קופה גדולה שנותנין בה דגן ועשויה מן הוצי וחוסניא לשון רבים וחסינא לשון יחיד 「ולשון ישמעאל הודי」.
+
+E1: *Ḥasan*: "The barns are broken down" [Joel 1:17], the Targum: "the *ḥasnaya* are broken down" [Targum Jonathan Joel 1:17].
+E2: And in [the chapter] "Every wooden vessel that was split," the sixteenth chapter of Kelim [Mishnah Kelim 16:5]: "The *petilya* is unclean and the *ḥasinah* is clean."
+E3: Explanation: a large basket in which they put grain, and it is made of palm leaves; *ḥusnaya* is the plural and *ḥasina* the singular (and in Arabic *hodi* ⚠10; Kohut: delete).
+
+======== u16  (1 H, 2 E)
+H1: ☞ <<חֳסַן>> תרג' צדיקים ירשו ארץ ‹תהלי' ל"ז, כ"ט› צדיקים יחסנון ארעא, בהנחל עליון גוים ‹אונקל' לדברים ל"ב, ח'› באחסנא עלאה עממיא.
+
+E1: (Mussafia's entry) *Ḥosan*: ⚠11 The Targum of "The righteous shall inherit the land" [Ps 37:29]: "The righteous shall possess (*yaḥsenun*) the land" [Targum Psalms 37:29].
+E2: "When the Most High gave the nations their inheritance" [Deut 32:8]: "when the Most High gave the nations [their] possession (*be-aḥsana*)" [Onkelos Deut 32:8].
+
+======== u17  (4 H, 4 E)
+H1: <<חסס>> בס"ג דפרק כל שעה ‹פסחי' מ':› רב פפי שרי 「ביה」 『בי』 ריש גלותא למימח בחסיסי.
+H2: פי' היינו קמחא דאבשונא ‹שם ל"ט:› וי"מ מיני עדשים.
+H3: ובר"ג דפרק הנודר מן המבושל ‹נדרים מ"ט:› רבא אכיל ליה בחסיסי.
+H4: — (א"ב בנו"ג ‹פסחים הנ"ל› שרי ליה לבורדקאי דריש גלותא).
+
+E1: *Ḥasas*: At the end of the Gemara of chapter *Kol sha'ah* [Pesachim 40b]: "Rav Pappi permitted (at it; Kohut: read: at) the house of the Exilarch to stir [the pot] with *ḥasisei*."
+E2: Explanation: that is the flour of *avshuna* [Pesachim 39b]; and some explain: kinds of lentils.
+E3: And at the beginning of the Gemara of chapter *Ha-noder min ha-mevushal* [Nedarim 49b]: "Rava ate it with *ḥasisei*."
+E4: — (Benjamin [Mussafia] adds: In our versions [Pesachim, as above]: "he permitted the *burdeka'ei* [cooks] of the Exilarch.")

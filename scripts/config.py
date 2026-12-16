@@ -58,7 +58,7 @@ PARTS = {
     21: ("ח", 3, 1281), 22: ("ח", 3, 1291),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
-PARTIAL = {"ח": "to the entry חנם, vol. 3 p. 447"}
+PARTIAL = {"ח": "to the entry חפת, vol. 3 p. 468"}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 

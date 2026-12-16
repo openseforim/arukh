@@ -1,0 +1,279 @@
+# Part 22: the letter ח
+# Write the alignment to part-22.align.txt (see scripts/seg_align.py)
+
+======== u1  (1 H, 2 E)
+H1: <<חסף>> בפ' ר"א אומ' אם לא הביא בגמ' ונותנין עליה ‹שבת קל"ג סע"ב וקל"ד רע"א› אמר שמואל האי מאן דמשי אפיה ולא מנגב נקטא ליה חספניתא פי' כעין קרום הצומח בעור הפנים ומתקלף.
+
+E1: *Ḥasaf*: In chapter *Rabbi Eliezer omer im lo hevi*, in the Gemara on "and they put on it" [Shabbat 133b–134a]: "Shmuel said: One who washes his face and does not dry it, *ḥaspanita* seizes him."
+E2: Explanation: something like a crust that grows on the skin of the face and peels off.
+
+======== u2  (2 H, 2 E)
+H1: ☞ <<חֲסַף>> בדניאל ‹ב', ל"ג› די חסף.
+H2: תרגום כלי חרש ‹ויקרא י"א, ל"ג› מאן דחסף.
+
+E1: (Mussafia's entry) *Ḥasaf*: In Daniel: "of clay (*ḥasaf*)" [Dan 2:33].
+E2: "An earthen vessel" [Lev 11:33], the Targum: "a vessel of clay (*man di-ḥasaf*)."
+
+======== u3  (3 H, 6 E)
+H1: <<חָסַר>> מחוסר כפורים ‹שבת קל"ב. פסחי' נ"ט. צ'. צ': חגיגי' כ"א. כ"ד. יבמו' ע"ד. נזיר מ"ה. סנהד' פ"ג. שבועו' י"א. מכות ח': זבחים ט"ו: י"ז. י"ז: ל"ה: צ"ח: צ"ט: ע"ש ק"ג: ק"ד: מנחות ה'. ו'. כ"ז: כריתות ז': ח': י'. כ"ז. מעילה ח'. ט'. י'. כלי' פ"א מ"ה. מ"ח› פי' שטבל והעריב שמשו ועדיין לא הביא קרבן כפרה.
+H2: מחוסר בגדים ‹סנהד' פ"ג. זבחי' ט"ו: י"ז: י"ח. כ"ג: קי"ב: מנחו' ו'. פרה פ"ה, מ"א› פי' כה"ג שמחוסר מח' בגדים, והדיוט שמחוסר ד' בגדים.
+H3: מחוסר זמן ‹ר"ה ו' סע"א, יומ' ס"ב: ס"ג. ס"ג: זבחי' י"ב. קי"ב: קט"ו. מנחו' ה'. ק'. בכורו' נ"ז.› 『פי'』 כבש שפחות מבן ח' ימים ושור או שה ששחט את האם הבן מחוסר זמן ואסור לשוחטו עד למחר.
+
+E1: *Ḥasar*: *Meḥussar kippurim* (one lacking atonement) [Kohut: Shabbat 132a; Pesachim 59a, 90a, 90b; Chagigah 21a, 24a; Yevamot 74a; Nazir 45a; Sanhedrin 83a; Shevu'ot 11a; Makkot 8b; Zevachim 15b, 17a, 17b, 35b, 98b, 99b, 103b, 104b; Menachot 5a, 6a, 27b; Keritot 7b, 8b, 10a, 27a; Meilah 8a, 9a, 10a; Mishnah Kelim 1:5, 1:8].
+E2: Explanation: one who has immersed and whose sun has set, but who has not yet brought the offering of atonement.
+E3: *Meḥussar begadim* (one lacking garments) [Kohut: Sanhedrin 83a; Zevachim 15b, 17b, 18a, 23b, 112b; Menachot 6a; Mishnah Parah 5:1].
+E4: Explanation: a high priest who lacks [one] of the eight garments, and an ordinary [priest] who lacks [one] of the four garments.
+E5: *Meḥussar zeman* (one lacking time) [Kohut: Rosh Hashanah 6a; Yoma 62b, 63a, 63b; Zevachim 12a, 112b, 115a; Menachot 5a, 100a; Bekhorot 57a].
+E6: [Kohut adds: Explanation:] a lamb that is less than eight days old; and an ox or a sheep whose mother one slaughtered — the young is lacking time, and it is forbidden to slaughter it until the next day.
+
+======== u4  (7 H, 11 E)
+H1: <<חף>> בפ"ק בעדיות ‹מי"א› ובפ' כ"ב בכלי' ‹מ"ד› כסא של כלה שניטלו חפוייו ב"ש מטמאין וב"ה מטהרין.
+H2: 「וכ"ס על」『צ"ל ובפ"ב בעדיות ‹מ"ח› על』 כסא שניטלו ב' מחפוייו זה בצד זה שר"ע מטמא וחכמים מטהרין ‹עיין ג"כ כלים פכ"ב מ"ז›.
+H3: ובהסייף פי"ג בכלים ‹מ"ו› פותחת של עץ וחפין שלה של מתכת טמאה.
+H4: ובפ' י"ד ‹מ"ח› היו בו חפין ונקבים טמא.
+H5: ובפ' המוציא יין ‹שבת פ"ח מ"ו› ר' יהודה אומר כדי לעשות חף אמר עולא חפי פותחת ‹שבת פ"א רע"א›.
+H6: פי' שינים של עצם ויש של עץ ויש של מתכת ויש חפין בנגר שהן תלויים ועומדים 「כקבורים」『צ"ל כי קבועים』 בתוך העץ שהוא בית הנגר ובעץ שהוא בית הנגר נקבים מוכנים להם שמתכוונין נגדם נופלין ונכנסין בהן ואלה הן של גל ובהם נסגר והמפתח יש בו חפין בולטין מכוונין כנגדן מכניסין אותו בחלל שבנגר וחפין מעלין את חפין של גל והוא נפתח שבדלת טהורין לעולם מפני שהן מחוברין בקרקע ושבמפתח טהורין עד שיקבעו ואז הוויין מכלל הכלי.
+H7: — (א"ב תרג' 『וחשקיהם』 וחשריהם הכל מוצק ‹מ"א ז', ל"ג› וחופיהן).
+
+E1: *Ḥaf*: In the first chapter of Eduyot [Mishnah Eduyot 1:11] and in the twenty-second chapter of Kelim [Mishnah Kelim 22:4]: "A bride's chair whose *ḥippuyin* (covering boards) were removed: the House of Shammai declare it unclean, and the House of Hillel declare it clean."
+E2: [Kohut: read: And in the second chapter of Eduyot ⚠1] "concerning a chair from which two of its *ḥippuyin*, side by side, were removed, which Rabbi Akiva declares unclean and the Sages declare clean" [Mishnah Eduyot 2:8; see also Mishnah Kelim 22:7].
+E3: And in *Ha-sayif*, the thirteenth chapter of Kelim [Mishnah Kelim 13:6]: "A wooden lock whose *ḥippin* are of metal is unclean."
+E4: And in the fourteenth chapter [Mishnah Kelim 14:8]: "If it had *ḥippin* and holes, it is unclean."
+E5: And in chapter *Ha-motzi yayin* [Mishnah Shabbat 8:6]: "Rabbi Yehudah says: enough to make a *ḥaf*."
+E6: Ulla said: the *ḥippei* of a lock [Shabbat 81a].
+E7: Explanation: teeth of bone; and some are of wood, and some of metal.
+E8: And there are *ḥippin* in the bolt, which hang and stand [Kohut: read: which are fixed] inside the wood that is the housing of the bolt; and in the wood that is the housing of the bolt there are holes made ready for them, so that when they are lined up opposite them they drop and go into them; and these are [the teeth] of the *gal* (the latch), and by them it is locked.
+E9: And the key has *ḥippin* that stick out, lined up opposite them; one puts it into the hollow that is in the bolt, and the *ḥippin* raise the *ḥippin* of the *gal*, and it opens.
+E10: Those that are in the door are always clean, because they are attached to the ground; and those in the key are clean until they are fixed [in it], and then they become part of the vessel.
+E11: — (Benjamin [Mussafia] adds: The Targum of "[Kohut adds: their spokes,] and their hubs, were all cast" [1 Kgs 7:33] is *ve-ḥufeihon*.)
+
+======== u5  (11 H, 14 E)
+H1: <<חף>> בס"פ י"ז בכלים ‹מ"ח› חפוי האלה והקשת והרומח הרי אלו טהורין זה הכלל העשוי לתיק טמא ולחפוי טהור.
+H2: ובהשידה פי"ח בכלים ‹מ"ג› נקליטי המטה וחמור וחפוי טהורין, ובפרק כ"ו בכלים ‹מ"ו› עור שעשה חפוי לכלים תרג' מכסה ‹שמות כ"ו, י"ד; דברי' ד', י' והלאה› חופאה, ולמשקלת טהור אם עשאו כדי לכסות בו המשקולות טהור.
+H3: בר"ג דמשקין ‹מ"ק ב':› ובפ' אלו הן הלוקין בגמ' יש חורש ‹מכות כ"א: ועיי' ע"ז ס"ד רע"א› המנכש והמחפה בכלאים לוקה.
+H4: פי' המכסה זרעים בעפר לוקה משום לא תזרע כרמך כלאים ‹דברי' כ"ב, ט'›.
+H5: בפרק אלו טרפות ‹חולין נ"ט. ס"ה:› וכנפיו חופין את רובו.
+H6: פירוש מכסין. באפר יתפלשו ‹יחזקאל כ"ז, ל'› תרג' בקיטמא יהון חפיפין.
+H7: בס"ג דפרק היה נוטל את מנחתה ‹סוטה כ"ב:› חפו גונדי.
+H8: בגמ' דפ' מי שהפך ‹מ"ק י"ב סע"ב› בשלמא כיתנא חזי לחפיפא פירוש 『לכסוי』 לכסות נזייתא דשכרא לצורך המועד.
+H9: בפ"ב במעשר שני ‹מ"ג› כל מעשיה בטהרה חוץ מחפיפתה.
+H10: פי' כסוי שלה. במגילת איכה נביאיך חזו לך שוא ותפל:
+H11: דהוון מסיין על חפוי.
+
+E1: *Ḥaf*: At the end of the seventeenth ⚠2 chapter of Kelim [Mishnah Kelim 16:8]: "The coverings (*ḥippui*) of the club, the bow and the spear are clean.
+E2: This is the rule: what is made as a case is unclean, and as a covering is clean."
+E3: And in *Ha-shiddah*, the eighteenth chapter of Kelim [Mishnah Kelim 18:3]: "The bed-boards, the frame and the covering are clean."
+E4: And in the twenty-sixth chapter of Kelim [Mishnah Kelim 26:6]: "A hide that one made into a covering (*ḥippui*) for vessels" — the Targum of "covering" (*mikhseh*) [Exod 26:14; Num 4:10 and following; the print: Deut] is *ḥufa'ah* — "and for the weights, it is clean" ⚠3: if one made it to cover the weights with it, it is clean.
+E5: At the beginning of the Gemara of *Mashkin* [Moed Katan 2b], and in chapter *Elu hen ha-lokin*, in the Gemara on "there is one who ploughs" [Makkot 21b; and see Avodah Zarah 64a]: "One who weeds and one who covers (*ha-meḥappeh*) among mixed kinds is flogged."
+E6: Explanation: one who covers the seeds with earth is flogged on account of "You shall not sow your vineyard with mixed kinds" [Deut 22:9].
+E7: In chapter *Elu terefot* [Chullin 59a; 65b]: "and its wings cover (*ḥofin*) most of it."
+E8: Explanation: cover. "They shall wallow in ashes" [Ezek 27:30], the Targum: "they shall be covered (*ḥafifin*) with ashes."
+E9: At the end of the Gemara of chapter *Hayah notel et minḥatah* [Sotah 22b]: "who cover (*ḥafu*) the walls."
+E10: In the Gemara of chapter *Mi she-hafakh* [Moed Katan 12b]: "Granted flax: it is fit for *ḥafifa*."
+E11: Explanation: [Kohut adds: for a covering,] to cover the beer vats, for the needs of the festival.
+E12: In the second chapter of Ma'aser Sheni [Mishnah Ma'aser Sheni 2:3]: "All its handling [is done] in purity, except its *ḥafifah*."
+E13: Explanation: its covering.
+E14: In the Scroll of Lamentations: "Your prophets have seen for you vanity and folly" [Lam 2:14]: "who used to plaster over a covering (*ḥippui*)" ⚠4 [Lamentations Rabbah 2:18].
+
+======== u6  (3 H, 5 E)
+H1: <<חָף>> בס"ג דסוטה ‹מ"ט:› תנא אף על חופת חתנים גזרו מאי חופת חתנים זהורית מוזהבת.
+H2: בפ"ב בכתו' בגמ' ר' יוחנן בן ברוקה ‹י"ז:› מישחא דחופתא קאמר מר.
+H3: פי' שמן של בשמים שמתוקן לחופות.
+
+E1: *Ḥaf*: At the end of the Gemara of Sotah [Sotah 49b]: "It was taught: They decreed also against the bridegrooms' canopies.
+E2: What are bridegrooms' canopies?
+E3: Gilded scarlet [cloths]."
+E4: In the second chapter of Ketubot, in the Gemara on "Rabbi Yoḥanan ben Beroka" [Ketubot 17b]: "Do you, Master, mean the oil of the canopy (*mishḥa de-ḥuppeta*)?"
+E5: Explanation: perfumed oil that is prepared for canopies.
+
+======== u7  (1 H, 3 E)
+H1: <<חָף>> באיזהו מקומן בגמ' העולה ‹זבחים נ"ג סע"ב ונ"ד רע"א› ובר"ג דפרק בני העיר ‹מגילה כ"ו.› והיה בנימין הצדיק מצטער עליה בכל יום שנאמ' ‹דברי' ל"ג, י"ב› חפף עליו כל היום, פירוש חופף לשון צער כדמתרגמינן יהא מגין עלוהי וכתיב ‹איכ' ג', ס"ה› תתן להם מגינת לב תרגומו חפיפות לבא.
+
+E1: *Ḥaf*: In *Ezehu mekoman*, in the Gemara on "the burnt-offering" [Zevachim 53b–54a], and at the beginning of the Gemara of chapter *Benei ha-ir* [Megillah 26a]: "And Benjamin the righteous was grieved over it every day, as it is said: 'He covers (*ḥofef*) him all the day' [Deut 33:12]."
+E2: Explanation: *ḥofef* is a word of grief, as we render in the Targum: "He will be a shield (*magen*) over him" [Onkelos Deut 33:12].
+E3: And it is written: "You will give them hardness (*meginnat*) of heart" [Lam 3:65]; its Targum: "*ḥafifut* of heart" ⚠5.
+
+======== u8  (9 H, 22 E)
+H1: <<חָף>> בגמ' דפ' במה מדליקין ‹שבת ל"א רע"א› היה הלל חופף את ראשו.
+H2: בחלק בענין סנחריב ‹סנהד' צ"ה.› אבישי בן צרויה הוה חייף רישיה, בס"ג דפ' מרובה ‹ב"ק פ"ב סע"א› ושתהא אשה חופפת וטובלת.
+H3: בגמ' דפ' במה טומנין ‹שבת נ' רע"ב ועוד שם פ"א סע"ב, נזיר מ"ב.› 『נזיר』 חופף ומפספס אבל לא סורק.
+H4: ובריש גמרא דפ' משילין פירות דרך ארובה ‹ביצ' ל"ה:› נזיר לא יחוף באדמה מפני שמשרת את השער.
+H5: ובפ' תינוקת בגמ' ראתה ועודה ‹נדה ס"ו סע"א ורע"ב›, 『אשה』 לא תחוף בנתר — בר"ג דשבת ‹ו'.› אימר דאמר ר' אליעזר צדי רשות הרבים כרה"ר דמו היכא דליכא חיפופי היכא דאיכא חיפופי מי אמר, פי' מי שבונה כותל סמוך לרה"ר כדי שלא יזיקו גמלים ושוורים ובני אדם את הכותל מביאין אבנים שיש להם קרנים וקובעין אותן בכותל ומוציאין את ראשיהן מעט לרה"ר 「כדי שלא יזיקו גמלים ושוורים ובני אדם את הכותל」 שלא יתחככו בכותל ויהרסוהו ולדברי הכל לאו כרה"ר דמו ועיקרו מן חיכוך כמו שאמרינן בסוטה ‹כ"ב:› הני דחייפי גונדי, פירשנו בזה הפרק 『ובזה הפירוש』 משמע גונדי כמו גודא וכך בכאן במקום העשוי להתחכך בו, ויש שקובעין בצד כותליהן עמוד או קונדס.
+H6: ובפ"ב דכתובו' בגמ' וכן שני אנשים ‹כ"ד רע"ב› ומשום חיפופי רשות הרבים, פי' שמא עוברי דרכים נתחככו בהן וטימאו החיצונות — בס"ג דפ' אין מעמידין ‹ע"ז ל"ט.› ר' עקיבא איקלע לגינזק אייתו לקמיה ההוא מינא דהוה דמי לחיפושא חפייה בדיקולא חזא ביה קילפי ושרייה.
+H7: בפ' יוה"כ בגמרא מי שנשכו ‹יומא פ"ד רע"א› רב הונא בריה דרב יהושע הוה קאים בשוקא חף ביה ושלח שדנהו 「למניה」『צ"ל למאניה』 קמיה.
+H8: בר"ג דפ' מי שאחזו ‹גיטין ס"ח סע"א› כי נקיט ליה ואתו מטא דיקלא חף ביה שדייה, וליתליה בסיפי בבא דכי עייל חייף ביה וכי נפיק חייף ביה ‹שם ס"ח סע"ב› — בריש המוציא יין ‹שבת ע"ז: וכ"ה בירו' ברכו' פ"ט די"ג סע"ג› ונחש לחפפית.
+H9: פי' אחת ממיני שחין ותמיד צריך בעלה לחכך אותה ולחפף אותה כמו 「ששנינו」『צ"ל שכתוב』 ‹איוב ב', ח'› ויקח לו חרש להתגרד בו ורפואתה בנחש שמרתיחין אותה בשמן זית ושפין אותה ומן הטינוף 『ה』מתכנס על העור.
+
+E1: *Ḥaf*: In the Gemara of chapter *Ba-meh madlikin* [Shabbat 31a]: "Hillel was washing (*ḥofef*) his head."
+E2: In *Ḥelek*, in the matter of Sennacherib [Sanhedrin 95a]: "Abishai son of Zeruiah was washing (*ḥayef*) his head."
+E3: At the end of the Gemara of chapter *Merubbah* [Bava Kamma 82a]: "and that a woman should wash her hair (*ḥofefet*) and immerse."
+E4: In the Gemara of chapter *Ba-meh tomenin* [Shabbat 50b; and also there 81b; Nazir 42a]: "[Kohut adds: A Nazirite] may wash (*ḥofef*) and part [his hair], but not comb it."
+E5: And at the beginning of the Gemara of chapter *Mashilin perot derekh arubbah* [Beitzah 35b]: "A Nazirite shall not wash [his head] with earth, because it makes the hair fall out."
+E6: And in chapter *Tinoket*, in the Gemara on "she saw and she is still" [Niddah 66a–b]: "[Kohut adds: A woman] shall not wash with natron."
+E7: — At the beginning of the Gemara of Shabbat [Shabbat 6a]: "Say that Rabbi Eliezer said: the sides of the public domain are like the public domain — where there are no *ḥippufei*; where there are *ḥippufei*, did he say so?"
+E8: Explanation: one who builds a wall next to the public domain, so that camels, oxen and people should not damage the wall, brings stones that have horns, fixes them in the wall and lets their ends stick out a little into the public domain [Kohut deletes: so that camels, oxen and people should not damage the wall], so that they should not rub against the wall and pull it down; and according to all, [such a place] is not like the public domain.
+E9: And the root is from rubbing, as we say in Sotah [Sotah 22b]: "those who rub (*de-ḥayfei*) against walls"; we have explained it in this chapter.
+E10: [Kohut adds: And by this explanation] *gundei* means the same as *guda* (a wall).
+E11: And so here: in a place that is made for rubbing against.
+E12: And some fix at the side of their walls a pillar or a post.
+E13: And in the second chapter of Ketubot, in the Gemara on "and likewise two men" [Ketubot 24b]: "and on account of the rubbing (*ḥippufei*) of the public domain."
+E14: Explanation: lest passers-by rubbed against them and made the outer ones unclean.
+E15: — At the end of the Gemara of chapter *Ein ma'amidin* [Avodah Zarah 39a]: "Rabbi Akiva came to Ginzak.
+E16: They brought before him a certain kind [of fish] that looked like a *ḥippusha*.
+E17: He covered it (*ḥappeih*) with a basket, saw scales in it, and permitted it."
+E18: In chapter *Yom ha-kippurim*, in the Gemara on "one whom [a mad dog] bit" [Yoma 84a]: "Rav Huna son of Rav Yehoshua was standing in the market; [a mad dog] rubbed against him (*ḥaf beih*), and he took off [Kohut: read: his clothes] and threw them before it."
+E19: At the beginning of the Gemara of chapter *Mi she-aḥazo* [Gittin 68a]: "As he took him and came, he reached a palm tree, rubbed against it (*ḥaf beih*) and threw it down"; "and let him hang it on the doorpost, so that when he goes in he rubs against it, and when he goes out he rubs against it" [Gittin 68b].
+E20: — At the beginning of *Ha-motzi yayin* [Shabbat 77b; and so in Yerushalmi Berakhot 9:2]: "and the snake for the *ḥafefit*."
+E21: Explanation: one of the kinds of boils, and its owner must always scratch it and rub it, as [Kohut: read: it is written] "And he took a potsherd to scratch himself with it" [Job 2:8]; and its cure is a snake, which they boil in olive oil and rub it on.
+E22: And [it arises] from the filth [Kohut adds: that] gathers on the skin.
+
+======== u9  (1 H, 1 E)
+H1: ☞ <<חף>> תרג' ושטף אף וחפא.
+
+E1: (Mussafia's entry) *Ḥaf*: The Targum of "and a flood of anger" [Prov 27:4]: *ve-ḥafa* (and a flood) ⚠6.
+
+======== u10  (2 H, 3 E)
+H1: <<חפה>> דמליח ולא קמיח בפ' המוציא יין ‹שבת ע"ט סע"א›.
+H2: ובס"ג דפ' המביא גט שני ‹גיטין כ"ב סע"א וכן בשבת שם› שלש עורות הן מצה חיפה ודיפתרא מצה כמשמעו מה מצה דלית בה שאור ולא שום דבר אלא קמח עצמו אף האי עור נמי, חיפה דמליח ולא קמיח ולא עפיץ וכו'.
+
+E1: *Ḥafah*: "Salted but not floured" — in chapter *Ha-motzi yayin* [Shabbat 79a].
+E2: And at the end of the Gemara of chapter *Ha-mevi get sheni* [Gittin 22a; and so in Shabbat, there]: "There are three hides: *matzah*, *ḥippah* and *diftera*.
+E3: *Matzah* as its plain sense: as *matzah* has in it no leaven nor anything but the flour itself, so also this hide; *ḥippah* is salted, but not floured and not tanned with gall-nuts," etc.
+
+======== u11  (2 H, 2 E)
+H1: <<חפה>> בר"ג דפ' הזורק מרשות היחיד ‹שבת צ"ו:› ודילמא גבי הדדי הוו יתבי ומטו אהדדי בחיפה.
+H2: פי' מגיעין זה לזה כמסרק שמכה בו על היריעה.
+
+E1: *Ḥafah*: At the beginning of the Gemara of chapter *Ha-zorek mi-reshut ha-yaḥid* [Shabbat 96b]: "But perhaps they sat next to each other and reached each other with the *ḥippah*."
+E2: Explanation: they reach one another as with the comb with which one beats on the web.
+
+======== u12  (2 H, 3 E)
+H1: <<חפאטיקון>> בילמדנו בריש ואלה תולדות יצחק ‹בתנחו' לי'› שני גיים ‹בראשית כ"ה, כ"ג› שני גאים עשו משלח חפאטיקון ויעקב משלח קתדרין.
+H2: — (א"ב פי' הפטיקון בל"י איש רומיי מעולה במדרגת הממשלה עיי"ע איפטיא).
+
+E1: *Ḥafatikon*: In Yelamdenu, at the beginning of "And these are the generations of Isaac" [Kohut: not in the Tanhuma]: "'Two nations (*goyim*)' [Gen 25:23]: two proud ones (*ge'im*).
+E2: Esau sends a *ḥafatikon*, and Jacob sends *katedrin*."
+E3: — (Benjamin [Mussafia] adds: Explanation: *hapatikon*, in Greek, a Roman man of high rank in government; see the entry *Ipatya*.)
+
+======== u13  (1 H, 2 E)
+H1: <<חָפַן>> בפ' ב' במעשר שני ‹מ"ה› אם בלל וחפן לפי חשבון, פי' תפש מלא ידו.
+
+E1: *Ḥafan*: In the second chapter of Ma'aser Sheni [Mishnah Ma'aser Sheni 2:5]: "If he mixed and took a handful (*ḥafan*), according to the proportion."
+E2: Explanation: he grasped his handful.
+
+======== u14  (2 H, 3 E)
+H1: <<חפס>> בפרק כל גט ‹כ"ז. כ"ח.› ובפ' שנים אוחזין ‹ב"מ כ'.› מצא בחפיסא או בגלוסקמא.
+H2: גמרא ‹ב"מ כ':› מאי חפיסא אמר רבה בר בר חנה חמת קטנה.
+
+E1: *Ḥafas*: In chapter *Kol get* [Gittin 27a; 28a] and in chapter *Shenayim oḥazin* [Bava Metzia 20a]: "He found it in a *ḥafisa* or in a *geluskema*."
+E2: Gemara [Bava Metzia 20b]: "What is a *ḥafisa*?
+E3: Rabbah bar bar Ḥanah said: a small leather bag."
+
+======== u15  (1 H, 1 E)
+H1: ☞ <<חָפַס>> תרג' ויחפשוהו ממטמונים ‹איוב ג', כ"א› וחפסין ליה מן טומעיא.
+
+E1: (Mussafia's entry) *Ḥafas*: The Targum of "and they search for it (*va-yaḥpesuhu*) ⚠7 more than for hidden treasures" [Job 3:21]: "and they search (*ve-ḥafsin*) for it more than for treasures."
+
+======== u16  (3 H, 3 E)
+H1: <<חֵפֶץ>> בב"ר פל"ו ‹ס"פ ל"ה› זאת אות הברית:
+H2: כתוב אחד אומר וכל חפצים לא ישוו בה ‹משלי ח', י"א› וכתוב אחד אומר וכל חפציך לא ישוו בה ‹שם ג', ט"ו› חפצים אלו מצות ומעשים טובים, חפציך אלו אבנים טובות ומרגליות.
+H3: ירושלמי פ"ק דפיאה ‹דף ט"ו ע"ד› חפצים אלו אבנים טובות ומרגליות חפציך אלו מצות ומ"ט שנאמ' ‹ירמי' ט', כ"ג› כי באלה חפצתי.
+
+E1: *Ḥefetz*: In Genesis Rabbah, section thirty-six [Genesis Rabbah 35:3], on "This is the sign of the covenant" [Gen 9:12]: "One verse says: 'And all things desired (*ḥafatzim*) cannot be compared to it' [Prov 8:11], and one verse says: 'And all your desires (*ḥafatzekha*) cannot be compared to it' [Prov 3:15].
+E2: *Ḥafatzim*: these are commandments and good deeds; *ḥafatzekha*: these are precious stones and pearls."
+E3: The Yerushalmi, the first chapter of Pe'ah [Yerushalmi Peah 1:1]: "*Ḥafatzim*: these are precious stones and pearls; *ḥafatzekha*: these are commandments and good deeds, as it is said: 'For in these I delight (*ḥafatzti*)' [Jer 9:23]."
+
+======== u17  (1 H, 1 E)
+H1: ☞ <<חפץ>> לבד מחמצי וחפצי עיי"ע הפץ כי כן גרס בעל הערוך.
+
+E1: (Mussafia's entry) *Ḥefetz*: "Apart from *meḥamtzei ve-ḥafatzei*": see the entry *Hefetz*, for that is how the author of the Arukh read it.
+
+======== u18  (3 H, 6 E)
+H1: <<חפר>> בפ' יש נוחלין בגמ' אחד הבן ‹ב"ב קכ"ד סע"א› ובבכורו' בס"ג דפ' יש בכור לנחלה ‹נ"ב רע"ב› חפורה והוו שיבלי שלופאפי והוו תמרי, פי' כגון שחת ונעשה שבלים, וכיוצא בו שלופאפי והוו תמרי.
+H2: בפ' הבא על יבמתו בגמ' לא יבטל ‹יבמות ס"ג.› אמר רבא מאה זוזי בארעא מילחא 「וחפירה」『צ"ל וחפורה』, פי' מי שיש לו כמאה זוזי חיטין נזרעין בקרקע אינו מרויח שיאכל אלא מלח וירק.
+H3: בסוף פסיקת' דעשר תעשר ‹צד ק'.› אם נתת לי מן החפוריות ומן הקטניות אף אני יש לי ליתן מן החפוריות ומן הקטניות יתן ה' את מטר ארצך אבק ועפר ‹דברי' כ"ח, כ"ד› בא לוי אצלך ונתת לו מן המובחר אף אני יש לי ליתן לך מן המובחר 『שנאמר』 ‹שם פ' י"ב› יפתח ה' לך את אוצרו הטוב את השמים.
+
+E1: *Ḥafar*: In chapter *Yesh noḥalin*, in the Gemara on "one, the son" [Bava Batra 124a], and in Bekhorot, at the end of the Gemara of chapter *Yesh bekhor le-naḥalah* [Bekhorot 52b]: "Green fodder (*ḥafurah*) that became ears, and palm shoots (*shelufafei*) that became dates."
+E2: Explanation: as when it was green fodder and became ears; and similarly *shelufafei* that became dates.
+E3: In chapter *Ha-ba al yevimto*, in the Gemara on "one shall not be idle" [Yevamot 63a]: "Rava said: A hundred *zuz* in land: salt and *ḥafirah* [Kohut: read: *ḥafurah*]."
+E4: Explanation: one who has a hundred *zuz*' worth of wheat sown in the ground gains nothing to eat but salt and greens.
+E5: At the end of the Pesikta of "You shall surely tithe" [Pesikta de-Rav Kahana 10:10; ed. Buber 100a]: "If you gave me from the green fodder (*ḥafuriyyot*) and from the pulses, I too have to give from the green fodder and from the pulses: 'The Lord will make the rain of your land dust and powder' [Deut 28:24].
+E6: [If] the Levite came to you and you gave him from the choicest, I too have to give you from the choicest, [Kohut adds: as it is said:] 'The Lord will open to you His good treasury, the heavens' [Deut 28:12]."
+
+======== u19  (3 H, 6 E)
+H1: <<חפר>> בר"ג דפ' האשה שנפלו לה נכסים ‹כתובות ע"ט:› 『פיר של』 גפרית מחפורת של צריף ר"מ אומר קרן וחכ"א פירי.
+H2: אמר רב שר שלום יש חכמים ששמעו מפי הראשונים יורות של אבנים שנפסלים מההר שאין להם טהרה עד שנכנסין לכבשן ויש חכמים ששמעו כלים הבאים מן הזרניך וכן פי' הא דגרסינן בפ' אין מעמידין בגמ' נודות ‹ע"ז ל"ג:› כלי נתר אין להן טהרה עולמית מאי כלי נתר א"ר יוסי בר אבין כלי מחפורת של צריף.
+H3: למלח נתנו ‹יחזק' מ"ז, י"א› תרג' למחפורין דמלח יהון.
+
+E1: *Ḥafar*: At the beginning of the Gemara of chapter *Ha-ishah she-naflu lah nekhasim* [Ketubot 79b]: "[Kohut adds: A pit of] sulphur, a quarry (*maḥporet*) of alum: Rabbi Meir says: [it is] principal; and the Sages say: produce."
+E2: Rav Sar Shalom said: There are sages who heard from the early ones [that these are] cauldrons of stone that are cut from the mountain, which have no purification until they go into the furnace; and there are sages who heard [that they are] vessels that come from arsenic.
+E3: And so they explained what we read in chapter *Ein ma'amidin*, in the Gemara on "leather bottles" [Avodah Zarah 33b]: "Vessels of natron have no purification ever.
+E4: What are vessels of natron?
+E5: Rabbi Yose bar Avin said: vessels of an alum quarry (*maḥporet*)."
+E6: "They shall be given over to salt" [Ezek 47:11], the Targum: "they shall be for salt pits (*maḥporin*)."
+
+======== u20  (1 H, 5 E)
+H1: <<חָפְרַע>> בילמדנו וארא אל אברהם ‹תנחומא שם סי' ט'› פרעה אחד מד' בני אדם שעשו עצמן אלוהות ונבעלו כנשים חירם ונבוכדנצר ויואש ופרעה וכו' פרעה מניין שנא' ‹ירמי' מ"ד, ל'› פרעה חפרע מהו חפרע שהיה זכר ופרע עצמו כנקבה וכן הנביא מקנטרו ביום ההוא תהיה מצרים כנשים ‹ישעי' כ"ד, ט"ז›.
+
+E1: *Ḥofra*: In Yelamdenu, [on] "And I appeared to Abraham" [Tanhuma, Va'era 9]: "Pharaoh is one of the four men who made themselves gods and were used sexually like women: Hiram, Nebuchadnezzar, Joash and Pharaoh, etc. Pharaoh — from where?
+E2: As it is said: 'Pharaoh Ḥofra' [Jer 44:30].
+E3: What is *Ḥofra*?
+E4: That he was male and uncovered (*fara'*) himself like a female.
+E5: And so the prophet taunts him: 'On that day Egypt shall be like women' [Isa 19:16; the print: Isa 24:16]."
+
+======== u21  (1 H, 1 E)
+H1: <<חָפַשׂ>> ויתחפש שאול ‹ש"א כ"ח, ח'› בשין כתוב שיצא חפשי מן המלכות ולבש בגדים אחרים מאנין 「פניקה」『צ"ל פגניקה』 בויק"ר בריש אמור אל הכהנים ‹פכ"ו›.
+
+E1: *Ḥafaś*: "And Saul disguised himself (*va-yitḥappeś*)" [1 Sam 28:8]: it is written with *śin*, [meaning] that he went out free (*ḥofshi*) from the kingship and put on other garments, *manin peniqah* [Kohut: read: *pagniqah*] — in Leviticus Rabbah, at the beginning of "Speak to the priests" [Leviticus Rabbah 26:7].
+
+======== u22  (1 H, 1 E)
+H1: <<חפֶשׁ>> בגדי חפש לרכבה ‹יחזקאל כ"ז, כ'› תרגום בלבוש דיקר לרתיכין.
+
+E1: *Ḥofesh* ⚠8: "In garments of *ḥofesh* for riding" [Ezek 27:20], the Targum: "in garments of honour for chariots."
+
+======== u23  (2 H, 2 E)
+H1: <<חפש>> בס"ג דנדה ‹ס"א: וכ"ה ירו' כלאים פ"ט דל"ב. ירושלמי כתובות פי"ב דל"ד סע"ד ובבבלי שבת קל"א: ועיי' שם ל'.› במתים חפשי ‹תהלי' פ"ח, ו'› כיון שמת אדם נעשה חפשי מן המצות.
+H2: — (א"ב אלו שלשה ערכים ענין אחד להם).
+
+E1: *Ḥafash*: At the end of the Gemara of Niddah [Niddah 61b; and so Yerushalmi Kilayim 9:3; Yerushalmi Ketubot 12:3; and in the Bavli, Shabbat 151b (the print: 131b); and see there 30a]: "'Free (*ḥofshi*) among the dead' [Ps 88:6]: once a man dies, he becomes free of the commandments."
+E2: — (Benjamin [Mussafia] adds: These three entries have one meaning.)
+
+======== u24  (4 H, 4 E)
+H1: <<חַפוֹשִׁית>> בפ' אין מעמידין בגמ' מתרפאין ‹ע"ז כ"ח:› ניתי תרבא דחיפושיתא גמלניתא.
+H2: ובס"ג דפרק אלו טרפות ‹חולין ס"ז סע"ב› ותניא בתורת כהנים ‹שמיני ר' פרק י"ב› הולך על ארבע ‹ויקר' י"א, מ"ב› זה עקרב כל 『הולך』 ‹שם› לרבות את החפושית ואת הדומה לחפושית.
+H3: בצלוחית פ"ט בפרה ‹מ"ב› חפושית בין כך ובין כך פוסלת.
+H4: פי' היא התולעת השחורה בלש' ישמעאל כנפוסא ובלעז סקרבי"ו וי"א בלטולא.
+
+E1: *Ḥafoshit*: In chapter *Ein ma'amidin*, in the Gemara on "they are healed" [Avodah Zarah 28b]: "Let him bring the fat of a large beetle (*ḥippushita gamlanita*)."
+E2: And at the end of the Gemara of chapter *Elu terefot* [Chullin 67b], and it is taught in Torat Kohanim [Sifra, Shemini, Chapter 12:2]: "'That goes on all fours' [Lev 11:42]: this is the scorpion; 'all [Kohut adds: that goes]' [ibid.]: to include the beetle (*ḥafoshit*) and what is like the beetle."
+E3: In *Tzeloḥit*, the ninth chapter of Parah [Mishnah Parah 9:2]: "A beetle, either way, disqualifies."
+E4: Explanation: it is the black worm; in Arabic *kanfusa*, and in the vernacular [Italian] *scarbeio* [scarabeo], and some say *blattola*.
+
+======== u25  (1 H, 3 E)
+H1: <<חפושית>> בסוף פרק אין מעמידין ‹ע"ז ל"ט.› ר' עקיבא איקלע לגינזק אייתו לקמיה ההוא מינא דהוה דמי לחיפושא. פירוש דג טמא.
+
+E1: *Ḥafoshit*: [Kohut's correction: *ḥippusha*] At the end of chapter *Ein ma'amidin* [Avodah Zarah 39a]: "Rabbi Akiva came to Ginzak.
+E2: They brought before him a certain kind [of fish] that looked like a *ḥippusha*."
+E3: Explanation: an unclean fish.
+
+======== u26  (2 H, 2 E)
+H1: <<חפשית>> בריש מגילת איכה ‹ריש פתיחתא סי' ה'› סיר אשר חלאתה בה ‹יחזק' כ"ד, ו'› יורה דחפישותא לגווה.
+H2: — (א"ב פי' זוהמא).
+
+E1: *Ḥafshit*: At the beginning of the Scroll of Lamentations [Lamentations Rabbah, Petiḥta 5]: "'The pot whose filth (*ḥel'atah*) is in it' [Ezek 24:6]: a cauldron whose scum (*ḥafishuta*) is inside it."
+E2: — (Benjamin [Mussafia] adds: Explanation: filth.)
+
+======== u27  (6 H, 6 E)
+H1: <<חפת>> בפרק המצניע ‹שבת צ"ב.› בין פונדתו לחלוקו ובחפת חלוקו.
+H2: ובפ' יוה"כ בגמ' ובתשמיש המטה ‹יומ' ע"ז:› ובלבד שלא יוציא ידו מתחת חפת חלוקו וטפח.
+H3: — בר"ג דמצות חליצה בג' באנפליא ‹יבמו' ק"ב:› ותנן נמי בפ"ג בשקלים ‹מ"ב› אין התורם נכנס לא בפרגוד חפות ולא במנעל ולא בסנדל.
+H4: ובב"ר פע"ו ‹ע"ה› בריש וישלח יעקב עם לבן גרתי:
+H5: 『לבן』 דהוה רבהון דרמאי יהיבתיה בחיפתי להוא גברא לא כש"כ — ובר"פ פ"א ‹ס"פ› מקניהם וקנינם וגו' סברין למיחפת 「ואתחפון」『ואתחפתון』.
+H6: פי' הוא בית יד של חלוק שעל זרועו בלשון ישמעאל גי"ב.
+
+E1: *Ḥefet*: In chapter *Ha-matznia* [Shabbat 92a]: "between his belt and his shirt, and in the *ḥefet* of his shirt."
+E2: And in chapter *Yom ha-kippurim*, in the Gemara on "and in marital relations" [Yoma 77b]: "provided that he does not put his hand out from under the *ḥefet* of his shirt," and a handbreadth.
+E3: — At the beginning of the Gemara of [chapter] *Mitzvat ḥalitzah*, on "with a felt shoe" [Yevamot 102b]: "And we have also learned" in the third chapter of Shekalim [Mishnah Shekalim 3:2]: "The one who takes up [the offering] may not enter in a garment with a hemmed (*ḥafot*) border, nor in a shoe, nor in a sandal."
+E4: And in Genesis Rabbah, section seventy-six [Genesis Rabbah 75:5], at the beginning of "And Jacob sent": "'I have sojourned with Laban' [Gen 32:5]: [Kohut adds: Laban,] who was the chief of the deceivers — I put him in my *ḥefet*; that man, all the more so!"
+E5: — And at the beginning of section eighty-one [Genesis Rabbah 80:8; Kohut: the end of the section]: "'Their cattle and their possessions,' etc. [Gen 34:23]: they thought to take [them] into their *ḥefet* (*le-meḥpat*), and they themselves were taken [Kohut: read: *ve-itḥaftun*]."
+E6: Explanation: it is the sleeve of the shirt that is over one's arm; in Arabic *jayb* ⚠9.

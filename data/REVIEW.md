@@ -263,6 +263,13 @@ million tokens (about 420,000 each, twice the first run: they read every word on
   commentary.
 - **Sefaria rows left out on purpose:** 155 (inside Kohut's 154), 163–165 (inside 162), 201 (inside 200), 228 (inside
   Kohut's חֲמֹר).
-- **Parts 21–22** (leaves 1281–1301, 44 entries, חנף … חפת) are made and pass `check_part.py`, but are not reviewed:
-  they are not in git. Open from their makers: an unstarred entry חָסָא on leaf 1285 that is all Kohut's writing (left
-  out; the reviewer must confirm); the headword חפֶשׁ (part 22, row 22).
+- **Parts 21–22** (leaves 1281–1301, 44 entries, חנף … חפת, Sefaria 259–302) were reviewed later the same day and
+  published: part 21, 6 faults corrected (headword ☞ חֳסַן; *katla* at Shabbat 57b is a neck ornament, not a death
+  sentence; Kohut's ‹בתנחו' לי'› = "not in the Tanḥuma"), 11 ⚠ left; part 22, 7 faults (headword חַפוֹשִׁית), 9 ⚠ left;
+  no place of Sefaria's wording in either. The unstarred entry חָסָא on leaf 1285 is Kohut's own (it opens with his
+  etymology and names the *Musaf he-Arukh* in the third person; the star is missing in the print): left out. The
+  headword חפֶשׁ (part 22) has no point on the ḥet in the print; transliterated *Ḥofesh*, with a ⚠ note. Rabbenu
+  Ḥananel word for word: חנק (Pesaḥim 112a, about 13 words), חפה (Shabbat 96b), חסף (Shabbat 133b).
+- **The table of shared runs** for all parts is `data/sources/overlap.csv` (`scripts/overlap.py`): 42 entries of ו–ח
+  share a run of 7 or more words with Rabbenu Ḥananel. **Questions that need research outside the scan:**
+  `data/EXTERNAL-REVIEW-QUESTIONS.md`.
