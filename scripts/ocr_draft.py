@@ -181,7 +181,9 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     for i, leaf in enumerate(leaves, 1):
-        if not only:
+        if not only and (OUT / f"l{leaf}.json").exists() and "--again" not in a:
+            print(f"{i}/{len(leaves)} leaf {leaf}: already read (give --again to read it anew)", flush=True)
+        elif not only:
             recs = ocr(leaf)
             print(f"{i}/{len(leaves)} leaf {leaf}: {len(recs)} lines, {time.time() - t0:.0f} s", flush=True)
         if (OUT / f"l{leaf}.json").exists():
