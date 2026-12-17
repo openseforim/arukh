@@ -204,11 +204,18 @@ output. It must show:
 - no short reference forms (`[b. `, `[m. `, `[y. `), and balanced `‹ ›` and parentheses;
 - the Sefaria rows pointing at entries that exist, each headword beside Sefaria's.
 
-**The search tool (since 16-Dec-2026): use it, do not write your own search script.**
-`py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\tools\corpus_find.py" "<phrase>" [--in Bavli] [--work "Rabbeinu Chananel on Shabbat"] [--loose] [--near 2]`
-prints Sefaria's address of every place of the phrase in the texts on disk, with the words around it (`--in`: a
-folder of `corpora\sefaria`; `--work`: a part of a file name; `--loose`: ignore ו and י; `--near N`: N words may
-stand between; `--list <name>`: the files on disk). For the commentaries: after your files are written,
-`py -3.13 -I scripts\overlap.py NN` lists the runs of 7 words or more that an entry shares with Rabbenu Ḥananel,
-Rabbenu Gershom, Rashi or the Rif and that are not in the Talmud text; read each run beside the commentary and
-report it.
+**The search tool (17-Dec-2026): use it, do not write your own search script.**
+`py -3.13 -I "C:\Users\ezrab\Ezra Brandt\Claude\judaica\tools\corpus_find.py" "<words>" [--in Bavli] [--work "Rabbeinu Chananel on Shabbat"] [--expect "Shabbat 95b"]`
+It answers from an index in well under a second, and it tries by itself, in order: the words as they stand; with ו
+and י ignored; with up to 2 other words between; and last the passages that share most of the words (with a score).
+The first line of the answer names the step. **An "exact" or "loose" match is a finding; a "near" or "fuzzy" match
+is a lead: read the passage before you cite it.** `--expect` says if the words stand at the place that Kohut cites.
+**Check all the references of your part in one call:** write a text file, one reference a line, the fields parted
+by a TAB (the words, the cited place, the scope: `in:Bavli` or `work:Rashi on Shabbat`), and run
+`corpus_find.py --batch <file>`: each line of the answer says "at the cited place", "elsewhere" (with the places),
+or "not found". Quote 4 to 8 words of the passage, not the headword alone. **Always add `--not "Sefer HeArukh"`** (also to a batch
+call): Sefaria's own text of the *Arukh* and Berlin's notes on it are not evidence for a reading of the *Arukh*. Other options: `--exact`, `--loose`,
+`--near N`, `--list <name>` (the files on disk), `--text <folder>` (a reader's own files). For the commentaries:
+after your files are written, `py -3.13 -I scripts\overlap.py NN` lists the runs of 7 words or more that an entry
+shares with Rabbenu Ḥananel, Rabbenu Gershom, Rashi or the Rif and that are not in the Talmud text; read each run
+beside the commentary and report it.

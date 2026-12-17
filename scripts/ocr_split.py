@@ -1,6 +1,7 @@
 """Take Nathan's text out of the OCR of a page of Kohut (scripts/ocr_draft.py), without his notes.
 
-  py -3.13 -I scripts/ocr_split.py 1242 1246 1263
+  py -3.13 -I scripts/ocr_split.py 1242 1246 1263                 leaves read by ocr_draft.py (the letter ח)
+  py -3.13 -I scripts/ocr_split.py --letters "ד ה" 834 1085         a range of leaves of a Kaggle batch
 
 The type size does not separate the two on Kohut's page (test of 16-Dec-2026), so this uses Sefaria's text of the
 Arukh as a LOCATOR: the words of the page are laid beside the stretch of Sefaria's text that they match, and the
@@ -43,7 +44,13 @@ def tokens(text):
     return out
 
 
+KAGGLE = ROOT.parent / "openseforim-scans" / "scans" / "arukh" / "ocr-v3" / "arukh-v3"
+
+
 def page_words(leaf):
+    if not (OCR / f"l{leaf}.json").exists():       # a Kaggle batch: one text file for each column, right column = a
+        cols = [KAGGLE / f"l{leaf}{c}.txt" for c in "ab"]
+        return tokens(" ".join(c.read_text(encoding="utf-8") for c in cols if c.exists()))
     d = json.loads((OCR / f"l{leaf}.json").read_text(encoding="utf-8"))
     lines = sorted(d["lines"], key=lambda l: (l["col"], l["top"]))
     return tokens(" ".join(l["text"] for l in lines))
@@ -117,9 +124,17 @@ def score(draft, target):
 
 if __name__ == "__main__":
     import config as C
-    key = dict((h, k) for h, _, k in C.LETTERS)["ח"]
-    sef = sefaria_words(key)
-    for leaf in [int(x) for x in sys.argv[1:]]:
+    a = sys.argv[1:]
+    letters = ["ח"]
+    if "--letters" in a:
+        i = a.index("--letters"); letters = a[i + 1].split(); del a[i:i + 2]
+    keys = dict((h, k) for h, _, k in C.LETTERS)
+    sef = [w for h in letters for w in sefaria_words(keys[h])]
+    if len(a) == 2 and a[0].isdigit() and a[1].isdigit() and int(a[1]) - int(a[0]) > 20:
+        a = [str(x) for x in range(int(a[0]), int(a[1]) + 1)]         # a range of leaves
+    quiet = len(a) > 20
+    total = [0, 0]
+    for leaf in [int(x) for x in a]:
         pw, keep, dense = split(leaf, sef)
         out, open_ = [], False
         for (w, _), k, d in zip(pw, keep, dense):
@@ -134,11 +149,16 @@ if __name__ == "__main__":
             out.append(w)
         (OCR / f"l{leaf}.split.txt").write_text(" ".join(out), encoding="utf-8")
         draft = [n for (_, n), k in zip(pw, keep) if k]
+        total[0] += len(pw); total[1] += len(draft)
         full, no_refs = reviewed(leaf)
-        r1, p1 = score(draft, full)
-        r2, p2 = score(draft, no_refs)
-        ra, pa = score([n for _, n in pw], full)
-        print(json.dumps({"leaf": leaf, "page_words": len(pw), "kept": len(draft), "reviewed_words": len(full),
-                          "split": {"recall": r1, "precision": p1}, "split_vs_text_without_refs": {"recall": r2, "precision": p2},
-                          "whole_page": {"recall": ra, "precision": pa},
-                          "marked_stretches": sum(1 for x in out if x == "⟨")}, ensure_ascii=False))
+        if quiet:
+            continue
+        rec = {"leaf": leaf, "page_words": len(pw), "kept": len(draft), "marked_stretches": sum(1 for x in out if x == "⟨")}
+        if full:
+            r1, p1 = score(draft, full)
+            ra, pa = score([n for _, n in pw], full)
+            rec.update({"reviewed_words": len(full), "split": {"recall": r1, "precision": p1},
+                        "whole_page": {"recall": ra, "precision": pa}})
+        print(json.dumps(rec, ensure_ascii=False))
+    if quiet:
+        print(f"{len(a)} leaves: {total[0]} words read, {total[1]} kept as Nathan's text ({total[1] / max(1, total[0]):.0%})")
