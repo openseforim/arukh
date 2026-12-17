@@ -1,0 +1,16 @@
+# Part 31: the letter ד (leaves 864-873). Rows left as one paragraph (one piece on a side): u6, u8, u16, u18.
+u1: H1-2=E1 | H3=E2 | H4=E3 | H5=E4
+u2: H1=E1 | H2=E2
+u3: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6
+u4: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7
+u5: H1-3=E1-3 | H4=E4 | H5=E5 | H6=E6 | H7=E7-11
+u7: H1=E1-2
+u9: H1=E1 | H2=E2
+u10: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5-6
+u11: H1=E1 | H2=E2-3
+u12: H1=E1-2 | H2=E3 | H3=E4-6
+u13: H1=E1 | H2-3=E2 | H4=E3 | H5=E4-5
+u14: H1-2=E1 | H3=E2 | H4=E3
+u15: H1=E1 | H2=E2
+u17: H1=E1 | H2=E2
+u19: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5-6 | H6=E7

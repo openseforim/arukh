@@ -307,3 +307,37 @@ to about 85%, with the session's other work. The agents used `tools\corpus_find.
   חשב (Shabbat 150a, about 50), חצב (Eruvin 85a–b, about 36), חרך (Pesaḥim 47a, about 35), חשב (Sukkah 14a, about
   30), חרף (Ta'anit 3b, about 20), חשד (Pesaḥim 85a), חת (Bava Kamma 9a), חר (Ta'anit 9b). Rabbenu Gershom: חשך
   (Tamid 27b). The table for all parts: `data/sources/overlap.csv`.
+
+
+# Parts 28–32 (the letter ד, first run), 17-Dec-2026
+
+ד is pp. 1–169 of vol. 3 (leaves 834–1002), 306 entries in Sefaria's list. This run: leaves 834–883, 95 entries
+(Sefaria 2–96) and the heading. Five makers (about 2.05 million tokens) and five reviewers (about 1.95 million).
+
+| Part | Leaves | Rows | First … last | Draft of the maker | Maker tokens | Faults corrected by the reviewer | Sefaria's wording | ⚠ left |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 834–844 | heading + 19 | דא … דבר | new (separated OCR) | 443,000 | 12 (Hebrew 6, of them 2 headword points; sense 1; reference 1; form 4) | 0 | 2 |
+| 29 | 844–853 | 17 | דבר … דגר | old (PDF text layer) | 390,000 | 14 (Hebrew 5, sense 5, form 4) | 0 | 8 |
+| 30 | 854–864 | 21 | דגר … דולא | new | 402,000 | 13 (Hebrew 6, sense 4, references 2, a quotation's bounds) | 0 | 6 |
+| 31 | 864–873 | 19 | דוור … דיו | old | 371,000 | 17 (Hebrew 8, sense 1, reference 1, form 7) | 0 | 4 |
+| 32 | 874–883 | 19 | דיוזגי … דימורון | new | 448,000 | 9 (Hebrew 3, references 3, form 3) | 0 | 6 |
+
+- **The test of the OCR draft with Kohut's notes taken out (`ocr_split.py`): it did not help.** The three makers
+  who had it used more tokens than the two with the old draft, and two of them called it of little use (about half
+  of Nathan's words, entries and headwords missing). Three parts against two, on other pages: a direction, not a
+  proof. Issue #4. From the next run the makers get the plain OCR page and fixed page strips.
+- **No place of Sefaria's wording in five parts** (ח: 1 to 5 in several parts). The makers were told that the draft
+  is the print's words and never Sefaria's.
+- **In ד the ☞ entries of Mussafia end in the print with a closing ")" that has no opening one.** It is left out.
+- **Two entries with the same headword at a join are two entries** (☞ דְּגַר on leaf 853, Sefaria 36, and on leaf 854,
+  Sefaria 37). Sefaria 40 has no row: its text stands inside Kohut's entry דּ (row 3 of part 30).
+- **`check_ocr.py coverage ד`**: no entry of Sefaria 2–96 is missing from the reader. `check_ocr.py words NN` lists
+  5 to 11 places a part; they were not yet looked at one by one (the reviewers of this run did not have the check).
+- **Open:** in part 32 the reviewer did not zoom again on every headword's points. Kohut's lines "דוץ עיי"ע" and
+  "דוקא, דווקנא עיי"ע דק" (leaf 864, no star) are his cross-references: left out.
+- **Misprints kept** with a ⚠ note: "ראה מלכים" (29), "אהר" for אחר, חיה, שכרו כתף, דיומן (32), "אי הכא", "צריכה
+  ברכה לה" (28), "והלכה כרבי" (30). Kohut's misprinted references stay in the Hebrew, the right place is in the
+  English.
+- **Nathan and Rabbenu Ḥananel:** דבר (Shabbat 96a, about 170 words, named), דגם (Mo'ed Katan 17b, about 110 words,
+  named), דיופי (Eruvin 104a, runs of 22, 21, 11, 9 words), דיילא (Pesaḥim 86b), דוור (Shabbat 19a), דד (Bava Metzia
+  25b). Kohut's note says that דיוטר copies Rabbenu Ḥananel on Bava Kamma; Sefaria's text of him does not have it.

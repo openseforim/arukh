@@ -1,0 +1,26 @@
+{
+ "1": {
+  "he": "אמר רב יוסי מודה בשטר שכתבו",
+  "note": "Kohut's print and Sefaria's text of the Arukh read רב יוסי / ר' יוסי. The Bavli on disk (Bava Metzia 72b) has 'דאמר רבי אסי: מודה בשטר שכתבו אינו צריך לקיימו'. The name is kept as printed."
+ },
+ "2": {
+  "he": "והלכה כרבי",
+  "note": "Kohut's print: והלכה כ ר ב י (spaced, as Kohut marks a reading). Sefaria's text of the Arukh reads 'והלכה כרבן שמעון בן גמליאל דסבר'. Kept as printed."
+ },
+ "3": {
+  "he": "בגמ' דמפרין",
+  "note": "The print reads דמפרין (clear on the page). No Mishnah heading of this form was found in Bava Metzia; Sefaria's text of the Arukh reads 'דמפרק האי דודא' as part of the quotation. Probably a corrupt word; translated as a name."
+ },
+ "4": {
+  "he": "רב עוקבא זבן דודא מגוי עבד לה גדנפא דלישא",
+  "note": "The Vilna text of Avodah Zarah 76a on disk reads 'דההוא דודא דהואי בי רב עקביה, אהדר לה גדנפא דלישא'; Nathan's wording 'רב עוקבא זבן דודא מגוי' is found in Or Zarua IV (Piskei Avodah Zarah 299), which quotes the same passage."
+ },
+ "5": {
+  "he": "(א\"ב דאבה כתיב)",
+  "note": "Mussafia's remark on Avot 2:7, where Nathan has דוון for the Mishnah's דאגה. The print reads דאבה (Sefaria's text also דאבה); the sense may be that Mussafia's copy of Avot had דאבה, or that דאבה is a misprint for דאגה. Translated as printed. Kohut's note 6 on the place: the printed Mishnah (Avot 2:7) reads דאגה, and Duran's Magen Avot quotes 'מרבה דאוון'. The print here may read דאבה or דאכה (ב and כ alike in this type); Mussafia probably points to the Mishnah's דאגה."
+ },
+ "6": {
+  "he": "שמשקין אותה בדלי בענן לכל אחד",
+  "note": "בענן is read clearly in the print and in Sefaria's text; taken as 'in turn' (בעונה?), but the word is not certain."
+ }
+}

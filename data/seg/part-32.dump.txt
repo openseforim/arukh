@@ -1,0 +1,252 @@
+# Part 32: the letter ד
+# Write the alignment to part-32.align.txt (see scripts/seg_align.py)
+
+======== u1  (5 H, 6 E)
+H1: <<דְּיוּזְגִי>> בפ"ק דסוט' בגמ' מי לנו גדול ממשה ‹י"ג:› תאנא אותה שבת שבת של דיוזגי היתה ניטלה רשות מזה וניתנה לזה.
+H2: פי' דיו שנים, זוגי זוגות.
+H3: פי' דיוזגי ב' זוגות של מנהיגין, כלומ' שהיתה שבת למשה ושבת ליהושע ונטלה רשות ממשה ונתנה ליהושע.
+H4: ודיו היינו זוג וכפל הדיבור.
+H5: (א"ב פי' בל"י חברה של שנים).
+
+E1: *Deyuzgi*: In the first chapter of Sotah, in the Gemara on "Who is greater for us than Moses?"
+E2: [Sotah 13b]: "It was taught: That Sabbath was a Sabbath of *deyuzgi*; authority was taken from one and given to the other."
+E3: Explanation: *deyo* is "two", *zugi* is "pairs".
+E4: Explanation: *deyuzgi* is two pairs of leaders; that is, it was a Sabbath for Moses and a Sabbath for Joshua, and authority was taken from Moses and given to Joshua.
+E5: And *deyo* means a pair, and [the word is] a doubling of the expression.
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek, a fellowship of two.)
+
+======== u2  (3 H, 3 E)
+H1: <<דְּיוּמָד>> עושין פסין לביראות ד' דיומדין נראין כח' ‹עירו' פ"ב מ"ב דף י"ח:›.
+H2: ובר"ג דסוכ' ‹ד':› ר' יעקב אומר דיומדי סוכה טפח.
+H3: פי' דיומדין ב' עמודין.
+
+E1: *Deyumad*: "One may make side-posts around wells: four *deyumadin* that look like eight" [Mishnah Eruvin 2:1].
+E2: And at the beginning of the Gemara of Sukkah [Sukkah 4b]: "Rabbi Ya'akov says: The *deyumadei* of a sukkah, a handbreadth."
+E3: Explanation: *deyumadin* are two pillars.
+
+======== u3  (6 H, 6 E)
+H1: <<דְּיוּסְטַר>> חיבור לטומאה בשעת מלאכה בהכרים פ"כ בכלים ‹מ"ג›.
+H2: פי' שני צדדים; דיו:
+H3: שנים, סטר: צד כדכתיב ‹דניאל ז', ה'› ולסטר חד הקימת והוא עץ שיש לו שני צדדין והוא יד לקרדום.
+H4: איכא דאמ' דיסטר ומפרשי די שנים וכן 「דיסטרא」 『צ"ל דיופוטא』 ודיוזגי.
+H5: חרב פיפיות ‹תהלים קמ"ט, ו'› תרג' סייפא דיוסטרא.
+H6: בכשיל וכלפות ‹שם ע"ד, ו'› תרג' בקופיץ ומופסלת דיוסטרא.
+
+E1: *Deyustar*: "Connected for uncleanness at the time of work", in [the Mishnah on] cushions, in the twentieth chapter of Kelim [Mishnah Kelim 20:3].
+E2: Explanation: two sides; *deyo*: two, *setar*: side, as it is written "and it was raised up on one side (*u-lesetar ḥad*)" [Dan 7:5].
+E3: And it is a piece of wood that has two sides, and it is the handle of an axe.
+E4: Some say *distar*, and they explain *di* as "two"; and so too [Kohut deletes: *distera*; Kohut: read *deyuputa*] and *deyuzgi*.
+E5: "A two-edged sword" [Ps 149:6]: the Targum renders "*sayfa deyustera*".
+E6: "With hatchet and hammers" [Ps 74:6]: the Targum renders "with an axe and a *deyustera* chisel".
+
+======== u4  (7 H, 8 E)
+H1: <<דיוסק>> בר"ג דפ' מי שמתו ‹ברכו' י"ח.› ת"ר המוליך עצמות ממקום למקום הרי זה לא יתנם בדיסקיא ויניחם על החמור וירכב עליהם מפני שנוהג בהן מנהג בזיון.
+H2: ובגמ' דפ' נוטל אדם ‹שבת קמ"ב:› פעם אחת שכחו דיסקיא מליאה פירות בסטיו.
+H3: ובפ"ק דפסחים בגמ' 『ר"מ אומ' אוכלים כל חמש』 ‹י"ג.› דיסקיא מלאה חמץ.
+H4: ובפ' המוכר את הספינה בגמ' המוכר את החמור ‹ב"ב ע"ח.› אמר עולא מחלוקת בשק דיסקיא וכומני.
+H5: ובפ' הגוזל עצים בגמ' נותן לו את הקרן ‹ב"ק ק"ה.› כגון שהיתה דיסקיא של אביו מופקדת ביד אחר.
+H6: פי' שני שקין מחוברין ומונחין על החמור אחד מצד זה ואחד מצד אחר.
+H7: ובלש' ישמעאל אלכרג. (א"ב תרג' ירו' ויהי הם מריקים שקיהם ‹בראשי' מ"ב, ל"ה› והוא כד אנון מריקין דיסקייהון).
+
+E1: *Deyusak*: At the beginning of the Gemara of chapter *Mi she-meto* [Berakhot 18a]: "Our Rabbis taught: One who carries bones from place to place may not put them in a *diskiya* and place them on the donkey and ride on them, because he treats them in a disgraceful manner."
+E2: And in the Gemara of chapter *Notel adam* [Shabbat 142b]: "Once they forgot a *diskiya* full of fruit in the portico."
+E3: And in the first chapter of Pesaḥim, in the Gemara on [Kohut adds: "Rabbi Meir says: One may eat all of the fifth (hour)"] [Pesachim 13a]: "a *diskiya* full of leaven."
+E4: And in chapter *Ha-mokher et ha-sefinah*, in the Gemara on "One who sells the donkey" [Bava Batra 78a]: "Ulla said: The dispute is about a sack, a *diskiya* and a *kumni*."
+E5: And in chapter *Ha-gozel etzim*, in the Gemara on "He gives him the principal" [Bava Kamma 105a]: "For example, where his father's *diskiya* was deposited in the hand of another."
+E6: Explanation: two sacks joined together and placed on the donkey, one on this side and one on the other side.
+E7: And in Arabic, *al-kharj*.
+E8: (Benjamin [Mussafia] adds: "And as they emptied their sacks" [Gen 42:35], the Targum Yerushalmi [Pseudo-Jonathan] renders: "And it was, as they were emptying their *diskayehon*.")
+
+======== u5  (5 H, 11 E)
+H1: <<דְּיופִּי>> בס"ג דעירובי' ‹ק"ד.› מעלין בדיופי ומטיפין מארק.
+H2: פי' בא להודיע שמותר להעלות יין מחביות בדיופי.
+H3: ופי' בדיופי כגון מינקת שיש לה שני פיות ומכנים פיו האחד בחבית ושואב בכל כחו ומעלה היין בכחו ויש פה אחר למעלה מזה פתח הדיופי הנתון בפיו כמו דד שהיין בהגעתו לדד מקלח ויוצא ומקבלו בכלי אחר עד שמריק כל היין שבחבית.
+H4: פי' מטיפין מאדק שמענו כי הוא כלי עשוי זלועא כמין כוז נקוב בקרקעיתו נקבין דקין ופיו צר ממלאין אותו מים וסותמים פיו וכל זמן שפיו סתום אין המים שבתוכו שותתין מן הנקבים שכח הרוח מונע את המים וכשפותחין פיו ויכנס האויר דוחה את המשקה שבתוכו ומטיף טיפה אחר טיפה טיפות דקות ונותנין תחתיו כלי נחשת כגון ספל וכיוצא בו וכשנופלת טיפה על הכלי משמעת את הקול טיפה אהר טיפה כמין קול משורר ואמרינן מאי לאו מטיפין מאדק שהתירו חכמים לחולה לאו בחולה ישן ומבקשין להקיצו ועושין לפניו זה הקול כדי שיקץ והנה לחולה בלבד התירו משום סכנה אבל לבריא כי האי גוונא אסיר שמוליד קול בשבת וקשיא לרבא דאמר לא אסרו אלא בקול של שיר בלבד, ופריק לעולם בחולה נעור ורוצה לישן דמשתמעי הללו טיפי דמטיפין מאדק כי זמזומי.
+H5: (א"ב פי' בל"י כלי ארוך וחלול ושני נקבים משני ראשיו).
+
+E1: *Deyuppi*: At the end of the Gemara of Eruvin [Eruvin 104a]: "One may draw up [wine] with a *deyuppi*, and drip from a *ma'ark*."
+E2: Explanation: it comes to teach that it is permitted to draw up wine from the casks with a *deyuppi*.
+E3: And the explanation of *be-deyuppi*: for example, a siphon that has two mouths; he puts one mouth of it into the cask and sucks with all his strength and draws up the wine by his strength; and there is another mouth above this, the opening of the *deyuppi* which is placed in his mouth like a teat, so that the wine, when it reaches the teat, spurts and comes out, and he receives it in another vessel, until he empties all the wine that is in the cask.
+E4: Explanation of "drip from a *ma'adak*": we have heard that it is a vessel made of glass (*zelu'a*), like a jug, pierced at its bottom with fine holes, and its mouth is narrow.
+E5: They fill it with water and stop its mouth, and as long as its mouth is stopped the water inside it does not flow out of the holes, for the force of the air holds back the water; and when they open its mouth and the air enters, it pushes the liquid inside it and it drips drop after drop, fine drops; and they put under it a copper vessel, such as a basin and the like, and when a drop falls on the vessel it makes the sound heard, drop after ⚠1 drop, like the sound of a singer.
+E6: And we say: "Is it not [about] dripping from a *ma'adak*, which the Sages permitted for a sick person?"
+E7: [Answer:] No, it is about a sick person who is asleep and they want to wake him, and they make this sound before him so that he will wake.
+E8: And behold, they permitted it only for a sick person, because of danger; but for a healthy person, in such a case it is forbidden, because he produces a sound on the Sabbath.
+E9: And this is a difficulty for Rava, who said that they forbade only the sound of song.
+E10: And he answers: In fact it is about a sick person who is awake and wants to sleep, for these drops that drip from the *ma'adak* are heard like a humming.
+E11: (Benjamin [Mussafia] adds: Explanation: in Greek, a long, hollow vessel with two holes at its two ends.)
+
+======== u6  (3 H, 3 E)
+H1: <<דיופוטא>> בויק"ר אמור אל הכהנים ולקחתם לכם ‹פ"ל וילק' אמור רמז תרנ"א› לא אישתייר לי מכל דקפחית אלא הדין דיופוטא והדין דיופוטא מסהיד עליה.
+H2: פי' מעיל שיש לו שני צורות קורין בל"י כך.
+H3: ס"א טפיטא והוא לשון לעז ממש טפיט"ו.
+
+E1: *Deyuputa*: In Leviticus Rabbah, [on] "Emor el ha-kohanim", [on] "And you shall take for yourselves" [Leviticus Rabbah 30:6; Yalkut Shimoni, *Emor*, remez 651]: "Nothing has remained to me of all that you robbed but this *deyuputa*, and this *deyuputa* testifies against him."
+E2: Explanation: a cloak that has two figures; in Greek they call it so.
+E3: Another version: *tapita*, and it is the vernacular itself, *tapito* [Italian].
+
+======== u7  (2 H, 3 E)
+H1: <<דּיופלי>> בס"ג דפ' סדר תעניות כיצד ‹תעני' י"ח:› אמרו לא זזו משם עד שבאו דיופלי דרומי והכו את מוחו בגיזרין.
+H2: פי' שני שלוחים. (א"ב פי' בל"ר דופלי אנשים חשובים בין אנשי הצבא אשר מפני גבורתם היו נותנים להם פי שנים ושכר כפול. ומה שפי' בעל הערוך יפה פירש שבלשון יוני קוראים דיפולי לשלוחים אשר המשלח בא אחריהם).
+
+E1: *Deyupli*: At the end of the Gemara of chapter *Seder ta'aniyyot keitzad* [Taanit 18b]: "They said: They did not move from there until two *deyupli* from Rome came and split his skull with clubs."
+E2: Explanation: two messengers.
+E3: (Benjamin [Mussafia] adds: Explanation: in the language of Rome [Latin], *dupli*, men of rank among the soldiers, to whom, because of their valour, they used to give a double portion and double pay. And what the author of the *Arukh* explained, he explained well, for in Greek they call *dipoli* the messengers after whom the sender comes.)
+
+======== u8  (3 H, 3 E)
+H1: <<דּיופְּלַסְטוֹן>> בריש החליל ‹סוכ' נ"א:› תניא ר' יהודה אומ' כל מי שלא ראה דיופלסטון של אלכסנדריאה של מצרים.
+H2: פי' שני פלטין זה לפנים מזה.
+H3: (א"ב פי' 「דיפלוסטואן」 『צ"ל דיפלוסטואו』 בל"י אולם ואכסדרה כפולה ובהדיא גרס ירושל' דסוכ' פרק בתרא ‹פ"ה דנ"ה סע"א› דיפלי אסטבא).
+
+E1: *Deyuplaston*: At the beginning of [chapter] *He-ḥalil* [Sukkah 51b]: "It was taught: Rabbi Yehudah says: Whoever has not seen the *deyuplaston* of Alexandria of Egypt" [has never seen Israel's glory].
+E2: Explanation: two palaces, one inside the other.
+E3: (Benjamin [Mussafia] adds: Explanation: [Kohut deletes: *diplostoan*; Kohut: read *diplostoa*] in Greek, a double hall and portico; and the Yerushalmi of Sukkah, the last chapter, reads it plainly [Yerushalmi Sukkah 5:1]: *dipli astava*.)
+
+======== u9  (4 H, 6 E)
+H1: <<דְּיוּפָרָא>> בריש דמאי ‹פ"א מ"א› השיתין פטורין חוץ משל דיופרא.
+H2: ובפ"ט בשביעית ‹מ"ד› אוכלין על הטפיחין ועל הדיופרא.
+H3: ובר"ג דפ' עושין פסין ‹עירו' י"ח.› תנן התם ר' יהוד' אומ' כל השיתין פטורין חוץ מן הדיופרא.
+H4: מאי דיופרא אמר עולא אילן העושה דיו פירות בשנה. (א"ב פי' בל"י אילן מוציא שני פעמים).
+
+E1: *Deyupara*: At the beginning of Demai [Mishnah Demai 1:1]: "The *shittin* [figs] are exempt, except for those of the *deyupara*."
+E2: And in the ninth chapter of Shevi'it [Mishnah Sheviit 9:4]: "One may eat from the *tefiḥin* and from the *deyupara*."
+E3: And at the beginning of the Gemara of chapter *Osin passin* [Eruvin 18a]: "We learned there: Rabbi Yehudah says: All the *shittin* are exempt, except those of the *deyupara*.
+E4: What is *deyupara*?
+E5: Ulla said: A tree that yields fruit twice (*deyo*) a year."
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek, a tree that bears twice.)
+
+======== u10  (4 H, 4 E)
+H1: <<דְּיוּפָּרְצוּף>> בר"ג דפ' עושין פסין ‹עירו' י"ח.› אמר ר' ירמיה בן אלעזר דיופרצוף פנים היו לו לאדם הראשון שנאמ' ‹תהלי' קל"ט, ה'› אחור וקדם צרתני.
+H2: ובב"ר פ"ח ‹בראש הפרש'› נעשה אדם בצלמנו כדמותינו אמר רב שמואל בר נחמן בשעה שברא הקב"ה אדם הראשון דיו פרוסיפון בראו ונסרו ועשאו גביים לכאן וגביים לכאן.
+H3: ובריש ויק"ר ‹פ"א› מאהל מועד לאמר אמ' ר' סימון דיופרצופין חיה הדיבור יוצא חיים לישראל וסם המות לאומות העולם.
+H4: (א"ב פי' בל"י שני פנים או שני ענינים ואופנים).
+
+E1: *Deyuparzuf*: At the beginning of the Gemara of chapter *Osin passin* [Eruvin 18a]: "Rabbi Yirmeyah ben Elazar said: Adam had a two-faced (*deyuparzuf*) countenance, as it is said: 'Behind and before You have formed me' [Ps 139:5]."
+E2: And in Genesis Rabbah, section 8, at the beginning of the section [Genesis Rabbah 8:1]: "'Let us make man in our image, after our likeness' [Gen 1:26]: Rav Shemuel bar Naḥman said: At the time when the Holy One, blessed be He, created Adam, He created him two-faced (*deyu prosipon*), and sawed him apart and made him two backs, a back on this side and a back on that side."
+E3: And at the beginning of Leviticus Rabbah [Leviticus Rabbah 1:11]: "'From the tent of meeting, saying' [Lev 1:1]: Rabbi Simon said: Two-faced (*deyuparzufin*) the utterance went forth ⚠2: life for Israel and a deadly poison for the nations of the world."
+E4: (Benjamin [Mussafia] adds: Explanation: in Greek, two faces, or two matters and manners.)
+
+======== u11  (5 H, 10 E)
+H1: <<דַּיו>> בפ' אלו מציאות בגמ' כלי אנפוריא ‹ב"מ כ"ד:› ההוא דיו דשקל בישרא.
+H2: ובפ' נערה שנתפתתה בגמ' האב אינו חייב ‹כתוב' נ'.› מאי אסותיה מררתא דדיו חיורתי.
+H3: פי' עוף הנקרא דיו.
+H4: ובפ' אלו טרפות בגמ' סימני העוף ‹חולי' ס"ג.› אמר רב יהודה חסידה זו דיה לבנה ולמה נקרא שמה חסידה שעושה חסד עם חברותיה, האנפה זו דיה רוגזנית תניא נמי הכי למה נקרא שמה אנפה שמנאפת עם חברותיה.
+H5: תרג' ירו' 『א'』 ‹ויקר' י"א, י"ט› החסידה: דיתא חיורתא.
+
+E1: *Dayo*: In chapter *Elu metzi'ot*, in the Gemara on "*anpuryia* vessels" [Bava Metzia 24b]: "A certain *dayo* that took meat."
+E2: And in chapter *Na'arah she-nitpattetah*, in the Gemara on "The father is not liable" [Ketubot 50a]: "What is its remedy?
+E3: The gall of a white *dayo*."
+E4: Explanation: a bird that is called *dayo*.
+E5: And in chapter *Elu terefot*, in the Gemara on "the signs of a bird" [Chullin 63a]: "Rav Yehudah said: The stork (*ḥasidah*) is the white *dayah*; and why is its name called *ḥasidah*?
+E6: Because it does kindness (*ḥesed*) with its fellows.
+E7: The heron (*anafah*) is the angry *dayah*.
+E8: It was also taught so: Why is its name called *anafah*?
+E9: Because it is quarrelsome (*menaʼefet*) with its fellows."
+E10: The Targum Yerushalmi [Kohut adds: I] [Pseudo-Jonathan, Lev 11:19] renders "the stork": "the white *dayta*".
+
+======== u12  (2 H, 2 E)
+H1: <<דְּיוּטָר>> בב"ר פרש' ס"ג בסוף ויהיו חיי שרה שם ועבר היו מהלכין לפני מיטתה 『של שרה』 וראו אי זו שית מופנה לאברהם אבינו וקברו אותו בדיוטירין שלו.
+H2: (א"ב פי' בל"י דיוטרין מקום שני וסמוך לראשון).
+
+E1: *Deyutar*: In Genesis Rabbah, section 63, at the end of [the portion] *Va-yihyu ḥayyei Sarah* [Genesis Rabbah 62:2]: "Shem and Eber were walking before her bier [Kohut adds: of Sarah] ⚠3, and they saw which pit was set apart for Abraham our father, and they buried him in his *deyutirin*."
+E2: (Benjamin [Mussafia] adds: Explanation: in Greek, *deyutarin* is a second place, adjoining the first.)
+
+======== u13  (16 H, 16 E)
+H1: <<דְּיוּקָן>> בר"ג דפ' ואלו מגלחין ‹מ"ק ט"ו סע"א› אבל חייב בכפיית המיטה דתני בר קפרא דמות דיוקני נתתי בהם ובעונותיהם הפכתיה יהפכו מיטתן עליה.
+H2: ובפ' חזקת הבתים בגמ' ואלו הדברים ‹ב"ב נ"ח.› כי מטא במערתיה דאדם הראשון יצאתה בת קול ואמרה לו נסתכלת בדמות דיוקני בדיוקני עצמה לא תסתכל.
+H3: פי' כי בצלם אלהים עשה את האדם ‹בראשי' ט', ו'›.
+H4: ובפ' גיד הנשה בגמ' ונוהג בבהמה ‹חולין צ"א:› עולין ומסתכלין בדמות של מעלה יורדין ומסתכלין בדמות דיוקני של מטה.
+H5: ובפ' ואלו נאמרין בגמ' ו' שבטים ‹סוט' ל"ו:› ותתפשהו בבגדו לאמר שכבה עמי ‹בראשי' ל"ט, י"ב› באת דמות דיוקנו של אביו ונראת לו.
+H6: ובר"ג דבא לו כהן גדול ‹יומ' ס"ט.› דמות דיוקנו אני רואה במלחמה ונוצח.
+H7: ובר"ג דשואל אדם ‹שבת קמ"ט. ותוספתא שבת ר"פ י"ח› ת"ר כתב המהלך תחת צורה ותחת דיוקנאות.
+H8: פי' צורת אדם המצויירת בכותל הכתב שתחתיו אסור לקרותו.
+H9: פ"א מציירין כיצד נעקד יצחק ושאר מעשים.
+H10: ובפ' הגוזל עצים בגמ' לא יתן לא לבנו ‹ב"ק קי"ד רע"ב› אמר רב יהודה אמר שמואל אין משלחין מעות בדיוקני ואפי' עדים חתומין עליה.
+H11: פי' דיוקני צורה ידועה לו כגון סימן שהוא ביניהן ואפי' עדים מעידין שאמר להן הכתוב בכתב הזה כתב ידי הוא ואין העדים יודעין מה כתוב בו אלא כתבו הן למטה כי פלוני אמר לנו העידו עלי שזו הדיוקני שלי היא.
+H12: ובס"ג דפ' המקבל ‹ב"מ קט"ו.› לביתו אי אתה נכנס אבל אתה נכנס על שכרו כתף ועל שכר פונדוק ועל שכר דיוקנאות.
+H13: פי' ששכרו לצור לו צורות ודיוקני בכותל.
+H14: אך בצלם ‹תהלי' ל"ט, ז'› תרג' ברם בדיקנא.
+H15: פי' גאון דיוקני היא צורה ועיקר צורת אדם המצויירת בו איקונין והצורה המצויירת על הנייר או על הסיד דיוקני כלומ' זו שניה לזו כעין דיופי שהוא כלי שיש לו שתי פיות.
+H16: (א"ב תרג' אך בצלם ברם בדיוקנא פי' בל"י דמות תבנית אדם).
+
+E1: *Deyukan*: At the beginning of the Gemara of chapter *Ve-elu megallehin*, on "But he is obliged to overturn the bed" [Moed Katan 15b]: "For Bar Kappara taught: The likeness of My image (*deyukani*) I placed in them, and through their sins I overturned it; let their beds be overturned upon it."
+E2: And in chapter *Ḥezkat ha-battim*, in the Gemara on "And these are the things" [Bava Batra 58a]: "When he reached the cave of Adam, a heavenly voice went forth and said to him: You have looked at the likeness of My image (*deyukani*); at My image itself you shall not look."
+E3: Explanation: for "In the image of God He made man" [Gen 9:6].
+E4: And in chapter *Gid ha-nasheh*, in the Gemara on "And it applies to cattle" [Chullin 91b]: "They go up and look at the likeness above, they go down and look at the likeness of the image (*deyukani*) below."
+E5: And in chapter *Ve-elu ne'emarin*, in the Gemara on "six tribes" [Sotah 36b]: "'And she caught him by his garment, saying: Lie with me' [Gen 39:12]: The likeness of the image (*deyukano*) of his father came and appeared to him."
+E6: And at the beginning of the Gemara of [chapter] *Ba lo kohen gadol* [Yoma 69a]: "The likeness of his image (*deyukano*) I see in battle, and I win."
+E7: And at the beginning of the Gemara of [chapter] *Sho'el adam* [Shabbat 149a; Tosefta Shabbat 18:1]: "Our Rabbis taught: Writing that runs under a figure and under *deyukna'ot*" [may not be read on the Sabbath].
+E8: Explanation: the figure of a man painted on the wall; the writing that is under it is forbidden to read.
+E9: Another explanation: they paint how Isaac was bound, and other events.
+E10: And in chapter *Ha-gozel etzim*, in the Gemara on "He may not give it to his son" [Bava Kamma 104b]: "Rav Yehudah said in the name of Shemuel: One may not send money by a *deyukani*, even if witnesses have signed on it."
+E11: Explanation: *deyukani* is a figure known to him, such as a sign that is between them; and even [if] witnesses testify that he told them: "What is written in this writing is my handwriting", and the witnesses do not know what is written in it, but they wrote below: "So-and-so told us: Testify for me that this *deyukani* is mine."
+E12: And at the end of the Gemara of chapter *Ha-mekabbel* [Bava Metzia 115a]: "Into his house you may not enter, but you may enter [to take a pledge] for his ⚠4 porter's wage, and for the wage of an inn, and for the wage of *deyukna'ot*."
+E13: Explanation: that he hired him to paint for him figures and images (*deyukani*) on the wall.
+E14: "Surely in the image" [Ps 39:7]: the Targum renders "*beram be-dikna*".
+E15: A Gaon ⚠5 explained: *deyukani* is a figure; and the chief figure of a man, painted in it, is the *ikonin*; and the figure painted on paper or on plaster is the *deyukani*, that is, this one is second to that one, like *deyuppi*, which is a vessel that has two mouths.
+E16: (Benjamin [Mussafia] adds: "Surely in the image", the Targum renders "*beram be-deyukna*". Explanation: in Greek, a likeness, the form of a man.)
+
+======== u14  (1 H, 2 E)
+H1: ☞ <<דְּיוּתְקָ『א』>> מסכ' ב"מ פרק הזהב ‹נ"ט סע"ב› דאית ליה זקיפתא בדיותקיה לא נימא לחבריה זקיף ביניתא פירש"י במשפחתו.
+
+E1: (Mussafia's entry) *Deyuteka*: [Kohut adds the final *alef*.] Tractate Bava Metzia, chapter *Ha-zahav* [Bava Metzia 59b]: "One who has a hanged man in his *deyuteki* [family], let him not say to his fellow: Hang up a fish."
+E2: Rashi explained: in his family.
+
+======== u15  (6 H, 9 E)
+H1: <<דִּיַיט>> בפ' הזורק ‹שבת פי"א מ"א דף צ"ו.› היו שתיהן בדייטי אחת המושיט חייב והזורק פטור.
+H2: ובפ' כיצד משתתפין ‹עירו' פ"ח.› שתי דייטות זו כנגד זו.
+H3: ובסוף הלכה קמ' דפ' המוכר את הבית ‹ב"ב ס"ג סע"א וס"ד רע"א› המוכר בית לחברו ואמר לו על מנת שדייטי העליונה דייטי העליונה שלו, ובפ' מי שמת בגמ' שכיב מרע ‹ב"ב קמ"ח סע"א›.
+H4: ובס"ג דפ' דיני ממונות בג' זה בורר ‹סנהד' ל"א.› זה אומר בדייטי העליונה ואחד אומ' בדייטי התחתונה אמר ר' חנינא מעשה בא לפני ר' וצירף עדותן.
+H5: פי' עלייה. ובחלומות דמגילת איכה ‹פ' רבתי ד"ה חד אתתא› חזית בחלמי דייטונא דבייתי מתברא.
+H6: ס"א שריתא דביתי. (א"ב כן פי' מלה זו בל"י ולפעמים ענינה מקום המשפט בריש מדרש מגילת אסתר שהוא נתון בדייטי).
+
+E1: *Diyat*: In chapter *Ha-zorek* [Mishnah Shabbat 11:2; Shabbat 96a]: "If both were in one *diyati*, the one who hands across is liable and the one who throws is exempt."
+E2: And in chapter *Keitzad meshattefin* [Mishnah Eruvin 8:11; Eruvin 88a]: "Two *diyatot*, one opposite the other."
+E3: And at the end of the first halakhah of chapter *Ha-mokher et ha-bayit* [Bava Batra 63a and 64a]: "One who sells a house to his fellow and says to him: On condition that the upper *diyati* [is mine], the upper *diyati* is his"; and in chapter *Mi she-met*, in the Gemara on "a dying man" [Bava Batra 148a].
+E4: And at the end of the Gemara of chapter *Dinei mamonot bi-sheloshah*, on "This one chooses" [Sanhedrin 31a]: "One says: in the upper *diyati*, and one says: in the lower *diyati*.
+E5: Rabbi Ḥanina said: Such a case came before Rabbi, and he combined their testimony."
+E6: Explanation: an upper room.
+E7: And in the dreams of the scroll of Lamentations, [in the section] *Rabbati*, on "A certain woman" [Eikhah Rabbah 1:18, where the dream reads "the beam (*sharita*) of the house was split"; compare Genesis Rabbah 89:8]: "I saw in my dream that the *diyatuna* of my house was broken."
+E8: Another version: "the beam of my house".
+E9: (Benjamin [Mussafia] adds: So this word is explained in Greek; and sometimes its meaning is the place of judgment, at the beginning of the Midrash on the scroll of Esther [Esther Rabbah, Petichta 1]: "that it is placed in the *diyati*".)
+
+======== u16  (5 H, 4 E)
+H1: <<דִּיַיטְרוּט>> בב"ר פ"כ ‹י"ט› ותפקחנה עיני שניהם:
+H2: לעירוני שהיה עובר לפני חנות הזגג והיתה לפניו קופה מלאה כוסות ודייטרוטין הפשיל במקל ושברן.
+H3: ובפכ"ו ‹כ"ה› אמר ר' חייא לזגג שהיה בידו קופה מלאה כוסות ודייטרוטין בשעה שהיה חפץ לתלות הקופה היה מביא יתד ותוקעה ותולה עצמו בה ואח"כ תולה קופתו.
+H4: פי' כלי זכוכית חשובין.
+H5: (א"ב פי' בל"י כלי עשוי באומנות פתוח במקלעות ובפטורי ציצים).
+
+E1: *Diyatrut*: In Genesis Rabbah, section 20 [Genesis Rabbah 19:6], [on] "And the eyes of both of them were opened" [Gen 3:7]: "[Like] a villager who was passing in front of a glazier's shop, and there was before him a basket full of cups and *diyatrutin*; he swung his staff and broke them."
+E2: And in section 26 [Genesis Rabbah 25:3]: "Rabbi Ḥiyya said: [Like] a glazier who had in his hand a basket full of cups and *diyatrutin*; when he wanted to hang up the basket, he would bring a peg and drive it in and hang himself on it, and afterwards hang up his basket."
+E3: Explanation: precious glass vessels.
+E4: (Benjamin [Mussafia] adds: Explanation: in Greek, a vessel made with craft, open-worked in carvings and with open flowers.)
+
+======== u17  (5 H, 9 E)
+H1: <<דַּיְלָ『א』>> בפ"ק דיומ' בגמ' ערב יום הכפורים ‹יומ' י"ח.› אי בר אחתיך דיילא נהוי חזי בשוקא קמיה לא תחליף.
+H2: פי' הוא הממונה על המכס חזי קמיה לא תחליף שהוא יודע כל מה שעשית ויתפשך לדין.
+H3: ובס"ג דפ' כיצד צולין ‹פסחי' פ"ו:› אמר רב הונא בני חבורה נכנסין בשלשה ויוצאין אפילו באחד.
+H4: פי' 『בני』 חבורה שנמנו על הפסח ובאו מקצת מהן בעת שדרך בני אדם להכנס לאכול הפסח ושיגרו הדיאלא שהוא כגון השמש וחיפש אחר הנשארין 『מבני חבורה』 ולא מצאן אפי' אם לא נתקבצו מכל החבורה אלא ג' יש להן רשות להתחיל לאכול לבדם ואין עליהן להמתין להן עד שיבואו כיון שנתאחרו יותר מדרך בני אדם כולם אבל פחות מג' לא 『יאכלו אלא ימתינו עד שיבואו שאר בני החבורה』.
+H5: זה דין הנכנסין, אבל אם היו מקובצין וראו מקצתן למקצתן ויצאו ונתאחרו יותר מן השיעור שאמרנו והדר בהן דיאלא ולא מצאן אפי' לא נשאר מכל בני החבורה אלא אחד כיון שהיו שם ויצאו מתחיל לאכול אפי' האחד לבדו ואינן יכולין לומר לו למה לא המתנת לנו אמר רבינא ונותן דמים אם אכל יותר על חלקו ולית הלכתא כוותיה והני מילי דעל בעידנא 『דעילי אינשי』 כרבא והדר בהו דיאלא.
+
+E1: *Dayla*: [Kohut adds the final *alef*.] In the first chapter of Yoma, in the Gemara on "On the eve of the Day of Atonement" [Yoma 18a]: "If your sister's son becomes a *dayla*, do not pass before him in the market."
+E2: Explanation: he is the one appointed over the customs; do not pass before him, for he knows all that you have done and will seize you for judgment.
+E3: And at the end of the Gemara of chapter *Keitzad tzolin* [Pesachim 86b]: "Rav Huna said: The members of a group enter with three and leave even with one."
+E4: Explanation: [Kohut adds: the members of] a group who were counted for the Passover offering, and some of them came at the time when people usually enter to eat the Passover offering, and they sent the *dayala*, that is, for example, the attendant, and he searched for the remaining ones [Kohut adds: of the members of the group] and did not find them: even if no more than three of the whole group have gathered, they have permission to begin eating by themselves, and they need not wait for them until they come, since they all were later than people usually are; but fewer than three, no [Kohut adds: they shall not eat, but wait until the other members of the group come].
+E5: This is the law of those who enter.
+E6: But if they were gathered and saw one another, and went out and were later than the measure that we said, and the *dayala* went back for them and did not find them: even if no more than one of all the members of the group remained, since they had been there and went out, he begins to eat, even the one alone, and they cannot say to him: Why did you not wait for us?
+E7: Ravina said: And he pays money if he ate more than his share.
+E8: And the law is not as he [says].
+E9: And this applies when he entered at the time [Kohut adds: when people enter], as Rava, and the *dayala* went back for them.
+
+======== u18  (2 H, 2 E)
+H1: <<דּיומן>> בילמדנו כנחלים נטיו ‹במדב' כ"ד, ו'› למה כינה אותן כנחלים ביקש ליתן דיומן בישראל למה שהנחל הזה כשבני אדם ממלאין ממנו וכו'.
+H2: פי' ענין די כלומ' דבר שיש לו קצבה שאינו נובע ויפחת.
+
+E1: *Deyuman*: In the Yelamdenu, on "As valleys stretched out" [Num 24:6] [Yalkut Shimoni on Torah 771:6]: "Why did he call them 'valleys'?
+E2: He wanted to give Israel a *deyuman* ⚠6, because the valley, when people fill [water] from it," etc. Explanation: the sense of *dai* [enough], that is, a thing that has a limit, that does not flow [constantly] and will diminish.
+
+======== u19  (1 H, 1 E)
+H1: ☞ <<דּימוּרון>> (עיי"ע איריוסטו).
+
+E1: (Mussafia's entry) *Dimuron*: (See the entry *Iriyosto*.)

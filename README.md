@@ -12,6 +12,7 @@ goes on from ז to ת, and א–ה come last. A long letter is in several parts 
 |---|---|---|---|
 | ו | 1 | vol. 3, pp. 253–261 | Translated, reviewed twice (15-Dec-2026) |
 | ז | 2–8 | vol. 3, pp. 262–327 | Translated and reviewed (16-Dec-2026) |
+| ד | 28–32 (to the entry דימורון) | vol. 3, pp. 1–50 of 1–169 | Parts 28–32 translated and reviewed (17-Dec-2026): 95 entries of 306. Next: from leaf 884 (p. 51, Sefaria 97), about 12 more parts. The pages have our own OCR (issue #2); checks: `scripts/check_ocr.py` |
 | ח | 9–27 | vol. 3, pp. 328–523 | Translated and reviewed (16–17-Dec-2026): 431 entries and the closing rhyme. This completes volume 3 from ו on; the letters ד and ה of the same volume (pp. 1–252) are next, with the OCR draft of issue #2 |
 | ט–ת | | vols. 4–8 | Not started |
 | א–ה | | vols. 1–3 | Not started |

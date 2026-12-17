@@ -1,0 +1,215 @@
+# Part 29: the letter ד
+# Write the alignment to part-29.align.txt (see scripts/seg_align.py)
+
+======== u1  (5 H, 8 E)
+H1: <<דָּבָר>> בר"ג דיבמות ‹ה': ועיי' חגיג' ו'.› מה להצד השוה שבהן שכן ישנן לפני הדיבור.
+H2: פי' שלשתן קודם מתן תורה; מילה בימי אברהם, פסח במצרים, עולת תמיד שהקריבו במדבר.
+H3: הן אמה וכובעיהן אמה ומדברין מחציין, בס"ג דהמביא קמא ‹גיטי' י"ד:›, פי' נראה כמו שמדברין מחציין מפני שמראש הכובע עד פיו אמה כמו מפיו עד רגליו.
+H4: בילמדנו בפ' שלח לך ותשא כל העדה כי יש דברים הרבה מרבים הבל מי שמגדל אווזין ותרנגולין וטווסין אע"פ שהן מבקשין לאכול יש בהם מאכל אבל המגדל קוף או כלב אין בהן מאכל ועוד הן מבקשין לאכול הרי עליהן נאמר ‹קהלת ו', י"א› כי יש דברים הרבה מרבים הבל ר' יוחנן אמר במי שמרבה דברים הכתוב מדבר.
+H5: דברי נרגן כמתלהמים ‹משלי י"ח, ח'; כ"ו, כ"ב› אמר ר' אלעזר בנו של ר' יוסי הגלילי כמת להם כאדם שיש לו מת והוא מצווח ובוכה עליו כך עשו מרגלים.
+
+E1: *Davar*: At the beginning of the Gemara of Yevamot [Yevamot 5b; see also Chagigah 6b]: "What of the common feature in them?
+E2: That they existed before the Speech (*ha-dibbur*)."
+E3: Explanation: all three of them were before the giving of the Torah: circumcision in the days of Abraham, the Passover in Egypt, the daily burnt-offering that they offered in the wilderness.
+E4: "They are a cubit, and their caps a cubit, and they speak from their middle" — at the end of the Gemara of [chapter] *Ha-mevi kamma* [Gittin 14b].
+E5: Explanation: it seems as though they speak from their middle, because from the top of the cap to the mouth is a cubit, as [much as] from the mouth to the feet.
+E6: In the Yelamdenu, in the section *Shelaḥ lekha*, on "And all the congregation lifted up" [Num 14:1]: "'For there are many things (*devarim*) that increase vanity': one who raises geese and hens and peacocks, even though they seek to eat, there is food in them; but one who raises a monkey or a dog, there is no food in them, and moreover they seek to eat; about them it is said: 'For there are many things that increase vanity' [Eccl 6:11].
+E7: Rabbi Yoḥanan said: The verse speaks of one who multiplies words.
+E8: 'The words of a whisperer are as *mitlahamim*' [Prov 18:8; 26:22]: Rabbi Elazar the son of Rabbi Yose the Galilean said: *ke-met lahem*, like a man who has a dead one and he cries and weeps over him; so did the spies."
+
+======== u2  (1 H, 1 E)
+H1: <<דְּבִיר>> ולפני הדביר כבר פירשנו בע' ארן.
+
+E1: *Devir*: "And before the *devir*" [1 Kgs 6:20]: we have already explained it in the entry *Aron*.
+
+======== u3  (1 H, 3 E)
+H1: <<דְּבִיר>> בע"ז בר"ג דפ' אין מעמידין ‹כ"ד:› המהוללה בדביר וארמון אמר רבא כמאן קרו פרסאי לספרא דביר מהכא ושם דביר לפנים קרית ספר ‹שופטי' א', י"א›.
+
+E1: *Devir*: In Avodah Zarah, at the beginning of the Gemara of chapter *Ein ma'amidin* [Avodah Zarah 24b]: "'The praised one in *devir* and palace.'
+E2: Rava said: According to whom do the Persians call a scribe *devir*?
+E3: From here." And "the name of Debir before was Kiriath-sepher" [Judg 1:11].
+
+======== u4  (1 H, 2 E)
+H1: <<דּבָר>> בר"ג דפ' תעניות ‹ד':› לדידן דאית לן פירי בדברא. פי' בשדה.
+
+E1: *Devar* ⚠1: At the beginning of the Gemara of chapter *Ta'aniyot* [Taanit 4b]: "For us, who have fruit in the *dabra*."
+E2: Explanation: in the field.
+
+======== u5  (1 H, 2 E)
+H1: <<דְּבַר>> בהאשה בפ"ב בכתובו' בר"ג ‹י"ז.› רבא דעמיה מדברנא דאומתיה פי' מנהיג. (א"ב תרג' נחני ה' ‹בראשי' כ"ד, כ"ז› דברני ה').
+
+E1: *Devar*: In [chapter] *Ha-ishah*, in the second chapter of Ketubot, at the beginning of the Gemara [Ketubot 17a]: "The great one of his people, the leader (*medabberana*) of his nation."
+E2: Explanation: leader. (Benjamin [Mussafia] adds: The Targum of "the Lord has led me (*naḥani*)" [Gen 24:27] is *dabberani*.)
+
+======== u6  (4 H, 4 E)
+H1: <<דִּבְרִי>> בילמדנו שלמית בת דברי ‹ויק' שם› שהיתה דברנית ומתוך הדיבור עינה אותה מכאן שהשיחה רעה לאשה.
+H2: ובויק"ר ‹פל"ב› שלומית ר' לוי אמר פטאטא שלם ליך שלם ליך, בת דברי שהביאה דבר על בנה.
+H3: בילמדנו וירא איש מצרי:
+H4: שלומית שהיתה יפה שלימה מכל מום.
+
+E1: *Divri*: In the Yelamdenu: "Shelomit the daughter of Divri [Lev 24:11]: for she was a chatterer (*dabberanit*), and through the speech he violated her.
+E2: From here [one learns] that idle talk is bad for a woman."
+E3: And in Leviticus Rabbah [Leviticus Rabbah 32:5]: "Shelomit: Rabbi Levi said: a babbler ⚠2, 'peace to you, peace to you'; the daughter of Divri, who brought a matter (*davar*) upon her son."
+E4: In the Yelamdenu, on "And he saw an Egyptian man" [Exod 2:11]: "Shelomit, for she was beautiful, perfect (*shelemah*) without any blemish."
+
+======== u7  (1 H, 1 E)
+H1: ☞ <<דְּבַר>> תרג' ונבון תחבלות יקנה ‹משלי א', ה'› וסוכלתנותא מדברנותא יקנה.
+
+E1: (Mussafia's entry) *Devar*: The Targum of "And a man of understanding shall acquire wise counsels" [Prov 1:5] is: "And understanding shall acquire *medabberanuta*."
+
+======== u8  (1 H, 1 E)
+H1: <<דְּבַר>> תרג' ראש מלקוח השבי ‹במדבי' ל"א, כ"ו› חושבן דברתא דשביא.
+
+E1: *Devar*: The Targum of "The sum of the prey that was taken, of the captives" [Num 31:26] is: "The sum of the *davarta* of the captives."
+
+======== u9  (8 H, 13 E)
+H1: <<דְּבַשׁ>> בפ' המוכר את הספינה בגמ' פירות כוורת ‹ב"ב פ':› דבש בכוורתו אינו לא אוכל ולא משקה.
+H2: בפ"ק דחלה ‹מ"ד›, ובפ' כל שעה בגמ' ואילו הדברים ‹פסחי' ל"ז.› הסופגנין והדובשנין והאיסקריטין פי' פונגולי.
+H3: ירוש' ‹חלה פ"א דנ"ז ע"ד› סופגנים טריקטא דובשנין מלי גאלה, איסקריטין חליטין דשוק, חלת המסרת חליטין דמוי..
+H4: אמר ר' יוחנן כל שהאור מהלך תחתיו חייב בחלה ובהמוציא ויוצא בה בפסח ר"ל אמר אינו כן אמר ליה ר' יוחנן ובלבד על ידי משקה.
+H5: בפ' המפקיד בגמ' המפקיד אצל חברו פירות ‹ב"מ ל"ח סע"א› יין והחמיץ שמן והבאיש 『דבש והדביש』.
+H6: ובפ' מי שהחשיך בגמ' הגיע לחצר ‹שבת קנ"ד:› כשהדביש 『הדביש』 למאי חזי לכתיתא דגמלי, פי' נמאס והופסד.
+H7: ובר"ג דפ' מי שאחזו ‹גיטי' ס"ט.› וכי אמגוזא דחלבניתא דובשניתא.
+H8: פי' חלבנה מתוקה כדבש.
+
+E1: *Devash*: In chapter *Ha-mokher et ha-sefinah*, in the Gemara on "the fruits of a beehive" [Bava Batra 80a]: "Honey (*devash*) in its hive is neither food nor drink."
+E2: In the first chapter of Challah [Mishnah Challah 1:4], and in chapter *Kol sha'ah*, in the Gemara on "And these are the things" [Pesachim 37a]: "The *sufganin* and the *duvshanin* and the *iskeritin*."
+E3: Explanation: *fungoli* ⚠3.
+E4: The Yerushalmi [Yerushalmi Challah 1:3]: "*Sufganim* — *triqta*; *duvshanin* — *meli gala*; *iskeritin* — *ḥalitin* of the market; *ḥallat ha-masrat* — *ḥalitin* of water ...
+E5: Rabbi Yoḥanan said: Whatever the fire goes beneath it is liable to challah, and [one says] *ha-motzi* [over it], and one fulfils [the obligation] with it on Passover.
+E6: Resh Lakish said: It is not so.
+E7: Rabbi Yoḥanan said to him: Provided that [it is made] with liquid."
+E8: In chapter *Ha-mafkid*, in the Gemara on "one who deposits fruits with his fellow" [Bava Metzia 38a]: "Wine and it turned sour, oil and it went foul, [Kohut adds: honey and it spoiled (*ve-hidbish*)]."
+E9: And in chapter *Mi she-heḥshikh*, in the Gemara on "he reached a courtyard" [Shabbat 154b]: "When it has spoiled (*ke-she-hidbish*) [Kohut adds: it spoiled], for what is it fit?
+E10: For the wounds of camels."
+E11: Explanation: it became loathsome and was spoiled.
+E12: And at the beginning of the Gemara of chapter *Mi she-aḥazo* [Gittin 69a]: "And on a nut of *ḥalbanita duvshanita*."
+E13: Explanation: *ḥelbenah* that is sweet as honey.
+
+======== u10  (2 H, 2 E)
+H1: <<דּבשׂק>> בר"ג דפ' במה מדליקין ‹שבת כ"א.› ובדובשקי רבי פי' בצעים.
+H2: (א"ב בנוסח' שלנו כתיב דופשקי).
+
+E1: *Dubsak* ⚠4: At the beginning of the Gemara of chapter *Ba-meh madlikin* [Shabbat 21a]: "And in the *duvshakei* of Rabbi."
+E2: Explanation: pools. (Benjamin [Mussafia] adds: In our versions it is written *dufshakei*.)
+
+======== u11  (1 H, 2 E)
+H1: <<דָּג>> בר"ג דפ' יום טוב ‹ביצ' ט"ו סע"א›, ובפ' אין מעמידין בגמ' שלקות ‹ע"ז ל"ח.› אמר רב דגים קטנים מלוחין אין בהן משום בישולי גוים פי' כשמלחן ישראל מליחתן היא בישולם והגוי לא בשלן כי כבר מבושלין הן.
+
+E1: *Dag*: At the beginning of the Gemara of chapter *Yom tov* [Beitzah 16a], and in chapter *Ein ma'amidin*, in the Gemara on "boiled vegetables" [Avodah Zarah 38a]: "Rav said: Small salted fish (*dagim*) have no [prohibition] on account of the cooking of gentiles."
+E2: Explanation: when an Israelite salted them, their salting is their cooking, and the gentile did not cook them, for they are already cooked.
+
+======== u12  (10 H, 11 E)
+H1: <<דָּגַל>> בפ' במה אשה בגמ' לא יצא האיש ‹שבת ס"ג סע"א› שני תלמידי חכמים המדגילין זה את זה בהלכה הקב"ה אוהבן שנאמ' ‹שה"ש ב', ד'› ודגלו עלי אהבה.
+H2: פי' שני תלמידי חכמים המקשין ומכחישין זה לזה בהלכה הקב"ה אוהבן.
+H3: ובר"ג דפ' אין מעמידין ‹ע"ז כ"ב:› מכתבא גללא בזע ודגלא בחבריה ידע.
+H4: 『פי'』 מכתבא שהוא עט ברזל נוקב את הצור כך דַגָּלָא שהוא מכזב מכיר בכזבנות חברו.
+H5: יפיח כזבים עד שקר ‹משלי י"ד, ה'› ודממליל כדבנותא סהדא דגלא.
+H6: במשפט לא ימעל פיו ‹שם ט"ז, י'› לא נדגיל פומיה.
+H7: פ"א כבר פירשנו בע' גלל 『ב'』.
+H8: ורבי גרשם פי' מכתבא שקורין גרפיא דמכתב חוקק אבן של שיש ורכיל מכיר בחברו, רגלא כמו ‹ש"ב י"ט, כ"ח› וירגל בעבדך, כן הרועה יודע בגוי חברו שחשוד על הרביעה.
+H9: פ"א מכתבא גללא בזע ורגלא כולה מילתא בחבריה ידע.
+H10: המכתב והאבן שהיו קורעין את הנייר אותה קריעה ניכרת רישומה בכתב שתחת הנייר דנקרע והיינו בחבריה ידיע והרכיל נמי אם עושה רכילות בין שני אנשים אותן שני אנשים אחד מכיר בחברו שנעשה רכילות בין שניהן אע"פ שלא שמע הרכילות ביניהן כן הגוי מכיר בחבירו.
+
+E1: *Dagal*: In chapter *Ba-meh ishah*, in the Gemara on "a man may not go out" [Shabbat 63a]: "Two Torah scholars who *madgilin* each other in halakhah, the Holy One, blessed be He, loves them, as it is said: 'And his banner (*ve-diglo*) over me is love' [Song 2:4]."
+E2: Explanation: two Torah scholars who raise objections and contradict each other in halakhah, the Holy One, blessed be He, loves them.
+E3: And at the beginning of the Gemara of chapter *Ein ma'amidin* [Avodah Zarah 22b]: "The stylus splits the rock, and the *dagla* knows his fellow."
+E4: [Kohut adds: Explanation:] The stylus, which is an iron pen, pierces the rock; so the *daggala*, who is a liar, recognizes the lies of his fellow.
+E5: "A false witness breathes out lies" [Prov 14:5]: [the Targum,] "and one who speaks lies is a lying (*dagla*) witness."
+E6: "His mouth shall not transgress in judgment" [Prov 16:10]: "his mouth shall not lie (*nadgil*)."
+E7: Another explanation: we have already explained it in the entry *Galal* [Kohut adds: 2].
+E8: And Rabbi Gershom explained: the stylus, which is called *grafia*, with which one engraves a stone of marble; and the talebearer (*rakhil*) recognizes his fellow.
+E9: *Ragla*, as in "and he has slandered (*va-yeraggel*) your servant" [2 Sam 19:28]: so the herdsman knows of his fellow gentile that he is suspected of [letting] bestiality.
+E10: Another explanation: "The stylus splits the rock, and the *ragla* knows the whole matter about his fellow": the stylus and the stone, which tore the paper — that tear is recognized, its trace, in the writing that is under the paper that was torn; and this is "he knows his fellow."
+E11: And the talebearer too: if he makes talebearing between two people, those two people, each one recognizes in his fellow that talebearing was made between the two of them, even though he did not hear the talebearing between them; so the gentile recognizes his fellow.
+
+======== u13  (1 H, 1 E)
+H1: <<דְּגָּל>> דדרו בדגלא. ‹ביצ' ל'.› כבר פירשנו בע' גד.
+
+E1: *Deggal*: "Those who carry [loads] on a *degla*" [Beitzah 30a]: we have already explained it in the entry *Gad* ⚠5.
+
+======== u14  (19 H, 33 E)
+H1: <<דְּגָם>> בפ' י' בשבת ‹מ"א דף צ':› המצניע לזרע לדוגמא ולרפואה.
+H2: ובפ"ק דשבת 『בגמ'』 לא יצא החייט במחטו ‹י"א:› ולא צַבָּע בדוגמא שבאזנו.
+H3: ובס"ג דפ' כלל גדול ‹שבת ע"ו רע"ב› הכא נמי חזו לדוגמא.
+H4: ובפ' המוציא יין בגמ' עור ‹שבת ע"ט. וצ'.› סממנין כדי לצבוע בהן דוגמא לאירא ובס"ג דב"ק ‹קי"ט:› ת"ר אין לוקחין מן הצבע לא אותות ולא דוגמות כבר פירשנו בע' 「אתות」 『אות』 ולשון לעז הוא דגמא.
+H5: דוגמא השקוה בעדיות פ"ה ‹מ"ו› ובר"ג דמי שמתו ‹ברכו' י"ט.› ס"א דוכמא, פי' גרים שכמותה השקוה כלומ' שמעיה ואבטליון שבאו מטיפת גרים הן השקו גיורת להראות שהן חשובין בישראל ונמצאו מזלזלין בכבודן.
+H6: פי' ר"ח ז"ל בר"פ ואלו מגלחין ירושלמי ‹פ"ג הל"א דפ"א רע"ד› על כ"ד דברים מנדין על כבוד הרב וזה אחד מהן וכן אשר לא יבוא לשלשת הימים ‹עזרא י', ח'› וכתוב ביה ‹שם› והוא יבדל מקהל הגולה 「א"ר יצחק אית סני מנהון.
+H7: במתניתין」 『ט"ס וצ"ל א"ר יצחק אית סני מינהון במתניתא』.
+H8: בתעניות ‹ירו' פ"ג דס"ז.› שלח לו שמעון בן שטח צריך אתה נידוי וכו'.
+H9: בר"ה ‹ירו' ר"ה פ"ח דנ"ז סע"ב וכ"ה בירו' מ"ק וירו' תעני' שם ושם› שלחו לו לרבן גמליאל כל המעכב את הרבים לעשות מצוה צריך נידוי.
+H10: בפסחי' ‹בבבלי נ"ג סע"א ובביצ' כ"ג. וברכו' י"ט.› אלמלא תודוס אתה גוזרני עליך נידוי תנן ‹עדיות פ"ה מ"ו› את מי נידו את אלעזר בן חנך שפקפק בנטילת ידים.
+H11: הדה אמר אמפקפק אפי' בדבר אחד מדברי סופרים צריך נידוי ‹ירו' מ"ק שם›.
+H12: בעדיות ‹שם› דוכמא השקוה, מהו דוכמא דכותה פירוש גרים שכמותה השקוה כלומ' גינה שמעיה ואבטליון הדא אמרה המבזה הזקן אפי' לאחר מיתה צריך נידוי ‹ירו' מ"ק שם›.
+H13: שאלו לפני רב האי גאון אשכחן בפי' דאית גבן דדיכמא 「מיצבע」 『מי צבע』 אי הכי מפרשו רבנן 「מיצבע」 『מי צבע』 מ"ט אשקיוה והשיבם הכי קאמר עקביה בן מהללאל לא אשקוה מי סוטה אלא היו כמייראין אותה שמא תודה שנטמאת והראוה כאילו מי סוטה הן כדרך שאמר שלמה ‹מ"א, ג', כ"ה› גזרו את הילד החי ושלא לעשות כן אלא שם דרך חקירה כדי שיתגלה לו הסוד.
+H14: דוגמא הוא ברבבה שלו בר"ג דפי' אין דורשין ‹חגיג' ט"ז רע"א› כלומ' מְדוּגם שאין כמותו בכל הרבבות והוא ראה מלכים הדומין למיטטרון על כן לא טעה וכן פי' אות הוא ברבבה שלו ‹חגיגה שם›.
+H15: בב"ר פי"א ‹בסוף הפרשה› ויברך אלהים את יום השביעי:
+H16: ממלאכת עולמו שבת ולא שבת ממלאכת הרשעים וממלאכת הצדיקים אלא פועל עם אלו ופועל עם אלו מראה לאלו מעין דגמטרין שלהן ולאלו מעין דגמטרין שלהן ומניין שפורענות הרשעים קרויה מלאכה שנאמר 『פתח ה' את אוצרו ויוצא את כלי זעמו כי מלאכה היא ‹ירמי' נ', כ"ה›, ומניין ששכרן של צדיקים קרויה מלאכה שנאמ' ‹תהילי ל"א, כ'›』 מה רב טובך אשר צפנת ליראיך פעלת לחוסים בך.
+H17: ובילמדנו באלה פקודי פ' ויביאו את המשכן ‹בתנחו' סוף פקודי בקיצור לשון ע"ש› זהו שאמר הכתוב ‹איוב ל"ו, ז'› לא יגרע מצדיק עינו כן 「אמר」 『נ"ל שצ"ל אין』 הקב"ה מונע מצדיק עינו דגמטורין שלו כאדם המבקש למכור פירות לחברו והוא אומר לו הראה לי את 「הבנין」 『נ"ל שצ"ל הדמיון』, נ"א העין הוי אומר לא יגרע מצדיק עינו תדע לך אברהם הוליד את יצחק דומה לו שנאמר ‹בראשי' כ"ה, י"ט› ואלה תולדות יצחק בן אברהם, יעקב הוליד את יוסף דומה לו שנא' ‹בראשי' ל"ז, ב'› אלה תולדות יעקב יוסף, ראובן שמעון לא אמר אלא יוסף, וכן הוא אומר ‹שם ג'› כי בן זקונים הוא לו זיו איקונין שלו.
+H18: הוי לא יגרע מצדיק עינו.
+H19: (א"ב פי' דוגמא בל"י תבנית סימן ודמיון וכן פי' דיגמטריון. אבל פי' דוכימא בל"י בחינה וחקירה וזה טעם דוכמא השקוה).
+
+E1: *Degam*: In the tenth chapter of Shabbat [Mishnah Shabbat 10:1; Shabbat 90b]: "One who stores away for seed, for a sample (*dugma*), or for a remedy."
+E2: And in the first chapter of Shabbat, [Kohut adds: in the Gemara on] "the tailor may not go out with his needle" [Shabbat 11b]: "nor a dyer with the sample that is in his ear."
+E3: And at the end of the Gemara of chapter *Kelal gadol* [Shabbat 76b]: "Here too they are fit for a sample."
+E4: And in chapter *Ha-motzi yayin*, in the Gemara on "hide" [Shabbat 79a; 90a]: "Dyes, enough to dye with them a sample for a hair-net."
+E5: And at the end of the Gemara of Bava Kamma [Bava Kamma 119b]: "Our Rabbis taught: One does not buy from the dyer neither test-pieces (*otot*) nor samples (*dugmot*)": we have already explained it in the entry [Kohut deletes: *Atot*] [Kohut adds: *Ot*]; and the vernacular [Italian] word is *dugma*.
+E6: "They made a *dugma* drink" in the fifth [chapter] of Eduyot [Mishnah Eduyot 5:6], and at the beginning of the Gemara of [chapter] *Mi she-meto* [Berakhot 19a]; another version: *dukhma*.
+E7: Explanation: proselytes like her made her drink; that is, Shemaiah and Avtalion, who came from the seed of proselytes, made a proselyte woman drink, to show that they are esteemed in Israel; and [so] they were found disparaging their honour.
+E8: Rabbenu Ḥananel, of blessed memory, explained, at the beginning of chapter *Ve-elu megallehin*, [from] the Yerushalmi [Yerushalmi Moed Katan 3:1]: "For twenty-four things one is put under the ban for the honour of the teacher, and this is one of them; and so 'whoever does not come within three days' [Ezra 10:8], and it is written of him: 'and he himself shall be separated from the congregation of the exile' [Ezra 10:8].
+E9: [Kohut deletes: Rabbi Yitzḥak said: There are many of them. In our Mishnah.] [Kohut adds: A misprint; read: Rabbi Yitzḥak said: There are many of them in the Mishnah.]" In *Ta'aniyot* [Yerushalmi Taanit 3:10]: "Shimon ben Shetaḥ sent to him: You deserve the ban," etc. In Rosh Hashanah [Yerushalmi Rosh Hashanah 1:5; also Yerushalmi Moed Katan 3:1 and Yerushalmi Taanit 3:10]: "They sent to Rabban Gamliel: Whoever holds back the many from doing a commandment deserves the ban."
+E10: In Pesaḥim [in the Bavli, Pesachim 53a; Beitzah 23a; Berakhot 19a]: "Were you not Todos, I would decree the ban upon you."
+E11: We have learned [Mishnah Eduyot 5:6]: "Whom did they put under the ban?
+E12: Elazar ben Ḥanokh, who doubted the washing of the hands."
+E13: "This says: one who doubts even one thing of the words of the Scribes deserves the ban" [Yerushalmi Moed Katan 3:1].
+E14: In Eduyot [Mishnah Eduyot 5:6]: "*Dukhma* made her drink."
+E15: "What is *dukhma*?
+E16: *Dikhvatah*" — explanation: proselytes like her made her drink, that is to say, he disparaged Shemaiah and Avtalion.
+E17: "This says: one who despises the elder deserves the ban even after [the elder's] death" [Yerushalmi Moed Katan 3:1].
+E18: They asked before Rav Hai Gaon: We find in the explanation that we have that *dikhma* is [Kohut deletes: *mitzba*] [Kohut adds: *mei tzeva*, dyed water]; if so, the Rabbis explain [it as] [Kohut deletes: *mitzba*] [Kohut adds: *mei tzeva*]; what is the reason [that] they made her drink?
+E19: And he answered them: This is what Akavyah ben Mahalalel says: They did not make her drink the water of the suspected wife, but they were as if frightening her, lest she confess that she had become impure, and they showed it to her as though it were the water of the suspected wife, in the way that Solomon said: "Cut the living child" [1 Kgs 3:25]; and he did not [intend] to do so, but put it [there] by way of investigation, so that the secret would be revealed to him.
+E20: "He is a *dugma* in his myriad," at the beginning of the Gemara of chapter *Ein dorshin* [Chagigah 16a]: that is to say, distinguished (*meduggam*), that there is none like him in all the myriads; and he saw kings ⚠6 who resemble Metatron; therefore he did not err.
+E21: And so is the explanation of "he is a sign in his myriad" [Chagigah 16a].
+E22: In Genesis Rabbah, section 11 [Genesis Rabbah 11:10], at the end of the section, on "And God blessed the seventh day" [Gen 2:3]: "From the work of His world He rested, but He did not rest from the work of the wicked and from the work of the righteous; rather He works with these and works with those: He shows these a sample (*dugmatarin*) of theirs and those a sample of theirs.
+E23: And whence [do we learn] that the punishment of the wicked is called work?
+E24: For it is said: [Kohut adds: 'The Lord has opened His armoury and has brought forth the weapons of His indignation, for it is a work' [Jer 50:25]. And whence that the reward of the righteous is called work? For it is said: [Ps 31:20]] 'How great is Your goodness, which You have laid up for those who fear You, which You have wrought (*pa'alta*) for those who take refuge in You.'"
+E25: And in the Yelamdenu, on *Elleh pekudei*, the section "And they brought the Tabernacle" [Exod 39:33; Midrash Tanchuma, Pekudei 11, in shorter wording]: "This is what the verse says: 'He does not withdraw His eyes from the righteous' [Job 36:7].
+E26: So [Kohut deletes: said] [Kohut adds: I think it should read: does not] the Holy One, blessed be He, withholds from the righteous his eye, his sample (*dugmaturin*) ⚠7, like a man who wants to sell fruit to his fellow, and he says to him: Show me [Kohut deletes: the building] [Kohut adds: I think it should read: the likeness] — another version: the eye.
+E27: Say then: 'He does not withdraw His eyes from the righteous.'
+E28: Know for yourself: Abraham begot Isaac, who resembled him, as it is said: 'And these are the generations of Isaac the son of Abraham' [Gen 25:19].
+E29: Jacob begot Joseph, who resembled him, as it is said: 'These are the generations of Jacob: Joseph' [Gen 37:2].
+E30: Reuben, Simeon, it did not say, but Joseph.
+E31: And so it says: 'For he was the son of his old age' [Gen 37:3] — the radiance of his likeness (*ikonin*) was his.
+E32: Say then: 'He does not withdraw His eyes from the righteous.'"
+E33: (Benjamin [Mussafia] adds: The explanation of *dugma* in Greek is a form, a sign and a likeness; and so is the explanation of *digmatarion*. But the explanation of *dokima* in Greek is testing and investigation, and this is the sense of "*dukhma* made her drink.")
+
+======== u15  (4 H, 8 E)
+H1: <<דָּגָן>> בר"ג דפ' שלשה שאכלו ‹ברכו' מ"ז רע"ב› ובפ' כל שעה בגמ' ואילו דברים ‹פסחי' ל"ח: וכ"ה בביצי' י"ג: ושבת קכ"ז: וש"נ כל המקומות› האי אידגן והאי לא אידגן, פי' כשנעשה כרי זהו דגן ונתחייב בתרומה ומעשר ראשון וקרינן ביה דגן שנאמ' ‹במדב' י"ח, כ"ז› כדגן מן הגרן, ראשית דגנך ‹דברי' י"ח, ד'› בשבלים לא אידגן על כן לא נתחייב בתרומה, וכי קאמר ר' ינאי בריש פרק כיצד מברכין ‹ברכו' ל"ח:› ובפ' השוכר את הפועלין ‹ב"מ פ"ז סע"ב ופ"ח רע"א וכ"ה בגיטי' פ"א.› אין הטבל מתחייב במעשר עד שיראה פני הבית מפורש התם ‹ב"מ פ"ח:› כי קאמר ר' ינאי בזתים וענבים, אבל חטין ושעורין גורן בהדיא כתיב בהו.
+H2: ס"א דיגון כתיב בהו.
+H3: פ"א כי קאמר ר' ינאי אין הטבל מתחייב במעשר עד שיראה פני הבית במעשר שני ובמעשר עני אבל תרומה ומעשר ראשון חייב בגורן. ובסוף גמר' דפ' השולח גט ‹גיטי' מ"ז.› מר סבר דגנך ולא דגן גוי ומר סבר דיגונך ולא דיגון גוי.
+H4: פי' מ"ד דגנך ולא דגן גוי סבר כיון שלקח פירות שנגמרו מלאכתן מן הגוי דגן גוי קרינן בהו ופטור, מ"ד דיגונך סבר מה שאתה מדגן דהוא ממרח כלומ' מירוח דישראל הוי גמר מלאכה למעשר ולא מירוח גוי דלעולם חייב לעשר פירות הלוקחין מן הגוי קודם שימרחו משום דאין קנין לגוי בארץ ישראל להפקיע מידי מעשר.
+
+E1: *Dagan*: At the beginning of the Gemara of chapter *Sheloshah she-akhlu* [Berakhot 47b], and in chapter *Kol sha'ah*, in the Gemara on "And these are things" [Pesachim 35b; so also Beitzah 13b and Shabbat 127b]: "This one became grain (*idgan*) and this one did not become grain."
+E2: Explanation: when it was made into a heap, this is grain (*dagan*), and it became liable to terumah and to the first tithe, and we call it *dagan*, as it is said: "as the grain of the threshing floor" [Num 18:27], "the first of your grain" [Deut 18:4]; in the ears it has not become grain, therefore it has not become liable to terumah.
+E3: And when Rabbi Yannai says, at the beginning of chapter *Keitzad mevarkhin* [Berakhot 35b], and in chapter *Ha-sokher et ha-po'alin* [Bava Metzia 87b–88a; so also Gittin 81a]: "Untithed produce does not become liable to tithes until it sees the face of the house," it is explained there [Bava Metzia 88b]: When Rabbi Yannai says [this], it is with olives and grapes; but for wheat and barley, "threshing floor" is written explicitly concerning them.
+E4: Another version: "*digun*" is written concerning them.
+E5: Another explanation: when Rabbi Yannai says: "Untithed produce does not become liable to tithes until it sees the face of the house," [it is] with the second tithe and with the tithe of the poor; but terumah and the first tithe are due at the threshing floor.
+E6: And at the end of the Gemara of chapter *Ha-sholeaḥ get* [Gittin 47a]: "One master holds: 'your grain' (*degankha*), and not the grain of a gentile; and the other master holds: 'your smoothing' (*digunkha*), and not the smoothing of a gentile."
+E7: Explanation: the one who says "your grain, and not the grain of a gentile" holds that, since he bought fruits whose work was finished from the gentile, we call them "the grain of a gentile," and they are exempt.
+E8: The one who says "your smoothing" holds: that which you smooth (*medaggen*), that is, he evens [the heap]; that is to say, the smoothing of an Israelite is the completion of the work for the tithe, and not the smoothing of a gentile; for one is always liable to tithe fruits bought from a gentile before they smoothed them, because a gentile has no ownership in the Land of Israel to release [them] from the tithe.
+
+======== u16  (4 H, 4 E)
+H1: <<דִּגּון>> בס"ג דפ"ק דנזיר ‹ח': וב"ב קס"ד:› הן אחת, דיגון שתים, טריגון שלש, טטריגון ארבע, פינטיגון חמש.
+H2: ת"ר בית עיגול דיגון, טריגון פנטיגון אינו מטמא בנגעים, טטרגון מטמא בנגעים.
+H3: ובר"ג דגט פשוט ‹ב"ב שם› ארכן דיגון קרו ליה.
+H4: (א"ב פי' בל"י דיגון בעל שתי זויות, תריגון בעל שלש זויות, טטרגון בעל ארבע זויות, פנטיגון בעל חמש זויות וזה ענין בבתים. אבל בארכון ענין אחר. והוא אשר ברומי היו שני ארכונים או מושלים נבררים מדי שנה בשנה ואם לפי צורך המלחמה נמשכת הממשלה לשנה אחרת או אחר עיבור שנים היה נברר פעם שנית אחד מהם למושל נקרא מושל שנית ובל"י ארכון דיכון ואם נברר עוד פעם נקרא ארכון טריכון ובפעם הרביעית ארכון טטרכון, ובחמישית ארכון פנטיכון וכן על זו הדרך).
+
+E1: *Diggon*: At the end of the Gemara of the first chapter of Nazir [Nazir 8b; Bava Batra 164b]: "*Hen*, one; *digon*, two; *trigon*, three; *tetragon*, four; *pentagon*, five."
+E2: "Our Rabbis taught: A round house, a *digon*, a *trigon*, a *pentagon* does not become impure with plagues; a *tetragon* becomes impure with plagues."
+E3: And at the beginning of the Gemara of [chapter] *Get pashut* [Bava Batra 164b]: "They called him *arkhan digon*."
+E4: (Benjamin [Mussafia] adds: The explanation in Greek: *digon* is having two angles; *trigon* having three angles; *tetragon* having four angles; *pentagon* having five angles; and this is the matter in houses. But with *arkhon* it is another matter: in Rome there were two archons, or rulers, elected every year; and if, according to the need of the war, the rule was extended to another year, or [if] after an interval of years one of them was elected a second time as ruler, he was called ruler a second time, and in Greek *arkhon dikhon*; and if he was elected once more, he was called *arkhon trikhon*, and the fourth time *arkhon tetrakhon*, and the fifth *arkhon pentikhon*, and so in this way.)
+
+======== u17  (1 H, 1 E)
+H1: ☞ <<דְּגַר>> תרג' מעי חמרמרו ‹איכ' א', כ'› מעי אידגרו.
+
+E1: (Mussafia's entry) *Degar*: The Targum of "My bowels are troubled" [Lam 1:20] is: "My bowels *idgaru* ⚠8."

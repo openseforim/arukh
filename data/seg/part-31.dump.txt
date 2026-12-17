@@ -1,0 +1,193 @@
+# Part 31: the letter ד
+# Write the alignment to part-31.align.txt (see scripts/seg_align.py)
+
+======== u1  (5 H, 4 E)
+H1: <<דַּוור>> בפ' הגוזל ומאכיל בגמ' אין פורטין ‹ב"ק קי"ד רע"א› אבל בי דוור לא.
+H2: ובפ' אין מעמידין בגמ' בת ישראל לא תניק ‹ע"ז כ"ו סע"א› אי בדברא הוא יכיל למימר נקיט לי זימנא לבי דוור.
+H3: ובס"ג דפ"ק דשבת ‹י"ט.› לא קשיא הא דקביע דוור במתא הא דלא קביע דוור במתא.
+H4: פי' שוטר ששולח אליו האיגרות.
+H5: פ"א איש ידוע שכל כתב אליו יובל והוא המשכיר ומשלח כל איגרת למי שנשתלחה לו.
+
+E1: *Davvar*: In chapter *Ha-gozel u-ma'akhil*, in the Gemara on "One may not take change" [Bava Kamma 114a]: "But a *bei davvar*, no." And in chapter *Ein ma'amidin*, in the Gemara on "An Israelite woman shall not suckle" [Avodah Zarah 26a]: "If it is in the open country, one can say: I have an appointment at the *bei davvar*."
+E2: And at the end of the Gemara of the first chapter of Shabbat [Shabbat 19a]: "There is no difficulty: here, where a *davvar* is established in the town; there, where a *davvar* is not established in the town."
+E3: Explanation: an officer to whom the letters are sent.
+E4: Another explanation: a known man to whom every letter is brought, and he is the one who hires ⚠1 and sends each letter to the one to whom it was sent.
+
+======== u2  (2 H, 2 E)
+H1: <<דַּוְוִשׁ>> בפ' היה קורא בתורה בגמ' קרא וטעה ‹ברכו' ט"ז.› אבל פתח בלמען ירבו ימיכם דוושיה נקיט.
+H2: פי' הילוכו ומנהגו וסידורו נקט.
+
+E1: *Davvish*: In chapter *Hayah kore ba-Torah*, in the Gemara on "If he read and erred" [Berakhot 16a]: "But if he began with 'that your days may be multiplied' [Deut 11:21], he took up his habit (*davvisheih*)."
+E2: Explanation: he took up his course, his custom and his order.
+
+======== u3  (6 H, 6 E)
+H1: <<דּוּת>> בר"ה פ' ראוהו ‹כ"ז: וכ"ח.› התוקע לתוך הבור או לתוך הדות.
+H2: ובפ' המוכר את הבית ‹ב"ב ס"ד.› ולא את הדות.
+H3: ובתנור בפ"ה בכלים ‹מ"ו› נתנו על פי הבור או על פי הדות.
+H4: ובאהילות בפי"א ‹מ"ח› החדות שבבית והמנורה בתוכו.
+H5: במשנה כולם כתובין חדות.
+H6: פי' בגמ' דהמוכר ‹ב"ב שם› היינו בור היינו דות אלא שהבור בחפירה והדות בבנין.
+
+E1: *Dut*: In Rosh Hashanah, chapter *Ra'uhu* [Rosh Hashanah 27b–28a]: "One who blows [the shofar] into a pit or into a cistern (*dut*)" [Mishnah Rosh Hashanah 3:7].
+E2: And in chapter *Ha-mokher et ha-bayit* [Bava Batra 64a]: "And not the cistern."
+E3: And on the oven, in the fifth chapter of Kelim [Mishnah Kelim 5:6]: "If one set it on the mouth of a pit or on the mouth of a cistern."
+E4: And in Oholot, in the eleventh chapter [Mishnah Oholot 11:8]: "The cistern (*ha-ḥadut*) that is in the house, with a lamp in it."
+E5: In the Mishnah all of them are written *ḥadut*.
+E6: Explanation in the Gemara of *Ha-mokher* [Bava Batra 64a]: a pit is the same as a cistern, except that the pit is by digging and the cistern is by building.
+
+======== u4  (6 H, 7 E)
+H1: <<דָּח>> בתמיד בפ' לא היו כופתין ‹פ"ד מ"ב דף ל"א.› הכרס מדיחין אותה בבית המדיחים.
+H2: ובפ"ק דביצה ‹י"ד:› ומדיח ושולה.
+H3: ובפ' רביעי במכשירין ‹פ"ד מ"ג וכ"ה בחולי' ט"ו. ועיי' בשבת י"א.› הכופה קערה על הכותל בשביל שתוּדַח הרי זה בכי יותן.
+H4: ובפ"ח במקואות ‹מ"ה› אם הדיח ידיו במים טהורין ר' שמעון אומ' ירפה 『עד』 שיבואו בהן המים.
+H5: פי' אם רחץ גב ידו במים נטהרה אף על גב שלא הגיעו המים לכף ידו.
+H6: ר' שמעון אומר ירפה כלומ' לא יטהר הכלי עד שירפה ידו ויגיע המים לתוך ידו ולכלי.
+
+E1: *Daḥ*: In Tamid, in chapter *Lo hayu koftin* [Mishnah Tamid 4:2; folio 31a]: "The stomach, they rinse it in the place of rinsing."
+E2: And in the first chapter of Beitzah [Beitzah 14b]: "And he rinses and skims off."
+E3: And in the fourth chapter of Makhshirin [Mishnah Makhshirin 4:3; so also Chullin 16a (Kohut: 15); and see Shabbat 11a]: "One who turns a bowl upside down against a wall so that it may be rinsed: this comes under 'if [water] be put'."
+E4: And in the eighth chapter of Mikva'ot [Mishnah Mikvaot 8:5]: "If he rinsed his hands in the water, they are clean.
+E5: Rabbi Shimon says: he must loosen [his hold] [Kohut adds: until] the water enters them."
+E6: Explanation: if he washed the back of his hand in water, it is clean, even though the water did not reach the palm of his hand.
+E7: Rabbi Shimon says "he must loosen", that is, the vessel is not clean until he loosens his hand and the water reaches into his hand and to the vessel.
+
+======== u5  (7 H, 11 E)
+H1: <<דָּח>> בפ"ק דקידושין בהלכה יתירה עליו ‹קידושי' כ' רע"ב›, ובר"ג דפ' בתרא בערכין ‹ל':› דתנא דבי ר' ישמעאל הואיל והלך זה ונעשה כומר לע"ז דחה אבן אחר הנופל ת"ל גאולה תהיה לו ‹ויקר' כ"ה, מ"ח› ובפ' ואילו מגלחין בגמ' הקובר את מתו ‹מ"ק כ"ב סע"א› על כל המתים כולן מדחה מיטתו ה"ז משובח.
+H2: כלומ' ממהר לקוברו, ובר"ג דפ' מי שאמר הריני נזיר ‹ט"ז:› מדחין בה אליבא דבר פדא ורב מתנא.
+H3: כלומ' זה מדחה קושיא של זה, וזה מדחה קושיא של זה.
+H4: ובפ' אין סורר ומורה בגמ' הבא במחתרת איתיביה רב חסדא לרב הונא ‹סנהד' ע"ב:›.
+H5: ובאהלות פ"ז ‹מ"ו› יצא ראשו אין נוגעין בו שאין דוחין נפש מפני נפש.
+H6: פי' אין הורגין את הולד כדי להחיות את אמו.
+H7: ובויק"ר ואשה כי יזוב זוב דמה פרש' ראשו כתם פז ‹פי"ט› אתו אמרין ליהויקים נבוכדנצר בעי לך אמר להון אפשר כן אין דוחין נפש מפני נפש אתון מחיין לנפשכון וממיתין לדידי אמרו לו לא כך עשו זקניך בשבע בן בכרי הנה ראשו מושלך אליך בעד החומה ‹ש"ב כ', כ"א›.
+
+E1: *Daḥ*: In the first chapter of Kiddushin, in the halakhah "Superior to him" [Kiddushin 20b], and at the beginning of the Gemara of the last chapter of Arakhin [Arakhin 30b]: "For it was taught in the school of Rabbi Yishmael: Since this one went and became a priest of idolatry, [one might say:] push a stone after the one who falls; Scripture says: 'He shall have redemption' [Lev 25:48]."
+E2: And in chapter *Ve-elu megallehin*, in the Gemara on "one who buries his dead" [Moed Katan 22a]: "For all the dead, whoever hastens his bier is praiseworthy," that is, he hurries to bury him.
+E3: And at the beginning of the Gemara of chapter *Mi she-amar hareini nazir* [Nazir 16b]: "They push it back and forth according to Bar Padda and Rav Mattana," that is, this one pushes aside the objection of that one, and that one pushes aside the objection of this one.
+E4: And in chapter *Ben sorer u-moreh*, in the Gemara on "one who comes by breaking in": "Rav Ḥisda raised an objection to Rav Huna" [Sanhedrin 72b].
+E5: And in the seventh chapter of Oholot [Mishnah Oholot 7:6]: "Once its head has come out, one may not touch it, for one does not set aside one life for another life."
+E6: Explanation: one does not kill the child in order to save its mother.
+E7: And in Leviticus Rabbah, on "And if a woman has a discharge of her blood" [Lev 15:25], in the section "His head is as the finest gold" [Song 5:11] [Leviticus Rabbah 19:6]: "They came and said to Jehoiakim: Nebuchadnezzar wants you.
+E8: He said to them: Is that possible?
+E9: One does not set aside one life for another life!
+E10: You keep yourselves alive and put me to death?
+E11: They said to him: Did not your forefathers do so with Sheba son of Bichri: 'Behold, his head shall be thrown to you over the wall' [2 Sam 20:21]?"
+
+======== u6  (1 H, 1 E)
+H1: ☞ <<דְּחַד>> תרג' ירוש' 『א'』 הענק תעניק לו ‹דברי' ט"ו, י"ד› מְדַחֲדָא תדחדון ליה.
+
+E1: (Mussafia's entry) *Deḥad*: The Targum Yerushalmi [Kohut adds: the first] of "You shall surely furnish him" [Deut 15:14]: "*medaḥada tedaḥadun leih*" [Targum Pseudo-Jonathan on Deuteronomy 15:14, which reads *medaḥara tedaḥarun leih*].
+
+======== u7  (1 H, 2 E)
+H1: ☞ <<דַּחֲוָן>> בדניאל ‹ו', י"ט› ודחון לא הנעיל קדמוהי. פי' כלי שמחה.
+
+E1: (Mussafia's entry) *Daḥavan*: In Daniel [Dan 6:19]: "And *daḥavan* were not brought before him."
+E2: Explanation: instruments of joy.
+
+======== u8  (1 H, 1 E)
+H1: ☞ <<דְּחַךְ>> תרג' למסת נקים ילעג ‹איוב ט', כ"ג› ידחך ענינו כמו דהך.
+
+E1: (Mussafia's entry) *Deḥakh*: The Targum of "He mocks at the trial of the innocent" [Job 9:23] is *yidḥakh*; its sense is like *dehakh*.
+
+======== u9  (2 H, 2 E)
+H1: <<דְּחַל>> ובס"ג דפ' לא יחפור ‹ב"ב כ"ז סע"ב› זמנין מייתי עורב טומאה ושדי התם וסגיא בדחלולי בעלמא קמ"ל.
+H2: פי' לשון יראה כמו כי ירא אלהים אתה ‹בראשי' כ"ב, י"ב› 『תרג'』 ארי דחלא דה' את כגון שעושין צורות של עץ ונראין כבני אדם להפחיד העופות כשמנדנדת אותם הרוח יפחדו העופות ויברחו.
+
+E1: *Deḥal*: And at the end of the Gemara of chapter *Lo yaḥpor* [Bava Batra 27b]: "Sometimes a raven brings [something] unclean and throws it there, and mere scarecrows (*daḥlulei*) suffice; this teaches us."
+E2: Explanation: an expression of fear, as in "for you fear God" [Gen 22:12], [Kohut adds: the Targum] "for you fear (*daḥla*) the Lord"; as when people make figures of wood that look like human beings to frighten the birds; when the wind shakes them, the birds are frightened and flee.
+
+======== u10  (5 H, 6 E)
+H1: <<דְּחַס>> בפ' החולץ בגמ' וכן שאר כל הנשים ‹יבמו' מ"ב סע"א› אלא משום דחסא.
+H2: ובר"ג דפ' מצות חליצה ‹שם ק"ב קלסע"א› משום דחיילא דכרעא עליה דחיס.
+H3: אמר אמימר האי מאן דחליץ צריך למדחסיה לכרעיה ‹שם ק"ג.›.
+H4: פי' להכביד רגלו בקרקע ולהדחיק.
+H5: ובויק"ר אמור אל הכהנים ‹פ"ל› וענף עץ עבות ‹ויק' כ"ג, מ'› זו לאה מה הדס זה דחוס בּעלים אף לאה דחוסה בבנים.
+
+E1: *Deḥas*: In chapter *Ha-ḥolets*, in the Gemara on "And so all other women" [Yevamot 42a]: "only because of the pressing (*daḥsa*)."
+E2: And at the beginning of the Gemara of chapter *Mitzvat ḥalitzah* [Yevamot 102a]: "because the force of the leg presses (*daḥis*) on it."
+E3: "Amemar said: One who performs *ḥalitzah* must press down (*le-midḥaseih*) his foot" [Yevamot 103a].
+E4: Explanation: to make his foot heavy on the ground and to press.
+E5: And in Leviticus Rabbah, *Emor el ha-kohanim* [Leviticus Rabbah 30:10]: "'And boughs of thick trees' [Lev 23:40]: this is Leah.
+E6: As this myrtle is dense (*daḥus*) with leaves ⚠2, so Leah was dense with children."
+
+======== u11  (2 H, 3 E)
+H1: <<דְּחַף>> להדף את אויביך ‹דברי' ו', י"ט› תרג' ירו' 『א'』 למדחף ית בעלי דבבך.
+H2: וכן תרג' ונדחה ידו בגרזן ‹שם י"ט, ה'› (א"ב לש' עברי הוא הרצים יצאו דחופים ‹אסתר ג', ט"ו›).
+
+E1: *Deḥaf*: "To thrust out all your enemies" [Deut 6:19]: the Targum Yerushalmi [Kohut adds: the first] has "to thrust out (*le-midḥaf*) your enemies" [Targum Pseudo-Jonathan on Deuteronomy 6:19].
+E2: And so the Targum of "and his hand swings (*ve-nidḥah*) with the axe" [Deut 19:5].
+E3: (Benjamin [Mussafia] adds: It is a Hebrew expression: "The couriers went out hurried (*deḥufim*)" [Esth 3:15].)
+
+======== u12  (3 H, 6 E)
+H1: <<דְּחַק>> בס"ג דפ' ואלו מגלחין ‹מ"ק כ"ח.› מאי כולי האי דקא דחיק רגליה דבר נתן.
+H2: פי' למהוי הוא נשיא.
+H3: ובפ' שתי הלחם בגמ' כל הכלים שהיו במקדש ‹מנחות צ"ח רע"ב› הא כיצד דוחקין ובולטין בפרוכת. (א"ב ל"מ זה ואיש אחיו לא ידחקון ‹יואל ב', ח'›).
+
+E1: *Deḥak*: At the end of the Gemara of chapter *Ve-elu megallehin* [Moed Katan 28a]: "Why all this?
+E2: Because he was pressing on the feet of Bar Natan."
+E3: Explanation: so that he himself would be the *Nasi*.
+E4: And in chapter *Shtei ha-leḥem*, in the Gemara on "All the vessels that were in the Temple" [Menachot 98b]: "How so?
+E5: They pressed and protruded in the curtain."
+E6: (Benjamin [Mussafia] adds: This is a biblical expression: "Nor does one press (*yidḥakun*) another" [Joel 2:8].)
+
+======== u13  (5 H, 5 E)
+H1: <<דִּטַגְמָא>> בריש ויק"ר ‹פ"א› מאהל מועד לאמר משל לדיטגמא כתובה ומחותמת.
+H2: ובילמדנו בסוף ויהי מקץ ‹בתנחומא ליתא› ג' דִּיטַגְמָאוֹת פירש יוסף אחת שלא ירד עבד ויקח בר, והשנית שלא יהא אדם מְחַמֵּר שני חמורים.
+H3: והשלישית שלא יהא אדם בלא שמו ובלא שם זקנו.
+H4: והדת נתנה בשושן הבירה ‹אסת' ג', ט"ו› תרג' ודיטגמא איתפרסת בשושן בירתא.
+H5: פי' דיטגמא כתב. (א"ב פי' בל"י פתגם המלך ופתשגן הדת ובתרג' שני דאסתר בפסוק ויהי בהשמע דבר המלך ‹ב', ח'› וכד שמע מלכא כתב בדיטגסים פירושו בל"י כמו דיטגמא).
+
+E1: *Ditagma*: At the beginning of Leviticus Rabbah [Leviticus Rabbah 1:10]: "'From the tent of meeting, saying' [Lev 1:1]: a parable of a decree (*ditagma*) written and sealed."
+E2: And in the Yelamdenu, at the end of *Va-yehi mi-ketz* [Kohut: it is not in the Tanḥuma; cf. Genesis Rabbah 91:4]: Joseph issued (*perash*; Kohut: read *poresh*) three decrees: one, that a slave should not go down and buy grain; the second, that a man should not drive two donkeys; and the third, that a man should not be without his name and the name of his grandfather.
+E3: "And the decree was given out in Shushan the capital" [Esth 3:15]: the Targum: "and the decree (*ditagma*) was published in Shushan the capital" [Targum Sheni on Esther 3:15].
+E4: Explanation: *ditagma* is a writ.
+E5: (Benjamin [Mussafia] adds: Explanation: in Greek, "the edict of the king" and "the copy of the law"; and in the second Targum of Esther, on the verse "So when the king's word was heard" [Esth 2:8]: "And when the king heard, he wrote *be-ditagsis*" [Targum Sheni on Esther 2:8, which reads *be-dagnisim*]; its explanation, in Greek, is like *ditagma*.)
+
+======== u14  (4 H, 3 E)
+H1: <<דְּטוּלְמִים>> בב"ר פמ"א וינגע ה' את פרעה:
+H2: אמר ר' ברכיה על דטולמיסין למקרב למסאנא דמטרונא.
+H3: וכן בפרש' נ"ג עצור עצר ה' ‹ב"ר ס"פ נ"ב›.
+H4: (א"ב פי' טולמוסין בל"י חצופים ואנשי זרוע עיי"ע טלם).
+
+E1: *Detulmim*: In Genesis Rabbah, section 41, on "And the Lord plagued Pharaoh" [Gen 12:17]: "Rabbi Berekhiah said: for the audacity (*detolmisin*) of drawing near to the shoe of the matron" [Genesis Rabbah 41:2].
+E2: And so in section 53 ⚠3, on "For the Lord had fast closed up" [Gen 20:18] [Genesis Rabbah 52:13].
+E3: (Benjamin [Mussafia] adds: Explanation: *tolmusin*, in Greek, are insolent and violent men; see the entry *Tolm*.)
+
+======== u15  (2 H, 2 E)
+H1: <<דַּי>> בריש נדה ‹פ"א מ"א› ועדיות ‹פ"א מ"א› שמאי אומר כל הנשים דיין שעתן.
+H2: פי' האשה שבדקה עצמה והנה היא טהורה ולאחר זמן בדקה עצמה והנה היא טמאה מה שנגעה באותה שעה טמא ומכאן ואילך ולא קודם.
+
+E1: *Dai*: At the beginning of Niddah [Mishnah Niddah 1:1] and of Eduyot [Mishnah Eduyot 1:1]: "Shammai says: For all women their time suffices (*dayyan*)."
+E2: Explanation: a woman who examined herself and she was clean, and after a time examined herself and she was unclean: what she touched at that time is unclean, and from then on, but not before.
+
+======== u16  (1 H, 1 E)
+H1: ☞ <<דִּי>> תרג' אשר.
+
+E1: (Mussafia's entry) *Di*: The Targum of *asher* ["which"].
+
+======== u17  (2 H, 2 E)
+H1: ☞ <<דִּיאוֹ>> ירו' דע"ז פ' לפני אידהן ‹פ"א דל"ט רע"ג› כיון דחמא איממא ארך אמר 『קלנדס』 קלון דיאו.
+H2: פי' בל"ר יום עיי"ע קלנדא.
+
+E1: (Mussafia's entry) *Dio*: In the Yerushalmi of Avodah Zarah, chapter *Lifnei eideihen* [Jerusalem Talmud Avodah Zarah 1:2]: "When he saw that the day grew long, he said: [Kohut adds: *kalendas*] *kalon dio*."
+E2: Explanation: in the language of Rome [Latin], "day"; see the entry *Kalenda*.
+
+======== u18  (1 H, 1 E)
+H1: ☞ <<דִּיבָא>> תרג' כזאבי ערב כדיבי רמשא.
+
+E1: (Mussafia's entry) *Diva*: The Targum of "like wolves of the evening" [cf. Hab 1:8; Zeph 3:3] is "like wolves (*divei*) of the evening" ⚠4.
+
+======== u19  (6 H, 7 E)
+H1: <<דְּיוֹ>> בפ' הבונה ‹שבת ק"ד רע"ב› כתב בדיו בסם ובסיקרא.
+H2: גמרא ‹שם› דיו: דיותא.
+H3: ובר"ג דגט פשוט ‹ב"ב קס"ג.› דמדיית ליה.
+H4: פי' דמדיית בדיו החלק כלומ' עושה נקודים של דיו בין העדים לאשרא.
+H5: ובגמ' דהריאה שנקבה באלו טרפות ‹חולי' מ"ז:› כדיותא טריפה פי' שחורה כדיו.
+H6: (א"ב בנוסחאות שלנו כתוב דמטייט ליה. סהדי אטיוטא הוא דחתימי ‹שם›. לדעת הערוך גרסינן אדיותא והענין אחד. מאן דגריס אדיותא מקום מחוק שהוסר ממנו הדיו ומאן דגריס אטיוטא מקום מחוק שהעבירו טיט עליו. או הוא מלשון 「טאטיתיה במטאטי」 『צ"ל וטאטאתיה במטאטא』 ‹ישעיה י"ד, כ"ג›).
+
+E1: *Deyo*: In chapter *Ha-boneh* [Shabbat 104b]: "If he wrote with ink (*deyo*), with paint or with red dye."
+E2: The Gemara [Shabbat 104b]: "*Deyo* is *deyuta*."
+E3: And at the beginning of the Gemara of *Get pashut* [Bava Batra 163a]: "*de-madyit leih*."
+E4: Explanation: *de-madyit*: [he fills] the blank space with ink, that is, he makes dots of ink between the witnesses and the confirmation.
+E5: And in the Gemara on "a lung that was pierced", in chapter *Elu terefot* [Chullin 47b]: "Like ink (*ke-deyuta*): it is *terefah*."
+E6: Explanation: black as ink.
+E7: (Benjamin [Mussafia] adds: In our versions it is written *de-metayyet leih*: "the witnesses signed on the smeared place (*atiyuta*)" [Bava Batra 163a]. According to the *Arukh* we read *adeyuta*, and the sense is the same: one who reads *adeyuta* [understands] an erased place from which the ink was removed; and one who reads *atiyuta*, an erased place over which mud was passed. Or it is from the expression [Kohut deletes: *tetitiha be-matatei*] [Kohut adds: read *ve-teteʾtiha be-matate*] "and I will sweep it with the broom of destruction" [Isa 14:23].)

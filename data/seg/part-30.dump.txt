@@ -1,0 +1,275 @@
+# Part 30: the letter ד
+# Write the alignment to part-30.align.txt (see scripts/seg_align.py)
+
+======== u1  (2 H, 4 E)
+H1: ☞ <<דְּגַר>> מסכת חולין פ' אלו טרפות ‹נ"א.› דגר נפל מאיגרא.
+H2: פי' קפץ, נ"ל שבעל הערוך לא גרס דגר לפיכך לא הביא ערך זה, והראיה דבע' איפומא הביא מימרא זו חזא 「חולשא」 『צ"ל חושלא』 מאיפומא נפל מאיגרא לארעא.
+
+E1: (Mussafia's entry) *Degar*: Tractate Ḥullin, chapter *Elu terefot* [Chullin 51a]: "It jumped (*degar*) and fell from the roof."
+E2: Explanation: it leaped.
+E3: It seems to me that the author of the *Arukh* did not read *degar*; therefore he did not bring this entry.
+E4: And the proof: in the entry *ipuma* he brought this saying: "It saw a weasel (Kohut deletes: *ḥulsha*; read *ḥushla*) from the beam and fell from the roof to the ground."
+
+======== u2  (3 H, 3 E)
+H1: <<דָּגִית>> בר"ג דהמוכר את הספינה ‹ב"ב ע"ג.› דגית היינו ביצית וכבר פירשנו בע' בצית.
+H2: ובכלי גמא על פני מים ‹ישעי' י"ח, ב'› תרגומו בדגונים על אפי מיא.
+H3: ואחריתכן בסירות דוגה ‹עמוס ד', ב'› תרגומו ובנתכון בדגונית ציידין.
+
+E1: *Dagit*: At the beginning of the Gemara of *Ha-mokher et ha-sefinah* [Bava Batra 73a]: "*Dagit* is the same as *bitzit*"; and I have already explained it in the entry *Batzit*.
+E2: "And in vessels of papyrus on the face of the waters" [Isa 18:2]: its Targum is "in *dagonim* on the face of the waters."
+E3: "And your residue in fishing boats (*sirot dugah*)" [Amos 4:2]: its Targum is "and your daughters in fishermen's boats (*be-dagonit tzayyadin*)."
+
+======== u3  (26 H, 40 E)
+H1: <<דּ>> בפ"ק דב"מ בגמ' זה ישבע ‹ז' סע"א›.
+H2: ובפ' אחרון דב"ב בגמ' מי שנמחק שטר חובו ‹ק"ע.› אמר רב נחמן במקויים כולי עלמא לא פליגי דיחלוקו כי פליגי בשאינו מקויים רבי סבר מודה בשטר שכתבו צריך לקיימו ואי מקיים ליה פליגי ואי לא מקיים ליה לא פליגי, ורבן שמעון בן גמליאל סבר מודה בשטר שכתבו אין צריך לקיימו.
+H3: פי' שטר שיש בו קיום בית דין חשוב כמו טלית ואדוקין בו מלוה ולוה ויחלוקו.
+H4: ושאינו מקויים אם מקיימו המלוה משוי ליה ממונא ויחלוקו דברי רבי קסבר מודה בשטר שכתבו צריך לקיימו והלכה כרבי, רבן שמעון בן גמליאל סבר אע"פ שאין יכול המלוה לקיימו יחלוקו דממונא הוי דמאחר שמודה הלוה בשטר שכתבו אין צריך המלוה לקיימו ולא הלוה צריך שיאמר לו פרעתי ואפי' אומר פרעתי אינו נאמן אחר שהודה ואמר כי זה השטר כתבתיו עלי מקויים, אבל כשכופר איני יודע בזה השטר מעולם אז צריך קיום.
+H5: ובהאשה פ"ב דכתובו' בגמ' העדים שאמרו ‹י"ט.› דאמר רב הונא אמר רב מודה בשטר שכתבו 「צריך」 『וצ"ל אין צריך』 לקיימו.
+H6: ובפ' המוציא יין בגמ' נייר ‹שבת ע"ח סע"ב› והכא במודה בשטר שכתבו צריך לקיימו קא מפלגי.
+H7: ובפ' איזה נשך בגמ' מלוה ישראל מעותיו ‹ב"מ ע"ב סע"א ורע"ב› אמר רב יוסי מודה בשטר שכתבו אין צריך לקיימו וגובה מנכסים משועבדים.
+H8: פי' לוה שמודה בשטר שכתבו אין צריך המלוה לקיימו אע"פ שטוען הלוה פרעתי אינו נאמן וגובה המלוה אפי' מנכסים משועבדים דהוא מודה דשטרא מעליא הוא ובדין נכתב, וזה שטוען פרעתי אינו פוסל את השטר ונמצא בטוען טענה אחרת ועליו להביא ראיה היאך פרעו.
+H9: בזמן ששליח ציבור אומר מודים העם אומ' מודים אנחנו לך וכו' בסוט' בפ' אלו נאמרין בגמ' ברכת כהנים ‹סוט' מ'.›.
+H10: פי' רב משה ראש ישיבה בן מרנא יעקב משמע דקא מודן ציבורא על שליח ציבור אינון סמוכין ומאי על שאנו מודים לך על הודאה דקאמר שליח ציבור וקא ענו אינון אמן.
+H11: בספ"ק דברכו' ירושלמי ‹דף ג' סע"ג› הכל שוחחין עם שליח צבור במודים ומלחשין ואומרין.
+H12: ויש שם ענינים הרבה.
+H13: כל כהן שאינו מודה בעבודה בפ' הזרוע והלחיים בגמ' השוחט לכהן ‹חולי' קל"ב: מנחות י"ח: ובשנוים עיי' בתוספ' דמאי פ"ב›.
+H14: פי' כהן המתנשא ליגע בחלבין ובדם ולהצית האליתא וכיוצא בהן, הא מודה אע"פ שאינו בקי הואיל ומודה ומשמש כמו שכתב יש לו חלק בהן.
+H15: יוחנן כהן גדול העביר הודאת המעשר בסוף מסכת מעש' שני ‹משני אחרונה›.
+H16: ובפ' השוכר את הפועלין בגמ' ואלו אוכלין ‹ב"מ ע'.› והא תנן בפ' אחרון דסוט' ‹שם› יוחנן כהן גדול העביר הודאת מעשר.
+H17: ובגמ' ‹סוטי שם› תניא אף הוא בטל את 「הודאי」 『צ"ל הוידוי』 וגזר על הדמאי.
+H18: ומסקנא ‹סוט' מ"ח.› תרתי תיקן ביטל וידוי דחברים וגזר על הדמאי דעמי הארץ.
+H19: פי' ביטל וידוי דחברים שהיו מתודים במנחה ביו"ט ואומר' בערתי הקדש מן הבית וג' ‹דברי' כ"ו, י"ג› כמו שהוא מפורש במשנה בסוף מעשר שני ‹פ"ה משנה יו"ד›.
+H20: ולמה ביטלו דרחמנא אמ' תנו מעשר ראשון ללוי והן היו נותנין לכהן ואם תאמר ניוודו אשאר מעשרות..
+H21: כל בית שאין מתודין על מעשר ראשון שוב אין מתודין על שאר מעשרות לפיכך ביטל הוידוי.
+H22: וגזר על הדמאי: פי' דמאי אחד ממאה שיתן החבר לכהן לפי ששלח בכל גבול ישראל וראה שלא היו עמי הארץ מפרישין אלא תרומה גדולה בלבד משום דכתיב בה מיתה שנאמ' ‹ויקר' כ"ב, ט'› ומתו בו כי יחללוהו, ועוד הוא דבר מועט שמק' סאין היו נותנין ב' ולפיכך נקרא תרומה תרי ממאה וגזר על חבר הלוקח תרומה מעם הארץ שיפריש ממנה תרומת מעשר ויתננה לכהן. וכמה היא תרומת מעשר אחד מק' דמאן דאית ליה ק' סאין חייב למיתן מנייהו י' סאין ללוי ולוי מפריש מאותן י' א' ויהיב לכהן וזה קרוי תרומת מעשר דכתיב בסוף ויקח קרח ‹במדב' י"ח, כ"ו ועיי' עוד ע' טבלא› ואל הלוים תדבר ואמרת אליהם כי תקחו מאת בני ישראל את המעשר אשר נתתי לכם מאתם בנחלתכם והרמתם ממנו תרומת ה' מעשר מן המעשר, אמר להם בני בואו ואומר לכם כשם שתרומה גדולה יש בה עון מיתה כך תרומת מעשר יש בה עון מיתה דכתיב שם בפ' ויקח קרח ‹שם פסוק ל"ב› ואת קדשי בני ישראל לא תחללו ולא תמותו.
+H23: לכך הפרישוה ותנוה לכהן מעשר שני העלוהו ואכלוהו בירושלים שאין לכם הפסד בו מעשר ראשון ומעשר עני שהוא בלאו המוציא מחברו עליו הראיה ואי מייתי ראיה הלויים והעניים שלא הפרישם עם הארץ ליתנו להו ואי לא לא.
+H24: מודין איתמר פי' בע' ט'.
+H25: אין מעשרין את הודאי בפ' במה מדליקין ‹שבת ל"ד.›, פי' ספק חשיכה ספק אינו חשיכה זהו בין השמשות ואסור לעשות מלאכה מדרבנן וטבל ודאי אסור לתקנו שהיא מלאכה גמורה תיקון הטבל, אבל דמאי שהוא ספק מותר לתקן כיון דספק מלאכה היא ובין השמשות אסור מדרבנן כולי האי לא גזרינן.
+H26: (א"ב אין זה עיקר ערך ודאי, כי עקרו ידה אם הוא מלשון הודאה או עקרו ודאי אם היא מלה נכרית).
+
+E1: *Dad*: In the first chapter of Bava Metzia, in the Gemara on "this one shall swear" [Bava Metzia 7a].
+E2: And in the last chapter of Bava Batra, in the Gemara on "one whose bond of debt was erased" [Bava Batra 170a]: "Rav Naḥman said: In [a bond] that is confirmed, all agree that they divide.
+E3: Where they disagree is in [a bond] that is not confirmed.
+E4: Rabbi holds: One who admits (*modeh*) a document that he wrote must confirm it; and if he confirms it, they disagree, and if he does not confirm it, they do not disagree.
+E5: And Rabban Shimon ben Gamliel holds: One who admits a document that he wrote need not confirm it."
+E6: Explanation: a document that has the confirmation of a court is regarded like a cloak, and lender and borrower hold on to it, and they divide.
+E7: And [a document] that is not confirmed: if the lender confirms it, he makes it money, and they divide, according to the words of Rabbi, for he holds that one who admits a document that he wrote must confirm it; and the law is according to Rabbi.
+E8: Rabban Shimon ben Gamliel holds: even though the lender cannot confirm it, they divide, for it is money; for since the borrower admits the document that he wrote, the lender need not confirm it; nor does the borrower need to say to him "I have paid"; and even if he says "I have paid," he is not believed, after he admitted and said, "This document I wrote against myself," it is confirmed.
+E9: But when he denies, "I have never known this document," then it needs confirmation.
+E10: And in *Ha-ishah*, the second chapter of Ketubot, in the Gemara on "the witnesses who said" [Ketubot 19a]: "For Rav Huna said in the name of Rav: One who admits a document that he wrote (Kohut deletes: must; and read: need not) confirm it."
+E11: And in chapter *Ha-motzi yayin*, in the Gemara on "paper" [Shabbat 78b]: "And here they disagree about one who admits a document that he wrote, [whether] he must confirm it."
+E12: And in chapter *Eizehu neshekh*, in the Gemara on "an Israelite may lend his money" [Bava Metzia 72a–b]: "Rav Yosei ⚠1 said: One who admits a document that he wrote need not confirm it, and [the lender] collects from mortgaged property."
+E13: Explanation: a borrower who admits a document that he wrote: the lender need not confirm it; even though the borrower claims "I have paid," he is not believed, and the lender collects even from mortgaged property; for he admits that it is a valid document and was written lawfully, and this one who claims "I have paid" does not invalidate the document, and he is found to be one who makes another claim, and it is on him to bring proof how he paid it.
+E14: "When the prayer leader says *modim*, the people say: 'We give thanks (*modim*) to You'" etc., in Sotah, in chapter *Elu ne'emarin*, in the Gemara on "the priestly blessing" [Sotah 40a].
+E15: Rav Moshe, head of the academy, son of Maran Ya'akov, explained: This implies that the congregation, who give thanks, rely on the prayer leader; and what is "for that we give thanks to You"?
+E16: For the thanksgiving that the prayer leader said, and they answer amen.
+E17: At the end of the first chapter of Berakhot, in the Yerushalmi [Yerushalmi Berakhot 1:5]: "All bow with the prayer leader at *modim*, and whisper and say."
+E18: And there are many matters there.
+E19: "Any priest who does not acknowledge (*modeh*) the service," in chapter *Ha-zero'a ve-ha-leḥayayim*, in the Gemara on "one who slaughters for a priest" [Chullin 132b; Menachot 18b; for the variants see Tosefta Demai, chapter 2].
+E20: Explanation: a priest who holds himself too high to touch the fats and the blood and to set fire to the fat-tail and the like; but [if] he acknowledges, even though he is not expert, since he acknowledges and serves, as it is written, he has a share in them.
+E21: "Yoḥanan the high priest abolished the declaration (*hoda'at*) of the tithe," at the end of Tractate Ma'aser Sheni [Mishnah Ma'aser Sheni 5:15].
+E22: And in chapter *Ha-sokher et ha-po'alim*, in the Gemara on "and these may eat" [Bava Metzia 90a; Kohut: 70a]: "But we have learned" in the last chapter of Sotah [Mishnah Sotah 9:10]: "Yoḥanan the high priest abolished the declaration of the tithe."
+E23: And in the Gemara [Sotah 48a] a baraita teaches: "He also abolished (Kohut deletes: *ha-vadai*; read: *ha-viddui*, the confession) and decreed concerning *demai*."
+E24: And the conclusion [Sotah 48a]: "He enacted two things: he abolished the confession of the *ḥaverim* and decreed concerning the *demai* of the common people."
+E25: Explanation: he abolished the confession of the *ḥaverim*, who used to confess at the afternoon offering on the festival and say, "I have removed the holy things from the house," etc. [Deut 26:13], as it is explained in the Mishnah at the end of Ma'aser Sheni [Mishnah Ma'aser Sheni 5:10].
+E26: And why did he abolish it?
+E27: For the Merciful One said: Give the first tithe to the Levite, and they used to give it to the priest.
+E28: And if you say: let them confess over the other tithes, any house that does not confess over the first tithe no longer confesses over the other tithes; therefore he abolished the confession.
+E29: "And decreed concerning *demai*": explanation: *demai* [is] one in a hundred, which the *ḥaver* should give to the priest; because he sent through all the territory of Israel and saw that the common people set aside only the great heave-offering alone, because death is written concerning it, as it is said: "And they die by it, if they profane it" [Lev 22:9]; and moreover it is a small thing, for out of a hundred *se'ah* they used to give two; and therefore it is called heave-offering, "two from a hundred."
+E30: And he decreed that a *ḥaver* who takes heave-offering from a common person should set aside from it the heave-offering of the tithe and give it to the priest.
+E31: And how much is the heave-offering of the tithe?
+E32: One in a hundred; for one who has a hundred *se'ah* must give from them ten *se'ah* to the Levite, and the Levite sets aside from those ten one and gives it to the priest; and this is called the heave-offering of the tithe, as it is written at the end of [the portion] *Va-yikkaḥ Koraḥ* [Num 18:26; and see also the entry *Tavla*]: "And you shall speak to the Levites and say to them: When you take from the children of Israel the tithe that I have given you from them as your inheritance, you shall set aside from it a heave-offering of the Lord, a tithe of the tithe."
+E33: He said to them: My sons, come and I will tell you: just as the great heave-offering carries the sin of death, so the heave-offering of the tithe carries the sin of death, as it is written there, in the portion *Va-yikkaḥ Koraḥ* [Num 18:32]: "And you shall not profane the holy things of the children of Israel, and you shall not die."
+E34: Therefore set it aside and give it to the priest.
+E35: The second tithe: bring it up and eat it in Jerusalem, for you have no loss in it.
+E36: The first tithe and the poor man's tithe, which are [under] a prohibition: the one who takes from his fellow bears the burden of proof; and if the Levites and the poor bring proof that the common person did not set them aside, he gives them to them, and if not, not.
+E37: "*Modin* was said": I have explained it in the entry *Tet* [Kohut: Nathan has Berakhot 33b in view].
+E38: "One does not tithe the certain (*ha-vadai*)," in chapter *Ba-meh madlikin* [Shabbat 34a].
+E39: Explanation: doubtful darkness, doubtful not darkness: this is twilight; and it is forbidden by rabbinic law to do work [then]; and certainly untithed produce may not be put in order, for it is full work, the putting in order of untithed produce; but *demai*, which is doubtful, may be put in order, since it is doubtful work, and twilight is forbidden by rabbinic law; so far we did not decree.
+E40: (Benjamin [Mussafia] adds: This is not the proper entry for *vadai*, for its root is *yadah*, whether it is from the language of admission (*hoda'ah*), or its root is *vadai*, if it is a foreign word.)
+
+======== u4  (4 H, 5 E)
+H1: <<דַּד>> בפ' מפנין ‹שבת קכ"ח:› ומדדין עגלים וסייחים האשה מדדה את בנה.
+H2: ובפסחי' בפ' מקום שנהגו ‹פסחי' נ"ה:› ותרנגולת שברחה מדדין.
+H3: ובפ' אלו מציאות בגמ' מצא אחר הגפה ‹ב"מ כ"ה:› אמר רב עוקבא בר חמא במִידַּדִּין אי במידדין ניחוש דילמא מעלמא אתו.
+H4: פי' מהלכין מעט מעט כדכתיב ‹תהלי' מ"ב, ה'› אֶדַּדֵּם עד בית אלהים.
+
+E1: *Dad*: In chapter *Mefannin* [Shabbat 128b]: "And one may lead (*medaddin*) calves and foals; a woman may lead her son."
+E2: And in Pesaḥim, in chapter *Makom she-nahagu* [Pesachim 55b; the words are in Shabbat 128b]: "And a hen that ran away, one may lead [it]."
+E3: And in chapter *Elu metzi'ot*, in the Gemara on "he found [young birds] behind the fence" [Bava Metzia 25b]: "Rav Ukba bar Ḥama said: In [birds] that hop (*be-midaddin*).
+E4: If they hop, let us be concerned that perhaps they came from elsewhere."
+E5: Explanation: they walk little by little, as it is written [Ps 42:5]: "I walked slowly with them (*eddaddem*) to the house of God."
+
+======== u5  (2 H, 2 E)
+H1: <<דַּד>> בן קטין עשה י"ב דד לכיור בפ' אמר להן הממונה ‹יומ' ל"ז. ושם כ"ה: זבחי' כ'.›.
+H2: פי' כמין דדי אשה שמשם יוצאין המים ורוחצים ידיהם.
+
+E1: *Dad*: "Ben Katin made twelve spouts (*dad*) for the laver," in chapter *Amar lahem ha-memunneh* [Yoma 37a; and there 25b; Zevachim 20a].
+E2: Explanation: like a woman's breasts, from which the water comes out, and they wash their hands.
+
+======== u6  (5 H, 5 E)
+H1: <<דָּד>> בר"ג דפ' בא לו כהן גדול ‹יומ' ס"ט:›, ובפ' ארבע מיתות בגמ' הנודר בשמו ‹סנהדר' ס"ד.› שדיוה בדודא וכסיוה באברא דאברא שאיב קליה.
+H2: ובפ' איזהו נשך בגמ' דמפרין ‹ב"מ ע'.› ההוא דודא דבי מר עוקבא.
+H3: ובס"ג דע"ז ‹ע"ו סע"א ורע"ב› רב עוקבא זבן דודא מגוי עבד לה גדנפא דלישא ומליה מיא.
+H4: ובפ' תינוקת שלא הגיע זמנה בגמ' ראתה ועודה בבית אביה ‹נדה ס"ח רע"א› א"ל עבדי חסרת דּוּדַּי חסרת.
+H5: תרג' על סיר הבשר ‹שמות ט"ז, ג'› על דודי בישרא.
+
+E1: *Dad*: At the beginning of the Gemara of the chapter *Ba lo kohen gadol* [Yoma 69b], and in chapter *Arba mitot*, in the Gemara on "one who vows by its name" [Sanhedrin 64a]: "They threw it into a pot (*dudda*) and covered it with lead, for lead absorbs the sound."
+E2: And in chapter *Eizehu neshekh*, in the Gemara of *de-mafrin* ⚠2 [Bava Metzia 70a]: "That pot that belonged to the house of Mar Ukba."
+E3: And at the end of the Gemara of Avodah Zarah [Avodah Zarah 76a]: "Rav Ukba bought a pot from a gentile; he made for it a rim of dough and filled it with water." ⚠3 And in chapter *Tinoket she-lo higgi'a zemannah*, in the Gemara on "she saw [blood] while still in her father's house" [Niddah 68a]: "He said to her: Have you lacked my slaves?
+E4: Have you lacked my pots?"
+E5: The Targum of "by the fleshpot" [Exod 16:3]: "by the pots (*dudei*) of meat."
+
+======== u7  (2 H, 3 E)
+H1: ☞ <<דִּד>> ותרג' ועבד חפשי מאדוניו ‹איוב ג', י"ט› מן קירים דידיה, ובלש' גמרא דידי דילי, דידך דילך, דידיה דיליה.
+H2: זו מלה מורכבת מן די פירושו אשר ומן דא פי' זה כלומ' אשר זה לי אשר זה לך.
+
+E1: (Mussafia's entry) *Did*: And the Targum of "and the slave is free from his master" [Job 3:19]: "from his own (*dideih*) lord."
+E2: And in the language of the Gemara: *didi*, *dili* (mine); *didakh*, *dilakh* (yours); *dideih*, *dileih* (his).
+E3: This is a compound word, from *di*, whose meaning is "which," and from *da*, whose meaning is "this"; that is to say, "which [is] this to me," "which [is] this to you."
+
+======== u8  (6 H, 7 E)
+H1: <<דּדב>> בפ' כיצד מברכין בגמ' הביאו לו מליח ‹ברכו' מ"ד.› ר' אבהו אכיל עד דהוה יתיב דדבא אאפותיה ושריק.
+H2: ובפ' המגרש את אשתו בגמ' כתב בכתב ידו ‹גיטי' פ"ו:› מאי קרצית אמר אביי דדבתא דביני כיפי.
+H3: בפ' אלו טרפות בגמ' נשתברו רגליה ‹חולין נ"ח רע"ב› אמר רב לית בקתא בת יומא ולית דדבא בת שתא.
+H4: פי' זבוב כדאמרינן בתחילת ערך ד' ישרוק ה' לזבוב ‹ישעי' ז', י"ח›.
+H5: פי' דדבא 『א』אפותיה היה יוצא השמנונית על מצחו וכשיושב הזבוב על מצחו לאכול היה מחליק ונופל מרוב השמנונית.
+H6: פי' דדבתא דביני כיפי זבובים שבין עמרים ואינה פוסלת אם שותה ממי חטאת מפני שמוצצת ואינה מקיאה ולא הוו כמים שאובים.
+
+E1: *Dedav*: In chapter *Keitzad mevarekhin*, in the Gemara on "they brought him salted [food]" [Berakhot 44a]: "Rabbi Abbahu would eat until a fly (*dedava*) sat on his forehead and slipped off."
+E2: And in chapter *Ha-megaresh et ishto*, in the Gemara on "he wrote it in his own handwriting" [Gittin 86b]: "What is *kartzit*?
+E3: Abaye said: The *dedavta* that is between the sheaves."
+E4: In chapter *Elu terefot*, in the Gemara on "its legs were broken" [Chullin 58b]: "Rav said: There is no gnat (*bakta*) a day old, and there is no fly (*dedava*) a year old."
+E5: Explanation: a fly, as we said at the beginning of the entry *D* [Kohut: that is, the third entry *Davav*, where the Targum is quoted]: "The Lord will whistle for the fly" [Isa 7:18].
+E6: Explanation: "*dedava* [Kohut adds: on] his forehead": the fat came out on his forehead, and when the fly sat on his forehead to eat, it slipped and fell because of the abundance of the fat.
+E7: Explanation: "the *dedavta* that is between the sheaves": flies that are among the sheaves; and it does not invalidate [the water] if it drinks from the water of purification, because it sucks and does not spit up, and [the water] does not become like drawn water.
+
+======== u9  (3 H, 3 E)
+H1: <<דִּדְכָאות>> היו עושין ומניפין בסודרין ‹יומ' ו', ח' דף ס"ח:›.
+H2: פי' מצבות גדולות היו בונין בדרך מירושלים ועומדין עליהן אנשים ובידם סודרים וכשמגיע שעיר למדבר מניפים בסודרין אחד לחבירו עד שרואין אנשי ירושלים הנפת הסודרין ויודעין שהגיע שעיר למדבר ואז כהן גדול קורא בספר תורה.
+H3: (א"ב פי' בל"י ציונים ורמזים).
+
+E1: *Didkhaot*: "They would make [*didkhaot*] and wave scarves" [Mishnah Yoma 6:8; folio 68b].
+E2: Explanation: they would build large pillars on the road from Jerusalem, and men stood on them with scarves in their hands; and when the goat reached the wilderness, they waved the scarves one to the other, until the people of Jerusalem saw the waving of the scarves and knew that the goat had reached the wilderness; and then the high priest reads in the Torah scroll.
+E3: (Benjamin [Mussafia] adds: Explanation: in Greek, signs and signals.)
+
+======== u10  (3 H, 5 E)
+H1: <<דּדָּנִים>> בב"ר ‹רפל"ז והובא בילק' נח רמז ס"א› ובני יון אלישה ותרשיש כתים ודדנים ‹בראשי' י', ד'› כתוב אחד אומ' דדנים וכתוב אחד אומר ‹ד"ה א', ז'› רודנים ר' סימן אומ' דודנים שהם בני דודיהן של ישראל.
+H2: רודנים שבאין ורודין אותם אמר ר' חנין בשעה שהן נתונין בעליה אינון אמרין להון בני דודיכון ובשעה שהן בירידה באין ורודין אותן.
+H3: ובילמדנו פ' וישמע יתרו משא בערב ביער 「תלינו」 『בערב תלינו』 ארחות דדנים ‹ישעי' כ"א, י"ג› 「לשם」 『ושם』 מפורש.
+
+E1: *Dedanim*: In Genesis Rabbah [Genesis Rabbah 37:1; Kohut: beginning of section 37, and quoted in the Yalkut on Noaḥ, remez 61]: "'And the sons of Yavan: Elishah and Tarshish, Kittim and Dedanim' [Gen 10:4].
+E2: One verse says *Dedanim*, and one verse says [1 Chr 1:7] *Rodanim*.
+E3: Rabbi Simon says: *Dodanim*, for they are the sons of the uncles (*dodeihen*) of Israel; *Rodanim*, for they come and rule (*rodin*) over them.
+E4: Rabbi Ḥanin said: When they [Israel] are on the rise, they say to them: [We are] your uncles' sons; and when they are in decline, they come and rule over them."
+E5: And in the Yelamdenu, on the portion *Va-yishma Yitro* [Tanhuma Yitro 5]: "'The burden in Arabia: in the forest (Kohut deletes: you shall lodge) [Kohut adds: in Arabia you shall lodge], caravans of Dedanim' [Isa 21:13]," and (Kohut deletes: *le-sham*) [Kohut adds: and there] it is explained.
+
+======== u11  (2 H, 2 E)
+H1: ☞ <<דַּדְנִין>> ירו' דר"ה פרק אם אינם מכירין ‹פ"ב דנ"ח.› מהו עצי שמן דדנין.
+H2: פי' תדן 『צ"ל תֵּדָא』 בל"ר מין עץ ממנו נוטף הזפת וכן קוראים ללפידי אש עשוים מן עץ זה או ממין אחר להאיר.
+
+E1: (Mussafia's entry) *Dadnin*: Yerushalmi Rosh Hashanah, chapter *Im einam makkirin* [Yerushalmi Rosh Hashanah 2:2; Kohut: chapter 2, folio 58a]: "What is 'oil trees'?
+E2: *Dadnin*." Explanation: *tedan* (Kohut: read *teda*) in the language of Rome [Latin]: a kind of tree from which pitch drips; and so they call torches of fire made from this wood, or from another kind, for giving light.
+
+======== u12  (7 H, 7 E)
+H1: <<דהא>> בהגדה דהנזיקין ‹גיטי' נ"ז.› לובן ביצה סולד מן האור שכבת זרע דיהא מן האור.
+H2: ובר"ג דשבועו' ‹ו' סע"א› והא תנן בריש נגעים ‹פ"א מ"ב› של שלג עזה של סיד דיהא הימנה.
+H3: ובכל היד פ"ב בנדה ‹י"ט.› שחור כחרת וכו' דיהא מכן טהור.
+H4: ובהאשה פ"ט בנדה ‹ס"ב.› עבר או שדיהא הרי זה כתם.
+H5: פי' דיהא כיהה עינו.
+H6: ובס"ג דהערל ‹יבמות פ':› י"א כל ששכבת זרעו דיהא וי"א כל מי שאין מי רגליו מחמיצין.
+H7: פי' כדגרסינן 「בתינוקת」 『בפ' בנות כותים』 בגמ' דם טהרה ‹נדה ל"ח:› זוב דיהא ודומה ללובן ביצה המוזרת שכבת זרע קשורה ודומה ללובן ביצה שאינה מוזרת.
+
+E1: *Deha*: In the Aggadah of *Ha-nizakin* [Gittin 57a]: "White of an egg shrinks from the fire; semen fades (*deha*) from the fire."
+E2: And at the beginning of the Gemara of Shevu'ot [Shevuot 6a]: "But we have learned at the beginning of Nega'im [Mishnah Negaim 1:2]: 'Of snow is bright; of lime, duller (*deha*) than it.'"
+E3: And in *Kol ha-yad*, the second chapter of Niddah [Niddah 19a]: "Black like ink, etc.; duller than this is pure."
+E4: And in *Ha-ishah*, the ninth chapter of Niddah [Niddah 62a]: "[If] it passed off or faded (*she-deha*), this is a stain."
+E5: Explanation: *deha*, like "his eye grew dim."
+E6: And at the end of the Gemara of *He-arel* [Yevamot 80b]: "Some say: anyone whose semen is thin (*deha*); and some say: anyone whose urine does not ferment."
+E7: Explanation: as we read (Kohut deletes: in [chapter] *Tinoket*; Kohut adds: in chapter *Benot kutim*), in the Gemara on "blood of purity" [Niddah 35b; Kohut: 38b]: "Flux is thin (*deha*) and is like the white of a spoiled egg; semen is cohesive and is like the white of an egg that is not spoiled."
+
+======== u13  (1 H, 1 E)
+H1: ☞ <<דְּהַב>> תרג' שם הזהב ‹בראשי' ב', י"א› תמן דהבא.
+
+E1: (Mussafia's entry) *Dehav*: The Targum of "the gold is there" [Gen 2:11]: "the gold (*dahava*) is there."
+
+======== u14  (1 H, 1 E)
+H1: ☞ <<דְּהַךְ>> תרג' ילעיגו לי ‹תהלי' כ"ב, ח'› ידהכון לי.
+
+E1: (Mussafia's entry) *Dehakh*: The Targum of "they mock me" [Ps 22:8]: "they mock (*yedahakhun*) me."
+
+======== u15  (5 H, 6 E)
+H1: <<דְּהִן>> בפ' כל הנשבעין בגמ' חזרה שבועה ‹שבועו' מ"ז:› קרב לגבי דהינא ואידהן.
+H2: פי' לשמן ורד קורין דוהן ורד וכן בלש' ערבי.
+H3: הדשנה מחלב ‹ישעי' ל"ד ו'› תרג' אידהנת מן תרבא.
+H4: ועפרם מחלב ידשן ‹שם פסוק ז'› תרג' ידהין, וחלב זבחיך לא הרויתני ‹ישעי' מ"ג, כ"ד›.
+H5: ושקוי לעצמותיך ‹משלי ג', ח'› תרג' ודוהנא לגרמיך.
+
+E1: *Dehin*: In chapter *Kol ha-nishba'in*, in the Gemara on "the oath went back" [Shevuot 47b]: "He went near the oil-seller (*dehina*) and was oiled."
+E2: Explanation: oil of roses they call *duhan* of roses, and so in the Arabic language.
+E3: "It is made fat with fat" [Isa 34:6]: the Targum is "it is made fat (*idhanat*) with fat."
+E4: "And their dust shall be made fat with fat" [Isa 34:7]: the Targum is "shall be made fat (*yedhin*)."
+E5: "And with the fat of your sacrifices you have not sated me" [Isa 43:24].
+E6: "And marrow to your bones" [Prov 3:8]: the Targum is "and fatness (*duhana*) to your bones."
+
+======== u16  (3 H, 4 E)
+H1: <<דּו>> בס"ג דפ' במה מדליקין ‹שבת ל"ה.› רבא חזייה לאביי דקא דוי למזרח.
+H2: ובפ"ק דכריתות בסוף הלכה המפטם את השמן ‹כריתו' ו'.› וכי יתביתון קמי רביכון דוו לפומיה דרביכון דכתיב ‹ישעי' ל', כ'› והיו עיניך רואות את מוריך.
+H3: בר"ג דמסכת תמיד ‹כ"ו:› אמר אביי כיון דגבי הדדי הוו קיימי סגי להו בחד שומר דוי להכא ודוי להכא. פי' דוי חזי.
+
+E1: *Du*: At the end of the Gemara of chapter *Ba-meh madlikin* [Shabbat 35a]: "Rava saw Abaye, who was looking (*davei*) to the east."
+E2: And in the first chapter of Keritot, at the end of the halakhah "one who compounds the oil" [Keritot 6a]: "And when you sit before your teacher, look (*davu*) at the mouth of your teacher, as it is written [Isa 30:20]: 'And your eyes shall see your teacher.'"
+E3: At the beginning of the Gemara of Tractate Tamid [Tamid 26b]: "Abaye said: Since they stood next to each other, one guard was enough for them, looking (*davei*) here and looking here."
+E4: Explanation: *davei*, sees.
+
+======== u17  (7 H, 7 E)
+H1: <<דּו>> בחלק בגמ' ר"ע אומר ‹סנהדר' ק':› לא תיעול דויה על לבך דגברין גיברין קטיל דויה הא שלמה נמי אמ' ‹משלי י"ב, כ"ה› דאגה בלב איש ישחנה.
+H2: ובפ' החולץ בגמ' המחזיר גרושתו ‹יבמ' מ"ז.› ישראל בזמן הזה דווים דחופים.
+H3: ובפ' המפלת בגמ' המפלת מין בהמה ‹נדה כ"ג:› כי הוא ראשית אנו ‹דברים כ"א, י"ז› מי שלבו דוה עליו יצא זה שאין לבו דוה עליו.
+H4: ובאבות בפ' רבי אומ' ‹פ"ב מ"ז› מרבה בשר מרבה רימה מרבה נכסים מרבה דוון.
+H5: (א"ב דאבה כתיב). ובפ' אלו טרפות 『בגמ'』 נפלה מן הגג ‹חולי' נ"א: ועיי"ע צמר ה'› אע"ג דמדוו וקיימי.
+H6: פי' תרג' יגון ‹בראשי' מ"ב ל"ח; תהילי' ל"א י"א› דוונא.
+H7: כגון 『וכל』 לבב דוי ‹ישעי' א', ה'›.
+
+E1: *Du*: In *Ḥelek*, in the Gemara: "Rabbi Akiva says" [Sanhedrin 100b]: "Do not let sorrow (*devayah*) enter your heart, for sorrow has killed mighty men.
+E2: But Solomon too said [Prov 12:25]: 'Care in the heart of a man bows it down.'"
+E3: And in chapter *Ha-ḥoletz*, in the Gemara on "one who takes back his divorced wife" [Yevamot 47a]: "Israel at this time are afflicted (*devuyim*) and oppressed."
+E4: And in chapter *Ha-mappelet*, in the Gemara on "one who miscarries a kind of beast" [Niddah 23b]: "'For he is the first of his strength' [Deut 21:17]: one whose heart is sick (*daveh*) over him; this excludes one whose heart is not sick over him."
+E5: And in Avot, in chapter *Rabbi omer* [Mishnah Pirkei Avot 2:7]: "The more flesh, the more worms; the more possessions, the more sorrow (*devan*)."
+E6: (Benjamin [Mussafia] adds: *de'avah* is written.) ⚠4 And in chapter *Elu terefot*, [Kohut adds: in the Gemara on] "it fell from the roof" [Chullin 51a; Kohut: 51b; and see the entry *Tzemer* 5]: "Even though they are in pain (*midavu*) and stand."
+E7: Explanation: the Targum of "grief" [Gen 42:38; Ps 31:11] is *davona*; as [Kohut adds: and every] "heart is faint (*davai*)" [Isa 1:5].
+
+======== u18  (3 H, 3 E)
+H1: <<דָּוִד>> מלך ישראל חי וקים בגמ' דפרק אם אינן מכירין ‹ר"ה כ"ה.› פי' מלכות בית דוד נמשלה לירח שנאמ' ‹תהלי' פ"ט, ל"ח› כירח יכון עולם כלומ' נתקיימה ראיית הלבנה בעולם.
+H2: דוד העמיד תרי"ג מצוות על י"א.
+H3: בס"ג דאלו הן הלוקין.
+
+E1: *David*: "David, king of Israel, lives and endures," in the Gemara of the chapter *Im einan makkirin* [Rosh Hashanah 25a].
+E2: Explanation: the kingdom of the house of David is compared to the moon, as it is said [Ps 89:38]: "Like the moon it shall be established forever"; that is to say, the sighting of the new moon has been established in the world.
+E3: "David set the six hundred and thirteen commandments upon eleven," at the end of the Gemara of *Elu hen ha-lokin* [Makkot 24a].
+
+======== u19  (1 H, 2 E)
+H1: <<דָּוָה>> בר"ג דפ' יוצא דופן ‹נדה מ"א: וכן מכות י"ד:› מנין שאין האשה טמאה עד שיצא מדוה דרך ערותה שנאמ' ‹ויקר' כ', י"ח› ואיש אשר ישכב את אשה דוה.
+
+E1: *Davah*: At the beginning of the Gemara of chapter *Yotze dofen* [Niddah 41b; and so Makkot 14b]: "From where [do we learn] that a woman is not unclean until her flow (*madveh*) comes out by way of her nakedness?
+E2: As it is said [Lev 20:18]: 'And a man who lies with a woman in her sickness (*davah*).'"
+
+======== u20  (4 H, 6 E)
+H1: <<דּוֹל>> בפ' השותפין בגמ' כופין אותו לבנות לעיר וכו' ‹ב"ב ח'.› ודילמא לא מדויל אי מדויל מדויל ואי לא מדויל מהדרינן ליה ניהלייהו 『פי' אי מדויל』 זכות להן וזכין אדם שלא בפניו.
+H2: 『פי' ואי לא מדויל』 וחוב הוא להן ואין חבין לו לאדם שלא בפניו דקטנים נינהו וכשלא בפניו דמי.
+H3: ובגמ' ולא את השדה ‹ב"ב י"ב:› זמנין דהאי מדויל והאי לא מדויל.
+H4: פי' מזה דולין ומזה אין דולין מים שמתיבש.
+
+E1: *Dol*: In chapter *Ha-shutafin*, in the Gemara on "they compel him to build [a wall] for the city," etc. [Bava Batra 8a]: "But perhaps it will not be drawn (*medavil*)?
+E2: If it is drawn, it is drawn; and if it is not drawn, we return it to them."
+E3: [Kohut adds: Explanation: if it is drawn,] it is a benefit for them, and one may act for the benefit of a person in his absence.
+E4: [Kohut adds: Explanation: and if it is not drawn,] it is a liability for them, and one may not act to the detriment of a person in his absence; for they are minors, and [acting for] minors is like [acting] in their absence.
+E5: And in the Gemara on "nor the field" [Bava Batra 12b]: "Sometimes this one is watered by drawing (*medavil*) and that one is not watered by drawing."
+E6: Explanation: from this one they draw water, and from that one they do not draw, [for its] water has dried up.
+
+======== u21  (2 H, 2 E)
+H1: <<דַּוְלָא>> א"ר נחמן בדלי יומי ‹ב"ב י"ב.›.
+H2: פי' שמשקין אותה בדלי בענן לכל אחד ארץ שדולין לה יום אחד כרב נחמן. (א"ב תרג' כמר מדלי ‹ישעי' מ', ט"ו› כטיפא מדוול).
+
+E1: *Davla*: "Rav Naḥman said: buckets of a day" [Bava Batra 12a].
+E2: Explanation: that they water it with a bucket, in turn, for each one, a plot of ground that they draw for it one day, according to Rav Naḥman. ⚠5 (Benjamin [Mussafia] adds: The Targum of "as a drop from a bucket" [Isa 40:15]: "like a drop of a bucket (*madval*).")

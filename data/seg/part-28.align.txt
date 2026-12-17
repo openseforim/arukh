@@ -1,0 +1,15 @@
+# Part 28: the letter Dalet, first part (leaves 834-844). Rows left as one paragraph: u1, u3, u4, u9, u13, u16.
+u2: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u5: H1=E1 | H2=E2 | H3=E3
+u6: H1=E1 | H2-3=E2-5
+u7: H1=E1 | H2=E2 | H3=E3
+u8: H1=E1 | H2=E2-7
+u10: H1=E1 | H2=E2-3
+u11: H1=E1 | H2=E2
+u12: H1=E1 | H2=E2 | H3-4=E3
+u14: H1=E1-2 | H2=E3 | H3-6=E4
+u15: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5
+u17: H1=E1 | H2=E2-4
+u18: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7-10
+u19: H1=E1 | H2=E2
+u20: H1=E1 | H2=E2-3 | H3=E4 | H4=E5-8 | H5=E9 | H6=E10 | H7=E11 | H8=E12-17 | H9=E18 | H10=E19 | H11=E20 | H12=E21 | H13=E22-23 | H14=E24-25 | H15=E26 | H16=E27 | H17=E28 | H18=E29 | H19=E30 | H20-21=E31-33 | H22=E34-36 | H23=E37-38 | H24=E39 | H25=E40-43 | H26=E44-45 | H27-28=E46-48 | H29=E49-50 | H30=E51 | H31=E52 | H32=E53

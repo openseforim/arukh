@@ -25,7 +25,7 @@ VOLUMES = [
     # ו and ז, checked. The PDF lacks pp. 313-320 (leaves 1146-1153): these are read from the archive.org images
     # (<scans>/img/leaf_NNNN.jpg). After the gap the PDF page index is 8 lower. The PDF also has ד, ה and ח: not
     # checked there. ח = pp. 328-523 (leaves 1161-1356): the page numbers were checked on every tenth page, 16-Dec-2026.
-    {"vol": 3, "pdf": 51750, "leaves": (1084, 1145), "index_offset": 831, "page_offset": 833},
+    {"vol": 3, "pdf": 51750, "leaves": (831, 1145), "index_offset": 831, "page_offset": 833},
     {"vol": 3, "pdf": 51750, "leaves": (1154, 1357), "index_offset": 839, "page_offset": 833},
 ]
 
@@ -57,9 +57,11 @@ PARTS = {
     15: ("ח", 3, 1221), 16: ("ח", 3, 1231), 17: ("ח", 3, 1241), 18: ("ח", 3, 1251), 19: ("ח", 3, 1261), 20: ("ח", 3, 1271),
     21: ("ח", 3, 1281), 22: ("ח", 3, 1291),
     23: ("ח", 3, 1301), 24: ("ח", 3, 1313), 25: ("ח", 3, 1324), 26: ("ח", 3, 1335), 27: ("ח", 3, 1346),
+    # ד = pp. 1-169 of vol. 3 (leaves 834-1002), 306 entries in Sefaria's list
+    28: ("ד", 3, 834), 29: ("ד", 3, 844), 30: ("ד", 3, 854), 31: ("ד", 3, 864), 32: ("ד", 3, 874),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
-PARTIAL = {}
+PARTIAL = {"ד": "to p. 50 of vol. 3"}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
