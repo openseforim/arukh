@@ -30,7 +30,7 @@ from oskit import cite, oslib, talmud_seg  # noqa: E402  (the shared build kit, 
 
 DOCS = ROOT / "docs"
 e = html.escape
-TOK = re.compile(r"\{page:(l\d{4})\}")
+TOK = re.compile(r"\{page:(l\d{3,4})\}")     # the leaves of ד have three digits (834…): \d{4} left the marks in the text
 PARTS = C.PARTS
 PRINTED = json.loads((ROOT / "data" / "pages.json").read_text(encoding="utf-8")) if (ROOT / "data" / "pages.json").exists() else {}
 HEAD = oslib.HEAD_OWN_CSS
@@ -206,13 +206,16 @@ def part_page(num):
         if i in sef_map:
             ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
             badge = (f'<a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
-                     f' title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a> ')
-            # at the start of the entry (owner, 16-Dec-2026). In a sentence row the reader rebuilds the row from the
-            # pieces: the badge goes inside the first piece
-            k = en_html.index(">") + 1 if sg else 0
-            en_html = en_html[:k] + badge + en_html[k:]
+                     f' lang="en" dir="ltr" title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a> ')
+            # at the start of the entry (owner, 16-Dec-2026), and before the Hebrew, not the English: Sefaria has only
+            # the Hebrew (owner, 17-Dec-2026). In a sentence row the reader rebuilds the row from the pieces: the
+            # badge goes inside the first piece
+            k = he_html.index(">") + 1 if sg else 0
+            he_html = he_html[:k] + badge + he_html[k:]
         rows.append(f'{anchor}<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
+    if any("{page:" in r for r in rows):      # a mark that the pattern did not read would show as text
+        sys.exit(f"part {num}: a page mark was left in the text (see TOK)")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {cite.link(oslib.italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
     pages = [page_label(f"l{x}") for x in leaves]

@@ -7,6 +7,7 @@
 .he .kadd { color: #3d6b4a; }
 .anc { position: relative; top: -4rem; display: block; height: 0; }
 .sef-entry { font-size: 0.75em; color: #888; margin-right: 0.4em; text-decoration: none; border: 1px solid #ccc; border-radius: 3px; padding: 0 0.3em; }
+.he .sef-entry { margin-right: 0; margin-left: 0.4em; font-family: var(--os-sans, system-ui, sans-serif); font-size: 0.6em; vertical-align: 0.15em; }
 .sef-entry:hover { color: #444; border-color: #888; }
 ul.entries { columns: 3 12rem; padding-left: 1.2rem; }
 .letter-parts { font-size: 0.9em; color: #666; margin: 0.4rem 0; }
