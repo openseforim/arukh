@@ -104,3 +104,22 @@ A doubt about the group of an item is said in its line.
 **D. Fetched since:** *Hafla'ah she-ba-Arakhin* on the *Arukh*, *Maḥberet Menaḥem*, *Otsar La'azei Rashi*, *Midrash
 Aggadah*, *Sekhel Tov*, *Seder Olam Rabbah*, Rashbam, Ri Migash (`fetch_sefaria_texts.py arukh-het`). The list of all
 Hebrew texts of Sefaria's export: `corpora\sefaria\export_index.txt`.
+
+
+## Targum Neofiti: parallels to Nathan's "Targum Yerushalmi" (17-Dec-2026)
+
+An outside reviewer (GPT) pointed to the text of Codex Neofiti 1 in the Comprehensive Aramaic Lexicon
+(`https://cal.huc.edu/showsubtexts.php?cset=H&subtext=54001`; the whole Pentateuch, with the marginal readings marked
+`/…#2#/`). The three places were read there on 17-Dec-2026. They are **parallels**: they do not change Kohut's text,
+and they do not prove which Targum Nathan had.
+
+| Entry | Verse | Nathan (Kohut) | Neofiti (the Lexicon's text) | Kind |
+|---|---|---|---|---|
+| חגר (part 10) | Exod 6:12 | חגר ממלל | "ואנה חגר ממלל", margin: קשי | exact; the margin has Pseudo-Jonathan's word |
+| חגר (part 10) | Exod 6:30 | חגר ממלל | "אנה חגר ממלל", margin: קשי | exact |
+| זק (part 7) | Gen 21:14 | זיקין דמיא | "וזיק דמיין", margin: "וקרבה דמים"; 21:15 "מן זיקא", margin: קרבתיה | close (singular; the same word) |
+| זק (part 7) | Exod 15:8 | זיקא (for נד) | "היך זיקיא", margin: כזקיי' | close (plural) |
+
+So group A's item "a full Palestinian Targum (Neofiti)" has a source that can be read page by page. Not yet looked
+up there: the other readings of question group E (`EXTERNAL-REVIEW-QUESTIONS.md`: E1, E3–E5, E7–E11). The site
+states no terms for copying, so we read and cite single verses and do not copy the text.

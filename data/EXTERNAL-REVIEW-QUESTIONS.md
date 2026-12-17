@@ -107,11 +107,11 @@ marginal glosses, the Genizah fragments of the Palestinian Targum (Klein) and th
 | # | Entry | Verse | Nathan's form | What the texts on disk have |
 |---|---|---|---|---|
 | E1 | 3.14 זהר | Gen 37:9; Deut 17:3 | שימשא וזיהרא | סיהרא |
-| E2 | 7.8 זק | Gen 21:14 | זיקין דמיא | קרווא דמיא |
+| E2 | 7.8 זק | Gen 21:14 | זיקין דמיא | קרווא דמיא  **[close parallel:** Neofiti "וזיק דמיין"; Exod 15:8 "היך זיקיא"**]** |
 | E3 | 8.5 זרז | Exod 12:33 | למזרזא | לשלחותהון |
 | E4 | 9.5 חב | Lev 20:20 | חביבאה | אחבוי |
 | E5 | 10.5 חברבר | Gen 19:11 | מחו בחברברי | בחדברה; בחוודרוריא |
-| E6 | 10.15 חגר | Exod 6:12, 6:30 | חגר ממלל | קשי ממלל |
+| E6 | 10.15 חגר | Exod 6:12, 6:30 | חגר ממלל | קשי ממלל  **[settled:** Neofiti has חגר ממלל at both verses, margin קשי; read in the Aramaic Lexicon, 17-Dec-2026**]** |
 | E7 | 10.18 חד | Lev 19:26 | חדודי עיינין | אחודי עיינין |
 | E8 | 11.25 חז | Lev 21:20 | חזוייה חשיך | דחסר כולייא |
 | E9 | 12.11 חט | Num 31:50; Gen 33:13 | מפרנקיתא ומחטיתא; מתחטיין | חטייתא מפרנקתא; חטין |
