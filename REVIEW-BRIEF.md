@@ -74,3 +74,14 @@ call): Sefaria's own text of the *Arukh* and Berlin's notes on it are not eviden
 after your files are written, `py -3.13 -I scripts\overlap.py NN` lists the runs of 7 words or more that an entry
 shares with Rabbenu Ḥananel, Rabbenu Gershom, Rashi or the Rif and that are not in the Talmud text; read each run
 beside the commentary and report it.
+
+**Two checks to run FIRST (since 17-Dec-2026), where the pages have our OCR (the letters ד and ה):**
+- `py -3.13 -I scripts\check_ocr.py words NN` lists the words where the part has Sefaria's word and the page, by
+  the OCR, has another: the mark of a text typed from Sefaria. Look at each of these places on a close crop before
+  anything else. Many are only faults of the OCR; some are real.
+- `py -3.13 -I scripts\check_ocr.py coverage <letter>` says if an entry of Sefaria's list has no row and is not in
+  the reader, and on which leaf it most likely stands. An entry "to look at on the scan" in or beside your part:
+  look, and add it if it is Nathan's or Mussafia's.
+- If the maker left `data\work\refs-NN.tsv`, run it (`corpus_find.py --batch … --not "Sefer HeArukh"`) and look by
+  hand only at the lines that are not "at the cited place". The list of the texts on disk is `CORPORA.md`.
+These checks point at places; they do not replace the word-by-word reading of every row.
