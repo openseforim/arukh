@@ -273,3 +273,37 @@ million tokens (about 420,000 each, twice the first run: they read every word on
 - **The table of shared runs** for all parts is `data/sources/overlap.csv` (`scripts/overlap.py`): 42 entries of ו–ח
   share a run of 7 or more words with Rabbenu Ḥananel. **Questions that need research outside the scan:**
   `data/EXTERNAL-REVIEW-QUESTIONS.md`.
+
+
+# Parts 23–27 (the letter ח, last run), 17-Dec-2026: the letter is complete
+
+Leaves 1301–1356 (pp. 468–523), 131 entries (Sefaria 303–432) and Nathan's closing rhyme of the letter. Five makers
+(about 2.3 million tokens, 430,000 to 515,000 each) and five reviewers (about 1.8 million): one 5-hour limit from 8%
+to about 85%, with the session's other work. The agents used `tools\corpus_find.py` and `scripts\overlap.py`.
+
+| Part | Leaves | Rows | First … last | Faults corrected by the reviewer | Sefaria's wording in place of the print's | ⚠ left |
+|---|---|---|---|---|---|---|
+| 23 | 1301–1312 | 30 | חץ … חקר | 22 (Hebrew 7, of them 3 headword points; words 3; sense 3; references 5; form 4) | 3 | 12 |
+| 24 | 1313–1323 | 27 | חקרה … חרחר | 9 (a missing word, sense 3, references 2, form 3) | 0 | 4 |
+| 25 | 1324–1335 | 25 | חרחר … חרץ | 17 (Hebrew 9, of them 4 in Kohut's references; sense 2; references 2; form 3) | 1 | 7 |
+| 26 | 1335–1345 | 29 | חרץ … חשב | 22 (Hebrew 8, a missing word, sense 3, references 5; 18 notes resolved) | 5 | 1 |
+| 27 | 1346–1356 | 20 + rhyme | חשד … חתר | 10 (Hebrew 1, sense 2, references 3, form 4) | 0 | 5 |
+
+- **An entry was missed at a join and found by the next maker:** חץ "to make a partition" (Sefaria 303) starts at
+  the foot of leaf 1301, after an entry of Kohut's own; the maker and the reviewer of part 22 did not see it. It is
+  now row 1 of part 23 (first leaf 1301 in `PARTS`). `check_joins.py` had printed "Sefaria 303: no row" and the
+  editor took it for the next part's entry. **Rule: every "no row" line at a join is looked at on the scan before
+  the parts are published.** The other "no row" lines of ח (17, 104, 145, 155, 163–165, 201, 228, 334) each have a
+  maker's statement that the text stands inside another row of Kohut.
+- **Words that Kohut prints twice** (part 26, חָרָק): "(כנוי חרם) כנוי חרם": the first pair, small and in parentheses,
+  is his gloss; the second, in Nathan's type, is Nathan's text. The maker dropped both.
+- **The closing rhyme of ח** (leaf 1356): "שבח ורן להחזיק ימיני, לסדר ערך שמיני. ועצם ירבני ישעי ומושיעי, להתחיל
+  ולגמור ערך תשיעי." (עצם = strength). After it Kohut prints a note on its forms and "תם חלק שלישי": left out.
+- **Tools corrected in this run:** `check_part.py` matched "edom" inside "freedom" (a maker changed the English to
+  pass it; restored); `overlap.py` for one part replaced the table of all parts (now a work file).
+- **The rabbi's name is Yishma'el in all parts** (parts 4 and 27 changed), so the check for "Ishmael" is clean.
+- **Kohut's misprinted references** stay in the Hebrew as printed; the English gives the right place.
+- **Nathan and Rabbenu Ḥananel**, new places word for word without his name: חרדלית (Ḥagigah 19a, about 45 words),
+  חשב (Shabbat 150a, about 50), חצב (Eruvin 85a–b, about 36), חרך (Pesaḥim 47a, about 35), חשב (Sukkah 14a, about
+  30), חרף (Ta'anit 3b, about 20), חשד (Pesaḥim 85a), חת (Bava Kamma 9a), חר (Ta'anit 9b). Rabbenu Gershom: חשך
+  (Tamid 27b). The table for all parts: `data/sources/overlap.csv`.

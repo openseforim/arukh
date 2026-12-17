@@ -1,0 +1,369 @@
+# Part 23: the letter ח
+# Write the alignment to part-23.align.txt (see scripts/seg_align.py)
+
+======== u1  (9 H, 9 E)
+H1: <<חץ>> בפ' בכל מערבין ‹עירו' פ"ג מ"א כ"ו סע"ב וכ"ז רע"א› ר' יהודה אומ' אף בבית הקברות מפני שיכול לחוץ ולאכול.
+H2: גמר' ‹שם ל' סע"ב› תנא מפני שיכול לחוץ בשידה תיבה ומגדל.
+H3: בפ"ג בשביעית ‹מ"ח› אבל עושהו חייץ, פי' מחיצה.
+H4: ובשק בפ"ג במכשירין ‹מ"ח› המוריד את 「הגללים」 『וצ"ל הגלגלים』 ואת כלי הבקר בשעת הקדים למים בשביל שיחוצו.
+H5: פי' לעשות מחיצה בפני המים כדי להתקבץ.
+H6: בפ' ט"ו באהילות ‹מ"ה› חצצו מארצו.
+H7: פי' עשה לו מחיצה מלמטה כלומר מקרקעית הבית.
+H8: ובסוף מקואות ‹פ"י מ"ג› תפלה של ראש בזמן שהיא חוצה.
+H9: פי' חוצצת המים להכניס לתוכה.
+
+E1: *Ḥatz*: In chapter *Ba-kol me'arvin* [Mishnah Eruvin 3:1; Eruvin 26b–27a]: "Rabbi Yehudah says: even in a cemetery, because he can make a partition (*laḥutz*) and eat."
+E2: The Gemara [Eruvin 30b]: "It was taught: because he can make a partition in a carriage, a chest or a cupboard."
+E3: In the third chapter of Shevi'it [Mishnah Sheviit 3:8]: "But he may make it a *ḥayitz*," explanation: a partition.
+E4: And *ba-sak* ⚠1, in the third chapter of Makhshirin [Mishnah Makhshirin 3:8]: "One who takes down the dung [Kohut deletes: *ha-gelalim*; and read: *ha-galgalim*, the wheels] and the cattle's utensils at the time of the east wind to the water so that they may form a partition (*she-yaḥutzu*)."
+E5: Explanation: to make a partition before the water, so that it may gather.
+E6: In the fifteenth chapter of Oholot [Mishnah Oholot 15:5]: "He partitioned it off (*ḥatzatzo*) from its floor."
+E7: Explanation: he made a partition for it below, that is, from the floor of the house.
+E8: And at the end of Mikvaot [Mishnah Mikvaot 10:3]: "The head phylactery, when it forms an interposition (*ḥotzah*)."
+E9: Explanation: it keeps the water from entering into it.
+
+======== u2  (8 H, 9 E)
+H1: <<חץ>> בפ' המניח את הכד בגמ' שור שוה ד' ‹ב"ק ל"ד.› וגם את המת יחצון ‹שמות כ"א ל"ה› פחת שפחתתו מיתה מחצין בחי.
+H2: פי' כל מה שנפסד השור במיתתו ונפחת מדמיו חצי ההפסד משלם לו מן החי.
+H3: ובס"ג דפ' השותפין ‹ב"ב ט"ו סע"ב› מאי וסר מרע ‹איוב א', א'› אמר רבי אבא בר שמואל .
+H4: . מנהגו של עולם חצי פרוטה לחנוני איוב מדנפשיה יהיב:
+H5: ס"א איוב ויתרה משלו.
+H6: פי' כששוקל התגר מעותיו למוכר ונמצאו מכריעות חצי פרוטה הולכין אצל חנווני ולוקחין פירות בפרוטה ומחלקן אותן ביניהן ואיוב היה מוותרה משלו ומניחה למוכר.
+H7: בר"ג דפ' כל שעה ‹פסחים כ"ב:› ובס"ג דהאיש מקדש בו ‹קידושין נ"ו סע"ב› ולהנך תנאי דמפקי ליה להאי קרא ובעל השור נקי ‹שמות כ"א, כ"ח› לדרשא אחרינא לחצי כופר ולדמי ולדות כמפורש בפ' שור שנגח ד' וה' בגמ' זה וזה חייבין מיתה ‹ב"ק מ"א:› ת"ר ובעל השור נקי ר' אליעזר אומ' נקי מחצי כופר וכו' תניא אידך ‹שם מ"ב רע"א› ובעל השור נקי רבי יוסי אומר נקי מדמי ולדות א"ל ר"ע וכו'.
+H8: בפ' אחרון דנדרים בגמ' אמר רב יוסף ‹נדרים פ"ג.› אלא אמר אביי אין נזירות לחצאין ואין קרבן לחצאין.
+
+E1: *Ḥatz*: In chapter *Ha-menia'ḥ et ha-kad*, in the Gemara on "an ox worth four [hundred zuz]" [Bava Kamma 34a]: "'And the dead one also they shall divide (*yeḥetzun*)' [Exod 21:35]: the loss that the death caused they divide (*meḥatzin*) in the living one."
+E2: Explanation: all that the ox lost by its death, and that was taken off its value: half the loss he pays him from the living one.
+E3: And at the end of the Gemara of chapter *Ha-shutafin* [Bava Batra 15b]: "What is 'and turned away from evil' [Job 1:1]?
+E4: Rabbi Abba bar Shmuel said: . .
+E5: The custom of the world is half a *perutah* to the shopkeeper; Job gave it from his own."
+E6: Another version: "Job forgave it from his own."
+E7: Explanation: when the merchant weighs his coins to the seller, and they are found to outweigh by half a *perutah*, they go to a shopkeeper and buy produce for a *perutah* and divide it among them; and Job would forgo it from his own and leave it to the seller.
+E8: At the beginning of the Gemara of chapter *Kol sha'ah* [Pesachim 22b] and at the end of the Gemara of *Ha-ish mekadesh bo* [Kiddushin 56b]: "And these Tannaim, who take this verse, 'but the owner of the ox shall be clear' [Exod 21:28], for another exposition: for half the ransom and for the value of the offspring," as is explained in chapter *Shor she-nagaḥ dalet ve-heh*, in the Gemara on "this one and this one are liable to death" [Bava Kamma 41b]: "Our Rabbis taught: 'But the owner of the ox shall be clear': Rabbi Eliezer says: clear of half the ransom," etc. "Another [baraita] taught" [Bava Kamma 42a]: "'But the owner of the ox shall be clear': Rabbi Yosei says: clear of the value of the offspring.
+E9: Rabbi Akiva said to him," etc. In the last chapter of Nedarim, in the Gemara on "Rav Yosef said" [Nedarim 83a]: "Rather, Abaye said: There is no naziriteship by halves (*la-ḥatza'in*), and there is no offering by halves."
+
+======== u3  (1 H, 1 E)
+H1: <<חץ>> בפ' הוציאו לו בגמ' אחת אחת ‹יומ' נ"ז רע"א› ובס"ג דפ' איזהו מקומן ‹זבחים נ"ז רע"ב› חוץ ופנים בחדא זימנא גמר.
+
+E1: *Ḥatz*: In chapter *Hotzi'u lo*, in the Gemara on "one, one" [Yoma 57a], and at the end of the Gemara of chapter *Eizehu mekoman* [Zevachim 57b]: "Outside (*ḥutz*) and inside, he learned it at one time."
+
+======== u4  (1 H, 1 E)
+H1: <<חֵץ>> בפ"ק דסוטה ‹ט'.› חצי אכלה בם ‹דברים ל"ב, כ"ג› חצי כלין והן אינן כלין.
+
+E1: *Ḥetz*: In the first chapter of Sotah [Sotah 9a]: "'I will spend my arrows (*ḥitzai*) upon them' [Deut 32:23]: my arrows are spent, but they are not spent."
+
+======== u5  (1 H, 1 E)
+H1: ☞ <<חץ>> תרגום יקרוה עורבי נחל ‹משלי ל', י"ז› נחצוניה עורבי דנחלא.
+
+E1: (Mussafia's entry) *Ḥatz*: The Targum of "the ravens of the valley shall pick it out" [Prov 30:17]: "the ravens of the valley shall peck it (*neḥatzuneih*)."
+
+======== u6  (8 H, 17 E)
+H1: <<חצב>> בפ' כיצד משתתפין בגמ' אנשי חצר ‹עירובין פ"ה:› מי סברת דעבידא כשורה לא דעבידא כי חצובה.
+H2: פי' כשורה כסדר, כחצובה דעבידא כמין כ' יוני והאמצעית היא בין שתי חצרות ושתים החיצונות נמשכות ויוצאות מחוץ לחצרות ואין משתמשות חצרות הללו בתוך שני החרבות הללו אלא ע"י זריקה מיהו זריקה מן החצר על החרבה תבוא מלמעלה למטה וזריקה מן החרבה לחצר היא ממטה למעלה לפיכך זריקה של חצר היא בנחת וקרובה היא לשלשול לפיכך נותנין לה וזריקה של חרבה בקשה היא.
+H3: פירוש כחצובה מתלת 「מלחרף」 『צ"ל להדף』 כשורה עומדת על הסדר אחת עם אחת.
+H4: בפ' אלו מציאות בגמ' צבורי מעות ‹ב"מ כ"ה סע"א› בעי ר' ירמיה כשיר מהו כשורה מהו כחצובה מהו כסולם מהו.
+H5: פי' כשיר עגול כצמידין, כשורה זה בצד זה, כחצובה זה למעלה מזה במקום מורד, כסולם נתונין כסדר בארץ והפרש ביניהן.
+H6: פ"א כחצובה נעוצין על דופנן וזקופין על הארץ כדלי שחוצבין בו מים מן הנהר, כסולם שמונחין מקצת זה על זה ויוצאין זה מזה בשליבות ובמעלות הוי דרך הינוח או דרך נפילה.
+H7: בפ' המוכר את הספינה בגמ' קנה ג' ‹ב"ב פ"ג רע"ב› כיצד הן עומדין רב אמר כשורה ושמואל ואיתימא ר' יוחנן אמר כחצובה, פי' שהן משולשין שנים זה כנגד זה והג' יוצא זנב כמו ‹כלאים פ"ד מ"ו› שתים כנגד שתים ואחת יוצא זנב.
+H8: פ"א כמו בקבוק שהוא עגול כן הן עומדין בעיגול [ציור] ושני הפירושים ענין אחד הן.
+
+E1: *Ḥatzav*: In chapter *Keitzad mishtatfin*, in the Gemara on "the people of a courtyard" [Eruvin 85b]: "Do you think that it is made in a row?
+E2: No, it is made like a *ḥatzuvah*."
+E3: Explanation: "in a row," in order; "like a *ḥatzuvah*": that it is made like a Greek *kaf* [κ] ⚠2, and the middle one is between two courtyards, and the two outer ones stretch and go out beyond the courtyards; and these courtyards make no use within these two ruins except by throwing.
+E4: However, throwing from the courtyard onto the ruin comes from above to below, and throwing from the ruin to the courtyard is from below to above.
+E5: Therefore the throwing of the courtyard is easy and is near to letting down; therefore they give it [the ruin to the courtyard]; and the throwing of the ruin is hard.
+E6: Explanation: "like a *ḥatzuvah*": three [Kohut deletes: *mi-laḥarof*; read: *le-hadaf*, to the side]; "in a row": standing in order, one beside one.
+E7: In chapter *Elu metzi'ot*, in the Gemara on "heaps of coins" [Bava Metzia 25a]: "Rabbi Yirmeyah asked: [If they lay] like a ring, what [is the law]?
+E8: In a row, what?
+E9: Like a *ḥatzuvah*, what?
+E10: Like a ladder, what?"
+E11: Explanation: "like a ring": round, like bracelets; "in a row": this beside this; "like a *ḥatzuvah*": this above this, at a slope; "like a ladder": laid in order on the ground, with a gap between them.
+E12: Another explanation: "like a *ḥatzuvah*": stuck in on their side and upright on the ground, like a bucket with which they draw (*ḥotzvin*) water from the river; "like a ladder": that they lie partly on one another, and stand out one from another in rungs and steps: is it a manner of placing, or a manner of falling?
+E13: In chapter *Ha-mokher et ha-sefinah*, in the Gemara on "three trees" [Bava Batra 83b]: "How do they stand?
+E14: Rav said: in a row; and Shmuel, and some say Rabbi Yoḥanan, said: like a *ḥatzuvah*."
+E15: Explanation: that they are in a triangle, two opposite each other and the third goes out as a tail, as "two opposite two, and one goes out as a tail" [Mishnah Kilayim 4:6].
+E16: Another explanation: like a flask, which is round; so they stand in a circle [a drawing of three small circles].
+E17: And the two explanations are one matter.
+
+======== u7  (10 H, 11 E)
+H1: <<חצב>> בגמ' דפ' תפלת השחר ‹ברכו' כ"ח רע"א› חצבי חיוורי דמליין סריקתא, פי' כדים לבנים מלאים יתושים.
+H2: ס"א חצבי חיוורי דמליין קיטמא כך אלו התלמידים שהוסיפו אין מעשיהן כלום.
+H3: בר"ג דפ' ערבי פסחי' ‹ק"ו רע"א› רב שישא בריה דרב אידי קפיד אחצבא פגימא.
+H4: ובגמ' לא יפחתו לו ‹פסחים קי"א סע"ב› צעא אחצבא קשה לעניותא.
+H5: ובס"ג דפ' הישן ‹סוכה כ"ט רע"א› חצבא ושחיל בר ממטלליתא.
+H6: חצבי לנהרא ‹ברכות נ"ח.› פי' בערך כגני.
+H7: בפ' מי שמתו בגמ' בעל קרי ‹ברכות כ"ב סע"א› רב נחמן תקן חצבא בת ט' קבין.
+H8: פי' כד שהכיל ט' קבין.
+H9: בפ"ב בכלים ‹מ"ב› מלחמיות ועד חצבים גדולים בלוג.
+H10: פירוש כדים גדולים. — (א"ב פירוש קצב בל"י מין כלי וכוס ובפרט של אנשים כפריים ובנקודות אחרות בל"י גביע).
+
+E1: *Ḥatzav*: In the Gemara of chapter *Tefillat ha-shaḥar* [Berakhot 28a]: "White jugs (*ḥatzvei*) that are full of *sarikta*," explanation: white jars full of gnats ⚠3.
+E2: Another version: "White jugs that are full of ashes": so these students that were added, their deeds are nothing.
+E3: At the beginning of the Gemara of chapter *Arvei pesaḥim* [Pesachim 106a]: "Rav Shisha the son of Rav Idi ⚠4 was particular about a chipped jug (*ḥatzba*)."
+E4: And in the Gemara on "they shall not give him less" [Pesachim 111b]: "To step over a jug is bad for poverty."
+E5: And at the end of the Gemara of chapter *Ha-yashen* [Sukkah 29a]: "The jug and the strainer outside the sukkah."
+E6: "Jugs to the river" [Berakhot 58a]: I have explained it in the entry *Kagni*.
+E7: In chapter *Mi she-meto*, in the Gemara on "one who had a seminal emission" [Berakhot 22a]: "Rav Naḥman made a jug (*ḥatzba*) holding nine *kav*."
+E8: Explanation: a jar that held nine *kav*.
+E9: In the second chapter of Kelim [Mishnah Kelim 2:2]: "From bread jars to large jugs (*ḥatzavim*): a *log*."
+E10: Explanation: large jars.
+E11: — (Benjamin [Mussafia] adds: Explanation: *katzav* in Greek is a kind of vessel and cup [κισσύβιον], especially of country people; and with other vowels, in Greek, a goblet.)
+
+======== u8  (9 H, 13 E)
+H1: <<חצב>> בפ' מפנין 『בגמ'』 ולא את הלוף ‹שבת קכ"ח. תוספ' שבת פט"ו. ירו' שבת פי"ח דט"ז ע"ג› ת"ר מטלטלין את החצב מפני שהוא מאכל לצבאים.
+H2: וב"ר פל"ב ‹ס"פ ל"א› ואתה קח לך מכל מאכל אשר יאכל:
+H3: הכניס זמורות לפילין, חצובה לצבאים, זכוכית לנעמיות.
+H4: ובפ"א בכלאים ‹מ"ח› אין נוטעין יחור של תאנה לתוך 「החצב」 『החצוב』 שתהא מקירו.
+H5: פי' מקירו שיהא לו צל יש מפרשין לשון קור.
+H6: ובפרק חזקת הבתים בסוף הלכה בד"א במחזיק ‹ב"ב נ"ו.› חצובה מפסיק בנכסי הגר מאי חצובה אמר רב יהודה אמר רב שבו תיחם יהושע לישראל את הארץ.
+H7: ובפ' אין צדין בגמ' בהמה מסוכנת ‹ביצ' כ"ה:› חצובה מקטע רגליהון דרשיעיא.
+H8: פירוש עשב הוא שיורדין שרשיו בארץ אמות הרבה ולא ינטו הנה והנה מלשון לחצוב להם 「כורות」 『צ"ל בארות』 ‹ירמיה ב', י"ג› ונקרא אדרא ואם יגזל אחד משדה חבירו חופרין עד שימצאו זו החצובה ומתפרסם זה הגזלן הנכנס לשדה חבירו לפיכך מקטע רגליהון דרשיעיא כלומר זה העשב לא נזהר במצוות ויורד נכחו ואינו נוטה אילך ואילך והרשעים נצטוו ומפירין ומניחין דרך הישרה ומעקמין וחומסין.
+H9: ונקרא בלשון ארמית יבלא.
+
+E1: *Ḥatzav*: In chapter *Mefanin*, [Kohut adds: in the Gemara on] "and not the arum" [Shabbat 128a; Tosefta Shabbat 15:10; Yerushalmi Shabbat 18:1]: "Our Rabbis taught: One may move the squill (*ḥatzav*), because it is food for deer."
+E2: And in Genesis Rabbah, section thirty-two [Genesis Rabbah 31:14] ⚠5: "'And take for yourself of all food that is eaten' [Gen 6:21]: he brought in vine shoots for the elephants, squill (*ḥatzuvah*) for the deer, glass for the ostriches."
+E3: And in the first chapter of Kilayim [Mishnah Kilayim 1:8]: "One may not plant a fig shoot into [Kohut deletes: *ha-ḥatzav*; reads: *ha-ḥatzuv*] the squill, so that it may cool it (*mekiro*)."
+E4: Explanation: *mekiro*, that it may have shade; some explain it in the sense of cold (*kor*).
+E5: And in chapter *Ḥezkat ha-batim*, at the end of the halakhah "when is this said?
+E6: Of one who takes possession" [Bava Batra 56a]: "A *ḥatzuvah* is a boundary in the property of a proselyte.
+E7: What is a *ḥatzuvah*?
+E8: Rav Yehudah said in the name of Rav: [the plant] with which Joshua marked out the land for Israel."
+E9: And in chapter *Ein tzadin*, in the Gemara on "an animal in danger of dying" [Beitzah 25b]: "The squill cuts off the feet of the wicked."
+E10: Explanation: it is a plant whose roots go down into the ground many cubits and do not turn here and there, from the expression "to hew (*laḥtzov*) for themselves [Kohut deletes: *korot*; read: *be'erot*, cisterns]" [Jer 2:13]; and it is called *adra*.
+E11: And if one robs [land] from his fellow's field, they dig until they find this squill, and this robber who entered his fellow's field is exposed.
+E12: Therefore "it cuts off the feet of the wicked," that is: this plant was not commanded the commandments, and it goes down straight before it and does not turn this way or that; and the wicked were commanded, and they break [them] and leave the straight way and make it crooked and rob.
+E13: And in Aramaic it is called *yavla*.
+
+======== u9  (6 H, 7 E)
+H1: <<חָצַב>> בס"ג דב"מ ‹קי"ח:› ת"ר החצב שמסר לסתת הסתת חייב.
+H2: ובתו"כ והכהן הגדול מאחיו ‹תו"כ אמור פרק ב' פרשה א' וכ"ה ויק"ר ס"פ כ"ו ותוספ' יומ' פ"א› שגדלוהו משל אחיו וכו' ומצאוהו חוצב ומלאו עליו המחצב דינרי זהב.
+H3: לא יפתח אדם מחצב בתחילה לתוך שדהו בפ"ג בשביעית ‹מ"ה›.
+H4: שיעור הגדר י' טפחים פחות מכן מחצב ‹שביעית שם מ"ו› 『פי'』 אינו נקרא גדר אלא מחצב כלומ' גדר בינוני.
+H5: לא תבנה אתהן גזית ‹שמות כ', כ"ב› תרג' ירוש' 『א'』 חציבין.
+H6: — (א"ב לשון פסוק זה וברת חצובים אשר לא חצבת ‹דברים ו', י"א›).
+
+E1: *Ḥatzav*: At the end of the Gemara of Bava Metzia [Bava Metzia 118b]: "Our Rabbis taught: A quarryman (*ḥatzav*) who handed over [the stone] to the stone-dresser: the stone-dresser is liable."
+E2: And in the Torat Kohanim: "'And the priest that is greatest among his brothers' [Lev 21:10] [Sifra, Emor, Parashah 2:1; so also Leviticus Rabbah 26:9 and Tosefta Yoma 1:6]: that they made him great from what belongs to his brothers," etc., "and they found him hewing, and they filled the quarry (*maḥtzav*) for him with golden dinars."
+E3: "A man may not open a quarry for the first time in his field," in the third chapter of Shevi'it [Mishnah Sheviit 3:5].
+E4: "The measure of a fence is ten handbreadths; less than that is a quarry" [Mishnah Sheviit 3:6].
+E5: [Kohut adds: Explanation:] it is not called a fence but a quarry, that is, a middling fence ⚠6.
+E6: "You shall not build them of hewn stone" [Exod 20:22]: the Targum Yerushalmi [Kohut adds: I] renders: *ḥetzivin* [Targum Jonathan on Exodus 20:22; Targum Jerusalem Exodus 20:22].
+E7: — (Benjamin [Mussafia] adds: [It is] the language of this verse: "and cisterns hewn (*ḥatzuvim*) that you did not hew" [Deut 6:11].)
+
+======== u10  (2 H, 3 E)
+H1: <<חצב>> פ"ק בע"ז ‹י"ג סע"ב› ר"מ אומר אף דקל טוב חצב 「ונקלם」 『צ"ל ונקלווס』 פי' בגמ' ‹י"ד:› חצב קשבא.
+H2: פירוש קנה שעושין ממנו הסוכר והוא מתוק.
+
+E1: *Ḥatzav*: In the first chapter of Avodah Zarah [Avodah Zarah 13b]: "Rabbi Meir says: also a good palm, *ḥatzav*, and [Kohut deletes: *ve-nikles*; read: *ve-niklevas*]."
+E2: Explanation in the Gemara [Avodah Zarah 14b]: "*Ḥatzav* is *kashba*."
+E3: Explanation: a cane from which they make sugar, and it is sweet.
+
+======== u11  (1 H, 1 E)
+H1: ☞ <<חֲצָד>> תרג' זרע וקציר ‹בראשי' ח', כ"ב› זרעא וחצדא.
+
+E1: (Mussafia's entry) *Ḥatzad*: The Targum of "seedtime and harvest" [Gen 8:22]: "sowing and reaping (*ḥatzda*)."
+
+======== u12  (2 H, 2 E)
+H1: <<חצדד>> בפרק יוה"כ בגמ' ובתשמיש המטה ‹יומ' ע"ז:› רב יהודה ורב שמואל בר יהודה הוו קיימי אגודא דנהר פפא אמעברא דחצדד.
+H2: פי' מקום ששמו חצדד והמים היו שם קלים שהיו יכולים לעבור ברגל משם.
+
+E1: *Ḥatzdad*: In chapter *Yom ha-kippurim*, in the Gemara on "and marital relations" [Yoma 77b]: "Rav Yehudah and Rav Shmuel bar Yehudah were standing on the bank of the Pappa river, at the ford of Ḥatzdad."
+E2: Explanation: a place whose name is Ḥatzdad, and the water there was shallow, so that they could cross on foot from there.
+
+======== u13  (2 H, 2 E)
+H1: <<חֹצָלָ『ת』>> בס"ג דסוכ' ‹כ'.› תנן בפ"ג בעדיות ‹מ"ד› כל החוצלות טמאות טמא מת דברי ר' דוסא.
+H2: הן מחצלות ממש וכבר פירשנו בע' בודיא.
+
+E1: *Ḥotzalat*: At the end of the Gemara of Sukkah [Sukkah 20a]: "We have learned in the third chapter of Eduyot [Mishnah Eduyot 3:4]: All the *ḥotzalot* are unclean with corpse uncleanness; these are the words of Rabbi Dosa."
+E2: They are actual mats, and I have already explained it in the entry *Budya*.
+
+======== u14  (1 H, 1 E)
+H1: <<חצן>> חוצני פשתן ‹סוכ' י"ב:› כבר פירשנו בערך השני.
+
+E1: *Ḥatzan*: "Bundles (*ḥutznei*) of flax" [Sukkah 12b]: we have already explained it in the entry *Hashni*.
+
+======== u15  (6 H, 7 E)
+H1: <<חַצִין>> בפ' כל הכלים בגמ' קנה של זיתים ‹שבת קכ"ג:› אמר אביי חרבא דאושכפי וסכינא דאשכבתא וחצינא דנגרי כיתד של מחרישה דמו.
+H2: ובפ' בכל מערבין בגמ' נפל עליו ‹עירובין ל"ה. וכ"ה בדף ע"ז רע"ב› לא צריכא דבעי מרא וחצינא.
+H3: ובפ' אמר להם הממונה בגמ' מולבז ‹יומ' ל"ז רע"ב› בקתתא דנגרי וחציני.
+H4: ובפ' המביא כדי יין וכדי שמן בגמ' ר' אליעזר ‹ביצה ל"ג:› ואע"ג דחזיין לקתתא דנגרי וחציני.
+H5: חרש ברזל מעצד ‹ישעי' מ"ד, י"ב› תרג' נפחא מברזלא חצינא, וכן תרג' מעשה ידי חרש במעצד ‹ירמי' י', ג'› 『עובד ידי נגר בחצינא』.
+H6: — (א"ב כן נקרא בל"י עיי"ע חזינא).
+
+E1: *Ḥatzin*: In chapter *Kol ha-kelim*, in the Gemara on "a cane of olives" [Shabbat 123b]: "Abaye said: the knife of shoemakers, and the knife of the threshing board, and the axe (*ḥatzina*) of carpenters are like the peg of a plough."
+E2: And in chapter *Ba-kol me'arvin*, in the Gemara on "it fell upon it" [Eruvin 35a; so also Eruvin 77b]: "It is needed only where he requires a hoe and an axe."
+E3: And in chapter *Amar lahem ha-memuneh*, in the Gemara on *Mulbaz* [i.e., Monobaz] ⚠7 [Yoma 37b]: "With the handles of the carpenters and the axes."
+E4: And in chapter *Ha-mevi kaddei yayin ve-kaddei shemen*, in the Gemara on "Rabbi Eliezer" [Beitzah 33b]: "And even though they are fit for handles for carpenters and axes."
+E5: "The smith [makes] an axe (*ma'atzad*) of iron" [Isa 44:12]: the Targum renders: "the smith of iron, an axe (*ḥatzina*)."
+E6: And so the Targum of "the work of the hands of the craftsman with the axe" [Jer 10:3]: [Kohut adds: "the work of the hands of the carpenter with the axe (*be-ḥatzina*)."]
+E7: — (Benjamin [Mussafia] adds: So it is called in Greek [ἀξίνη]; see the entry *Ḥazina*.)
+
+======== u16  (1 H, 1 E)
+H1: <<חצן>> בפ' הקורא את המגילה עומד ‹מגילה כ"ד סע"ב› הרי זה דרך החיצונים כלומר לא עבד כדין וכשורה.
+
+E1: *Ḥatzan*: In chapter *Ha-kore et ha-megillah omed* [Megillah 24b]: "This is the way of the outsiders (*ha-ḥitzonim*)," that is, he did not act according to law and properly.
+
+======== u17  (1 H, 1 E)
+H1: <<חצן>> הכינו האורבים ‹ירמיה נ"א, י"ב› אתקינו חיצניא.
+
+E1: *Ḥatzan*: "Set up the ambushes (*ha-orvim*)" [Jer 51:12]: "set up the ambushes (*ḥitznaya*)" [Targum Jonathan on Jeremiah 51:12].
+
+======== u18  (5 H, 5 E)
+H1: <<חָצַף>> אפס כי עז העם ‹במדב' י"ג, כ"ח› תרג' ירוש' 『א'』 חציפין.
+H2: קשי פנים ‹יחזק' ב', ד'› תרגומו חציפי אפין.
+H3: ועז פניו ישונה ‹קהלת ח', א'› תרגום וחציף אפין מתחלפין ארחתיה מטב לביש.
+H4: בפסיקתא דשובה ‹קס"א.› חציפא נצח לבישא.
+H5: פי' חצוף נוצח לרע.
+
+E1: *Ḥatzaf*: "But the people is strong" [Num 13:28]: the Targum Yerushalmi [Kohut adds: I] renders: *ḥatzifin*, bold ⚠8.
+E2: "Impudent of face" [Ezek 2:4]: its Targum is "bold of face (*ḥatzifei appin*)."
+E3: "And the boldness of his face is changed" [Eccl 8:1]: the Targum renders: "and the bold of face (*ḥatzif appin*), his ways are changed from good to bad."
+E4: In the Pesikta of *Shuvah* [Pesikta de-Rav Kahana 24 (Buber 161a)] ⚠9: "The bold one (*ḥatzifa*) has overcome the bad one."
+E5: Explanation: the impudent overcomes for evil.
+
+======== u19  (1 H, 3 E)
+H1: ☞ <<חציצא>> במסכת בתרא בפ' המוכר את הספינה ‹ע"ג:› חציצא דבר נגרא פי' 「רש"י」 『צ"ל רשב"ם』 גרזן או מעצד ולפי דעתי חצינא גרסינן לפיכך לא הביאו בעל הערוך.
+
+E1: (Mussafia's entry) *Ḥatzitza*: In the tractate [Bava] Batra, in chapter *Ha-mokher et ha-sefinah* [Bava Batra 73b]: "The *ḥatzitza* of the carpenter's son."
+E2: Rashi [Kohut: read Rashbam] explained: an axe or an adze.
+E3: And in my opinion we read *ḥatzina*; therefore the author of the *Arukh* did not bring it.
+
+======== u20  (4 H, 5 E)
+H1: <<חצר>> בפ' י"ז בכלים ‹מ"ה› אמר ר' יהודה לא הוזכרו רמוני בדן וחצירי גבע אלא שיהו מעשרין ודאי בכל מקום.
+H2: פירוש כרישים ממקום שנקרא גבע והן מקומות בין הכותים כדתניא ‹תוספת' כלים ב"מ ספ"ו› לא הוזכרו רמוני בדן וחצירי גבע של בין הכותים אלא שמתעשרין ודאי בכ"מ 「הקונה אותם」 ואילו חצירי גבע מתעשרין ודאי בכ"מ הקונה אותם אם במקומם אם במקום אחר מעשר ודאי עשר ממאה מקום שהכותים מורעים מעם הארץ שהן ודאי לא עישרו.
+H3: והלוקח מע"ה ספק הוא ומעשר דמאי א' מכל ק' כמו תרומת מעשר.
+H4: וזה כמו ‹במדבר י"א, ה'› ואת החציר ואת הבצלים.
+
+E1: *Ḥatzer*: In the seventeenth chapter of Kelim [Mishnah Kelim 17:5]: "Rabbi Yehudah said: The pomegranates of Badan and the leeks (*ḥatzirei*) of Geva were mentioned only so that they should be tithed as certainly [untithed] everywhere."
+E2: Explanation: leeks from the place that is called Geva, and these are places among the Samaritans; as it was taught [Tosefta Kelim, Bava Metzia, end of chapter 6]: "The pomegranates of Badan and the leeks of Geva that are among the Samaritans were mentioned only [to teach] that they are tithed as certain[ly untithed] everywhere [Kohut deletes: the one who buys them]; whereas the leeks of Geva are tithed as certain everywhere by the one who buys them, whether in their place or in another place."
+E3: The certain tithe is ten out of a hundred.
+E4: [It is] a place where the Samaritans are *mur'im* ⚠10 from the common people, that they certainly did not tithe; and one who buys from a common person, it is a doubt, and he tithes *demai*, one out of every hundred, like the tithe of the tithe.
+E5: And this is like "and the leeks (*he-ḥatzir*) and the onions" [Num 11:5].
+
+======== u21  (7 H, 11 E)
+H1: <<חָצֵר>> בהקלתות פ"ז בכלי' ‹מ"ג› חצר הכירה בזמן שהיא גבוהה ג' אצבעות וכו'.
+H2: בפ"ק דב"ק בגמ' חבתי בתשלומי ‹ב"ק י"ב.› דכ"ע עבדא כמטלטלא דמי הא דתניא לא קנה שפיר והא דתניא קנה בעודן עליו וכי עודן עליו מאי הוי חצר מהלכת הוא וחצר מהלכת לא קנה וכו'.
+H3: ובפ"ב בגיטין בגמ' בכל כותבין ‹כ"א.› אמר רבא כתב לה גט ונתנו ביד עבדו וכתב לה שטר מתנה עליו קנאתו ומתגרשת בו ואמאי חצר מהלכת היא וחצר מהלכת לא קנה וכו' מאי טעמא דערים בצורות ביהודה דלא ניידי.
+H4: בס"ג דפ' יוצא דופן ‹נדה מ"ז:› וחד מתני חצר צורית דתנן בהמעביר פ"ג במעשרות ‹מ"ה› ואיזו היא חצר שחייבת במעשר ר' ישמעאל אומ' חצר צורית שהכלים נשמרים בתוכה מאי חצר צורית אמר רבב"ח אמר ר' יוחנן שכן בצור מושיבין שומר על החצר.
+H5: ובהקומץ רבה בגמ' ז' קני מנורה ‹מנחות כ"ח:› לא יעשה אדם בית תבנית היכל אכסדרה כנגד אולם חצר כנגד עזרה.
+H6: ובר"נ דמי שמתו ‹ברכות י"ח:› אזל בתריה לחצר מות.
+H7: פי' בית הקברות חצר שהמתים מוטלין בה.
+
+E1: *Ḥatzer*: In [the chapter] *Ha-kalatot*, the seventh chapter of Kelim [Mishnah Kelim 7:3]: "The enclosure (*ḥatzar*) of the stove, when it is three fingerbreadths high," etc. In the first chapter of Bava Kamma, in the Gemara on "I am liable for the payment" [Bava Kamma 12a]: "Everyone agrees that it [the slave] is considered like movable property; [so] that which was taught 'he did not acquire' is well; but that which was taught 'he acquired while they are upon it,' and if they are upon it, what of it?
+E2: It is a moving courtyard (*ḥatzer*), and a moving courtyard does not acquire," etc. And in the second chapter of Gittin, in the Gemara on "with anything one may write" [Gittin 21a]: "Rava said: If he wrote her a bill of divorce and gave it into the hand of his slave, and wrote her a deed of gift over him, she acquires him and is divorced by it.
+E3: But why? It is a moving courtyard, and a moving courtyard does not acquire," etc. "What is the reason?
+E4: Because fortified cities in Judah do not move."
+E5: At the end of the Gemara of chapter *Yotze dofen* [Niddah 47b]: "And one taught 'a Tyrian courtyard,' as we have learned in *Ha-ma'avir*, the third chapter of Ma'asrot [Mishnah Maasrot 3:5]: Which is the courtyard that is liable to tithe?
+E6: Rabbi Yishmael says: a Tyrian courtyard, in which the utensils are guarded.
+E7: What is a Tyrian courtyard?
+E8: Rabbah bar bar Ḥanah said in the name of Rabbi Yoḥanan: because in Tyre they set a guard over the courtyard."
+E9: And in *Ha-kometz rabbah*, in the Gemara on "the seven branches of the lampstand" [Menachot 28b]: "A man may not make a house in the form of the Sanctuary, a porch facing the Hall, a courtyard facing the Temple Court."
+E10: And at the beginning of the Gemara of *Mi she-meto* [Berakhot 18b]: "He went after him to the courtyard of death."
+E11: Explanation: the cemetery, a courtyard in which the dead lie.
+
+======== u22  (2 H, 2 E)
+H1: <<חֲצַר כָּבֵד>> בפ' יוה"כ בגמ' מי שנשכו כלב שוטה ‹יומ' פ"ג: פ"ד. ירו' יומ' פ"ח דמ"ה רע"ב› מאכילין אותו מחצר ככר שלו.
+H2: — (א"ב תרג' ואת 「יתרת הכבד」 『היתרת על הכבד』 ‹שמות כ"ט, י"ג; ויקר' ג', ד'; ד', ט'› וית 「חצר כבדא」 『צ"ל חצרא דעל כבדא』).
+
+E1: *Ḥatzar kaved*: In chapter *Yom ha-kippurim*, in the Gemara on "one whom a mad dog bit" [Yoma 83a; 84a; Yerushalmi Yoma 8:5]: "They feed him from the lobe of the *kikar* ⚠11 of it."
+E2: — (Benjamin [Mussafia] adds: The Targum of "and [Kohut deletes: *yoteret ha-kaved*; reads: *ha-yoteret al ha-kaved*,] the lobe above the liver" [Exod 29:13; Lev 3:4; 4:9]: "and [Kohut deletes: *ḥatzar kavda*; read: *ḥatzra de-al kavda*]".)
+
+======== u23  (6 H, 8 E)
+H1: <<חֲצֹצָרָת>> בס"ג דפ' במה מדליקין ‹שבת ל"ו.› ובפרק לולב הגזול בגמ' ערבה גזולה ‹סוכ' ל"ד.› חצוצרת' שיפורא פי' עכשיו חצוצרתא שיפורא פי' עכשיו חצוצרות כשרה ואותו שקורין שיפורא פסול, וכן הקרויה צפצפה עכשיו כשרה ללולב וערבה פסולה.
+H2: פתורא בתחילה קורין 『כן』 לקטנה בזמן הזה קורין כן לגדולה.
+H3: בזמן הזה קורין לבית הכוסות הובלילא ואם נמצא מחט בהובלילא טרפה.
+H4: ואם בא גט אשה מאותו מקום שקורין בורסיף אין צ"ל בפני נכתב ובפני נחתם שהיא בבל.
+H5: ובב"ר ‹פל"ח› בולסיף בלל שפת (ס"א בורסיף).
+H6: פי' בורסיף בור מן הספר שהעומד באוירו של מגדל משכח את התלמוד.
+
+E1: *Ḥatzotzarat*: At the end of the Gemara of chapter *Ba-meh madlikin* [Shabbat 36a], and in chapter *Lulav ha-gazul*, in the Gemara on "a stolen willow" [Sukkah 34a]: "The trumpet (*ḥatzotzarta*) [has become] the shofar."
+E2: Explanation: now the trumpet is the shofar.
+E3: Explanation: now [what is called] *ḥatzotzrot* is fit, and that which they call *shipura* is unfit; and likewise the one that is now called *tzaftzafah* is fit for the lulav, and the willow is unfit.
+E4: A *patora*: at first they called [Kohut adds: so] the small one; nowadays they call the large one so.
+E5: Nowadays they call the honeycomb (the second stomach) *hublila*, and if a needle is found in the *hublila* it is *terefah*.
+E6: And if a bill of divorce of a woman comes from that place that they call Borsif, one need not say "it was written before me and it was signed before me," for it is Babylon.
+E7: And in Genesis Rabbah [Genesis Rabbah 38:11]: "Bolsif: 'confused the language'" (another version: Borsif).
+E8: Explanation: Borsif, empty (*bor*) of the book, for whoever stands in the air of the tower forgets the learning.
+
+======== u24  (2 H, 3 E)
+H1: <<חַצַצְתָּא>> בפ' יש נוחלין בגמ' האומר איש פלוני יירשני ‹ב"ב קל"ג רע"ב› דייני דחצצתא היכי דיינו.
+H2: פי' בית הקברות, וקרא עליה בעתה אחישנה ‹ישעיה ס', כ"ב› כלומר עדיין לא הגעת להוראה בעתה תמצאנה.
+
+E1: *Ḥatzatzta*: In chapter *Yesh noḥalin*, in the Gemara on "one who says: So-and-so shall inherit me" [Bava Batra 133b]: "The judges of *ḥatzatzta*, how did they judge?"
+E2: Explanation: the cemetery.
+E3: And he applied to him: "In its time I will hasten it" [Isa 60:22], that is: you have not yet reached [the age of] giving rulings; in its time you will find it.
+
+======== u25  (3 H, 5 E)
+H1: <<חק>> בר"ג דכיצד מעברין ‹עירובין נ"ד.› אמר ליה רב לרב המנונא ברי אם יש לך אוטיב לך כי אין בשאול תענוג ולמות 「יתמהמה」 『צ"ל התמהמה』 ואם תאמר מה אניח לבני ולבנותי חק בשאול מי יורה.
+H2: פי' חוקם ועסקם בקבר מי יגיד לך שתידע היאך עמידתם.
+H3: פ"א מזון אם יהיה להם מי יגיד לך כמו לחם חקי ‹משלי ל', ח'›.
+
+E1: *Ḥok*: At the beginning of the Gemara of *Keitzad me'abrin* [Eruvin 54a]: "Rav said to Rav Hamnuna: My son, if you have, do good for yourself, for there is no pleasure in the grave, and death does not [Kohut deletes: *yitmahmah*; read: *hitmahmah*] tarry.
+E2: And if you should say: I will leave [it] for my sons and my daughters, the portion (*ḥok*) in the grave, who will teach [it]?"
+E3: Explanation: their portion and their occupation in the grave, who will tell you, that you may know how they stand?
+E4: Another explanation: food: whether they will have it, who will tell you?
+E5: As "the bread of my portion (*ḥukki*)" [Prov 30:8].
+
+======== u26  (2 H, 2 E)
+H1: <<חק>> בחולין בפ"ב ‹מ"א סע"א ורע"ב› ובשוק לא יעשה כן שלא יחקה את המינים.
+H2: פי' שלא יעשה מעשה ע"ז מן ולא תלכו בחוקות 「הגוים」 『צ"ל הגוי』 ‹ויקרא כ', כ"ג›.
+
+E1: *Ḥok*: In Ḥullin, in the second chapter [Chullin 41a–41b]: "And in the market he may not do so, so as not to imitate (*yeḥakkeh*) the heretics."
+E2: Explanation: so that he not do an act of idolatry, from "and you shall not walk in the statutes of [Kohut deletes: *ha-goyim*; read: *ha-goy*] the nation" [Lev 20:23].
+
+======== u27  (6 H, 8 E)
+H1: <<חק>> בר"ג דפ' הבונה ‹שבת ק"ג.› זה הכלל לאתויי מאי לאתויי דחק קפיזא בקבא.
+H2: פירוש שעשה חקיקה סימן לידע היכא דוכתא דקפיזא כמו ‹מנחו' פ"ז: פ"ח.› שנתות היו בהין.
+H3: יוחנן חקוקה בר"ג דפסחי' ‹ג' סע"ב› פי' סופר כמו הוי החוקקים ‹ישעי' י', א'›.
+H4: ויש מפרשים על שם חוקוקה נקרא שהיה משם דכתיב ‹יהושע י"ט, ל"ד› ויצא משם חוקוקה.
+H5: פתוחי חותם ‹שמות כ"ח, י"א; ל"ט, י"ד› תר"י 『א'』 גלף חקיין, כתובת קעקע ‹ויקרא י"ט, כ"ח› תר"י 『א'』 חקיין.
+H6: בהשולחן פכ"ב בכלים ‹מ"ט› עד שיחוק בו. פי' בע' כופת.
+
+E1: *Ḥok*: At the beginning of the Gemara of chapter *Ha-boneh* [Shabbat 103a]: "'This is the rule,' to include what?
+E2: To include one who carved (*de-ḥak*) a *kefiza* in a *kav*."
+E3: Explanation: that he made an engraving as a sign, to know where the place of the *kefiza* is; as "there were markings in the *hin*" [Menachot 87b–88a].
+E4: "Yoḥanan Ḥakukah," at the beginning of the Gemara of Pesachim [Pesachim 3b]: explanation: a scribe, as "Woe to those who inscribe (*ha-ḥokekim*)" [Isa 10:1].
+E5: And some explain that he is called after the name Ḥukok, for he was from there, as it is written: "and it went out from there to Ḥukok" [Josh 19:34].
+E6: "The engravings of a signet" [Exod 28:11; 39:14]: the Targum Yerushalmi [Kohut adds: I] renders "carved engravings (*ḥakkayin*)"; "and imprinted marks" [Lev 19:28]: the Targum Yerushalmi [Kohut adds: I] renders "engravings (*ḥakkayin*)" ⚠12.
+E7: In *Ha-shulḥan*, the twenty-second chapter of Kelim [Mishnah Kelim 22:9]: "until he carves (*yaḥok*) a hollow in it."
+E8: Explanation: in the entry *Kofet*.
+
+======== u28  (1 H, 1 E)
+H1: <<חֵק>> בר"ג דעירובין ‹ד'.› ובר"ג דשתי הלחם ‹מנחו' צ"ז רע"ב› חיק האמה ‹יחזק' מ"ג, י"ג› זה יסוד אמה רוחב זה סובב וכו'.
+
+E1: *Ḥek*: At the beginning of the Gemara of Eruvin [Eruvin 4a] and at the beginning of the Gemara of *Shtei ha-leḥem* [Menachot 97b]: "'The bottom (*ḥek*) a cubit' [Ezek 43:13]: this is the base; 'a cubit the breadth': this is the ledge," etc.
+
+======== u29  (3 H, 3 E)
+H1: <<חקל>> בפ"ק דשבת בגמ' לא יפלה את כליו ‹שבת י"ב.› אבל דחקלייתא מידע ידיעי.
+H2: פירוש הדיוטות הדרות בשדה.
+H3: — (א"ב תרג' שדה העיר ‹בראשית מ"א, מ"ח› חקל קרתא).
+
+E1: *Ḥakal*: In the first chapter of Shabbat, in the Gemara on "he may not search his garments" [Shabbat 12a]: "But [the garments] of the field people (*de-ḥaklayta*) are well recognized."
+E2: Explanation: the common folk who live in the field.
+E3: — (Benjamin [Mussafia] adds: The Targum of "the field of the city" [Gen 41:48]: *ḥakal karta*.)
+
+======== u30  (6 H, 17 E)
+H1: <<חָקַר>> היו בודקין אותו בשבע חקירות בפ' ה' בסנהדר' ‹מ"א דף מ'.› מנא הני מילי ‹שם בגמ' בסוף העמוד והלאה› דבעינן שבע חקירות פירוש מנה הכתוב ז' מדות ודרשת א', וחקרת ב', ושאלת ג' ‹דברים י"ג, ט"ו›; והוגד לך ד', ושמעת ה', ודרשת ו' ‹שם י"ז, ד'›; ודרשו השופטים 『היטב』 ז' ‹שם י"ט, י"ח›, ומקשינן כי ז' אלו בג' פרשיות, ג' בעיר הנדחת וג' בע"ז וא' בעדים זוממין ולמה לא תאמר כל פרשה יש לה חקירות במנין מה שכתוב בה שהרי היה לו לכותבן כולן באחת, ומפרקינן כיון דדמיין להדדי מהדדי ילפן לפיכך כתב בכל אחת מקצת ואקשינן נמי הא לא דמיין להדדי אלא כל אחת לחוקיה סימן פלט, סייף.
+H2: והתראה והיאך תאמר ילפן מהדדי ופרקינן בהיטב היטב בגזרה שוה דדמיין להדדי ילפינן מהדדי בדיקות במה הרגו בסייף הרגו או בארירן הרגו 「בדיקות אמר אחד איני יודע ואפי' ב' אומרים אין אנו יודעין עדותן בטילה מאי שנא」 『צ"ל מאי שנא חקירות ומ"ש בדיקות .
+H3: . בחקירות אמר אחד איני יודע עדותן בטילה .
+H4: . בדיקות אמר אחד מהן איני יודע עדותן קיימת』 ‹סנהד' מ"א: וכ"ה בפסחים י"ב.›.
+H5: פי' חקירות כי אמרי ליה באי זה יום וקאמר איני יודע עדותן בטילה דאיכא למימר להכי אמר איני יודע דשקרי נינהו ומסתפי דלא ליתו סהדי ומזימי להו ואמרי והלא ביום פלוני עמנו הייתם והשתא הואיל דאמרי איני יודע במאי מצי איניש להזימן הויא לה עדות שאי אתה יכול להזימה הלכך לא הויא עדות.
+H6: בדיקות כי אמר אחד איני יודע להכי עדותן קיימת דהוה לה עדות שאתה יכול להזימה דאע"ג דאמרי אין אני יודעין אם בסייף הרגו אם בארירן הרגו מ"מ מסהדי יום קטלא ואכתי מצו סהדי למימר להו ביום פלוני עמנו הייתם הילכך הויא עדות שאתה יכול להזימה ועדותן קיימת.
+
+E1: *Ḥakar*: "They used to examine him with seven inquiries (*ḥakirot*)," in the fifth chapter of Sanhedrin [Mishnah Sanhedrin 5:1; Sanhedrin 40a].
+E2: "From where are these words" [Sanhedrin 40a, in the Gemara, at the end of the page and on], "that we require seven inquiries?"
+E3: Explanation: the verse counted seven terms: "and you shall inquire" (*ve-darashta*), one; "and search out" (*ve-ḥakarta*), two; "and ask," three [Deut 13:15]; "and it is told you," four; "and you hear," five; "and you inquire," six [Deut 17:4]; "and the judges shall inquire [Kohut adds: diligently]," seven [Deut 19:18].
+E4: And we object: these seven are in three passages, three about the city led astray, and three about idolatry, and one about the plotting witnesses; and why should you not say: each passage has inquiries according to the number of what is written in it?
+E5: For he could have written them all in one.
+E6: And we answer: since they are like one another, they learn from one another; therefore he wrote in each one part.
+E7: And we also object: but they are not like one another; rather each one is by itself [the print: *le-ḥukeih*; read *le-ḥudeih*] (the sign: *P-L-T*, sword, and warning [Sanhedrin 40b]).
+E8: How then can you say that they learn from one another?
+E9: And we answer: [from] "diligently," "diligently," by a *gezerah shavah*: since they are like one another, we learn from one another.
+E10: Examinations: with what did he kill him, did he kill him with a sword or did he kill him with an *ariran* [kind of axe]?
+E11: [Kohut deletes: "Examinations: [if] one said 'I do not know,' and even [if] two say 'we do not know,' their testimony is void. What is the difference?" and reads: "What is the difference between inquiries and examinations? . . In inquiries, [if] one said 'I do not know,' their testimony is void; . . in examinations, [if] one of them said 'I do not know,' their testimony stands"] [Sanhedrin 41b; so also Pesachim 12a].
+E12: Explanation: inquiries: when they say to him "on which day?" and he says "I do not know," their testimony is void, for one can say: he says "I do not know" for this reason, because they are lying, and he is afraid lest witnesses come and prove them false and say: "But on such-and-such a day you were with us!"
+E13: And now, since they say "I do not know," with what can a man prove them false?
+E14: It becomes testimony that you cannot prove false; therefore it is not testimony.
+E15: Examinations: when one says "I do not know," their testimony stands for this reason, because it is testimony that you can prove false.
+E16: For even though they say "we do not know whether he killed him with a sword or with an *ariran*," in any case they testify to the day of the killing, and still witnesses can say to them: "On such-and-such a day you were with us!"
+E17: Therefore it is testimony that you can prove false, and their testimony stands.

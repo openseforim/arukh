@@ -6,7 +6,7 @@ not a quotation that both have).
   py -3.13 -I scripts/overlap.py 9 10 11          parts 9-11, runs of 7 words or more
   py -3.13 -I scripts/overlap.py all --min 10     every part, runs of 10 words or more
 
-Writes data/sources/overlap.csv (utf-8-sig): part, row, headword, commentary, place, words, the shared run, and
+With "all" it writes data/sources/overlap.csv (utf-8-sig); for single parts, data/work/overlap-NN.csv: part, row, headword, commentary, place, words, the shared run, and
 "named" (does the entry name Rabbenu Hananel, Rabbenu Gershom / Mainz, Rashi or Rav Hai?). A run is a chain of
 4-word pieces; a piece that is also in the Talmud text breaks the chain. Read each run beside the commentary before
 you cite it: the printed Rabbenu Gershom was in places filled in from the Arukh itself (Bekhorot 7b), so agreement
@@ -74,6 +74,7 @@ if __name__ == "__main__":
     mn = 7
     if "--min" in a:
         i = a.index("--min"); mn = int(a[i + 1]); del a[i:i + 2]
+    whole = a == ["all"]
     parts = sorted(C.PARTS) if a == ["all"] else [int(x) for x in a]
     src, com = build()
     rows = []
@@ -105,7 +106,10 @@ if __name__ == "__main__":
                     i = j + 1
                 else:
                     i += 1
-    out = ROOT / "data" / "sources" / "overlap.csv"
+    # only "all" writes the table of the repository; a run for some parts writes a work file (not in git), so an
+    # agent that checks its own part does not replace the whole table
+    out = (ROOT / "data" / "sources" / "overlap.csv") if whole else (
+        ROOT / "data" / "work" / f"overlap-{'-'.join(f'{n:02d}' for n in parts)}.csv")
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8-sig", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=["part", "row", "headword", "commentary", "place", "words", "run",

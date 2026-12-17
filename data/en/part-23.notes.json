@@ -1,0 +1,50 @@
+{
+ "1": {
+  "he": "ובשק בפ\"ג במכשירין",
+  "note": "The print reads ובשק (clear on the 600-dpi page); Sefaria's text has only (מכשירין פ\"ג). No sense of 'sack' fits the Mishnah (Makhshirin 3:8 speaks of wheels and cattle utensils). Probably a misprint, perhaps for ובס\"פ (and at the end of the chapter) or ובס\"ג; left untranslated."
+ },
+ "2": {
+  "he": "כמין כ' יוני",
+  "note": "'Like a Greek kaf' (κ): Nathan's description of the shape (one in the middle, two going out). The wording is Rabbenu Ḥananel's on Eruvin 85b."
+ },
+ "3": {
+  "he": "חצבי חיוורי דמליין סריקתא",
+  "note": "The Bavli on disk (Berakhot 28a) reads דמליין קטמא (full of ashes), Nathan's 'another version'. סריקתא is translated after Nathan's own explanation (יתושים, gnats)."
+ },
+ "4": {
+  "he": "רב שישא בריה דרב אידי קפיד אחצבא פגימא",
+  "note": "The Bavli on disk (Pesachim 106a) has רבי יעקב בר אידי for this saying and רב אידי בר שישא for the chipped cup; Kohut's note 3 discusses the readings. Nathan's name is kept."
+ },
+ "5": {
+  "he": "וב\"ר פל\"ב ‹ס\"פ ל\"א›",
+  "note": "Nathan's section 32 is Sefaria's Genesis Rabbah 31:14 (end of section 31), as Kohut's reference says. Sefaria reads חצובות לצבאים."
+ },
+ "6": {
+  "he": "פחות מכן מחצב ... כלומ' גדר בינוני",
+  "note": "'A middling fence' is a literal rendering of Nathan's gloss; his point seems to be that a wall lower than ten handbreadths is called a maḥtzav, not a fence. Kohut's reference (Mishnah Sheviit 3:6) is right."
+ },
+ "7": {
+  "he": "בגמ' מולבז",
+  "note": "The print reads מולבז (letter-spaced, Kohut's note 6: so the manuscripts; the first prints have מוליכו by mistake). It is the catchword Monobaz (Mishnah Yoma 3:10, מונבז המלך, Yoma 37a); the Gemara passage is Yoma 37b (בקתתא דנרגי וחציני)."
+ },
+ "8": {
+  "he": "אפס כי עז העם תרג' ירוש' [א'] חציפין",
+  "note": "Not found in Targum Jonathan (Pseudo-Jonathan) or in the Fragment Targum on Numbers 13:28 on disk; Kohut's note 2 says the reading is like Onkelos. Reference to the Targum not given."
+ },
+ "9": {
+  "he": "בפסיקתא דשובה ‹קס\"א.› חציפא נצח לבישא",
+  "note": "Buber's leaf 161a falls in piska 24 (Shuvah), section 11 of Sefaria's Pesikta de-Rav Kahana (160a–163b), but the words were not found in Sefaria's text (Mandelbaum's edition). The same saying is in Yalkut Shimoni on Nach 550 (Jonah), in the name of R. Yosi ben Ḥalafta."
+ },
+ "10": {
+  "he": "מקום שהכותים מורעים מעם הארץ",
+  "note": "The print reads מורעים (with Kohut's note 9); Sefaria's text has מודיעים. Left in transliteration; the sense is probably 'worse than' (מורעים) or 'known as' (מודיעים)."
+ },
+ "11": {
+  "he": "מאכילין אותו מחצר ככר שלו",
+  "note": "The print reads ככר (clear at 600 dpi); the Bavli on disk (Yoma 83a, 84a) and Sefaria's Arukh have כבד (liver). A misprint of the type (ב/כ, ד/ר look alike); translated as written, read 'liver'."
+ },
+ "12": {
+  "he": "תר\"י [א'] גלף חקיין ... תר\"י [א'] חקיין",
+  "note": "The words were not found in Targum Jonathan (Pseudo-Jonathan) or the Fragment Targum on Exodus 28:11 and Leviticus 19:28 on disk; references to the Targum not given."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "1": {
+  "he": "כמו כחור",
+  "note": "So the print, letter-spaced: on a close crop the first letter is כ, the same form as the כ of כמו (כחור, 'like a hole'; 'as, like a hole' is doubled). Sefaria's text has בחור ('into a hole'). The print is kept. Kohut's note (not given) says the word is one word, but not 'from the language of hole' as Nathan explains."
+ },
+ "2": {
+  "he": "ובמגיל' איכ' ‹בספרי' שלנו ל\"י› חרטומא דסנדלא",
+  "note": "Kohut's reference says the phrase is not in our books (ל\"י = ליתא?); his footnote suggests its place is Lamentations Rabbah, in the story 'חד מאתינן', where the printed editions read אפסיק חד סנדליה. Not found on disk (Midrash Rabbah, Eikhah Rabbah)."
+ },
+ "3": {
+  "he": "<<חַרָם>>",
+  "note": "On a close crop the print points the headword with patah under the ḥet and qamatz under the resh (חַרָם), not חֵרֶם as the entries before and after it; the file follows the print. Probably a misprint for חֵרֶם (the word is the net, ḥerem)."
+ },
+ "4": {
+  "he": "פי' שיתא בלישנא דרבנן",
+  "note": "So the print, letter-spaced (Kohut's footnote: the first print has שיחא, a scribal error). Sefaria's text has שיח'. The word is not identified; 'shita' is kept in transliteration."
+ },
+ "5": {
+  "he": "ר' יוחנן בן ברוקה אמר נערך מפני שדמיו קצובין",
+  "note": "The Bavli on disk (Arakhin 6b; Ketubot 37b) has Rabbi Ḥanina ben Akavya, not Rabbi Yoḥanan ben Beroka; the print's name is kept."
+ },
+ "6": {
+  "he": "ובלע\"ז טישטטסא",
+  "note": "So the print (letter forms read on a close crop: ט-י-ש-ט-ט-ס-א). Kohut's footnote gives manuscript forms (טשטוטסא, טישטוסא) and mentions Italian 'testaccio' (potsherd earth); the gloss is not certain."
+ },
+ "7": {
+  "he": "עיפה ואבימי בני רחבה",
+  "note": "The print quotes only these words; the Bavli (Sanhedrin 17b) reads חריפי דפומבדיתא עיפה ואבימי בני רחבה ('the sharp ones of Pumbedita: Eifa and Avimi'), and Sefaria's text of the Arukh begins with חריפי דפומבדיתא. Without these words the quotation does not contain the headword; they are not in Kohut's text."
+ }
+}

@@ -1,0 +1,21 @@
+# Part 25: the letter ח (leaves 1324-1335). Rows left as one paragraph (one piece on a side): u3, u7, u16, u23, u24.
+u1: H1=E1-2
+u2: H1=E1 | H2=E2 | H3=E3
+u4: H1=E1-3 | H2=E4
+u5: H1=E1 | H2=E2 | H3=E3
+u6: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6
+u8: H1=E1-2 | H2=E3 | H3=E4
+u9: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5
+u10: H1=E1-2
+u11: H1=E1 | H2-3=E2-3 | H4=E4 | H5-6=E5-10
+u12: H1=E1-2 | H2=E3 | H3=E4
+u13: H1=E1-2
+u14: H1=E1-5 | H2=E6 | H3=E7 | H4=E8 | H5=E9 | H6=E10 | H7-9=E11-12 | H10=E13 | H11=E14 | H12=E15
+u15: H1=E1-4
+u17: H1=E1 | H2=E2 | H3-4=E3 | H5=E4
+u18: H1-2=E1 | H3-4=E2-3 | H5=E4
+u19: H1=E1 | H2=E2 | H3=E3
+u20: H1=E1 | H2=E2-3 | H3=E4 | H4=E5 | H5=E6 | H6=E7-10
+u21: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5-6 | H6=E7 | H7=E8 | H8=E9-10
+u22: H1=E1 | H2=E2-3
+u25: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6-8

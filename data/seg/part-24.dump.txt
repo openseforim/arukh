@@ -1,0 +1,316 @@
+# Part 24: the letter ח
+# Write the alignment to part-24.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 3 E)
+H1: <<חַקְרָה>> בס"ג דערכין ‹ל"ב.› חקרה של גוש חלב.
+H2: מצודת ציון ‹ש"ב ה', ז'› תרג' חקרה דציון, ודוד אז במצודה ‹שם כ"ג, י"ד› תרג' ודוד אז בחקרה.
+H3: — (א"ב כמו אקרא ע"ש).
+
+E1: *Ḥakrah*: At the end of the Gemara of Arakhin [Arakhin 32a]: "the fortress (*ḥakrah*) of Gush Ḥalav."
+E2: "The stronghold of Zion" [2 Sam 5:7], the Targum: "the fortress (*ḥakrah*) of Zion"; "And David was then in the stronghold" [2 Sam 23:14], the Targum: "And David was then in the fortress (*ḥakrah*)."
+E3: (Benjamin [Mussafia] adds: like *akra*; see there.)
+
+======== u2  (11 H, 13 E)
+H1: <<חר>> בספ"ד בפיאה ‹מי"א› ובסוף גמר' דפ' הזרוע והלחיים ‹חולין קל"ד.› חורי הנמלים שבתוך הקמה הרי הן של בעל הבית.
+H2: פירוש ולא חשיב שכחה.
+H3: ושל אחר הקוצרים העליונים לעניים ‹שם ושם› דאמרינן נפלו בשעת קצירה, והתחתונים של בעה"ב ‹שם ושם› דאמרינן חורי נמלים הם.
+H4: ירוש' ‹פיאה פ"ד די"ח ע"ג› ר' יהודה בשם ר' שמואל העליונים לעניים בלבנים, והתחתונים לבעה"ב בירוקים.
+H5: פי' לבנים הן מבושלים ואיכא למימר בשעת קצירה נפלו, ירוקין שאינן מבושלים דודאי מקודם לכן נפלו.
+H6: ותנן ‹פיאה שם מ"י› איזהו לקט הנושר בשעת קצירה.
+H7: וספק לקט לקט מניין ‹ירו' שם› 『ר' שמואל בר נחמן בשם ר' יונתן』 שנא' ‹תהלים פ"ב, ג'› עני ורש הצדיקו הצדיקוהו במתנותיו 『ר' שמעון בן לקיש בשם בר קפרא』 לא תטה משפט אביונך בריבו ‹שמות כ"ג, ו'› בריבו אי אתה מטהו אבל אתה מטהו במתנותיו.
+H8: בפ' השולח גט בגמ' או חוצה לארץ ‹גיטין מ"ה רע"א›, ובפ' האיש מקדש בו בגמ' דסמך המקדש בערלה ‹קידושין נ"ו רע"ב› ובערכין בר"ג דפ' המוכר שדהו ‹ל' רע"א› לא עכברא גנב אלא חורא גנב .
+H9: . אי לאו עכברא חורא מנא ליה וכו'.
+H10: פ"ו במקואות ‹מ"א› כל המעורב למקוה כמקוה.
+H11: חורי המערה וסדקי המערה מטבילין בהן כמו שהן.
+
+E1: *Ḥar*: At the end of the fourth chapter of Pe'ah [Mishnah Peah 4:11] and at the end of the Gemara of chapter *Ha-zeroa ve-ha-leḥayayim* [Chullin 134a]: "The holes of the ants that are within the standing grain belong to the owner of the field."
+E2: Explanation: and it is not considered forgotten [produce].
+E3: "And of those [holes] behind the reapers, the upper [grains] belong to the poor" [ibid.], for we say they fell at the time of reaping, "and the lower belong to the owner of the field" [ibid.], for we say they are [the stores of] the ants' holes.
+E4: The Yerushalmi [Yerushalmi Peah 4:7]: "Rabbi Yehudah in the name of Rabbi Shmuel: The upper belong to the poor in the case of white [grains], and the lower belong to the owner of the field in the case of green ones."
+E5: Explanation: the white are ripe, and one can say that they fell at the time of reaping; the green, which are not ripe, certainly fell before that.
+E6: And we have learned [Mishnah Peah 4:10]: "What is gleanings?
+E7: That which falls at the time of reaping."
+E8: "And doubtful gleanings are gleanings: from where [do we learn it]?"
+E9: [Yerushalmi Peah 4:7] [Kohut adds: Rabbi Shmuel bar Naḥman in the name of Rabbi Yonatan] "for it is said: 'Do justice to the poor and the needy' [Ps 82:3]: do him justice in his gifts."
+E10: [Kohut adds: Rabbi Shimon ben Lakish in the name of Bar Kappara:] "'You shall not pervert the judgment of your needy one in his cause' [Exod 23:6]: in his cause you may not favour him, but you may favour him in his gifts."
+E11: In chapter *Ha-sholeaḥ get*, in the Gemara on "or outside the Land" [Gittin 45a], and in chapter *Ha-ish mekaddesh bo*, in the Gemara that comes next to "one who betroths with *orlah*" [Kiddushin 56b], and in Arakhin, at the beginning of the Gemara of chapter *Ha-mokher sadehu* [Arakhin 30a]: "It is not the mouse that steals but the hole that steals . . .
+E12: If not for the mouse, from where would the hole have it?" etc. The sixth chapter of Mikvaot [Mishnah Mikvaot 6:1]: "Whatever is joined to a ritual bath is like the ritual bath.
+E13: The holes of the cave and the clefts of the cave: one immerses in them as they are."
+
+======== u3  (14 H, 17 E)
+H1: <<חר>> בביצ' בפ' יו"ט ‹פ"ב מ"ו כ"א:› ובכל המיטמאין פ"ג בעדיות ‹מ"י› להיות אופין פיתן גריצות וחרי.
+H2: ירוש' ‹ביצ' פ"א דס"א ע"ג› 『אין אופין פיתן גריצות』 אלא רקיקין שמתוך שאתה מייגעו אף הוא אינו אופה אלא צרכו.
+H3: וחרי ר' אחא שמע לה מן הדה מה חרי האף הגדול הזה ‹דברי' כ"ט, כ"ג› כלומ' לעשות חררות גדולות אף הוא.
+H4: פ"א חררות אפויות גדולות.
+H5: רבנין שמעין לה מהדה והנה שלש' סלי חרי ‹בראשית מ', ט"ז› כלומ' חררות גדולות הראויות למלך.
+H6: בפרק כיצד הרגל ‹ב"ק י"ח. וכ"א:› כלב שנטל את החררה.
+H7: פי' עושין חור בארץ ומחמין אותו באש ואופין בו לחם ונקראת חררה על שם החור שאפויה בו.
+H8: עוגות מצות ‹שמות י"ב, ל"ט› תר"י 『א'』 חררן פטירן.
+H9: ועוגת שערים ‹יחזק' ד', י"ב› תרג' חררה.
+H10: 『בפ' המפלת』 בגמ' 「רתינוקת」 『צ"ל דשליא』 ‹נדה כ"ז:› ובהלוקח פ"ג בבכורו' ‹כ"א:› בהמה גסה ששפעה חררת דם.
+H11: פי' חתיכה מלש' חררה.
+H12: בכלי מתכות פי"א בכלים ‹מ"ג› העושה כלי מן העשת ומן החררה פי' עושין מן הברזל ומן הנחשת כמין עוגה מפני שמבקשין לעשות כלי ממנה והיא תחילת הכלי.
+H13: בספ"ה בפיאה ‹מ"ח› המעמר לכובעות 「ולכובסות」 『צ"ל ולכומסות』 ולחררה.
+H14: ירוש' ‹שם די"ט.› חררה גלגל וי"א הנשרף מן הזרע.
+
+E1: *Ḥar*: In Beitzah, in chapter *Yom tov* [Mishnah Beitzah 2:6; Beitzah 21b], and in [the chapter] *Ba-kol ha-mitamin*, the third chapter of Eduyot [Mishnah Eduyot 3:10]: "to bake thick loaves and *ḥori* [cakes]."
+E2: The Yerushalmi [Yerushalmi Beitzah 2:6]: [Kohut adds: "One does not bake thick loaves] but thin cakes, for since you trouble him, he too bakes only what he needs."
+E3: "And *ḥori*: Rabbi Aḥa learned it from this: 'What means the heat (*ḥori*) of this great anger?'
+E4: [Deut 29:23]," that is, to make great cakes (*ḥararot*), he too.
+E5: Another explanation: great baked cakes.
+E6: "The Rabbis learned it from this: 'And behold, three baskets of *ḥori*' [Gen 40:16]," that is, great cakes fit for a king.
+E7: In chapter *Keitzad ha-regel* [Bava Kamma 18a; 21b]: "A dog that took the cake (*ḥararah*)."
+E8: Explanation: they make a hole (*ḥor*) in the ground and heat it with fire and bake bread in it, and it is called *ḥararah* after the hole in which it is baked.
+E9: "Cakes of unleavened bread" [Exod 12:39], the Targum Yerushalmi [Kohut adds: I; Pseudo-Jonathan]: "unleavened *ḥararan*."
+E10: "And a cake of barley" [Ezek 4:12], the Targum: "*ḥararah*."
+E11: [Kohut adds: In chapter *Ha-mappelet*,] in the Gemara of *tinoket* ⚠1 [Kohut: read "of *shilya*"] [Niddah 27b], and in [chapter] *Ha-loke'aḥ*, the third chapter of Bekhorot [Bekhorot 21b]: "A large beast that discharged a clot (*ḥararat*) of blood."
+E12: Explanation: a piece, from the word *ḥararah*.
+E13: In *Kelei matakhot*, the eleventh chapter of Kelim [Mishnah Kelim 11:3]: "One who makes a vessel from the bar of metal and from the *ḥararah*."
+E14: Explanation: they make from the iron and from the copper a kind of cake, because they wish to make a vessel from it, and it is the beginning of the vessel.
+E15: At the end of the fifth chapter of Pe'ah [Mishnah Peah 5:8]: "One who binds [sheaves] into caps, [Kohut: read] into heaps, and into a *ḥararah*."
+E16: The Yerushalmi [Yerushalmi Peah 5:7]: "*Ḥararah*: a round [stack]."
+E17: And some say: what is burnt of the seed.
+
+======== u4  (2 H, 3 E)
+H1: <<חר>> בר"ג דחגיגה ‹ד' סע"ב וה' רע"א› נקיטא מתוארא ומחריא תנורא.
+H2: ובפ' אין מעמידין בגמ' והשלקות ‹ע"ז ל"ח:› אי נמי שיגר גוי ואפה גוי ואתא ישראל חרי חרורי שפיר דמי. פי' מחתה בגחלים.
+
+E1: *Ḥar*: At the beginning of the Gemara of Ḥagigah [Chagigah 4b–5a]: "She was holding the oven-rake and was raking out (*meḥarya*) the oven."
+E2: And in chapter *Ein ma'amidin*, in the Gemara on "and the boiled vegetables" [Avodah Zarah 38b]: "Or else: a gentile kindled and a gentile baked, and an Israelite came and stirred up (*ḥarei ḥarurei*) [the fire]: it is permitted."
+E3: Explanation: he raked the coals.
+
+======== u5  (2 H, 2 E)
+H1: <<חר>> בסוף רפואות דמי שאחזו ‹גיטין ע'.› קורטמי דחרי.
+H2: — (א"ב פירש"י כרכם הגדל בקרקע מזובל בזבל הצאן).
+
+E1: *Ḥar*: At the end of the remedies of [chapter] *Mi she-aḥazo* [Gittin 70a]: "saffron of dung (*de-ḥarei*)."
+E2: (Benjamin [Mussafia] adds: Rashi explained: saffron that grows in ground manured with the dung of sheep.)
+
+======== u6  (1 H, 1 E)
+H1: <<חר>> בפ' אמר ר' עקיבא בגמ' ערוגה ‹שבת פ"ה.› 『ה』חרי ‹בראשית ל"ו, כ"א› שמריחין את הארץ.
+
+E1: *Ḥar*: In chapter *Amar Rabbi Akiva*, in the Gemara on "a garden bed" [Shabbat 85a]: "[Kohut adds: the] Horite" [Gen 36:21]: "that they smelled the land."
+
+======== u7  (1 H, 1 E)
+H1: <<חר>> ויחר אף שאול ביהונתן ‹ש"א כ', ל'› בס"ג דפר' יש בערכין ‹ט"ז:›.
+
+E1: *Ḥar*: "And Saul's anger was kindled (*va-yiḥar*) against Jonathan" [1 Sam 20:30]: at the end of the Gemara of chapter *Yesh be-arakhin* [Arakhin 16b].
+
+======== u8  (4 H, 6 E)
+H1: <<חר>> בהגדה דמגילה ‹י"ב.› חור כרפס ותכלת ‹אסתר א', ו'› מאי חור רב אמר חרי חרי פי' יריעות שהיו מנוקבין כדי שיראו אלו את אלו.
+H2: פ"א בגדים נאים הראויין לבני חורין 「ממילת」 『צ"ל ושמואל אמר:
+H3: מילת』 לבנה הציע להם.
+H4: פי' צמר נקי וחיור.
+
+E1: *Ḥar*: In the aggadah of Megillah [Megillah 12a]: "White (*ḥur*), fine cotton and blue" [Esth 1:6]: "What is *ḥur*?
+E2: Rav said: *ḥarei ḥarei*."
+E3: Explanation: curtains that were perforated so that they could see one another.
+E4: Another explanation: fine garments fit for free men (*benei ḥorin*).
+E5: "Of white wool" [Kohut: read: "And Shmuel said: White wool he spread for them"].
+E6: Explanation: clean and white wool.
+
+======== u9  (17 H, 14 E)
+H1: <<חר>> בפ' ערבי פסחים בגמרא לא יפתחו לו ‹פסחים ק"י סע"א ורע"ב› חרי חמימי בדיקולי חדתי פי' רעי רותח בסל חדש שלכם בזען לפומייכו נשי חרשייתא:
+H2: יבקע לפומייכו אותן חרי נשים כשפניות, קרח קרחייכו:
+H3: יקרח קרח שלכם, פרח פרחייכו:
+H4: יפרח פרח שלכם שאתם מכשפין בו, איבדור תבלונייכו:
+H5: יהא מפוזר תבלין שלכם שאתם מכשפין בו, למוריקא חדתי שמכשפין בו.
+H6: אדחנני וחננכי לא אתיתי לגו:
+H7: עד שירחם עלי הקב"ה ועליכם לא באתי ביניכם 『השתא דאתיתי לגו』 קרחננכי וחנני:
+H8: יקרח קרח שלכם ויחונני שדי.
+H9: ס"א קרקרייכו פי' דלעותיכם, פרפרייכו פי' פירורין, תבלולייכו פי' תבלין.
+H10: קרחננכי יקרר חסדכם, חן הוא חסד.
+H11: לאכול את 「חוריכם」 『צ"ל חריהם』 פירשנו בע' דביון.
+H12: ובגמרא דפ"ק דתעניות ‹ט':› נהילא דבתר מיטרא פסק מיטרא וסימנך חריא דעיזי.
+H13: פי' מטר דקה של אחר המטר.
+H14: חריא דעיזי שמוציא רעי לבסוף דק.
+H15: מהולתא נפה שבתחלה מוציא קמח דק ובסוף עבה.
+H16: וי"א 「רדיא」 『צ"ל דדיה』 דעיזי.
+H17: פירוש כיון שאינו בא בקילוח אלא כעין שותת טיפה טיפה לא נשאר בו כלום חלב.
+
+E1: *Ḥar*: In chapter *Arvei pesaḥim*, in the Gemara on "they shall not open for him" [Pesachim 110a–b]: "Hot dung (*ḥarei*) in new baskets."
+E2: Explanation: hot excrement in a new basket of yours.
+E3: "Into your mouths, witch women": may [it] burst into your mouths, you dung-women, sorceresses.
+E4: "Bald, your baldness": may the baldness of yours become bald.
+E5: "Fly away, your flying": may the flying [thing] of yours fly away, with which you practise sorcery.
+E6: "Scattered, your spices": may the spice of yours be scattered, with which you practise sorcery; "to the new saffron" with which they practise sorcery.
+E7: "As long as He had mercy on me and on you, I did not come among [you]": until the Holy One, blessed be He, had mercy on me and on you, I did not come among you; [Kohut adds: "now that I have come among you,] *karḥananki* and *ḥanani*": may the baldness of yours become bald, and may the Almighty be gracious to me.
+E8: Another version: *karkareikhu*, explanation: your gourds; *parpareikhu*, explanation: crumbs; *tavlulaikhu*, explanation: spices; *karḥananki*: may your favour grow cold; *ḥen* is favour.
+E9: "To eat their own dung" [2 Kgs 18:27] [the prints: "your dung"; Kohut: read "their dung"]: we have explained it in the entry *Divyon*.
+E10: And in the Gemara of the first chapter of Ta'aniyot [Taanit 9b]: "Drizzle after the rain: the rain stops; and your sign is the droppings of goats."
+E11: Explanation: the thin rain that is after the rain; the droppings of goats, which give out thin excrement at the end.
+E12: "A sieve": a sieve, which at first gives out thin flour and at the end coarse.
+E13: And some say: [Kohut: read] "the teats of goats."
+E14: Explanation: since it does not come in a stream but like a trickle, drop by drop, no milk at all is left in it.
+
+======== u10  (2 H, 2 E)
+H1: <<חר>> חמשה גובין מן המחוררין ‹כתובות נ"א: ב"ק צ"ה סע"א› כבר פי' בערך חמש.
+H2: ובפ' המגרש את אשתו בגמ' גופו של גט ‹גיטין פ"ו רע"א› ופטיר ועטיר מן חרורי ומן עלולי 『ומן ערורי』 מלכא ומלכתא.
+
+E1: *Ḥar*: "Five [kinds of payment] are collected from unencumbered (*meḥorarin*) [property]" [Ketubot 51b; Bava Kamma 95a]: I have already explained it in the entry *Ḥamesh*.
+E2: And in chapter *Ha-megaresh et ishto*, in the Gemara on "the body of the bill of divorce" [Gittin 86a]: "And exempt and released from claims of liberty and from claims of fault, [Kohut adds: and from the claims of] king and queen."
+
+======== u11  (4 H, 5 E)
+H1: <<חרב>> בריש מעשרות ‹מ"ג› החרובין משינקדו וכל השחורים משינקדו.
+H2: ירושלמי ‹מעשרות פ"א דמ"ח סע"ד› תנא רבי חנינא בר פפא חרובין שלשולן הוא חנטן וכל השחורין כגון ענבי הדס וענבי סנה תנא רבי חנינא 『בר פפא』 משיעשו נקודות נקודות שחורות.
+H3: ויש מפרשים משינקדו זרע שבתוך.
+H4: בר"ג דפרק יש בערכין ‹י"ד.› דתנן בפרק המוכר את הבית ‹ב"ב ע"א. במשנה וכן בגמ' שם:› ר"ש אומר המקדיש את השדה לא הקדיש אלא חרוב המורכב וסדן השקמה.
+
+E1: *Ḥarav*: At the beginning of Ma'asrot [Mishnah Maasrot 1:3]: "Carobs, from when they become spotted; and all the black [fruits], from when they become spotted."
+E2: The Yerushalmi [Yerushalmi Maasrot 1:2]: "Rabbi Ḥanina bar Pappa taught: Carobs: their chain [of fruit] is their setting; and all the black ones, such as myrtle berries and bramble berries, from when they become spotted.
+E3: Rabbi Ḥanina [Kohut adds: bar Pappa] taught: from when they form black dots."
+E4: And some explain "from when they become spotted": the seed that is inside.
+E5: At the beginning of the Gemara of chapter *Yesh be-arakhin* [Arakhin 14a], for we have learned in chapter *Ha-mokher et ha-bayit* [Mishnah Bava Batra 4:9; Bava Batra 71a; 71b]: "Rabbi Shimon says: One who consecrates the field consecrated only the grafted carob tree and the stump of the sycamore."
+
+======== u12  (7 H, 10 E)
+H1: <<חֶרֶב>> בפ' ח' בשביעית ‹מ"ו› אבל קוצה הוא בחורבה.
+H2: בפ' כ"א בכלים ‹מ"ב› 『הנוגע』 .
+H3: . בחרב ובבורך 「ובביצול」 『צ"ל וביצול』 טמא.
+H4: פי' חרב בלשון ישמעאל סייף והוא העץ שתופס בו האיש החורש ידו נכנס בתוך 「העץ」 『צ"ל העין』 ובו שנים עצים שהן 「לחים」 『צ"ל לחיים』 והוא דבוק בסיכת 「פנדה」 『צ"ל פדנא』 שהוא את ומנין שהוא כן דתניא ‹תוספתא כלים ב"ב פ"א› החרב שפרשה עם יתידות המחרישה הרי זו טמאה מפני שהוא מנקב בה חוליות של באר והוא דומה לברזל שנוקבין בו אבן שעל הבור.
+H5: 「העץ」 『צ"ל העין』 שנכנס בתוך האת שמו בל' ישמעאל סיכתא פנדא.
+H6: חרב הרי הוא כחלל ‹חולי' ג' רע"א› כבר פי' בע' חל 『י"ד』.
+H7: חרבא דאושכפא בפ' כל הכלים בגמ' קנה של זיתים ‹שבת קכ"ג: עיי"ע אשכף ח"א, שי"ג› פי' אוזמל של 『א』שכף כמו תרג' חרבות צורים ‹יהושע ה', ב'› אזמלוון 『חריפין』 והוא שמגרדין בהן העורות.
+
+E1: *Ḥerev*: In the eighth chapter of Shevi'it [Mishnah Sheviit 8:6]: "But he cuts it with the *ḥorbah*."
+E2: In the twenty-first chapter of Kelim [Mishnah Kelim 21:2]: "[Kohut adds: One who touches] . . . the share (*ḥerev*), the ploughshare-frame [Kohut: read] and the handle, is unclean."
+E3: Explanation: *ḥerev* in Arabic is *saif* [sword], and it is the wood that the ploughman holds; his hand goes into the [Kohut: read] eye, and in it are two pieces of wood that are [Kohut: read] jaws, and it is joined to the pin of the [Kohut: read] yoke, which is the ploughshare.
+E4: And from where [do we know] that it is so?
+E5: For it was taught [Tosefta Kelim Bava Batra 1:2]: "The share that is separated together with the pins of the plough is unclean, because one bores with it the rings of a well."
+E6: And it is like the iron with which they bore the stone that is on the pit.
+E7: The [Kohut: read] eye that goes into the ploughshare: its name in Arabic is *sikhta panda* ⚠2.
+E8: "The sword is like the slain" [Chullin 3a]: I have already explained it in the entry *Ḥal* [Kohut adds: 14].
+E9: "The *ḥarba* of the shoemaker": in chapter *Kol ha-kelim*, in the Gemara on "the cane of the olives" [Shabbat 123b; see the entry *Ashkaf*, vol. 1, p. 313].
+E10: Explanation: the knife of the [Kohut adds: shoe]maker, as the Targum of "knives of flint" [Josh 5:2]: "[Kohut adds: sharp] knives"; and it is that with which they scrape the hides.
+
+======== u13  (3 H, 3 E)
+H1: <<חֹרֵב>> חרבה מחזרת לבעליה ‹עירובין פ"ח.› כבר פי' בערך גזל.
+H2: בפ' בן סורר ומורה בגמ' ר' יהודה אומר ‹סנהדרין ע"א סע"א› מקום היה בתחום עזה והיו קורין אותו חרבתא סגירתא.
+H3: פי' חורבה של בית המנוגע.
+
+E1: *Ḥorev*: "A ruin goes back to its owners" [Eruvin 88a]: I have already explained it in the entry *Gezel*.
+E2: In chapter *Ben sorer u-moreh*, in the Gemara on "Rabbi Yehudah says" [Sanhedrin 71a]: "There was a place in the territory of Gaza, and they called it 'the quarantined ruin.'"
+E3: Explanation: the ruin of a house with plague.
+
+======== u14  (2 H, 2 E)
+H1: <<חָרֵב>> בגרב ובחרס ‹דברי' כ"ח, כ"ז› תרג' בחרב ובחרסונא.
+H2: — (א"ב ובנוסח' דידן יש גי' אחרת).
+
+E1: *Ḥarev*: "With the scab and with the itch" [Deut 28:27], the Targum: "with the dry scab (*ḥarav*) and with the itch (*ḥarsona*)."
+E2: (Benjamin [Mussafia] adds: And in our versions there is another reading.)
+
+======== u15  (1 H, 1 E)
+H1: ☞ <<חרברין>> במקצת נוסחאות תר"י 『ב'』 בסנורים ‹בראשי' י"ט, י"א› בחרבריה, בנוסחאות אחרות כתוב חברברין, ובאחרות חיוורוריא וזו היא גי' בעל הערוך בערך חור.
+
+E1: (Mussafia's entry) *Ḥarbarin*: In some versions of the Targum Yerushalmi [Kohut adds: II; the Fragment Targum], "with blindness" [Gen 19:11]: *be-ḥarbarayah*; in other versions it is written *ḥavarbarin*, and in others *ḥivvaroraya*, and this is the reading of the author of the *Arukh* in the entry *Ḥur*.
+
+======== u16  (3 H, 3 E)
+H1: <<חַרְגָּא>> בס"ג דפ"ק דיומ' ‹כ' סע"ב› והאי חרגא לא שמיה והיינו דאמר נבוכדנצר וכל דיירי ארעא כלא חשיבין ‹דניאל ד', ל"ב›.
+H2: בפ"ק דנדרים בגמרא מנודה ‹נדרי' ח' סע"ב› שמש צדקה ומרפא בכנפיה ‹מלאכי ג', כ'› אמר אביי ש"מ האי חרגא דיומא מסי.
+H3: פי' מה שמתנסר מן הרקיע שנראה בחמה.
+
+E1: *Ḥarga*: At the end of the Gemara of the first chapter of Yoma [Yoma 20b]: "And this *ḥarga* [of the sun] is named 'nothing' (*la*); and this is what Nebuchadnezzar said: 'And all the inhabitants of the earth are reputed as nothing (*ke-la*)'" [Dan 4:32].
+E2: In the first chapter of Nedarim, in the Gemara on "one under a ban" [Nedarim 8b]: "'The sun of righteousness with healing in its wings' [Mal 3:20]: Abaye said: Learn from this that the *ḥarga* of the day heals."
+E3: Explanation: what is sawn off the firmament, that is seen in the sun.
+
+======== u17  (4 H, 5 E)
+H1: <<חַרְגּוֹל>> בפ' במה אשה יוצאה ‹שבת ס"ז.› בביצת החרגול.
+H2: גמרא ‹שם› דעבדי לה לשיחלא.
+H3: פי' פצע האוזן. ירו' ‹שבת פ"ו ד"ח ע"ג› טב לאודנא.
+H4: וחרגול מין חגב הוא כדכתיב ‹ויקרא י"א, כ"ב› ואת החרגול למינהו.
+
+E1: *Ḥargol*: In chapter *Ba-meh ishah yotzeah* [Mishnah Shabbat 6:10; Shabbat 67a]: "With the egg of a locust."
+E2: The Gemara [ibid.]: "for they use it for an earache."
+E3: Explanation: a sore of the ear.
+E4: The Yerushalmi [Yerushalmi Shabbat 6:9]: "It is good for the ear."
+E5: And the *ḥargol* is a kind of locust, as it is written: "And the cricket (*ḥargol*) after its kind" [Lev 11:22].
+
+======== u18  (1 H, 1 E)
+H1: <<חרד>> בפרק בנות כותים ‹נדה ל"ט רע"א וש"נ› שחרדה מסלקת את הדמים.
+
+E1: *Ḥarad*: In chapter *Benot kutim* [Niddah 39a, and elsewhere]: "For fear (*ḥaradah*) holds back the blood."
+
+======== u19  (1 H, 1 E)
+H1: <<חַרְדַּל>> וחרדל מצרי בפ"ק בכלאים ‹מ"א› ובגמ' דפ' כל שעה ‹פסחים ל"ט סע"א›.
+
+E1: *Ḥardal*: "And Egyptian mustard," in the first chapter of Kilayim [Mishnah Kilayim 1:2] and in the Gemara of chapter *Kol sha'ah* [Pesachim 39a].
+
+======== u20  (8 H, 14 E)
+H1: <<חַרְדְּלִית>> בפ"ה בעדיות ‹מ"ב› מטבילין בחרדלית כדברי ב"ש וב"ה אומרי' אין מטבילין, וכן בפ"ה במקואות ‹מ"ו›.
+H2: ובס"ג דפ' אין דורשין ‹חגיג' י"ט סע"א› וחרדלית של גשמים עוברת ביניהן.
+H3: פי' נחל שיורד ממעלה למטה ויש בו ג' גממיות שהן חפירות כל אחת למטה מחברתה וגומא העליונה והתחתונה של כ' כ' סאה ואמצעית של מ' סאה הוצרך לומ' והאמצעית של מ' כדי להכשיר חרדלית של גשמים שעוברת ביניהן ומצרפי שכל מקוה שהוא פחות ממ' סאה מי גשמים פוסלין אותו.
+H4: תניא בתוספת מקואות פ"ד איזהו חרדלית מי גשמים הבאים מן המדרון פי' מדרון הוא קטפרס והוא מורד ההר כדכתיב ‹יהושע י', י"א› 「ו」הם במורד בית חורון ועיקר הדיבור 「חרדלית」 『צ"ל הרדלית』 שנדלו מן מורד ההר לתוך 「שוקת」 『נ"ל עוקת』 קטנה שהיא חפירה.
+H5: ובפ' השוחט בגמ' נפלה סכין ‹חולין ל"א רע"ב› מהו דתימא נגזור משום חרדלית של גשמים.
+H6: פ"א כיון שעולה הים בזעפו מנתז מים ביבשה ומתקבצים במקום אחד ונקרא חרדלית וכן כשמתקבצין מי גשמים נקרא חרדלית של גשמים והוא כשלולית, זו ששנינו ‹רפ"ב דפיאה וש"נ› הנחל והשלולית.
+H7: ובגמ' הכונס ‹ב"ק ס"א סע"א› מאי שלולית 『אמר רב יהודה אמר שמואל』 מקום שמי גשמים שוללין ר' יוחנן אמר 「שמחלקין」 『צ"ל אמת המים שמחלקת』 שלל לאגפיה.
+H8: — (א"ב פירוש חרדרא בל"י זרם מים שיורד ממקום שפוע למקום מדרון והוחלף אות רי"ש באות למ"ד והפכו באפסר ודקר).
+
+E1: *Ḥardelit*: In the fifth chapter of Eduyot [Mishnah Eduyot 5:2]: "One may immerse in a *ḥardelit*, according to the words of the House of Shammai; and the House of Hillel say: One may not immerse"; and so in the fifth chapter of Mikvaot [Mishnah Mikvaot 5:6].
+E2: And at the end of the Gemara of chapter *Ein dorshin* [Chagigah 19a]: "And a *ḥardelit* of rain water passes between them."
+E3: Explanation: a stream that goes down from above to below, and in it are three pits, which are hollows, each one below the other; and the upper and the lower pits hold twenty [se'ahs] each, and the middle one forty se'ahs.
+E4: It was necessary to say "and the middle one forty" in order to make the *ḥardelit* of rain water that passes between them valid and joins them; for any ritual bath that has less than forty se'ahs, rain water makes it invalid.
+E5: It was taught in the Tosefta of Mikvaot, chapter four [Tosefta Mikvaot 4:6]: "What is a *ḥardelit*?
+E6: Rain water that comes from the slope."
+E7: Explanation: a slope is a steep place, and it is the descent of a mountain, as it is written: "[Kohut deletes: and] they [were] at the descent of Beth-horon" [Josh 10:11].
+E8: And the root of the word: [Kohut: read] *hardelit*, that was drawn ⚠3 from the descent of the mountain (*har*) into a small [Kohut: read, I think] hollow, which is a pit.
+E9: And in chapter *Ha-shoḥet*, in the Gemara on "a knife fell" [Chullin 31b]: "You might say: let us decree on account of a *ḥardelit* of rain water."
+E10: Another explanation: when the sea rises in its storm, it sprays water onto the dry land and it gathers in one place, and it is called *ḥardelit*; and so, when rain water gathers, it is called a *ḥardelit* of rain water, and it is like a *shelulit*, which we have learned [Mishnah Peah 2:1, and elsewhere]: "the stream and the *shelulit*."
+E11: And in the Gemara of [chapter] *Ha-koness* [Bava Kamma 61a]: "What is a *shelulit*?
+E12: [Kohut adds: Rav Yehudah said in the name of Shmuel:] A place where rain water collects (*sholelin*).
+E13: Rabbi Yoḥanan said: [Kohut: read] A water channel that divides, a channel to its sides."
+E14: (Benjamin [Mussafia] adds: Explanation: *charadra* in Greek is a torrent of water that goes down from a sloping place to a place of descent; and the letter *resh* was exchanged for the letter *lamed*, and they reversed [the letters], as in *afsar* and *dekar*.)
+
+======== u21  (1 H, 1 E)
+H1: <<חַרְדּוֹן>> בע' חברבר ‹א'›.
+
+E1: *Ḥardon*: In the entry *Ḥavarbar* [1].
+
+======== u22  (4 H, 5 E)
+H1: <<חֶרַז>> בפ' גיד הנשה בגמ' שולח אדם ‹חולין צ"ה:› אמר רב הונא אמר רב חריזין הרי הן סימן, פירוש דץ ביה קוץ או מידי אחרינא בשנים או בשלשה מקומות כדאמרינן בהמקבל ‹ב"מ ק"ג:› קני דחירזא.
+H2: בפ' הערל בגמ' איזהו פצוע דכה ‹יבמות ע"ה רע"ב› ההוא גברא דסליק לדיקלא וחרזיה סילוא בבצים.
+H3: ובר"ע דפ' המגרש ‹גיטין פ"ד.› התם בדידיה קיימא 「דאיבעי」 『צ"ל דאי בעי』 מחריז נפשיה בסילוא ולא ניים.
+H4: פי' מכה עצמו בקוץ שלא יישן.
+
+E1: *Ḥeraz*: In chapter *Gid ha-nasheh*, in the Gemara on "a man may send" [Chullin 95b]: "Rav Huna said in the name of Rav: Perforations are a sign [of identification]."
+E2: Explanation: one pierced it with a thorn or something else in two or three places, as we say in [chapter] *Ha-mekabbel* [Bava Metzia 103b]: "Canes of a perforation."
+E3: In chapter *He-arel*, in the Gemara on "what is one wounded in the testicles" [Yevamot 75b]: "That man who climbed a palm tree and a thorn pierced him in the testicles."
+E4: And at the beginning of the Gemara ⚠4 of chapter *Ha-megaresh* [Gittin 84a]: "There it is in his own power, [Kohut: read] for if he wishes, he pierces himself with a thorn and does not sleep."
+E5: Explanation: he strikes himself with a thorn so as not to sleep.
+
+======== u23  (2 H, 3 E)
+H1: <<חרז>> בפרק אלו מציאות ‹ב"מ כ"א. כ"ג רע"ב› ומחרוזות של דגים.
+H2: 『פי' שורות』 — אני מחריז דברי תורה לנביאים בויק"ר 『פ' זאת תהיה』 ‹פט"ז›.
+
+E1: *Ḥaraz*: In chapter *Elu metziot* [Bava Metzia 21a; 23b]: "and strings of fish."
+E2: [Kohut adds: Explanation: rows.]
+E3: — "I string together words of the Torah with the Prophets" in Leviticus Rabbah [Kohut adds: section *Zot tihyeh*] [Leviticus Rabbah 16:4].
+
+======== u24  (1 H, 1 E)
+H1: <<חרחבן>> בפ' כל שעה ‹פסחי' ל"ט רע"א במשנה› בתמכה ובחרחבינה ובמרור ובגמ' ‹שם› בחרחלין ובחרחבינין.
+
+E1: *Ḥarḥaban*: In chapter *Kol sha'ah* [Mishnah Pesachim 2:6; Pesachim 39a]: "With horseradish and with *ḥarḥavinah* and with bitter herb"; and in the Gemara [ibid.]: "with *ḥarḥalin* and with *ḥarḥavinin*."
+
+======== u25  (1 H, 1 E)
+H1: ☞ <<חַרְחַלִין>> עיין עיקר שלפניו ופירושו מין של עשב מר.
+
+E1: (Mussafia's entry) *Ḥarḥalin*: See the main [entry] before it; and its explanation: a kind of bitter herb.
+
+======== u26  (5 H, 7 E)
+H1: <<חרחר>> בהסייף פי"ג בכלים ‹מ"ג› חרחור שנפגם טמא עד שינטל רובו.
+H2: פי' בל"מ מעדר ‹ישעיה ז', כ"ה›, פ"א שופתא דמרא ‹הוריו' י"ג רע"ב› בלש' חכמים וחותך מב' צדדים.
+H3: ובפ' כל הכלים ‹פכ"ה מ"ב› יש להם אחוריים ותוך משבעה לחרחור ומארבעה לדרבן.
+H4: פי' אם היה ארכו ז' טפחים ועשה ממנו בית יד לקרדום ואם היה ד' טפחים ועשה ממנו בית יד לדרבן ובנומי פרק כ"ט בכלים ‹מ"ח› שירי חרחור מלמטן שבעה.
+H5: יש מפרשין העץ שמנהגין בו הבהמה.
+
+E1: *Ḥarḥar*: In [chapter] *Ha-sayif*, the thirteenth chapter of Kelim [Mishnah Kelim 13:3]: "A *ḥarḥur* that was notched is unclean until most of it is removed."
+E2: Explanation: in the language of Scripture, a hoe [Isa 7:25].
+E3: Another explanation: "the blade of a spade" [Horayot 13b] in the language of the Sages, and it cuts on two sides.
+E4: And in chapter *Kol ha-kelim* [Mishnah Kelim 25:2]: "They have outer sides and inside . . . seven [handbreadths] for the *ḥarḥur* and four for the goad."
+E5: Explanation: if its length was seven handbreadths and he made from it a handle for an axe, and if it was four handbreadths and he made from it a handle for a goad.
+E6: And in [chapter] *Nomi*, the twenty-ninth chapter of Kelim [Mishnah Kelim 29:8]: "The remnants of the *ḥarḥur*: below, seven."
+E7: Some explain: the stick with which one drives the beast.
+
+======== u27  (1 H, 2 E)
+H1: <<חַרְחֹר>> בריש טבול יום ‹פ"א מ"ד› והחרחור יתר מכאצבע פירוש מקום שיחר וישרף הלחם שמו חרחור.
+
+E1: *Ḥarḥor*: At the beginning of Tevul Yom [Mishnah Tevul Yom 1:4]: "And the *ḥarḥor* that is more than a finger's breadth."
+E2: Explanation: the place where the bread was scorched and burnt is called *ḥarḥor*.

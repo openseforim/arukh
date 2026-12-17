@@ -1,0 +1,277 @@
+# Part 26: the letter ח
+# Write the alignment to part-26.align.txt (see scripts/seg_align.py)
+
+======== u1  (3 H, 5 E)
+H1: <<חרץ>> בפ' הנזקין בגמ' לא היו סיקריקון ‹גיטין נ"ו.› 「בחרוץ」 『צ"ל בחריץ』 שבעין דוכתא דלדידן הוי מומא.
+H2: ובפ' על אלו מומין ‹בכורות ל"ח סע"א במשנה› חריץ של עיין שניקב.
+H3: בגמ' ‹שם רע"ב› מאי חריץ אמר רב פפא תורא ברא דעייניה פי' שורה שחוץ מן העין שמכסה את העין וזהו בת עין.
+
+E1: *Ḥarats*: In chapter *Ha-nizkin*, in the Gemara on "there were no *sikarikon*" [Gittin 56a]: "(*be-ḥarots*; Kohut: read *be-ḥarits*) of the eye, a place that for us is a blemish."
+E2: And in chapter *Al elu mumin* [Mishnah Bekhorot 6:2; Bekhorot 38a]: "the *ḥarits* of the eye that was pierced."
+E3: In the Gemara [Bekhorot 38b]: "What is *ḥarits*?
+E4: Rav Pappa said: the outer row (*tura bara*) of his eye."
+E5: Explanation: the row that is outside the eye, which covers the eye; and this is the "daughter of the eye".
+
+======== u2  (1 H, 1 E)
+H1: <<חָרֶץ>> ביהושע ‹י"א, ח'› משרפות מים תרג' חרצי מים.
+
+E1: *Ḥarets*: In Joshua: "Misrephoth-maim" [Josh 11:8], the Targum: "ditches of water (*ḥaritsei mayim*)."
+
+======== u3  (1 H, 1 E)
+H1: <<חָרַץ>> אז תחרץ ‹ש"ב ה', כ"ד› תרג' בכן תִּתְקַף.
+
+E1: *Ḥarats*: "Then you shall bestir yourself (*teḥerats*)" [2 Sam 5:24], the Targum: "then you shall be strong."
+
+======== u4  (2 H, 6 E)
+H1: <<חרץ>> בפ' מרובה בגמ' אין מגדלין ‹ב"ק פ'.› מאי חולדת הסנאין אמר רב יהודה שרצא וחרצא איכא דאמרי חרזא וקטיני שקי ורעיא ביני ורדיני מאי שירצא דמיתי שקי.
+H2: — (א"ב קטיני שקי פי' ששוקיה דקים דמתתי שקי פי' ששוקיה קצרים ושפלים אצל הארץ).
+
+E1: *Ḥarats*: In chapter *Merubbah*, in the Gemara on "one may not raise" [Bava Kamma 80a]: "What is *ḥuldat ha-sena'in*?
+E2: Rav Yehudah said: *shirtsa* and *ḥartsa*.
+E3: Some say: *ḥarza*, thin-legged, that grazes among the roses.
+E4: What is *shirtsa*?
+E5: [One whose] legs are low."
+E6: (Benjamin [Mussafia] adds: *ketinei shakei*, explanation: whose legs are thin; *de-mittatei shakei*, explanation: whose legs are short and low, near the ground.)
+
+======== u5  (1 H, 1 E)
+H1: <<חרץ>> וישם שק במתניו ‹בראשית ל"ז, ל"ד› תרג' ואסר שקא בחרציה.
+
+E1: *Ḥarats*: "And he put sackcloth on his loins" [Gen 37:34], the Targum: "and he bound sackcloth on his loins (*ḥartsei*)."
+
+======== u6  (3 H, 2 E)
+H1: <<חַרְצֻבָּ『ה』>> בגמ' דפ' במה מדליקין ‹שבת ל"א:› כי אין חרצובות למותם ובריא אולם ‹תהלי' ע"ג, ד'› לא דיין להם לרשעים שאין חרדין ועצבין מיום מיתה וכו'.
+H2: ובויק"ר 「בצו」 『צ"ל במצורע』 ‹פי"ז› כי אין חרצובות למותם לא ערערתם בחלאים ולא ציביתם בעונות אלא בריא אולם.
+H3: — (א"ב פרש' כי תבואו אל הארץ ‹פי"ז› ולא צביתים בעונות פי' לא קשרתים במיתרים דקים כלומ' אפי' ביסורים דקים לא יסרתים וזה פי' לציבין לעונות ע"ש).
+
+E1: *Ḥartsubbah*: [Kohut adds the final *he* of the headword.] In the Gemara of chapter *Ba-meh madlikin* [Shabbat 31b]: "'For there are no bands (*ḥartsubbot*) in their death, and their body is sound' [Ps 73:4]: it is not enough for the wicked that they do not fear and are not grieved over the day of death," etc. And in Leviticus Rabbah ([on] *Tsav*; Kohut: read [on] *Metsora*) [Leviticus Rabbah 17:1]: "'For there are no bands in their death': I did not shake them with sicknesses and did not bind them (*tsibbitam*) with sins, but their body is sound."
+E2: (Benjamin [Mussafia] adds: [in the] section *Ki tavo'u el ha-arets* [Leviticus Rabbah 17:1]: "and I did not bind them with sins"; explanation: I did not tie them with thin cords, that is, even with light sufferings I did not chastise them; and this is the explanation of "to bind for sins"; see there.)
+
+======== u7  (1 H, 1 E)
+H1: <<חַרְצָן>> 「חרצן וזג」 『חרצנים וזגין』 כבר פירשנו בע' זג.
+
+E1: *Ḥartsan*: (*ḥartsan ve-zag*; Kohut: read *ḥartsannim ve-zaggin*) — we have already explained [them] in the entry *Zag*.
+
+======== u8  (4 H, 5 E)
+H1: <<חָרַק>> ר' יוחנן בן נורי אומר אף החרוקות בסוף פרה ‹פי"ב מ"ח› פי' כמו ‹תהלים ל"ה, ט"ז› חרק עלי שנימו ‹איכ' ב', ט"ז› ויחרקו שן.
+H2: ויש לומר שאותו היד של כלי הוא של פרקים ויכפול אותו לאחוריו כדגרסינן בשבת ‹מ"ו.› לענין מנורה של חליות דאית ביה חירקי.
+H3: ובס"ג דפ' השולח גט ‹גיטין מ"ז.› כל חד וחד מחייה חד חיתא חרקינהו לשיניה.
+H4: — (א"ב בנו"ג דאית ביה חידקי).
+
+E1: *Ḥarak*: "Rabbi Yoḥanan ben Nuri says: also the *ḥarukot*," at the end of Parah [Mishnah Parah 12:8].
+E2: Explanation: as in "they gnashed (*ḥarak*) their teeth at me" [Ps 35:16], "they gnash the tooth" [Lam 2:16].
+E3: And one may say that that handle of a vessel is made of joints, and one folds it backwards, as we read in Shabbat [Shabbat 46a] concerning a candlestick of segments, "that has *ḥirkei* in it."
+E4: And at the end of the Gemara of chapter *Ha-sholeaḥ get* [Gittin 47a]: "each and every one, [when] he struck [him] one blow, he gnashed his teeth."
+E5: (Benjamin [Mussafia] adds: in other versions: "that has *ḥidkei* in it".)
+
+======== u9  (1 H, 1 E)
+H1: <<חָרָק>> כנוי חרם בארבעה נדרים ‹י'.›.
+
+E1: *Ḥarak*: A substitute name (*kinnui*) for *ḥerem*, in *Arba'ah nedarim* [Mishnah Nedarim 1:2; Nedarim 10a].
+
+======== u10  (1 H, 1 E)
+H1: ☞ <<חרק>> גברא דדלי בחריקאי ‹כתובו' ק"ה.› בעל הערוך גרס הרקאי ע"ש.
+
+E1: (Mussafia's entry) *Ḥarak*: "A man who draws [water] in *ḥarikai*" [Ketubot 105a]: the author of the *Arukh* reads *harka'i*; see there.
+
+======== u11  (3 H, 3 E)
+H1: <<חרר>> בפ' שני שעירי ‹יומא פ"ו מ"ח› ג' מילין היו מירושלם ועד בית הרורו.
+H2: גמר' ‹שם ס"ח.› ש"מ בית חרורו במדבר קאי.
+H3: — (א"ב בנוסח' חדודו כתוב).
+
+E1: *Ḥarar*: In chapter *Shenei se'irei* [Mishnah Yoma 6:8]: "Three mil from Jerusalem to Beit Haroro."
+E2: The Gemara [Yoma 68b]: "Learn from this: Beit Ḥaroro stands in the wilderness."
+E3: (Benjamin [Mussafia] adds: in the versions *Ḥadodo* is written.)
+
+======== u12  (3 H, 3 E)
+H1: <<חרר>> בהסייף פי"ג בכלי' ‹מ"ה› מחט שניטל חרירה או עוקצה טהורה.
+H2: פי' מחט יש לה ב' ראשים ראש אחד לתפירה שמו חרירה שעושה בה חורים בבגד וראש אחד להכנס בה החוט הוא עוקצה כמו עוקץ של אתרוג.
+H3: וי"א איפכא חרירה מקום שמשימין בו החוט מלשון ‹מ"ב י"ב, י'› ויקב חור בדלתו שהוא נקב.
+
+E1: *Ḥarar*: In *Ha-sayif*, the thirteenth chapter of Kelim [Mishnah Kelim 13:5]: "A needle whose *ḥarirah* or whose point was removed is clean."
+E2: Explanation: a needle has two ends: one end for sewing, called *ḥarirah*, with which one makes holes in the garment; and one end into which the thread goes, which is its point (*ukets*), like the stalk (*ukets*) of a citron.
+E3: And some say the reverse: *ḥarirah* is the place where one puts the thread, from the term "and he bored a hole (*ḥor*) in its lid" [2 Kgs 12:10], which is a hole.
+
+======== u13  (1 H, 1 E)
+H1: <<חַרָשׁ>> בפ' אלו מציאות בגמ' מצא כסות ‹ב"מ כ"ט סע"ב› ובר"ג דפ' כסוי הדם ‹חולין פ"ד רע"ב› א"ר יוחנן כס דחרשין ולא כס דפושרין וכו' פי' תרג' מכשפה ‹שמות כ"ב, י"ז› חרשא, כלומ' מוטב כוס שיש בו מיני מכשפות מכוס דפושרין שלא הוחמו כל צרכן.
+
+E1: *Ḥarash*: In chapter *Elu metsi'ot*, in the Gemara on "he found a garment" [Bava Metzia 29b], and at the beginning of the Gemara of chapter *Kisui ha-dam* [Chullin 84b]: "Rabbi Yoḥanan said: a cup of *ḥarashin*, and not a cup of lukewarm [water]," etc. Explanation: the Targum renders "a sorceress" [Exod 22:17] *ḥarsha*; that is, better a cup in which there are kinds of sorceries than a cup of lukewarm [water] that was not heated sufficiently.
+
+======== u14  (3 H, 2 E)
+H1: <<חָרַשׁ>> בפ' אלו הן הלוקין ‹מכות כ"א רע"ב› ובפרק אלו עוברין בפסח בגמ' 『כיצד מפרישין』 ‹פסחים מ"ז סע"א› יש חורש תלם אחד וחייב עליו משום ח' לאוין וכו'.
+H2: פי' חורש בשור ובחמור אחד שנאמ' ‹דברי' כ"ב, י'› לא תחרוש בשור ובחמור 『יחדו』 ואלו שור וחמור מקודשין חייב בשור אחד ובחמור אחד כל אחד בפני עצמו כלאים בכרם אחד שביעית ויו"ט שנים כהן ונזיר אבות הטומאה שנים הרי ח' לאוין.
+H3: בר"ג דמשקין ‹מ"ק ו'.› ובירו' ריש משקין ‹ירו' מ"ק פ"א ד"פ רע"ג› ובריש שקלים ‹ירו' שקלים פ"א דמ"ו.› ובריש פרק ה' במעשר שני ‹ירו' מ"ש רפ"ה דנ"ה ע"ד› היה חורש בינתים.
+
+E1: *Ḥarash*: In chapter *Elu hen ha-lokin* [Makkot 21b], and in chapter *Elu overin be-Pesaḥ*, in the Gemara on [Kohut adds: "how does one separate"] [Pesachim 47a]: "There is one who plows a single furrow and is liable for it on account of eight negative commandments," etc. Explanation: one who plows with one ox and one ass, as it is said: "You shall not plow with an ox and an ass [Kohut adds: together]" [Deut 22:10]; and this ox and ass are consecrated: he is liable for the one ox and for the one ass, each by itself; mixed kinds in a vineyard, one; the Sabbatical year and a festival, two; a priest and a Nazirite [in a place of] the sources of impurity, two: that makes eight negative commandments.
+E2: At the beginning of the Gemara of *Mashkin* [Mo'ed Katan 6a], and in the Yerushalmi at the beginning of *Mashkin* [Yerushalmi Mo'ed Katan 1:2], and at the beginning of Shekalim [Yerushalmi Shekalim 1:1], and at the beginning of the fifth chapter of Ma'aser Sheni [Yerushalmi Ma'aser Sheni 5:1]: "if one plowed between them."
+
+======== u15  (6 H, 11 E)
+H1: <<חרש>> בפ"ק דשבועות בגמ' דסמוך כל שיש בה ידיעה ‹שבועות ו':› א"ל רב פפא לרבא הי מיניהו חשיב א"ל בחורשיה קא אכיל ליה בתימה, כלומר מי נהוג לאכול ביער במקום שאין בני אדם מצויין שאין אתה מכיר גדולתו ודאי קיסר עדיף.
+H2: ורב האי גאון פירוש בחורשא בריש מכת עין בל' ארמי נקרא חורשא וכשהיה מקום בגופו של אדם שתוחבו וצריך חפיפה אמר קא אכיל ליה והכי קאמר רבא על רב פפא כששאלו איזהו חשוב מלך פרס או מלך רומי בחורשא קא אכיל ליה כלומר שמי שעומד במקום מלך פרס ושואל איזהו חשוב הוא איש מלחמתו מכת עין תוחבו וכאלו תובע עיניו להתעוור כי היה מנהג מלכי פרס כל מי שמיקל מלכותן מעוורין עיניו.
+H3: פשיטא שבור מלכא ומחוי ליה ותיכול כל ארעא ותדושינה ותדקינה ‹דניאל ז', כ"ג› פי' הראה לו בודאי קיסר עדיף דכתיב ביה ותיכול כל ארעא אבל אי אפשר לומר בגלוי.
+H4: בס"ג דפ' מרובה ‹ב"ק פ"א רע"א› ושיהו מרעין בחרשין.
+H5: פי' ביערים וכן תרגום יער ‹ש"א י"ד, כ"ה. כ"ו; תהלים פ', י"ד ועיין עוד למטה› חורשא.
+H6: — (א"ב תרגום על גל יסבכו ‹איוב ח', י"ז› די על איגר שרשוי חרשין. בנוסחאות שלנו בב"ר ‹פי"ב› לחרישת קנים גרסינן ובעל הערוך גרס רחישת ע"ש).
+
+E1: *Ḥarash*: In the first chapter of Shevu'ot, in the Gemara near "anything that has knowledge" [Shevu'ot 6b]: "Rav Pappa said to Rava: Which of them is more important?
+E2: He said to him: Does he eat it in his forest (*be-ḥorsheih*)?" — in astonishment; that is, is it customary to eat in a forest, in a place where people are not found, so that you do not recognize his greatness?
+E3: Certainly Caesar is more important.
+E4: And Rav Hai Gaon explained *be-ḥorsha* with a *resh*: an eye-sore is called *ḥorsha* in Aramaic, when there is a place in a person's body that pricks him and needs rubbing; one says "it eats him".
+E5: And this is what Rava said to Rav Pappa when he asked him which is more important, the king of Persia or the king of Rome: "it eats him in the *ḥorsha*" — that is, whoever stands in the place of the king of Persia and asks which is more important, he is his enemy (lit. the man of his war); an eye-sore pricks him, and it is as if he asks for his eyes to be blinded, for it was the custom of the kings of Persia that whoever made light of their kingship, they blinded his eyes.
+E6: "Is it not obvious?
+E7: Shapur the king [asks], and he shows him: 'And it shall devour the whole earth, and shall tread it down, and break it in pieces' [Dan 7:23]."
+E8: Explanation: he showed him that certainly Caesar is more important, for of him it is written "and it shall devour the whole earth"; but it was not possible to say [it] openly.
+E9: At the end of the Gemara of chapter *Merubbah* [Bava Kamma 81a]: "that they may graze [their flocks] in the forests (*ḥorashin*)."
+E10: Explanation: in forests; and so the Targum renders "forest" [1 Sam 14:25, 26; Ps 80:14] *ḥorsha*.
+E11: (Benjamin [Mussafia] adds: the Targum renders "his roots are wrapped about the heap" [Job 8:17] "that upon the heap of its roots [are] thickets (*ḥorshin*)." In our versions, in Genesis Rabbah [Genesis Rabbah 12:1], we read *la-ḥarishat kanim*, and the author of the *Arukh* reads *reḥishat*; see there.)
+
+======== u16  (5 H, 7 E)
+H1: <<חרש>> בס"ג דפ' כל גט ‹גיטין ל"א:› רוח קדים חרישית ‹יונה ד', ח'› אמר רב יהודה בשעה שמנשבת עושה תלמים בים כמו לא תחרוש ‹דברים כ"ב, י'› א"ל אי הכי היינו דכתיב ‹יונה שם› ותך השמש על ראש יונה.
+H2: פי' אי הכי דאמרת דקשה וצונן הוא מאי ותך השמש אלא ש"מ חם הוא.
+H3: מאי חרישית שמשתקת כמו החרש כמו ‹בראשית ל"ד, ה'› והחריש יעקב וחם הוא שמשתקת שאר רוחות הצוננין.
+H4: בס"ג דגיטין ‹פ"ח סע"א› החרש והמסגיר אלף ‹מ"ב כ"ד, ט"ז› בשעה שפותחין נעשו חרשים.
+H5: והמסגר כיון שסוגרין שוב אין אחרים פותחין.
+
+E1: *Ḥarash*: At the end of the Gemara of chapter *Kol get* [Gittin 31b]: "'A silent (*ḥarishit*) east wind' [Jonah 4:8]: Rav Yehudah said: when it blows, it makes furrows in the sea, as in 'you shall not plow (*taḥarosh*)' [Deut 22:10].
+E2: He said to him: If so, how is that which is written: 'and the sun beat upon the head of Jonah' [Jonah 4:8]?"
+E3: Explanation: if it is as you said, that it is hard and cold, what is "and the sun beat"?
+E4: Rather, learn from this that it is hot.
+E5: What is *ḥarishit*?
+E6: That it silences, as the deaf one (*ḥeresh*), as in "and Jacob held his peace (*ve-heḥerish*)" [Gen 34:5]; and it is hot, for it silences the other, cold winds.
+E7: At the end of the Gemara of Gittin [Gittin 88a]: "'The craftsmen (*he-ḥarash*) and the smiths (*ha-masger*), a thousand' [2 Kgs 24:16]: when they opened [a discussion], [all] became as the deaf (*ḥereshim*); 'and the smiths': once they closed, no others opened."
+
+======== u17  (1 H, 1 E)
+H1: <<חָרָשׁ>> בפסיקת' דכי תשא ‹פסיק' דר"כ ט"ו סע"א ורע"ב› אם תכתוש את האויל במכתש ‹משלי כ"ז, כ"ב› של חרשין אין את מועיל ממנו כלום. פי' אומנים.
+
+E1: *Ḥarash*: In the Pesikta of *Ki tissa* [Pesikta de-Rav Kahana 2:6]: "'Though you pound the fool in a mortar' [Prov 27:22] of craftsmen (*ḥarashin*), you do not profit from him at all." Explanation: craftsmen.
+
+======== u18  (2 H, 2 E)
+H1: <<חָרֶשׁ>> במחט פ"ט בכלים ‹מ"ח› חרשין שנשתמש בהן משקין טמאין ונפלו לאויר התנור והוסק התנור טמא שסוף משקה לצאת.
+H2: פי' כלי חרש שנשתמשו במים טמאים ושאבו מהן.
+
+E1: *Ḥaresh*: In *Ha-maḥat*, the ninth chapter of Kelim [Mishnah Kelim 9:5]: "Potsherds (*ḥarashin*) that were used with unclean liquids and fell into the air-space of the oven, and the oven was heated: it is unclean, for the liquid will in the end come out."
+E2: Explanation: earthenware vessels that were used with unclean water and absorbed from it.
+
+======== u19  (5 H, 10 E)
+H1: <<חרת>> בגמ' דפרק הבונה ‹שבת ק"ד:› ובגמ' דפ' הקורא את המגילה למפרע ‹מגיל' י"ט רע"א› ובפ"ב בגיטין בגמ' בכל כותבין ‹גיטין י"ט.› קנקנתום אמר רבא בר שמואל חרתא דאושכפי.
+H2: ובכל היד בפ"ב בנדה ‹י"ט. במשנה› איזהו האדום כדם המכה.
+H3: והשחור כחרת הצביעה שצובעין בו העורות.
+H4: פ"א חרת דיו דהכי גרסינן בגמ' ‹שם כ'.› אמר רבה חרת שאמרו דיו תניא נמי הכי שחור כחרת וחרת שאמרו דיו וליטא דיו אי אמר דיו הוה אמינא כי פכחותא דדיותא קמ"ל כי חריותא דדיותא על כן אמרו כחרת כשחור שבו.
+H5: — (א"ב עיי"ע קלקנתום ופי' חרתא דאושכפי דיו הרצענים וכן שם קלקנתום בל"ר).
+
+E1: *Ḥarat*: In the Gemara of chapter *Ha-boneh* [Shabbat 104b], and in the Gemara of chapter *Ha-kore et ha-megillah le-mafre'a* [Megillah 19a], and in the second chapter of Gittin, in the Gemara on "with anything one may write" [Gittin 19a]: "*Kankantum*: Rava bar Shmuel said: shoemakers' black (*ḥarta de-ushkafei*)."
+E2: And in *Ba-kol ha-yad*, the second chapter of Niddah [Mishnah Niddah 2:7; Niddah 19a]: "Which is the red?
+E3: Like the blood of a wound.
+E4: And the black, like *ḥeret*": the dye with which they dye hides.
+E5: Another explanation: *ḥeret* is ink, for so we read in the Gemara [Niddah 20a]: "Rabbah said: the *ḥeret* that they spoke of is ink.
+E6: It was also taught so: black like *ḥeret*, and the *ḥeret* that they spoke of is ink.
+E7: Then let him say 'ink'!
+E8: If he had said 'ink', I would have said: like the pale part of the ink; it teaches us: like the dregs (*ḥaryuta*) of the ink.
+E9: Therefore they said 'like *ḥeret*': like the black in it."
+E10: (Benjamin [Mussafia] adds: see the entry *Kalkantum*; and the explanation of *ḥarta de-ushkafei* is the ink of the leather-workers; and so its name is *kalkantum* in the language of Rome [Latin].)
+
+======== u20  (1 H, 1 E)
+H1: <<חָרַת>> חרושה על לוח לבם ‹ירמיה י"ז, א'› תרג' חריתין על לוח ליבהון.
+
+E1: *Ḥarat*: "Engraved on the tablet of their heart" [Jer 17:1], the Targum: "engraved (*ḥaritin*) on the tablet of their heart."
+
+======== u21  (6 H, 7 E)
+H1: <<חרת>> בפ' לולב הגזול בגמ' נקטם ראשו ‹סוכ' ל"ב רע"א ירו' סוכ' רפ"ג דנ"ג ע"ג› חרות פסול דומה לחרות כשר.
+H2: ובגמ' רבי יהודה אומר יאגדנו ‹סוכ' שם› אימא חרותא בעינא כפות וליכא.
+H3: פי' חרות הוא חרותא והן חריות של דקל ‹סוכ' מ"ה. ועיי"ע חרית וש"נ›.
+H4: בר"ג דגט פשוט ‹ב"ב קס"א.› ובפ' השולח גט בגמ' העדים חותמין על הגט ‹גיטין ל"ו.› ובפ' אחרון דגיטין בגמ' שני גיטין שכתבן ‹שם פ"ז:› רב צייר כוורא ור' חנינא צייר חרותא.
+H5: פי' צייר חריות של דקל.
+H6: ובפ' המוכר פירות לחבירו בגמ' דכוכין ‹ב"ב ק"א:› דעביד להו כי חֲרוּתָא פי' עביד הכוכין כחריות של דקל שגדילין באלכסון ואינן גדילין שוין.
+
+E1: *Ḥarat*: In chapter *Lulav ha-gazul*, in the Gemara on "its top was cut off" [Sukkah 32a; Yerushalmi Sukkah 3:1]: "A *ḥarut* is unfit; one resembling a *ḥarut* is fit."
+E2: And in the Gemara on "Rabbi Yehudah says: he should tie it" [Sukkah 32a]: "Say: I require a *ḥaruta*, a bound [one], and there is none."
+E3: Explanation: *ḥarut* is *ḥaruta*, and they are palm branches (*ḥaryot*) [Sukkah 45a].
+E4: At the beginning of the Gemara of *Get pashut* [Bava Batra 161b], and in chapter *Ha-sholeaḥ get*, in the Gemara on "the witnesses sign on the get" [Gittin 36a], and in the last chapter of Gittin, in the Gemara on "two gittin that he wrote" [Gittin 87b]: "Rav drew a fish, and Rabbi Ḥanina drew a palm branch (*ḥaruta*)."
+E5: Explanation: he drew palm branches.
+E6: And in chapter *Ha-mokher perot la-ḥavero*, in the Gemara on "burial niches" [Bava Batra 101b]: "that he makes them like a *ḥaruta*."
+E7: Explanation: he makes the niches like palm branches, which grow obliquely and do not grow straight.
+
+======== u22  (1 H, 2 E)
+H1: <<חֲרוּתָא>> בידי שמים כשרה בפ' אלו טרפות ‹חולין נ"ד. במשנה ובגמ' נ"ה:› פי' בידי שמים ראתה הברד או שמעה הרעם ופחדה ונתיבשה הריאה כשרה אבל ראתה בהמה אחרת שנשחטה וכיוצא בזה ופחדה ויבשה הריאה שלה טרפה.
+
+E1: *Ḥaruta*: "By the hand of heaven, it is fit," in chapter *Elu terefot* [Mishnah Chullin 3:2; Chullin 54a; Chullin 55b].
+E2: Explanation: "by the hand of heaven": [the animal] saw hail or heard thunder and was frightened, and the lung dried up: it is fit; but if it saw another animal that was slaughtered, or the like, and was frightened, and its lung dried up: it is *terefah*.
+
+======== u23  (1 H, 1 E)
+H1: <<חִרְתָּא>> דארגיז ‹שבת י"ט: עירובין ס"ג.› עיר הסמוכה לבגדד כרחוק פרסה.
+
+E1: *Ḥirta*: [*Ḥirta*] of Argiz [Shabbat 19b; Eruvin 63a]: a town near Baghdad, at a distance of a parasang.
+
+======== u24  (4 H, 4 E)
+H1: <<חָשׁ>> באלו הן 『הממונין』 פ"ה בשקלים ‹מ"ו› לשכת חשאים היתה במקדש יריאי חטא נותנין לתוכה בחשאי ועניים בני טובים מתפרנסים מתוכה בחשאי.
+H2: בפ' טרף בקלפה בגמ' שחטו ‹יומא מ"ד.› ובגמ' דפ' יש בערכין ‹ט"ז.› הקטרת מכפר על לשון הרע יבא דבר שבחשאי ויכפר על מעשה חשאי.
+H3: עתים חשות בר"ג דפ' אין דורשין ‹חגיג' י"ג רע"ב›.
+H4: — (א"ב תרג' דממה וקול אשמע ‹איוב ד', ט"ז› חשאי וקל סוגאין אשמע).
+
+E1: *Ḥash*: In *Elu hen [Kohut adds: ha-memunnin]*, the fifth chapter of Shekalim [Mishnah Shekalim 5:6]: "There was a chamber of secrets (*ḥasha'im*) in the Temple: the sin-fearing put [money] into it in secret, and poor people of good family were supported from it in secret."
+E2: In chapter *Taraf be-kalpi*, in the Gemara on "he slaughtered it" [Yoma 44a], and in the Gemara of chapter *Yesh be-arakhin* [Arakhin 16a]: "The incense atones for slander: let a thing [done] in secret come and atone for a deed [done] in secret."
+E3: "Times [when they are] silent (*ḥashot*)": at the beginning of the Gemara of chapter *Ein dorshin* [Chagigah 13b].
+E4: (Benjamin [Mussafia] adds: the Targum renders "silence and a voice I heard" [Job 4:16]: "a stillness (*ḥashai*) and a voice of *sugain* I heard" ⚠1.)
+
+======== u25  (4 H, 6 E)
+H1: <<חָשׁ>> חש בראשו יעסוק בתורה שנא' ‹משלי א', ט'› כי לוית חן הם לראשך וגו' ‹עירובין נ"ד.›, כי יתחמץ לבבי ‹תהלים ע"ג, כ"א› תרג' ארום יחוש לבי.
+H2: בפ' ר' אליעזר אומר תולין בגמרא יינומילין ‹שבת ק"מ.› אשקיין חד כסא וחשאי בנפשאי מבינתא דרישי עד טופרא דכרעאי.
+H3: פירוש ראשי נצטננתי. מסתפינא דלמא מנכו לי מזכוותאי ‹שבת שם› שמאוד הייתי מצטנן ועושין לי נס שאנצל ומנכין לי מזכויותיי.
+H4: פ"א חשאי בנפשי נהניתי מאוד ומר עוקבא דדש ביה ולא הוה ליה הנאה כל כך.
+
+E1: *Ḥash*: "One who feels [pain] (*ḥash*) in his head should occupy himself with Torah, as it is said: 'For they shall be a graceful wreath for your head' [Prov 1:9]," etc. [Eruvin 54a].
+E2: "For my heart was soured" [Ps 73:21], the Targum: "for my heart was pained (*yeḥush*)."
+E3: In chapter *Rabbi Eliezer omer tolin*, in the Gemara on "*yenomilin*" [Shabbat 140a]: "One gave me to drink a single cup, and I felt (*ḥasha'i*) it in myself from the parting of my head to the nail of my feet."
+E4: Explanation: [from the parting of] my head I was chilled.
+E5: "I am afraid lest they deduct [it] from my merits" [Shabbat 140a]: for I was very chilled, and they made a miracle for me so that I was saved, and they deduct [it] from my merits.
+E6: Another explanation: *ḥasha'i be-nafsha'i*: I enjoyed [it] greatly; and Mar Ukba, who was used to it, did not have so much pleasure.
+
+======== u26  (6 H, 7 E)
+H1: <<חש>> בס"ג דפ' כל שעה ‹פסחים מ' רע"ב› ההיא ארבא דחיטי דטבאי בחישתא פי' טבעה במקום קנים והיה בו מים.
+H2: בפרק מי שמתו בגמ' בסמוך הניח בנים ‹ב"ב קמ"ג:› שהיו לו הרבה בנים כחושין של קנים.
+H3: והר הבית לבמות יער דירמיה ‹כ"ו, י"ח› ודמיכה ‹ג', י"ב› תרג' לחישת חורשא.
+H4: בחטי מנית ‹יחזקאל כ"ז, י"ז› תרג' בחיטי דיחוש.
+H5: בסוף פס' דסוכה ‹פסיקת' דר"כ קפ"ד.› מה הדס דחוש בעלים כך היתה אמנו לאה דחושה בבנים.
+H6: ס"א דחוסה וכבר כתבנו בע' דחס, ומסתברא דהוא העיקר.
+
+E1: *Ḥash*: At the end of the Gemara of chapter *Kol sha'ah* [Pesachim 40b]: "That boat of wheat that sank in a *ḥishta*."
+E2: Explanation: it sank in a place of reeds, and there was water in it.
+E3: In chapter *Mi she-metu*, in the Gemara near "he left sons" [Bava Batra 143b]: "who had many sons, like thickets (*ḥushin*) of reeds."
+E4: "And the mountain of the House as the high places of a forest", of Jeremiah [Jer 26:18] and of Micah [Mic 3:12], the Targum: "as a thicket (*ḥishat*) of forest."
+E5: "With wheat of Minnith" [Ezek 27:17], the Targum: "with wheat of *yeḥush*."
+E6: At the end of the Pesikta of Sukkah [Pesikta de-Rav Kahana 27:9]: "As the myrtle is thick (*daḥush*) with leaves, so our mother Leah was thick with sons."
+E7: Another version: *deḥusah*; and we have already written [of it] in the entry *Daḥas*, and it is reasonable that this is the correct [reading].
+
+======== u27  (1 H, 3 E)
+H1: <<חָשַׁאי>> בפ' מפנין בגמ' חבילי קש ‹שבת כ"ח.› קורנית חשאי פי' בלעז סטוריי"א — (א"ב צתרי הוא סטוריאה והוא עשב הנקרא בל"ע צעתר אבל חשאי זה שמו בלשון ישמעאל עיי"ע קורנית).
+
+E1: *Ḥashai*: In chapter *Mefannin*, in the Gemara on "bundles of straw" [Shabbat 128a]: "*kurnit*, *ḥashai*."
+E2: Explanation: in the vernacular [Italian] *saturia*.
+E3: (Benjamin [Mussafia] adds: *tsatri* is *saturea*, and it is the herb that is called in Arabic *tsa'tar*; but *ḥashai* is its name in Arabic; see the entry *Kurnit*.)
+
+======== u28  (4 H, 5 E)
+H1: <<חָשַׁב>> בהשלחן פכ"ב בכלי' ‹מ"ב› ר' יוסי אומ' אינו צריך מחשבה וכן הדלפקי פי' אם נשברו ג' רגלי השלחן נעשה טרסקל ומקבל טומאה ואעפ"י שלא חשב בדעתו לעשותו טרסקל.
+H2: בר"ג בפרק במה אשה ‹שבת נ"ח: וש"נ› כל הכלים יורדין לידי טומאתן במחשבה.
+H3: פירוש היה לו עור וחשב לעשותו שטיח אעפ"י שלא נעשה מקבל טומאה כדין שהוא עשוי אבל אם היתה קטבוליא וחישב לעשותה עור אינה יוצאה מתורת כלי במחשבה עד שיעשה בה מעשה כדתנן בפ' כ"ב בכלי' ‹שם› שלחן שניטלה אחת מרגליו וכו'.
+H4: בפ"ק דפיאה ירושל' ‹דט"ז רע"ב ועיין תוספת' פיאה פ"א ובבלי קידושי' מ'.› מחשבה טובה הקב"ה מצרפה למעשה דכתיב ‹מלאכי ג', ט"ז› אז נדברו יראי ה' איש אל רעהו וגו' מחשבה רעה אין הקב"ה מצרפה למעשה דכתיב ‹תהלים ס"ו, י"ח› און אם ראיתי בלבי לא ישמע ה' הדא דתימא בישראל אבל בגויים חילופיה.
+
+E1: *Ḥashav*: In *Ha-shulḥan*, the twenty-second chapter of Kelim [Mishnah Kelim 22:2]: "Rabbi Yose says: it does not require intention; and so the *delfeki*."
+E2: Explanation: if three legs of the table broke, it becomes a stool (*traskal*) and receives impurity, even though he did not think in his mind to make it a stool.
+E3: At the beginning of the Gemara of chapter *Ba-meh ishah* [Shabbat 58b]: "All vessels come down to their impurity by intention."
+E4: Explanation: if he had a hide and thought to make it a spread, even though it was not [yet] made, it receives impurity as though it were made; but if it was a *katavolia* and he thought to make it [plain] hide, it does not leave the status of a vessel by intention until he does an act to it, as we learned in the twenty-second chapter of Kelim [Mishnah Kelim 22:2]: "A table one of whose legs was removed," etc. In the first chapter of Pe'ah, Yerushalmi [Yerushalmi Peah 1:1]: "A good thought, the Holy One, blessed be He, joins to the deed, as it is written: 'Then those who feared the Lord spoke one with another' [Mal 3:16], etc. A bad thought, the Holy One, blessed be He, does not join to the deed, as it is written: 'If I had regarded iniquity in my heart, the Lord would not hear' [Ps 66:18].
+E5: This is said of Israel; but of the nations, the reverse."
+
+======== u29  (6 H, 7 E)
+H1: <<חשב>> בר"ג דפ' שואל אדם ‹שבת ק"נ סע"א› חשבונות של מלך פי' מילך אורחים כדכתי' ‹ש"ב י"ב, ד'› ויבא הלך כלומ' מותר 『ל』אדם לחשב אורחיו הקרואים כדתנן ‹שבת קמ"ח סע"ב› מונה אדם ארחיו ואת פרפרותיו.
+H2: 『פי'』 חשבונות של מה בכך כגון חשבונות של חיילות של מלך.
+H3: כך וכך הוצאות המלך אלף וכיוצא בו אמר לו מה בכך כלומר מה הנאה יש לך וזהו חשבונות שאינו צריכין.
+H4: פ"א חשבונות של מלך:
+H5: כך וכך הוצאות המלך.
+H6: ושל מה בכך: שאמר אדם לחבירו מה הוצאות הוצאת בכך כלומר בזה הבנין ולטעמיך תקשי לך היא גופה אמרת של מה בכך מותר והדר אמרת שעברו אסור אלא לא קשיא הא דאית אגרא דאגירא גביה אסור למימר כך הוצאתי ליכא אגרא דאגירא גביה מותר.
+
+E1: *Ḥashav*: At the beginning of the Gemara of chapter *Sho'el adam* [Shabbat 150a]: "accounts of a *melekh*."
+E2: Explanation: *milekh*, guests, as it is written: "And there came a traveller (*helekh*)" [2 Sam 12:4]; that is, it is permitted [Kohut adds: for] a person to count his invited guests, as we learned [Mishnah Shabbat 23:2]: "A person may count his guests and his desserts."
+E3: [Kohut adds: Explanation:] "Accounts of no purpose": such as the accounts of the troops of a king; so-and-so many were the king's expenses, a thousand, and the like; he says to him: what does it matter, that is, what benefit do you have [from it]?
+E4: And these are accounts that are not needed.
+E5: Another explanation: "accounts of a king": so-and-so many were the expenses of the king; "and of no purpose": that a person said to his fellow: what expenses did you spend on this, that is, on this building?
+E6: "And according to your view, it is difficult for you in itself: you said 'of no purpose' is permitted, and then you said 'that have passed' is forbidden!
+E7: Rather, it is no difficulty: where the wage of a hired man is due from him, it is forbidden to say 'so much I spent'; where there is no wage of a hired man due from him, it is permitted" [Shabbat 150a–b].

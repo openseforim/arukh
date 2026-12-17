@@ -67,7 +67,7 @@ notes = json.loads((ROOT / "data" / "en" / f"part-{n:02d}.notes.json").read_text
 print("⚠ marks:", warns, "notes:", sorted(int(k) for k in notes))
 if set(warns) != {int(k) for k in notes}:
     bad.append("⚠ marks and notes differ")
-for w in ["Ishmael", "Edom", "Hagar", "holy tongue", r"\[b\. ", r"\[m\. ", r"\[y\. ", "thus far"]:
+for w in [r"\bIshmael", r"\bEdom", r"\bHagar\b", "holy tongue", r"\[b\. ", r"\[m\. ", r"\[y\. ", "thus far"]:
     c = len(re.findall(w, en_raw, re.I))
     if c:
         bad.append(f"English has {c} × {w}")
