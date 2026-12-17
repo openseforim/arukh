@@ -85,3 +85,8 @@ beside the commentary and report it.
 - If the maker left `data\work\refs-NN.tsv`, run it (`corpus_find.py --batch … --not "Sefer HeArukh"`) and look by
   hand only at the lines that are not "at the cited place". The list of the texts on disk is `CORPORA.md`.
 These checks point at places; they do not replace the word-by-word reading of every row.
+
+**The page strips (since 17-Dec-2026).** Every page of your part is already cut into strips:
+`data\work\strips\l<leaf>_r1.png` … `_r8.png` (the right column, top to bottom), then `_l1.png` … `_l8.png` (the
+left column). That is the reading order. Read the page from these strips (up to 8 images a turn); do not cut your
+own strips with `crop.py`. Use `crop.py` only for a closer look: a headword's points, a doubtful letter, small type.
