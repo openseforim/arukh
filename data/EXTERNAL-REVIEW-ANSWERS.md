@@ -85,8 +85,12 @@ Ferretti Cuomo's study of the *Arukh*'s vernacular glosses):**
 - **E13:** S. Speier, "היחס שבין ערוך ובין תרגום ניאופיטי 1", *Leshonenu* 31 (1966–67) and 34 (1970), is said to list
   about 250 agreements of Nathan's "Targum Yerushalmi" with Neofiti. **If the article is as described, it answers
   group E as a whole**, and it is the first thing to get. The figure and the page numbers are not checked.
-- **E6, E7, E10:** said to be Neofiti's usual wording (חגר ממלל; חדודי עיינין; חכם for "know"). Not checked in the
-  text of Neofiti.
+- **E6, E7, E10:** said to be Neofiti's usual wording (חגר ממלל; חדודי עיינין; חכם for "know"). **Checked** in the
+  Comprehensive Aramaic Lexicon's text of Neofiti (E6 on 17-Dec-2026; E7 and E10 on 18-Dec-2026; the readings are in
+  `MISSING-SOURCES.md`, "Targum Neofiti"), with two limits. E7 (Lev 19:26): the manuscript has חרודי עיינין, and
+  the Lexicon corrects it to חדודי; so Neofiti supports Nathan's חדודי only as an emendation. E10 (Gen 4:1, 19:5,
+  27:23): Neofiti has the root חכם in all three verses, which agrees with Nathan; but his forms חכים (4:1, 27:23)
+  are not Neofiti's חכם, and only ונחכם (19:5) is the same word.
 - **G3:** Lieberman, *Tosefta ki-Feshutah* on Shabbat ch. 7, is said to treat Nathan's "seven kinds" as a joining of
   the Tosefta's wording with the Bavli's (Sanhedrin 65b). This agrees with the second reading in
   `RAPOPORT-NOTES.md`, point 5.

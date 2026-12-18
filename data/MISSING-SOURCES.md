@@ -120,6 +120,18 @@ and they do not prove which Targum Nathan had.
 | זק (part 7) | Gen 21:14 | זיקין דמיא | "וזיק דמיין", margin: "וקרבה דמים"; 21:15 "מן זיקא", margin: קרבתיה | close (singular; the same word) |
 | זק (part 7) | Exod 15:8 | זיקא (for נד) | "היך זיקיא", margin: כזקיי' | close (plural) |
 
+Read there on 18-Dec-2026 (questions E7 and E10 of `EXTERNAL-REVIEW-QUESTIONS.md`), in the same way:
+
+| Entry | Verse | Nathan (Kohut) | Neofiti (the Lexicon's text) | Kind |
+|---|---|---|---|---|
+| חד (part 10; E7) | Lev 19:26 | חדודי עיינין | "ולא ח{ר}<ד>ודי עיינין": the manuscript has חרודי, and the Lexicon's editors correct it to חדודי | Nathan's word agrees with the **corrected** text, not with what the manuscript has. It supports חדודי as an emendation of Neofiti; it is not a witness of the manuscript for it |
+| חכם (part 14; E10) | Gen 4:1 | ואדם חכים ית חוה | "והאדם חכם ית חוה" | the same root for "know" (Onkelos: ידע); Nathan's form חכים is not Neofiti's חכם |
+| חכם (part 14; E10) | Gen 19:5 | ונחכם | "ונחכם יתהון" | exact |
+| חכם (part 14; E10) | Gen 27:23 | ולא חכים | "ולא חכם ית<י>ה" | the same root; the form differs as in 4:1 |
+
+Neofiti has the same verb in Gen 4:17 ("וחכם קין ית אתתיה") and 4:25. So for E10 the root agrees with Nathan in
+all three verses and the form in one of them.
+
 So group A's item "a full Palestinian Targum (Neofiti)" has a source that can be read page by page. Not yet looked
-up there: the other readings of question group E (`EXTERNAL-REVIEW-QUESTIONS.md`: E1, E3–E5, E7–E11). The site
+up there: the other readings of question group E (`EXTERNAL-REVIEW-QUESTIONS.md`: E1, E3–E5, E8, E9, E11). The site
 states no terms for copying, so we read and cite single verses and do not copy the text.
