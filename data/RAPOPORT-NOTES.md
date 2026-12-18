@@ -354,3 +354,23 @@ English translation has "eternal home").
 7. Rapoport's lists of words and names (parts 10–11) and his entries in notes 13–18, 47–48, 58, 62: check each
    one when its letter is done (ח: חבר, חירא, חל, חפה; כ: כדיי, כירי, כשת; and so on).
 8. The closing rhyme of each letter: collect them; together they may show how Nathan numbered and named the parts.
+
+## Added from the letter ד, parts 33–37 (18-Dec-2026): material for sections 1, 2, 3, 7 and 9
+
+Not yet worked into the sections above; the places are in `data/REVIEW.md` ("Parts 33–37") and in
+`data/sources/overlap.csv`.
+
+- **Section 1 (Rabbenu Ḥananel without his name):** דל (Sukkah 56a), דלכון (Sukkah 44a), דלת (Eruvin 101a), דמע
+  (Shabbat 142a–b, the whole explanation). Named once: דם (Bava Batra 107b, "אמר ר"ח ז"ל … קבלנו מרבותינו קבלה רב
+  מפי רב"). The first explanation of דל on Bava Batra 35b is the one that Rashbam quotes in Rabbenu Ḥananel's name.
+- **Section 2 (Rabbenu Gershom):** three unnamed uses with a textual trace, against the section's heading for ו–ז:
+  דם (Keritot 4b, four runs of 7–11 words; Kohut's note 9 says so from a manuscript), דלף (Bekhorot 44a), דכן (Bava
+  Batra 21a, 8 words; Kohut's note). The printed Rabbenu Gershom was in places filled in from the *Arukh*: weigh
+  this before the heading is changed.
+- **Section 9 (Rav Hai through Rabbenu Ḥananel):** דוכססטוס names Rav Hai, and the same words (11 runs of 7–14 words)
+  stand in Rabbenu Ḥananel on Shabbat 79b, who quotes the Gaon: a clear case. דל has a responsum of Rav Hai on
+  Shabbat 108a that Naḥmanides and Rashba quote in Rabbenu Ḥananel's name (Kohut's note).
+- **Section 7 (Yelamdenu):** 11 more citations in these five parts (list in `data/MISSING-SOURCES.md`); Kohut marks
+  several as not in the Tanḥuma.
+- **Section 3 (languages):** Arabic in דליס and one more entry of part 35 and in part 34 (⚠6); Italian in
+  דלמטיקיון (קלצי', פדולי, קפא); Mussafia's Latin and Greek in the ☞ entries of דנ (דנסטס, דנר).

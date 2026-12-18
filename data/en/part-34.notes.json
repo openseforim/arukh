@@ -1,0 +1,38 @@
+{
+ "1": {
+  "he": "פירשנו בע' טרזין",
+  "note": "The Bavli on disk (Megillah 27a) reads 'מאי דוכסוסיא? פרשא דמתא'; Nathan's form is פרשה דמתא. The cross-reference is to the entry טרזין (letter ט)."
+ },
+ "2": {
+  "he": "תרג' ירו' של אוב דכורו ואנקלס תרג' זכורו",
+  "note": "The texts on disk have it the other way: Onkelos, Leviticus 19:31, reads 'בדין ודכורו', and the Targum Jonathan (Pseudo-Jonathan) on the same verse reads 'ומסיק זכורו'. Kept as printed; Kohut's note also points to the Jerusalem Targum on Lev 19:31 and 20:6."
+ },
+ "3": {
+  "he": "רבינו משולם ברבי משה ברבי איתיאל מעיר מגנצא",
+  "note": "מגנצא = Mainz (Magenza). Rabbenu Meshullam son of Moses (eleventh century). The explanation quoted before his name is close to the Sifra (Kedoshim, chapter 3:6 on disk) and to the Yerushalmi, Peah 4:1."
+ },
+ "4": {
+  "he": "שאלו מלפני רה\"ג ... ונפיק ליה קרנא דבשרא בעיניה",
+  "note": "A responsum of Rav Hai Gaon on Shabbat 108a. The Bavli on disk reads 'חזונהו למיא דקא דלו ועכירי' and 'יהא רעוא דתיפוק ליה קרנא בעיניה'. The story of Rav's curse and his putting Shemuel over himself is in Bava Kamma 80b ('משום ההוא מעשה דלטייה, אדבריה רב עליה'). The words כמאן דנקיט בת תיהא are in Avodah Zarah 66b."
+ },
+ "5": {
+  "he": "אמר רב נחמן בדלי יומי",
+  "note": "The Bavli on disk (Bava Batra 12a) reads 'דוולא – אמר רב נחמן: בי דאלו יומא'. Nathan's form בדלי יומי is kept."
+ },
+ "6": {
+  "he": "ובלש' ישמעאל קורין לעניצי פשתן דליל ולמסתוריתא 「מחלה」 『צ\"ל מעזלה』 ובלעז אשפה",
+  "note": "Kohut prints a question mark in parentheses after ובלש' ישמעאל; it is left out. Sefaria's text of the Arukh reads 'לאנוצי פשתן דליל' and stops there. Arabic dalīl? and mighzal (spindle) are Kohut's reading; 'aspa' (Italian aspo, a reel) is a guess. The bracket gives Kohut's correction מעזלה for the print's מחלה."
+ },
+ "7": {
+  "he": "תרג' ודדלוב",
+  "note": "Onkelos on disk (Genesis 30:37) reads 'ודדלוף'; Kohut's note says to read ודדולב. Kohut's headword is דֻּלְבָ[א], with the alef as his addition."
+ },
+ "8": {
+  "he": "ות\"י תיהי וקיים ליה",
+  "note": "The words are in the Targum Jonathan (Pseudo-Jonathan) on Genesis 25:33, not 25:31: 'קיים לי כיום דיהי וקיים ליה' (swear to me as on this day; and he swore to him). The print's תיהי stands for דיהי ('this'), the word that answers Onkelos's דילהן. Kohut's note cites the same verse in the 'Jerusalem Targum I' (= Pseudo-Jonathan): 'קיים לי כי כיום דיהי'. At 25:31 Pseudo-Jonathan reads 'זבין יומנא כיום דאנת עתיד למיחסן ית בכירותך לי'. The print also has a stray closing parenthesis after ליה."
+ },
+ "9": {
+  "he": "תרג' פחד דלוחא ... תרג' דלוחכון",
+  "note": "The Targum of Proverbs on disk has דלוחא at 1:26 and דלוחיכון at 1:27 (not at 1:26). Kohut's references note that the first prints read אשחק for אלעג (Prov 1:26) and לא תירא for אל תירא (Prov 3:25)."
+ }
+}

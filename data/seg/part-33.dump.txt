@@ -1,0 +1,236 @@
+# Part 33: the letter ד
+# Write the alignment to part-33.align.txt (see scripts/seg_align.py)
+
+======== u1  (2 H, 1 E)
+H1: <<דִּיַין>> בב"ר פ"ג והוו שניהן מדיינין 『זה עם זה』 זה אומ' אני אשלוט ביום וכו'.
+H2: וירב בלבן ‹בראשי' ל"א, ל"ו› תרג' ירו' 『א'』 ודיין בלבן.
+
+E1: *Diyyan*: In Genesis Rabbah, chapter 3 [Genesis Rabbah 3:6]: "And the two of them were contending (*medayyenin*) (Kohut adds: with each other); this one said, 'I shall rule by day,' etc." "And he strove with Laban" [Gen 31:36]: Targum Yerushalmi (Kohut adds: I) "and he contended (*ve-dayyen*) with Laban" [Targum Pseudo-Jonathan on Gen 31:36 reads *ve-adayyen im Lavan*].
+
+======== u2  (4 H, 4 E)
+H1: <<דַּיְיסָא>> בביצה בר"ג דפ' יו"ט ‹ט"ז.› מערבין בדייסא.
+H2: ובפ' אין מעמידין בגמ' שלקות ‹ע"ז ל"ח.› איכא בינייהו ארדי ודייסא.
+H3: ובפ' כיצד מברכין בגמ' חוץ מן היין ‹ברכו' ל"ו סע"ב› בדייסא גרידא כולי עלמא לא פליגי דמברכין בורא מיני מזונות.
+H4: פי' דייסא הריסות גרידא בלא עירוב דבש ובלש' ישמעאל הריסא.
+
+E1: *Daysa*: In Beitzah, at the beginning of the Gemara of the chapter *Yom tov* [Beitzah 16a]: "They make an *eruv* with porridge (*daysa*)."
+E2: And in the chapter *Ein ma'amidin*, in the Gemara on boiled vegetables [Avodah Zarah 38a]: "The difference between them is *ardi* and porridge."
+E3: And in the chapter *Keitzad mevarekhin*, in the Gemara on "except for wine" [Berakhot 36b]: "Over plain porridge, all agree that one blesses 'Who creates kinds of food.'"
+E4: Explanation: *daysa* is plain groats, without a mixture of honey; and in Arabic *harisa*.
+
+======== u3  (3 H, 3 E)
+H1: <<דייכפק, דיספק>> בגיטין בהגדה דהנזקין ‹נ"ה סע"ב ונ"ז.› אשקא דדיספק חריב ביתר.
+H2: פי' רגל הכסא כגון מרכבה שנושאין אותו בני אדם ופעמים בבהמות כדגרסינן בר"ג דפ' אותו ואת בנו ‹חולין ע"ט סע"א› כי מעיילת לי כודנייתא בדיספק.
+H3: (א"ב בנוסחאות דידן כתוב ריספק).
+
+E1: *Daykhpak, Dispak* ⚠1: In Gittin, in the aggadah of *Ha-nizakin* [Gittin 55b and 57a]: "Because of the shaft of a litter (*dispak*) Betar was destroyed."
+E2: Explanation: the leg of the chair, such as a carriage that people carry, and sometimes animals [carry it]; as we read at the beginning of the Gemara of the chapter *Oto ve-et beno* [Chullin 79a]: "When they bring me mules for the litter (*dispak*)."
+E3: (Benjamin [Mussafia] adds: In our copies *rispak* is written.)
+
+======== u4  (2 H, 3 E)
+H1: <<דַּיְיצִפֵּי>> בפ' אלו טרפות בגמ' סימני העוף ‹חולי' ס"ב סע"א› 『תסיל』 פסול משום תורין וכשר משום בני יונה דייציפי ותורין של רחבה כשרין משום תורין 『וכו'』.
+H2: ובע' צ' מדמה לו צלצלא. (א"ב דאציפי כתוב).
+
+E1: *Dayitzipei*: In the chapter *Elu terefot*, in the Gemara on the signs of a bird [Chullin 62a]: "(Kohut adds: The *tasil*) is unfit as a turtle-dove and fit as a young pigeon; the *dayitzipei* and the turtle-doves of Raḥava are fit as turtle-doves (Kohut adds: etc.)."
+E2: And in the entry *tz* he compares it to the *tzaltzala* ⚠2.
+E3: (Benjamin [Mussafia] adds: *Datzipei* is written.)
+
+======== u5  (1 H, 2 E)
+H1: ☞ <<דייקטסא>> ויק"ר פ' ואם הכהן המשיח ‹פרש' ה'› ודקייטסא בחד עינא פי' בל"י מורה דבר מה ובפרט מורה הדרך.
+
+E1: (Mussafia's entry) *Daykatesa*: Leviticus Rabbah, chapter *Ve-im ha-kohen ha-mashiaḥ* [Leviticus Rabbah 5:6]: "and the *dekaytesa* with one eye."
+E2: Explanation: in Greek, one who shows something, and especially one who shows the way.
+
+======== u6  (2 H, 2 E)
+H1: ☞ <<דייקלריא>> ירו' דברכו' פ' מי שמתו ‹פ"ג ד"ו סע"ד› ובלבד לא יעבד כהדין דייקלירא.
+H2: פי' המפרש מיני שלשלאות שתולין בהם נטיפות ושאר תכשיטין.
+
+E1: (Mussafia's entry) *Dayklarya*: Yerushalmi of Berakhot, the chapter *Mi she-meto* [Jerusalem Talmud Berakhot 3:5]: "Only he should not make [himself] like this *dayklira*."
+E2: The commentator explains: kinds of chains on which drops and other ornaments are hung.
+
+======== u7  (2 H, 2 E)
+H1: <<דַּיָּר>> בפ' הנזקין בגמ' המטמא ‹גיטי' נ"ד.› ובבכורות בס"ג דפ' עד כמה ‹ל' סע"א› ההוא דהוה קרי לחבריה דיירא בר דיירתא.
+H2: פי' גר בר גיורת.
+
+E1: *Dayyar*: In the chapter *Ha-nizakin*, in the Gemara on "one who defiles" [Gittin 54a], and in Bekhorot, at the end of the Gemara of the chapter *Ad kammah* [Bekhorot 30a]: "That man who used to call his fellow 'a resident (*dayyara*) son of a resident woman.'"
+E2: Explanation: a proselyte son of a proselyte woman.
+
+======== u8  (1 H, 2 E)
+H1: <<דַּיֵּית>> בפ' כל שעה בגמ' חמץ של נכרי ‹פסחי' ל':› חזינא דמדייתי וכיון דמדייתי ודאי בלעי. פי' מזיעין.
+
+E1: *Dayyet*: In the chapter *Kol sha'ah*, in the Gemara on the leaven of a gentile [Pesachim 30b]: "We see that they sweat (*medaytei*); and since they sweat, they certainly absorb."
+E2: Explanation: they sweat.
+
+======== u9  (1 H, 1 E)
+H1: ☞ <<דַּיֵּית>> תרג' תחתיו שחחו עוזרי רהב ‹איוב ט', י"ג› תחותוהי דייתן רשיעיא.
+
+E1: (Mussafia's entry) *Dayyet*: The Targum of "under Him the helpers of Rahab stoop" [Job 9:13]: "under Him the wicked sweat (*daytan*)."
+
+======== u10  (6 H, 6 E)
+H1: <<דִּייַתַּק>> בפ' אלו מגלחין ‹מ"ק פ"ג מ"ג דף י"ח:› ואלו כותבין במועד קדושי נשים גיטין ושוברין דייתיקי ומתנה.
+H2: ובפ"ק דב"מ ‹פ"א מ"ז דף י"ח:› מצא גיטי נשים ושחרורי עבדים דייתיקי מתנה ושוברין.
+H3: פי' לש' יון קורין לשטר צואה דייתיקי.
+H4: ועיקר הדבר דא תהא למיקם ולהיות.
+H5: וכל טוב אדניו בידו ‹בראש' כ"ד, י'› תרג' ירוש' 『א'』 דיתיקא דריבוניה 『בידיה』.
+H6: ובילמדנו ויהי בימי אמרפל ‹תנחומ' לך לך סי' ה' בשינוי קצת ושם הגי' דיאתיקי› אמר לו כתוב דיתיקי שיהא בנו בורר לו חפץ אחד ממה שנפשו מבקשת.
+
+E1: *Diyattak*: In the chapter *Elu megalleḥin* [Mishnah Moed Katan 3:3; Moed Katan 18b]: "And these one may write on the festival week: betrothals of women, bills of divorce, and receipts, a will (*daytiki*), and a gift."
+E2: And in the first chapter of Bava Metzia [Mishnah Bava Metzia 1:7; Bava Metzia 18a]: "If he found bills of divorce of women, or writs of freedom of slaves, wills, gifts, or receipts."
+E3: Explanation: in the language of Greece they call a document of testament *daytiki*.
+E4: And the root of the matter: *da tehe le-mekam u-le-mihyeh*, "this shall be to stand and to be."
+E5: "And all the goods of his master in his hand" [Gen 24:10]: Targum Yerushalmi (Kohut adds: I) "the will (*diyatika*) of his master (Kohut adds: in his hand)" [Targum Pseudo-Jonathan on Gen 24:10 reads *apotiki*, "pledge"].
+E6: And in the Yelamdenu, "And it came to pass in the days of Amraphel" [Midrash Tanchuma, Lech Lecha 8; Kohut: Tanḥuma Lekh Lekha 5, with small changes, and there the reading is *diyatiki*]: "He said to him: Write a will, that his son may choose for himself one thing of whatever his soul desires."
+
+======== u11  (5 H, 6 E)
+H1: <<דָּךְ>> בפ"ק דביצ' ‹י"ד. במשנ'› תבלין נידוכין במדוך של עץ.
+H2: ובר"ג דפ' יום הכפורים ‹יומ' ע"ה.› או דכו במדכה ‹במדב' י"א, ח'›..
+H3: מלמד שירד להן לישראל תכשיטי נשים עם המן דבר הנידך במדוכה פי' בשמים הנדכין במדוכה.
+H4: ובס"ג דפ' הנודר מן הירק ‹נדרי' נ"ח סע"א› דילמא בנידוכין.
+H5: (א"ב תרג' דכא לארץ חיתי ‹תהלי' קמ"ג, ג'› דכדך לארעא חייתי).
+
+E1: *Dakh*: In the first chapter of Beitzah [Mishnah Beitzah 1:7; Beitzah 14a]: "Spices are pounded (*nidokhin*) with a wooden pestle (*madokh*)."
+E2: And at the beginning of the Gemara of the chapter *Yom ha-kippurim* [Yoma 75a]: "Or beat it in a mortar (*dakhu ba-medokhah*)" [Num 11:8] ...
+E3: "This teaches that women's ornaments came down to Israel with the manna, a thing that is pounded in a mortar."
+E4: Explanation: spices that are pounded in a mortar.
+E5: And at the end of the Gemara of the chapter *Ha-noder min ha-yerek* [Nedarim 58a]: "Perhaps [it is] with pounded ones (*be-nidokhin*)."
+E6: (Benjamin [Mussafia] adds: The Targum of "he has crushed my life to the ground" [Ps 143:3]: "he has crushed (*dakhdekh*) my life to the ground.")
+
+======== u12  (1 H, 2 E)
+H1: <<דָּךְ>> בס"ג דפ"ק דפסחי' ‹כ'.› ובפ' השוחט בסוף הלכה ר"ש אומ' הוכשרו ‹חולי' ל"ו:› משקי בית מטבחייא לא דיין שהן דכן אלא שאין מכשירין. תרג' טהור דכי.
+
+E1: *Dakh*: At the end of the Gemara of the first chapter of Pesachim [Pesachim 20a], and in the chapter *Ha-shoḥet*, at the end of the *halakhah* "Rabbi Shimon says: they have been made susceptible" [Chullin 36b]: "The liquids of the slaughterhouse: not only are they pure (*dakhan*), but they do not make [food] susceptible [to impurity]."
+E2: The Targum of *tahor* (pure) is *dekhei*.
+
+======== u13  (3 H, 3 E)
+H1: <<דָּךְ>> בס"ג דפ' השוכר את הפועלים ‹ב"מ צ"ג סע"ב› גנבא סריא אדוכתא פלניא.
+H2: ובר"ג דהמוכר את הספינה ‹ב"ב ע"ג סע"ב› ההוא טייעא דהוה קא מורח ארעא והוה אמר האי אורחא לדוך פלן.
+H3: פי' מקום. (א"ב תרג' נודד ממקומו ‹משלי כ"ז, ח'› דמשני מדוכתיה).
+
+E1: *Dakh*: At the end of the Gemara of the chapter *Ha-sokher et ha-po'alim* [Bava Metzia 93b]: "A vile (*saraya*) thief [sits] at such-and-such a place (*dukhta*)."
+E2: And at the beginning of the Gemara of *Ha-mokher et ha-sefinah* [Bava Batra 73b]: "That Arab who was smelling (*moraḥ*) the earth and saying: This road leads to such-and-such a place (*dukh*)."
+E3: Explanation: place. (Benjamin [Mussafia] adds: The Targum of "that wanders from his place" [Prov 27:8]: "that changes from his place (*mi-dukhteih*).")
+
+======== u14  (1 H, 1 E)
+H1: <<דָּךְ>> בפ' המצניע ירוש' ‹פ"י די"ב ע"ג וכ"ה במדב"ר פ"ז› ונשיא נשיאי הלוי ‹במדב' ג', ל"ב› 『אלעזר בן אהרן』 דוך דוכנין הוה 『פי'』 כמו דוכוס שנאמ' לפנינו.
+
+E1: *Dakh*: In the chapter *Ha-matzni'a*, Yerushalmi [Jerusalem Talmud Shabbat 10:3; and so in Numbers Rabbah, chapter 7, that is, Numbers Rabbah 7:3]: "And the prince of the princes of the Levites" [Num 3:32] (Kohut adds: Elazar son of Aaron): "he was the duke (*dukh*) of the dukes" (Kohut adds: Explanation:), like *dukos* (duke), which is mentioned below.
+
+======== u15  (2 H, 2 E)
+H1: ☞ <<דַּךְ>> עזרא ‹ה', ט"ז› אדין ששבצר דך.
+H2: פי' זה. תרג' הנער הלז ‹זכריה ב', ח'› עולמא דיכי.
+
+E1: (Mussafia's entry) *Dakh*: Ezra [Ezra 5:16]: "Then that (*dekh*) Sheshbazzar."
+E2: Explanation: this. The Targum of "this young man" [Zech 2:8]: "this (*deikhei*) youth."
+
+======== u16  (3 H, 4 E)
+H1: <<דָּכְמָה>> השקוה פירשנו בע' דגם.
+H2: השמת לבך על עבדי איוב כי אין כמהו בארץ ‹איוב א', ח'› תרג' ארום לית דכמיה.
+H3: (א"ב פי' בל"י חקירה נסיון ובחינה).
+
+E1: *Dakhmah*: The *Haskuah*, we have explained [it] in the entry *degam*.
+E2: "Have you set your heart on My servant Job, for there is none like him (*kamohu*) on the earth?"
+E3: [Job 1:8]: the Targum is "for there is none like him (*de-khameih*)."
+E4: (Benjamin [Mussafia] adds: Explanation: in Greek, examination, trial, and testing.)
+
+======== u17  (11 H, 10 E)
+H1: <<דָּכַן>> בפ' שני במדות ‹מ"ו דף ל"ה:› והדוכן נתון עליה.
+H2: ובר"ג דמגלה ‹ג'. וכ"ה בערכין ד'.› ולויים בדוכנם.
+H3: פי' לשון ישמעאל שם האיצטבא דוכן ועומדין עליו הלויים.
+H4: ובפ' לא יחפור בגמ' חנות ‹ב"ב כ"א.› ואי איכא ארבעין מותבינן ריש דוכנא.
+H5: פי' ממונה תחתיו שיסייעו ללמוד הנערים ואין מנכין לרב משכירותו כדי לשכור אותו ריש דוכנא אלא מסייעי ליה ממתא כלומ' הצבור שוכרין אותו 『ריש דוכנא』.
+H6: ופי' ריש דוכנא ראש האצטבה ששם ישיבת הנערים.
+H7: (א"ב תרג' שאו ידיכם קדש ‹תהלי' קל"ד, ב'› טולו ידיכון כהניא על דוכן קודשא).
+H8: ובהקלתות פ"ז בכלים ‹מ"ב› דכון שיש בו בית קבול קדירות טהור משום כירה וטמא משום כלי קבול.
+H9: פי' דכון עושין בארץ ישמעאל מצבה מן החרש כעין איצטבה ותחתיה חלול ועושין בה מקום לקדירות מלמעלן והאש דולק תחתיה.
+H10: כלי קבול כלומ' כלי הוא הרחב שלו תוכו שהוא רחב.
+H11: פי' אחר דכון שיש בו כמין מכתשת של עץ וכירה עליו כדכתיב ‹במדב' י"א, ח'› או דכו במדכה.
+
+E1: *Dakhan*: In the second chapter of Middot [Mishnah Middot 2:6]: "And the platform (*dukhan*) was set upon it."
+E2: And at the beginning of the Gemara of Megillah [Megillah 3a; and so in Arakhin 4a]: "And the Levites on their platform."
+E3: Explanation: in Arabic the name of the bench is *dukkan*, and the Levites stand upon it.
+E4: And in the chapter *Lo yaḥpor*, in the Gemara on a shop [Bava Batra 21a]: "And if there are forty [pupils], they appoint a head of the bench (*resh dukhna*)."
+E5: Explanation: one appointed under him to help in teaching the boys; and they do not deduct from the teacher's wages to hire that head of the bench; rather, the town helps him; that is to say, the community hires him (Kohut adds: the head of the bench).
+E6: And the meaning of *resh dukhna* is the head of the bench, where the boys sit.
+E7: (Benjamin [Mussafia] adds: The Targum of "lift up your hands in holiness" [Ps 134:2]: "lift up your hands, priests, on the holy platform.") And in *Ha-kaltot*, chapter 7 of Kelim [Mishnah Kelim 7:2]: "A *dekhon* that has a receptacle for pots is pure as a stove and impure as a receptacle."
+E8: Explanation: in the land of the Arabs they make a *dekhon*, a structure of earthenware like a bench, and under it [it is] hollow, and they make in it a place for pots above, and the fire burns below it.
+E9: "A receptacle": that is to say, a vessel whose wide part, its inside, is wide.
+E10: Another explanation: a *dekhon* in which there is a kind of wooden mortar, and a stove upon it, as it is written [Num 11:8]: "or beat it in a mortar (*medokhah*)."
+
+======== u18  (3 H, 3 E)
+H1: ☞ <<דּכן>> תרג' וגדרת לצנאכם ‹במדב' ל"ב, כ"ד› ודכוון לעניכון.
+H2: פי' בל"י דוכיון כל מקום אשר הוא מוכן להיות בית קבול.
+H3: בב"ר פ' ויקוו המים ‹פ"ה› רבנן אמרי דוכוס קבלונו והוא כמו דכון בל"י.
+
+E1: (Mussafia's entry) *Dakhan*: The Targum of "and folds for your sheep" [Num 32:24]: "and *dikhvan* for your flocks" [so the Fragment Targum on Num 32:24].
+E2: Explanation: in Greek *dokheion*, any place that is prepared to be a receptacle.
+E3: In Genesis Rabbah, the chapter *Yikkavu ha-mayim* [Genesis Rabbah 5:3, where the text reads *dukhim*]: "The Rabbis say: [it was] a *dukhos* that received it"; and it is like *dakhon* in Greek.
+
+======== u19  (10 H, 11 E)
+H1: <<דָּכוּס>> בס"ג דפ' אחד דיני ממונות ‹סנהד' ל"ט רע"א והובא בילק' בראש' רמז ל"ג› תנו לי דוכוס אחד.
+H2: ובב"ר פ' ס"ח ‹ס"ז› שרי מפיק דוכסין ומעייל דוכסין.
+H3: ובויק"ר זאת תהיה ‹רפט"ז› דוכסא רואה אותי ונוטל אותי.
+H4: ובפסקתא דוזאת הברכה ‹פסדר"כ קצ"ו› ויאמר המלך סב התיצב כה ויסב ויעמוד ‹ש"ב י"ח, ל'› א"ר אבא בר כהנא אי הוה דכוס אתעביד איפרכוס ואי הוה אפרכוס אתעביד איסטרטליטיס.
+H5: ובילמדנו בריש ואלה שמות ‹תנחו' שמות סי' ה'› משל לאחד שרגם איקונין של דוכוס.
+H6: פי' שר, ואיפרכוס גדול ממנו ואיצטריטולטים 『צ"ל איסטרטליטיס』 גדול ממנו.
+H7: במגילת איכה בענין רבי אלכסנדרי פתח ‹פתיחתא כ"א› ויגל את מסך יהודה ‹ישעי' כ"ב, ח'› גלי דכסיה.
+H8: ובויק"ר בזאת תהיה בס"פ רפאנו ה' וארפא ‹פי"ט› וצוה הכהן ופנו את הבית ויגל את מסך יהודה גלי דוכסיה.
+H9: ס"א גלי בולאות כלומ' גלו השרים והעשירים.
+H10: (א"ב פי' דוכוס בל"ר שר צבא ואיפרכוס בל"י שר הפרשים ואיסטרטילטים בל"י נגיד מלחמה ובעיר רומי היו שרי צבאות הרבה אבל בעת צרה היו בוררים נגיד מלחמה על כולם ומשנהו שר הפרשים. תרג' בפסוק ויספר להם המן ‹אסתר ה', י"א› והיה איתמני עם דוכסי מלכא).
+
+E1: *Dakhus*: At the end of the Gemara of the chapter *Eḥad dinei mamonot* [Sanhedrin 39a; and it is cited in Yalkut [Shimoni] on Genesis, *remez* 33]: "Give me one *dukhos* (duke)."
+E2: And in Genesis Rabbah, chapter 68 [Genesis Rabbah 67:6]: "He begins to take out dukes and to bring in dukes."
+E3: And in Leviticus Rabbah, *Zot tihyeh* [Leviticus Rabbah 16:1, where the text reads *dekhas eḥad ro'ani*; Nathan's words are in Lamentations Rabbah 4:18]: "A duke (*dukhsa*) sees me and takes me."
+E4: And in the Pesikta of *Ve-zot ha-berakhah* [Pesikta de-Rav Kahana, ed. Buber, 196; also Yalkut Shimoni on the Torah, *remez* 950, and on 2 Samuel, *remez* 151]: "And the king said: Turn aside, stand here; and he turned aside and stood" [2 Sam 18:30].
+E5: "Rabbi Abba bar Kahana said: If he was a duke (*dakhos*), he was made a prefect (*iparkhos*); and if he was a prefect, he was made a general (*isteratelitis*)."
+E6: And in the Yelamdenu, at the beginning of *Ve-elleh shemot* [Midrash Tanchuma, Shemot 5]: "A parable of one who painted an image of a duke."
+E7: Explanation: a commander; and the prefect is greater than he, and the *itzteritoltim* (Kohut: read *isteratelitis*) is greater than he.
+E8: In the scroll of Lamentations [Rabbah], in the matter of Rabbi Alexandri, who opened [Lamentations Rabbah, Petiḥta 21]: "And he uncovered the covering of Judah" [Isa 22:8]: "he exposed its dukes."
+E9: And in Leviticus Rabbah, in *Zot tihyeh*, at the end of the chapter "Heal me, O Lord, and I shall be healed" [Leviticus Rabbah 19:4]: "And the priest shall command that they empty the house": "And he uncovered the covering of Judah": "he exposed its dukes."
+E10: Another version: "he exposed the councillors (*bula'ot*)"; that is to say, the princes and the rich were exiled.
+E11: (Benjamin [Mussafia] adds: Explanation: *dukos* in the language of Rome [Latin] is the commander of the army; and *iparkhos* in Greek is the commander of the horsemen; and *isteratilatim* in Greek is the leader of war. And in the city of Rome there were many army commanders, but in a time of trouble they chose a leader of war over all of them, and his second was the commander of the horsemen. The Targum of the verse "and Haman recounted to them" [Esth 5:11]: "and that he had been appointed with the king's dukes.")
+
+======== u20  (2 H, 2 E)
+H1: <<דָּכְסַמַן>> בילמדנו קח את המטה ‹בתנח' לי'› על מי מנוחות ינהלני ‹תהלי' כ"ג, ב'› שהיה הבאר נעשית לכל אהל ואהל דכסומיני לא היה אחד מהן מצטער לילך למלאות ממקום אחר כלומ' שביל היה עושה המים והולך עד אהלו.
+H2: (א"ב פי' בל"י מקוה מים בבתים).
+
+E1: *Dakhsaman*: In the Yelamdenu, "Take the rod" [Kohut: it is not in the Tanḥuma; the word is in Pesikta Rabbati 4:1]: "He leads me beside the still waters" [Ps 23:2]: for the well was made for each and every tent *dakhsumini*; not one of them was troubled to go and draw [water] from another place; that is to say, it made a path for the water, and it went as far as his tent.
+E2: (Benjamin [Mussafia] adds: Explanation: in Greek, a pool of water in houses.)
+
+======== u21  (2 H, 2 E)
+H1: <<דִּכְסַן>> בילמדנו ואברהם זקן ‹בתנחומ' לי' וכן לי' בילק' חיי שרה וילק' מ"א רמז קצ"ה› וכן שלמה כיון שהזקין חלי דכסן שנאמ' ‹מ"א י"א, ד'› ויהי לעת זקנת שלמה נשיו הטו את לבבו.
+H2: (א"ב פי' בל"י כפול היה לשלמה זקנה והטיית לב).
+
+E1: *Dikhsan*: In the Yelamdenu, "And Abraham was old" [Kohut: it is not in the Tanḥuma, nor in the Yalkut on *Ḥayyei Sarah*, nor in the Yalkut [Shimoni] on 1 Kings, *remez* 195] ⚠3: "And so Solomon: when he grew old, he fell ill with a double [illness] (*dikhsan*), as it is said [1 Kgs 11:4]: 'For it came to pass, when Solomon was old, that his wives turned away his heart.'"
+E2: (Benjamin [Mussafia] adds: Explanation: in Greek, double; Solomon had old age and the turning of the heart.)
+
+======== u22  (2 H, 2 E)
+H1: ☞ <<דּוּכְסַן>> ירו' ב"מ פ' אלו מציאות ‹פ"ב ד"ח ע"ג› לא אחית אלא למחמי בדוכסן דידכון.
+H2: פי' בל"י כבוד גדולה וחכמה.
+
+E1: (Mussafia's entry) *Dukhsan*: Yerushalmi of Bava Metzia, the chapter *Elu metzi'ot* [Jerusalem Talmud Bava Metzia 2:5]: "I came down only to see your *dukhsan*."
+E2: Explanation: in Greek, honour, greatness, and wisdom.
+
+======== u23  (6 H, 16 E)
+H1: <<דּוּכְסֶסְטוּס>> בפ' המוציא יין בגמ' קלף ‹שבת ע"ט:›, ובפ' הקומץ רבה בגמ' שתי פרשיות אמר רב דוכססטוס.
+H2: הרי הוא כקלף מה קלף כותבין עליו תפילין אף דוכסוסטוס כותבין עליו תפילין.
+H3: פי' רב האי ז"ל מנהגא מייתי מגלתא דמעבדא בתמרי וקמחא דשערי ומתח ליה עד דיביש וקליף ליה עד דהוו תרין פיסקי ויזהר שלא ינקב וקאי קלף לחודיה ומעביד ליה לקלף דהוא אפא דמגלתא מכלפי בשר תוב בעפצא לשמה וכותב פרשיות במקום בשר וההוא גיסא אחרינא דאקליף מיניה הוא נקרא דוכסוסטוס כורך בו פרשיות ומנח להו בקבעא דהוא שילחא דתפילין ומנהגא הכין הוא.
+H4: וקאמר רב כי היכי דכותבין תפילין על הקלף דהוא אפא דמגילתא הכין נמי כותבין תפילין על דוכסוסטוס דאיקלף מקליף אם כתב על זה כשר ואם כתב על זה כשר ומותבינן ליה הלכה למשה מסיני תפילין על הקלף מזוזה על דוכסוסטוס קלף במקום בשר דוכסוסטוס במקום שיער, ומפרק רב שאם כתב על דוכסוסטוס יצא מיהא על הקלף מצוה ומותבינן שינה בזה ובזה פסול ומפרקינן בשבת לענין מזוזה, ובמנחות לענין תפילין.
+H5: ואפא דמגלתא דהוא גיסא דמיקרי קלף הוא מקום שיער בודאי ומן גואי דיליה כתבינן ודקאמר במזוזה כותבין על דוכסוסטוס במקום שיער לאו במקום שיער ממש דאי סלקא דעתא אפא דמגלתא הוא מרישא בהדיא הלכה למשה מסיני תפילין על הקלף והרי יצא מקום שיער גופו בכלל הקלף אלא ש"מ מאי מקום שיער הוא מקום שנקלף הקלף 「משם」 שנמצא כנגד מקום שיער נמצא הקלף עומד לבדו ומקום השיער העיקר בו ואין כותבין שם לתפילין אלא מן אפא אחרניתא ודוכסוסטוס העומד לבדו והמקום שהיה דבוק על בשר הבהמה בו אין כותבין עליו מזוזה מאותן הפנים אלא מפנים אחרות.
+H6: (א"ב פי' מלה בל"י עור בהמה מעובד ומתוקן משני עבריו. וקשה לי לפי פי' הפוסקים טובא. חדא דלא חזינן שהעור נחלק לתרי פסקי ועל דבר זה שאלתי עבדנים רבים והייתי כמצחק בעיניהם ואמרו לי שאם היה יכולת בידם לעשות דבר זה היה להם רֶוַח כפול ומכופל בעשותם מן עור אחד שנים ומן עור עב שני עורות דקים. ותו קשה וכיון דמצוה לכתוב מזוזה על דוכסוסטוס למה לא מטרחי רבנן להיות דוכסוסטוס מצוי להם! ואיני כחולק על דברי הפוסקים חלילה אך באתי להתלמד. ובעלי התוספות בפ' שמונ' שרצים בשבת ‹ע"ט: ד"ה קלף› הביאו סמך לפירושי אף שהדיחוהו. והאומר לר"ת שבלש' יוני קוראים לבשר סוסטוס כחש לו).
+
+E1: *Dukhsestus*: In the chapter *Ha-motzi yayin*, in the Gemara on parchment (*kelaf*) [Shabbat 79b], and in the chapter *Ha-kometz rabbah*, in the Gemara on "the two passages" [Menachot 32a]: "Rav said: *Dukhsestus* is like *kelaf*: just as one writes tefillin on *kelaf*, so one writes tefillin on *dukhsustus*."
+E2: Rav Hai, of blessed memory, explained: The custom is that one brings a hide that has been tanned with dates and barley flour, and stretches it until it dries, and splits it until there are two pieces, and takes care that it is not pierced; and the *kelaf* stands by itself.
+E3: And he tans the *kelaf*, which is the face of the hide toward the flesh, again with gall-nuts for its own sake, and writes the passages on the flesh side.
+E4: And that other side which was split off from it is called *dukhsustus*; one wraps the passages in it and puts them in the box, which is the leather case of the tefillin; and the custom is so.
+E5: And Rav says: just as one writes tefillin on the *kelaf*, which is the face of the hide, so too one writes tefillin on the *dukhsustus* that was split off.
+E6: If he wrote on this, it is valid; and if he wrote on that, it is valid.
+E7: And we object to him [from]: "A *halakhah* given to Moses at Sinai: tefillin on *kelaf*, mezuzah on *dukhsustus*; *kelaf* on the flesh side, *dukhsustus* on the hair side."
+E8: And Rav answers: if he wrote on *dukhsustus*, he has fulfilled [the duty]; but on *kelaf* is the commandment.
+E9: And we object: "If he changed, in this or in that, it is invalid."
+E10: And we answer: in Shabbat with regard to mezuzah, and in Menaḥot with regard to tefillin.
+E11: And the face of the hide, which is the side that is called *kelaf*, is certainly the place of the hair, and we write on its inner side.
+E12: And what he says, "on a mezuzah one writes on *dukhsustus* on the hair side," is not on the actual place of the hair; for if you should think [that it means] the face of the hide, it says explicitly before: "A *halakhah* given to Moses at Sinai: tefillin on *kelaf*"; and the place of the hair itself is included in the *kelaf*.
+E13: Rather, learn from it: what is the hair side?
+E14: The place from which the *kelaf* was split off (Kohut deletes: from there), which is opposite the place of the hair; the *kelaf* stands by itself, and the place of the hair is the main part of it, and one does not write tefillin there, but from the other face.
+E15: And the *dukhsustus*, which stands by itself, and the place which was attached to the flesh of the animal: one does not write a mezuzah on it on those faces, but on other faces.
+E16: (Benjamin [Mussafia] adds: Explanation: the word in Greek [means] the hide of an animal tanned and dressed on its two sides. And it is very difficult for me according to the explanation of the decisors. First, that we do not see that the hide is divided into two pieces; and about this matter I asked many tanners, and I was like one who jests in their eyes; and they said to me that if they were able to do this thing, they would have a double and redoubled profit by making two from one hide, and two thin hides from a thick hide. And a further difficulty: since it is a commandment to write a mezuzah on *dukhsustus*, why did the Rabbis not take the trouble that *dukhsustus* should be available to them? And I do not dispute the words of the decisors, God forbid; but I have come to learn. And the masters of the Tosafot, in the chapter *Shemonah sheratzim* in Shabbat [Tosafot on Shabbat 79b, s.v. *kelaf*], brought support for my explanation, although they rejected it. And the one who said to Rabbenu Tam that in the Greek language they call flesh *sustus* lied to him.)

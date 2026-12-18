@@ -1,0 +1,18 @@
+{
+ "1": {
+  "he": "<<דִּנַמִים>>",
+  "note": "Headword points as read on the scan (leaf 931): hiriq under the ד, a bar under the נ, hiriq under the מ. The bar under the נ is notched and could be a tsere; read as patah. Transliterated Dinamim."
+ },
+ "2": {
+  "he": "פי' מלוה בל\"י דנסטים",
+  "note": "The last letter of דנסטים is a final mem in Kohut's print (leaf 931; square, unlike the round samekh in the same word). The Greek word is danistēs, and the Yerushalmi on disk (Shabbat 2:6) has דניסטיס, so -ס may be meant; kept as printed."
+ },
+ "3": {
+  "he": "נשארו כ' שהן שתות לי\"ב",
+  "note": "Kohut's print has כ' (20), a misprint: the arithmetic (12 − 4 − 6 = 2, a sixth of 12) and Sefaria's text need ב' (2). The English reads two."
+ },
+ "4": {
+  "he": "על מנת שש לי בית כור עפר",
+  "note": "Kohut's print has שש, a misprint; the Bavli (Kiddushin 60b) and Sefaria's text of the Arukh have שיש. The English reads 'that I have'."
+ }
+}

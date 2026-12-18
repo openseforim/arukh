@@ -341,3 +341,51 @@ to about 85%, with the session's other work. The agents used `tools\corpus_find.
 - **Nathan and Rabbenu Ḥananel:** דבר (Shabbat 96a, about 170 words, named), דגם (Mo'ed Katan 17b, about 110 words,
   named), דיופי (Eruvin 104a, runs of 22, 21, 11, 9 words), דיילא (Pesaḥim 86b), דוור (Shabbat 19a), דד (Bava Metzia
   25b). Kohut's note says that דיוטר copies Rabbenu Ḥananel on Bava Kamma; Sefaria's text of him does not have it.
+
+# Parts 33–37 (the letter ד, second run), 18-Dec-2026
+
+Leaves 884–934 (pp. 51–101), 91 entries (Sefaria 97–187). With parts 28–32 the reader has 186 entries of ד (Sefaria
+2–187; Sefaria 40 stands inside another entry). Five makers (about 1.31 million tokens, 12–17 minutes each) and five
+reviewers (about 1.18 million tokens, 10–19 minutes each), all Opus; the run took 1 hour 5 minutes from the first
+start to the last report (15:42–16:47).
+
+| Part | Leaves | Rows | First … last | Sefaria | Maker tokens | Faults corrected by the reviewer | Reviewer tokens | ⚠ left |
+|---|---|---|---|---|---|---|---|---|
+| 33 | 884–893 | 23 | דיין … דוכססטוס | 97–119 | 293,000 | 17 (Hebrew 3, of them 1 headword; English sense 6; references 8) | 213,000 | 3 |
+| 34 | 894–903 | 19 | דכסוסיא … דלמא | 120–138 | 243,000 | 6 (Hebrew 2, headword points 1, sense 3) | 344,000 | 9 |
+| 35 | 904–914 | 19 | דלמטיקיון … דמדום | 139–157 | 316,000 | 10 (Hebrew 2, headword points 4, Kohut's reference 1, references 3) | 164,000 | 3 |
+| 36 | 914–922 | 15 | דמדמניות … דמע | 158–172 | 273,000 | 3 (Hebrew 3) | 280,000 | 9 |
+| 37 | 923–934 | 15 | דן … דסק | 173–187 | 186,000 | 19 (headword points 4, misprints restored 2, a gloss of Kohut's added 1, English 5, references 7; 8 references added) | 177,000 | 4 |
+
+- **The plain OCR page and the fixed strips helped** (issue #4): a maker used 262,000 tokens on average, against
+  411,000 in parts 28–32 (the old drafts, own crops). All five makers called the OCR page good for finding the
+  entries, Kohut's notes and the leaf breaks, and not good enough to type from; the strips were enough to read the
+  text, and close crops were needed only for the headword points. Five parts on other pages: a direction.
+- **Headword points are still the most frequent Hebrew fault** (10 of the 21 Hebrew corrections): the reviewers
+  now read every headword again on a close crop (new in `REVIEW-BRIEF.md`).
+- **No place of Sefaria's wording** was found by the reviewers (`check_ocr.py words` run first by each).
+- **Page marks at a join.** Leaves 894, 904, 923 and 924 begin with Kohut's material, and the part before ends one
+  leaf earlier, so no part marked them. The editor put the mark at the head of the next part's first row (as part
+  32 has it for 874). Part 37 so begins at leaf 923 in `config.py`. Leaf 923 has only Kohut's note to דמע.
+- **The sentence alignment is the kit's `oskit.seg`** (first run of this reader with it): 352 sentence pairs in
+  the five parts; `refjobs` found pairs that were too long only in part 35 (2 jobs, 9 more cuts with `refapply`).
+  `seg_align.py check` writes the alignment file again without its first comment line.
+- **Checks before publishing:** `check_part.py` no faults in all five; `check_joins.py ד`: Sefaria 97–187 each
+  have one row, no "no row" line in the range; `check_ocr.py coverage ד`: 0 entries to look at; `overlap.py all`
+  run (`data/sources/overlap.csv`).
+- **Kohut's gloss in Nathan's type** (part 37, דנר: "ר"ל denarius … כולל עשרה") is in the text as 『…』, with its
+  Latin letters. **Misprints kept** with a ⚠ note: the headword דייכפק (33; the second form דיספק follows it),
+  מדמה for Kohut's אדמה (33), כשמי and נשמה (35; Rabbenu Ḥananel reads כשימי), דנסטים with a final mem (37; Greek
+  *danistēs*), כ' for ב' and שש for שיש (37). Kohut's misprinted references stay in the Hebrew (‹גיטין נ"ד.› for
+  53a, part 36), the right place is in the English.
+- **Open for the editor:** part 35, rows 16–17: the reviewer kept דפ"ק and ה' where the print looks like רפ"ק and
+  ח' (the texts support ד and ה; the pairs are alike in this type): look again on a better image. Part 35, row 18:
+  the print points דַּמַאי, the English has the usual *Demai*. Part 34 ⚠6: the Arabic and Italian glosses (*dalīl*,
+  *aspa*) are guesses. `overlap.py` names a run of part 34, row 18 "Rabbeinu Chananel on Bava Metzia 41a:3"; the
+  words are in Rabbenu Ḥananel on Sukkah 44a:7 (a fault of the script's place label).
+- **Nathan and Rabbenu Ḥananel / Rabbenu Gershom, not named:** דל (Sukkah 56a; and Bava Batra 35b, which Rashbam
+  quotes in Rabbenu Ḥananel's name), דלכון (Sukkah 44a), דלת (Eruvin 101a, runs of 12 and 10 words), דמע (Shabbat
+  142a–b, the whole explanation), דלף (Rabbenu Gershom on Bekhorot 44a), דם (Rabbenu Gershom on Keritot 4b, four
+  runs; Kohut's note says so), דכן (Rabbenu Gershom on Bava Batra 21a, 8 words). Named: Rav Hai in דוכססטוס (the
+  same words stand in Rabbenu Ḥananel on Shabbat 79b, who quotes the Gaon) and in דל (a responsum on Shabbat 108a);
+  Rabbenu Ḥananel in דם (Bava Batra 107b, "קבלנו מרבותינו").

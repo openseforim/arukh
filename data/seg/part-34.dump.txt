@@ -1,0 +1,252 @@
+# Part 34: the letter ד
+# Write the alignment to part-34.align.txt (see scripts/seg_align.py)
+
+======== u1  (1 H, 3 E)
+H1: <<דַּכְסוּסְיָא>> בר"ג דפ' בני העיר ‹מגילי כ"ז.› מאי דכסוסיא פרשה דמתא. פירשנו בע' טרזין.
+
+E1: *Dakhsusya*: At the beginning of the Gemara of the chapter *Benei ha-ir* [Megillah 27a]: "What is *dakhsusya*?
+E2: The horseman of the town."
+E3: I have explained it in the entry *Tarzin* ⚠1.
+
+======== u2  (1 H, 1 E)
+H1: <<דֻּכִיפַת>> 『בפ' אלו טרפות בגמ' סימני העוף』 ‹חולי' ס"ג רע"א› דוכיפת זה שהודו כפוף וזהו שהביא שמיר לבית המקדש.
+
+E1: *Dukhifat*: [Kohut adds: In the chapter *Elu terefot*, in the Gemara on the signs of a bird] [Chullin 63a]: "*Dukhifat* (the hoopoe): this is the one whose crest (*hodo*) is folded (*kafuf*)"; and this is the one that brought the *shamir* for the Temple.
+
+======== u3  (2 H, 2 E)
+H1: <<דְּכַר>> בפ' מי שהוציאוה בגמ' מי שישן ‹עירובי' מ"ז סע"ב› הנהו דכרי דאתו למברכתא.
+H2: תרג' אילים חמשה ‹במדב' ז' י"ז. כ"ג. כ"ט והלאה› דיכרי חמשא.
+
+E1: *Dekhar*: In the chapter *Mi she-hotziuhu*, in the Gemara on "one who fell asleep" [Eruvin 47b]: "Those rams (*dikhrei*) that came to Mevarkhta."
+E2: The Targum of "five rams" [Num 7:17, 23, 29 and onward] is "five *dikhrei*."
+
+======== u4  (1 H, 1 E)
+H1: ☞ <<דְּכַר>> תרג' זכר ונקבה ‹בראש' א', כ"ז; ה', ב'; ז', ב'› דכר ונוקבה.
+
+E1: (Mussafia's entry) *Dekhar*: The Targum of "male and female" [Gen 1:27; 5:2; 7:2] is "*dekhar* and *nukbah*."
+
+======== u5  (1 H, 1 E)
+H1: ☞ <<דְּכַר>> תרג' ויזכר אלהים ‹בראשי' ח', א'› ודכיר ה'.
+
+E1: (Mussafia's entry) *Dekhar*: The Targum of "And God remembered" [Gen 8:1] is "And the Lord remembered (*u-dekhir*)."
+
+======== u6  (1 H, 1 E)
+H1: ☞ <<דְּכוּרוּ>> תרג' ירו' של אוב דכורו ואנקלס תרג' זכורו.
+
+E1: (Mussafia's entry) *Dekhuru*: The Jerusalem Targum renders "of a ghost (*ov*)" *dekhuru*, and Onkelos renders it *zekhuru* ⚠2.
+
+======== u7  (1 H, 2 E)
+H1: ☞ <<דְּכְרִין>> מסכת נזיר פ' שלשה מינין ‹נזיר ל"ד:› ענבים דיכרין פירש"י ענבים שהתליעו.
+
+E1: (Mussafia's entry) *Dikhrin*: Tractate Nazir, chapter *Sheloshah minim* [Nazir 34b]: "*Dikhrin* grapes."
+E2: Rashi explained: grapes that have become wormy.
+
+======== u8  (10 H, 18 E)
+H1: <<דּל>> בפ"ד בפיאה ‹מ"א› בדלית ובדקל בעל הבית מוריד ומחלק לעניים.
+H2: כן הוא משפט הפיאה שכל עני ועני מה שמגיע לידו זוכה בו שהפקר הוא ואם יש שם עניים ואומרים תשעים ותשעה נחלק את הפיאה בשוה שיכול כל אחד ואחד ממנו ליטול כשיעור המגיע לחלקו.
+H3: ואחד אומר נבוז לזה שומעין שאמר כהלכה, כלומ' נתפוס כל אחד ואחד ממנו כמה שיכול ומהו כהלכה כן מפורש בתורת כהנים ‹פ' קדושים פרק ג'› תעזוב ‹ויקר' י"ט, י'› הנח לפניהן והן יבוזו אפי' צ"ט אומרים לחלק ואחד אומ' לבוז אפי' הוא בריא אפי' ידיו יפות לזה שומעין שאמ' כהלכה יכול אף דלית ודקל כן תלמוד לומר אותם אפי' צ"ט אומרים לבזבז ואחד אומ' לחלק אפי' חולה אפי' מנוול לזה שומעין שאמ' כהלכה.
+H4: ומה ראית לומר בדלית ובדקל לחלק ושאר פירות לבזבז אחר שריבה הכתוב מיעט ת"ל קציר מה קציר שהקטן שולט בו כגדול יצאה דלית ודקל שאין הקטן שולט בו כגדול.
+H5: זה פי' רבינו משולם ברבי משה ברבי איתיאל מעיר מגנצא.
+H6: ובאיזה פ"ו ‹מ"ג ומ"ד› דכלאים המדלה את הגפן.
+H7: ובכל קרבנות פ"ח במנחות ‹פ"ו:› אין מביאין מן הדליות אלא מן הרגליות.
+H8: ובפ' מקום שנהגו בגמ' כיוצא בו המוליד ‹פסחי' נ"ג רע"א› ת"ר אוכלין בענבים עד שיכלו דליות של אבל ובפ' השוכר את הפועלין בגמ' 「היה עושה בידיו」 『צ"ל בגמ' היה עושה בתאנים』 ‹ב"מ צ"א:› אמר רב ששת בריה דרב אידי במודלית.
+H9: בר"ג דפ' הבית והעלייה ‹שם קט"ז סע"ב› דלית שעל גבי פרסק.
+H10: פי' דלית גפן גדול המודלה על גבי אילנות מן ורעו דליותיו ‹ירמיה י"א, ט"ז› ובלע"ז פירגולה.
+
+E1: *Dal*: In the fourth chapter of Peah [Mishnah Peah 4:1]: "With a trailing vine (*dalit*) and a date palm, the owner brings [the fruit] down and divides it among the poor."
+E2: Such is the law of the corner of the field (*pe'ah*): every poor man acquires whatever comes into his hand, for it is ownerless.
+E3: And if there are poor men there, and ninety-nine say, "Let us divide the *pe'ah* equally," so that each one of them can take the amount that comes to his share, and one says, "Let us seize it," we listen to the one who spoke according to the law; that is: let each one of us take as much as he can.
+E4: And what is "according to the law"?
+E5: So it is explained in the *Torat Kohanim* [Sifra, Kedoshim, chapter 3]: "'You shall leave' [Lev 19:10]: leave it before them, and they will seize it.
+E6: Even if ninety-nine say to divide and one says to seize, even if he is healthy, even if his hands are strong, we listen to the one who spoke according to the law.
+E7: Might one think that so too with a trailing vine and a date palm?
+E8: Scripture says 'them.'
+E9: Even if ninety-nine say to seize and one says to divide, even if he is sick, even if he is crippled, we listen to the one who spoke according to the law.
+E10: And why do you see fit to say: with a trailing vine and a date palm, to divide, and with other fruits, to seize?
+E11: After Scripture included, it excluded: Scripture says 'harvest'; just as a harvest is something over which the small has power like the great, so the trailing vine and the date palm are excluded, over which the small has no power like the great."
+E12: This is the explanation of our master Meshullam son of our master Moses son of our master Itiel of the city of Mainz ⚠3.
+E13: And in *Be-ezeh*, chapter 6 of Kilayim [Mishnah Kilayim 6:3–4]: "One who trains (*ha-madleh*) the vine."
+E14: And in *Kol korbanot*, chapter 8 of Menaḥot [Menachot 86b]: "One does not bring [wine] from the trailing vines (*daliyot*), but only from the low vines (*regeliyot*)."
+E15: And in the chapter *Makom she-nahagu*, in the Gemara on "similarly, one who hands over" [Pesachim 53a]: "Our rabbis taught: One eats grapes until the trailing vines (*daliyot*) of Avel are finished."
+E16: And in the chapter *Ha-sokher et ha-po'alim*, in the Gemara (Kohut deletes: on "he was working with his hands"; read: in the Gemara on "he was working with figs") [Bava Metzia 91b]: "Rav Sheshet the son of Rav Idi said: with a trained vine (*mudlit*)."
+E17: At the beginning of the Gemara of the chapter *Ha-bayit ve-ha-aliyyah* [Bava Metzia 116b]: "A trailing vine (*dalit*) that is on top of a peach tree."
+E18: Explanation: *dalit* is a large vine trained up over trees, from "and its branches (*daliyotav*) are broken" [Jer 11:16]; and in the vernacular [Italian], *pergola*.
+
+======== u9  (8 H, 16 E)
+H1: <<דָּל>> אגרא דהספידא דלויי ‹ברכו' ו':› כבר פירשנו בע' אגר.
+H2: ובס"ג דפ' ואלו מגלחין ‹מ"ק כ"ח רע"ב› דדל ידלוניה ופי' כמו אגרא דהספידא דלויי.
+H3: פ"א מי שנושא את המת אחרים ישאו אותו כמפורש בפי' המדיר ‹כתובו' ע"ב רע"א› דיטען יטעוניה.
+H4: איכא דאמרי ‹מ"ק שם› דלא דל ידלוניה פירוש מי שאין מגביה עצמו אחרים מגביהין אותו שנאמ' ‹משלי כ"ה, ז'› כי טוב אמור לך עלה הנה וג'.
+H5: ובר"ג דפ' ח' שרצים ‹שבת ק"ח.› שמואל וקרנא הוו יתבי וכו' חזו למיא דדלו ועכירי.
+H6: שאלו מלפני רה"ג מהיכן ידע שמואל דגברא רבה קא אתי ממערבא וחייש במיעיה, והשיב חזינהו למיא דקא מדלו טפי ומוספי מידלו בתוספתא דילהון דכתיב והמים גברו ‹בראשי' ז', י"ט› שעלו בתוספתן.
+H7: והוה שמיע ליה לשמואל דגברא רבה קאתי ממערבא בההוא יומא וכיון דחזנהו למיא דעכירי ידע דההוא גברא דקאתי אי אפשר דלא שתי מנייהו ומנהג ידוע דמאן דשתי מהנהו מיא דעכירי חייש במיעיה ומששמועתו אמר גברא רבה קאתי, ומן עוכרא דמיא אמר דחייש במיעיה.
+H8: ופי' תהי בקנקניה חזי אי גמריה נקי אי לא כמאן דנקיט בת תיהא ‹ע"ז ס"ו:› ותהי ושריף 「תהי」 『צ"ל תיהא』 מן קנקנא דחמרא ופקדיה שמואל לקרנא לאוכליה אוכלין המשלשלין ומנעיה מבית הכסא דאיכוון לאסוייה מן חשש דבמעיה וכיון דמצטער רב ולא ידע דלאסוייה איכוון לטייה דלא לקיים ליה ברא ולא איקיים ליה ברא לשמואל אלא בנתא וכיון דאיתידע לרב דלאסוייה איכוון ולטותיה אתקיימא ביה חש דלא תחלוש דעתיה ואדבריה על נפשיה כמפורש בס"פ מרובה ‹ב"ק פ' רע"ב›, ולטייה נמי לקרנא ונפיק ליה קרנא דבשרא בעיניה.
+
+E1: *Dal*: "The reward of a eulogy is in raising [the voice] (*dalluyei*)" [Berakhot 6b]: I have already explained it in the entry *Agar*.
+E2: And at the end of the Gemara of the chapter *Ve-elu megallehin* [Moed Katan 28b]: "One who raises, others will raise him (*de-dal yadluneh*)"; and the explanation is like "the reward of a eulogy is in raising [the voice]."
+E3: Another explanation: one who carries the dead, others will carry him, as is explained in [the chapter] *Ha-madir* [Ketubot 72a]: "One who loads [the bier], others will load him."
+E4: There are those who say [Moed Katan 28b]: "One who does not raise himself, others will raise him."
+E5: Explanation: one who does not raise himself up, others raise him up, as it is said [Prov 25:7]: "For it is better that it be said to you, Come up here," and so on.
+E6: And at the beginning of the Gemara of the chapter *Shemonah sheratzim* [Shabbat 108a]: "Shemuel and Karna were sitting," and so on; "they saw the water rising (*de-dalu*) and turbid."
+E7: They asked of Rav Hai Gaon: From where did Shemuel know that a great man was coming from the West and suffered in his bowels?
+E8: And he answered: He saw that the waters were rising more, and adding to rise in their increase, as it is written, "And the waters prevailed" [Gen 7:19], that they rose in their increase.
+E9: And Shemuel had heard that a great man was coming from the West on that day.
+E10: And when he saw that the waters were turbid, he knew that the man who was coming could not avoid drinking of them; and it is a known custom that whoever drinks of those turbid waters suffers in his bowels.
+E11: From what he had heard he said, "A great man is coming"; and from the turbidity of the water he said that he suffered in his bowels.
+E12: And the explanation of "Examine his jar (*tehei be-kankaneh*)": see whether his learning is clean or not, like one who holds the dregs (*bat tiha*) [Avodah Zarah 66b], and smells and sniffs (Kohut deletes: *tehei*; read *tiha*) from a jar of wine.
+E13: And Shemuel ordered Karna to feed him laxative foods and kept him from the privy, for he intended to cure him of the ailment in his bowels.
+E14: And since Rav was distressed and did not know that he intended to cure him, he cursed him, that he should have no son to survive him; and no son survived Shemuel, only daughters.
+E15: And when it became known to Rav that he had intended to cure him, and his curse had been fulfilled on him, he took care that he not be disheartened, and he placed him in authority over himself, as is explained at the end of the chapter *Merubbeh* [Bava Kamma 80b].
+E16: And he also cursed Karna, and a horn (*karna*) of flesh grew out in his eye ⚠4.
+
+======== u10  (12 H, 19 E)
+H1: <<דּל>> אמר רב נחמן בדלי יומי ‹ב"ב י"ב.› כבר פירשנו בע' דוולא.
+H2: ובס"ג דהחובל ‹ב"ק צ"ב סע"ב ועיי"ע הקודם לזה ומ"ש› אי דלית דלינא ואי לא דלית לא דלינא אמר ליה דכתיב ‹שופטי' ד', ח'› ויאמר אליה ברק וגו' כלומ' אם תשאב מן הבאר אשאב עמך ואם לאו לא אשאב לבדי.
+H3: ובר"ג דר"פ דנושאין על האנוסה ‹יבמות צ"ז רע"ב› דלאי דדלו דולא ניסול לכו סתר פתר.
+H4: פי' בני אדם הדולין מים כלומ' דולי חכמות עמוקות אשאל לכם פתר סתור.
+H5: ובסוף מי שאחזו בגמ' ארשב"ג ‹גיטי' ע"ד:› כ"ע דלו ג' דלוותא ואכלו ריבעא את דלי ד' ואכול תלתא לסוף אתא מיטרא וכו'.
+H6: פי' משקין ג' פעמים ושקלי ריבעא מן הפירות דלי את ד' וטרח יותר וטול שליש שהוא יותר.
+H7: ובסוף הלכה קמ' דפ' חזקת הבתים ‹ב"ב ל"ה:› אמר רבא אי דלי ליה איהו גופיה צנא דפירי לאלתר הוי חזקה.
+H8: פי' אי איכא סהדי דיהב ליה לוקח למרי ארעא צנא דפירי דורון להוליכו לביתו נתברר 『שאכילת הפירות של לוקח』 ומדידיה יהיב ליה למוכר ומיד הויה חזקה.
+H9: פ"א אי עזרו מוכר ללוקח להטעינו מפירות של אותה קרקע לאלתר הוי חזקה.
+H10: ובפ"ק דר"ה בגמ' באחד באלול ‹ר"ה ז':› לר"מ ארבעה דל רגלים לר"ש ארבעה דל מעשר בהמה.
+H11: בס"פ החליל חמשה וששה ‹סוכ' נ"ו רע"ב› ולימא ליה דל בדל.
+H12: פי' משמר הנכנס והן באי השבת לדברי ר' יהודה נוטלין ז' חלות ב' יתירות על יוצאי השבת בשכר הגפת דלתות שהיוצאין פתחו והנכנסין צריכין לסגור השערים שפתחו היוצאין וזהו ששנינו הנכנס נוטל ז' ב' בשכר הגפת דלתות ואמרינן נימא משמר היוצא למשמר הנכנס נחלוק אילו י"ב שש ושש וכן בשבת הבאה תחלוק אתה עם המשמר הנכנס וזהו פי' דל בדל, ודחינן אמר אביי בוצינא טב מקרא כלומר הנאה קרובה עכשיו ואפילו היא מעוטה כגון הנאה קישות שהיא קטנה ואוכלה מיד חפץ בה מאכילת דלעת שצריכה איחור עד שתתבשל כך טוב לי ב' חלות בשבת זו מיותר בשבת אחרת.
+
+E1: *Dal*: "Rav Naḥman said: in days of drawing water (*be-dalei yomei*)" [Bava Batra 12a] ⚠5: I have already explained it in the entry *Davla*.
+E2: And at the end of the Gemara of *Ha-ḥovel* [Bava Kamma 92b; see also the entry before this, and what is written there]: "If you draw, I will draw, and if you do not draw, I will not draw.
+E3: He said to him: For it is written [Judg 4:8], 'And Barak said to her,' and so on."
+E4: That is: if you draw from the well, I will draw with you; and if not, I will not draw alone.
+E5: And at the beginning of the Gemara of the beginning of the chapter *Nose'in al ha-anusah* [Yevamot 97b]: "Drawers who draw with a bucket, I will ask you: *setar petar*."
+E6: Explanation: people who draw water, that is, drawers of deep wisdom, I will ask you: interpret what is hidden.
+E7: And at the end of *Mi she-aḥazo*, in the Gemara: Rabban Shimon ben Gamliel said [Gittin 74b]: "Everyone drew three drawings and ate a quarter; you, draw four and eat a third.
+E8: In the end the rain came," and so on.
+E9: Explanation: they water three times and take a quarter of the fruits; you, draw four times and labor more, and take a third, which is more.
+E10: And at the end of the first section of the chapter *Ḥezkat ha-battim* [Bava Batra 35b]: "Rava said: If he himself lifted (*dali*) a basket of fruit to him, it is at once a proof of possession (*ḥazakah*)."
+E11: Explanation: if there are witnesses that the buyer gave the owner of the land a basket of fruit as a gift, to carry it to his home, it is made clear [Kohut adds: that the eating of the fruits is the buyer's], and that he gives it to the seller from his own; and at once it is a proof of possession.
+E12: Another explanation: if the seller helped the buyer to load him with the fruits of that land, it is at once a proof of possession.
+E13: And in the first chapter of Rosh Hashanah, in the Gemara on "on the first of Elul" [Rosh Hashanah 7b]: "For Rabbi Meir, four, take away (*dal*) the festivals; for Rabbi Shimon, four, take away the tithe of cattle."
+E14: At the end of the chapter *He-ḥalil ḥamishah ve-shishah* [Sukkah 56b]: "And let him say to him: take away (*dal*) in return for take away (*be-dal*)."
+E15: Explanation: the incoming watch, who are those who come in on the Sabbath, according to the words of Rabbi Yehudah, take seven loaves, two more than those who go out on the Sabbath, as a payment for closing the doors: for those going out opened [them], and those coming in must close the gates that those going out opened.
+E16: And that is what we learned: "The incoming takes seven, two as payment for closing the doors."
+E17: And we say: let the outgoing watch say to the incoming watch, "Let us divide these twelve, six and six; and likewise on the next Sabbath you will divide with the watch that comes in"; and this is the explanation of "*dal* in return for *dal*."
+E18: And we reject it: "Abaye said: A cucumber (*botzina*) now is better than a gourd (*kara*) [later]."
+E19: That is: a near benefit now, even if it is small, as the benefit of a cucumber, which is small and he eats it at once, is more desirable to him than the eating of a gourd, which needs a delay until it ripens; so two loaves on this Sabbath are better for me than an extra on another Sabbath.
+
+======== u11  (9 H, 9 E)
+H1: <<דּל>> בפ' העור והרוטב ‹חולי' קכ"ז סע"א› האבר והבשר המדולדלין בבהמה.
+H2: ובבכורו' בפ' כל פסולי ‹בכורו' ל"ה רע"א› מעשה בזכר של רחלים זקן 『ושערו מדולדל』.
+H3: ובפ' מומין אלו ‹שם מ"ה:› בעלי הדלדולין פסולין באדם וכשרים בבהמה.
+H4: ובפ"ג בכריתות ‹ט"ו סע"א› אבר המדולדל בבהמה אבל המדולדל באדם טהור.
+H5: ובגופה של בהרת פ"ו בנגעים ‹מ"ז› היבלות והדלדולין איכא דאמרי התלתולין והוא כמו תל בשר ונדלדלו למטה.
+H6: ובאלו חוצצין פ"ט במקואות ‹מ"ד› וצפורן המדולדלת.
+H7: ובר"ג דפ' אלו טרפות ‹חולי' מ"ד סע"א› אמר שמואל סימנין שנידלדלו ברובן 『טרפה』 הכא דאידלדלו אידלדולי.
+H8: ובגמ' דנטלה הכבד ‹חולי' מ"ו.› נדלדל הכבד ומעורה בטרפשין מהו.
+H9: פי' נדלדל נתפרק ונשאר תלוי כדתנן ‹חולי' קכ"ז. וקכ"ט:› האבר והבשר המדולדלין.
+
+E1: *Dal*: In the chapter *Ha-or ve-ha-rotev* [Chullin 127a]: "The limb and the flesh that hang loose (*ha-medudalin*) on a beast."
+E2: And in Bekhorot, in the chapter *Kol pesulei* [Bekhorot 35a]: "It happened with an old male of the sheep [Kohut adds: and its wool hanging down]."
+E3: And in the chapter *Mumin elu* [Bekhorot 45b]: "Those with hanging growths (*ha-dildulin*) are unfit in a man and fit in a beast."
+E4: And in the third chapter of Keritot [Keritot 15a]: "A limb hanging loose on a beast; but one hanging loose on a man is pure."
+E5: And in *Gufah shel baheret*, chapter 6 of Nega'im [Mishnah Negaim 6:7]: "The warts and the hanging growths (*ha-dildulin*)"; there are those who say *ha-taltulin*, and it is like a mound (*tel*) of flesh, and they hang down.
+E6: And in *Elu ḥotzetzin*, chapter 9 of Mikva'ot [Mishnah Mikvaot 9:4]: "And a fingernail that hangs loose."
+E7: And at the beginning of the Gemara of the chapter *Elu terefot* [Chullin 44a]: "Shemuel said: Signs that were loosened (*she-nidaldelu*) in their greater part [Kohut adds: are *terefah*] … here it is where they were loosened."
+E8: And in the Gemara on "if the liver was removed" [Chullin 46a]: "If the liver was loosened and attached at the diaphragm, what is it?"
+E9: Explanation: *nidaldel*: it came apart and remained hanging, as we learned [Chullin 127a and 129b]: "The limb and the flesh that hang loose."
+
+======== u12  (4 H, 4 E)
+H1: <<דַּל>> בס"ג דפ' הורה כהן משיח ‹הוריות ט'.› נכתביה רחמנא או בדלות או בעשירות מ"ט כתיבי בדלי דלות.
+H2: ובכריתות פ' ארבעה מחוסרי כפרה בגמ' אילו מביאין קרבן עולה ‹כריתות י':› שמיעת קול וביטוי שפתים וטומאת מקדש וקדשיו מביאין שתי פרידין תחת כבשה 『אחת』 ומביאין בדלי דלות עשירית האיפה.
+H3: ש"מ כבשה בעשירות, תורין ובני יונה בדלות, עשירית האיפה בדלי דלות.
+H4: ובפ"ק דסוט' בגמ' שמשון ‹סוט' ט': במד"ר פ"ט וילק' שופטי' י"ו סי' ע'› תניא ר' אומ' אילמלא לא נקרא שמה דלילה ראויה היתה ליקרא דלילה שדילדלה את כחו דלדלה את לבו דלדלה את מעשיו.
+
+E1: *Dal*: At the end of the Gemara of the chapter *Horah kohen mashiaḥ* [Horayot 9a]: "Let the Merciful One write it either with poverty (*be-dallut*) or with wealth; why is it written with the poorest of poverty (*be-dallei dallut*)?"
+E2: And in Keritot, in the chapter *Arba'ah meḥussarei kapparah*, in the Gemara on "these bring a burnt offering" [Keritot 10b]: "The hearing of the voice, and the utterance of the lips, and the impurity of the Temple and its holy things: they bring two birds in place of [Kohut adds: one] lamb, and they bring a tenth of an ephah with the poorest of poverty."
+E3: Learn from it: a lamb with wealth, turtledoves and young pigeons with poverty, a tenth of an ephah with the poorest of poverty.
+E4: And in the first chapter of Sotah, in the Gemara on Samson [Sotah 9b; Numbers Rabbah 9; Yalkut Shimoni, Judges 16, section 70]: "It was taught: Rabbi says: Even if her name had not been called Delilah, she would have been fit to be called Delilah, for she weakened (*dildelah*) his strength, weakened his heart, weakened his deeds."
+
+======== u13  (6 H, 6 E)
+H1: <<דּל>> בפ"ב בב"ק ‹מ"א דף י"ז סע"א› היה דליל קשור ברגלו פי' חבל או חוט.
+H2: — ובפ' הבא על יבמתו בגמ' לא יבטל ‹יבמות ס"ג.› זבון ולא תדויל.
+H3: (א"ב כתוב בנוסחאות זבין ולא תיזול ופירש"י מכור ואל תבוא לעניות. ורבינו חננאל כמו שכתבו התוספות פי' קנה ואל תארג והביא ראיה מן ‹חולי' ס'.› סתר זוללא בשוק. אבל בעל הערוך גרס וסתר דוללא, ולפי דעתו יהיה הפי' קנה בגד עשוי ואל תתקן הפשתן לארגו).
+H4: ובפ' אלו טרפות בגמ' סימני חיה ‹חולי' ס'.› נהיגין ברומי דכל מאן דמינגע יהבין ליה מסתוריתא וסתר דוללא ויתיב בשוקא.
+H5: וכבר פי' בע' ביסתרקי.
+H6: ובלש' ישמעאל קורין לעניצי פשתן דליל ולמסתוריתא 「מחלה」 『צ"ל מעזלה』 ובלעז אשפה.
+
+E1: *Dal*: In the second chapter of Bava Kamma [Mishnah 1; Bava Kamma 17a]: "If a *dalil* was tied to its leg."
+E2: Explanation: a rope or a thread.
+E3: — And in the chapter *Ha-ba al yevimto*, in the Gemara on "he shall not neglect" [Yevamot 63a]: "Buy, and do not *tidvil*."
+E4: (Benjamin [Mussafia] adds: In the copies it is written "Buy (*zevin*) and do not *tizul*," and Rashi explained: sell and do not come to poverty. And Rabbenu Ḥananel, as the Tosafot wrote, explained: buy and do not weave; and he brought a proof from [Chullin 60a] "he unraveled *zulla* in the market." But the author of the *Arukh* read "and he unraveled *dulla*," and according to his view the explanation will be: buy a garment already made, and do not prepare the flax to weave it.) And in the chapter *Elu terefot*, in the Gemara on the signs of a wild beast [Chullin 60a]: "They were accustomed in Rome that whoever was stricken [with leprosy] was given a spindle, and he unraveled *dulla* and sat in the market."
+E5: And I have already explained it in the entry *Bistarkei*.
+E6: And in Arabic they call flax threads *dalil*, and the spindle (Kohut deletes: *maḥalah*; read *mi'zalah*); and in the vernacular, *aspa* ⚠6.
+
+======== u14  (2 H, 2 E)
+H1: <<דֻּלְבָ『א』>> בר"ה אם אינן מכירין ‹ר"ה כ"ג.› ערמונים דולבי.
+H2: לח ולוז וערמון ‹בראשי' ל', ל"ז› תרג' ודדלוב.
+
+E1: *Dulba*: In Rosh Hashanah, [in the Mishnah] "if they do not recognize" [Rosh Hashanah 23a]: "Plane trees (*armonim*) are *dulbei*."
+E2: "Fresh, and of the almond, and of the plane tree" [Gen 30:37]: its Targum is "and of the *dalov*" ⚠7.
+
+======== u15  (2 H, 2 E)
+H1: ☞ <<דִּילְהֵן>> תרג' מכרה כיום ‹אונקלי' בראשי' כ"ה, ל"א› כיום דילהן.
+H2: ות"י תיהי וקיים ליה.
+
+E1: (Mussafia's entry) *Dilhen*: The Targum of "Sell this day (*ka-yom*)" [Onkelos, Gen 25:31] is "as on that day (*ke-yom dilhen*)."
+E2: And the Targum Jonathan [has] "*tihi* (this [day])," and "he swore to him" ⚠8.
+
+======== u16  (4 H, 4 E)
+H1: ☞ <<דְּלַח>> תרג' פחד דלוחא.
+H2: אלעג בבוא פחדכם ‹משלי א', כ"ו. ברפ"ע בטעות אשחק› תרג' דלוחכון.
+H3: וכן בבוא כשואה פחדכם ‹שם כ"ז›.
+H4: אל תירא מפחד פתאום ‹שם ג', כ"ה ברפ"ע בטעות לא תירא›.
+
+E1: (Mussafia's entry) *Delaḥ*: The Targum of "fear" (*paḥad*) is *deluḥa*.
+E2: "I will mock when your fear comes" [Prov 1:26; in the first prints by mistake "I will laugh"]: its Targum is *deluḥkhon*.
+E3: And likewise "when your fear comes like a storm" [ibid. 27].
+E4: "Do not be afraid of sudden fear" [ibid. 3:25; in the first prints by mistake "you shall not be afraid"] ⚠9.
+
+======== u17  (7 H, 6 E)
+H1: <<דָּלַטוּר>> בפ' נגמר הדין בגמ' רחוק ‹סנהד' מ"ג:› וכי דלטור אני.
+H2: ובב"ר פ"כ ‹פי"ט› והנחש היה ערום:
+H3: התחיל אמר דלטוריא לבוראו.
+H4: ובפסיקתא דפרה ‹פסיק' דר"כ ל"א: ועי' ירו' פיאה פ"א דט"ז, ויק"ר פכ"ו, במד"ר פי"ט, דב"ר פ"ה› ע"י שהיה בהן דלטורין.
+H5: פי' רכיל בל"י ובלש' לעז.
+H6: חנף יבוא ‹איוב י"ג, ט"ז› דילטור ייעול.
+H7: (א"ב פי' דלטוריא בל"ר רכילות).
+
+E1: *Delator*: In the chapter *Nigmar ha-din*, in the Gemara on "far" [Sanhedrin 43b]: "And am I an informer (*delator*)?"
+E2: And in Genesis Rabbah, section 20 [19]: "'And the serpent was cunning': he began to speak slander (*delaturya*) against his Creator."
+E3: And in the Pesikta of the Red Heifer [Pesikta de-Rav Kahana, Buber 31b; and see Jerusalem Talmud Peah, chapter 1, leaf 16; Leviticus Rabbah 26; Numbers Rabbah 19; Deuteronomy Rabbah 5]: "because there were informers (*delatorin*) among them."
+E4: Explanation: a talebearer, in Greek and in the vernacular.
+E5: "A hypocrite shall come" [Job 13:16]: [its Targum is] "an informer (*dilator*) shall enter."
+E6: (Benjamin [Mussafia] adds: the explanation of *delaturya* in Latin is talebearing.)
+
+======== u18  (7 H, 11 E)
+H1: <<דִּלְכוֹן>> בפ' לולב וערבה ‹סוכ' מ"ד סע"א› ובסוף בבא קמא ‹קי"ז:› דילכון אמר דילהון היא.
+H2: ובפ' אחרון דגיטין בגמ' כיצד יעשה ‹פ"ד:› מאן תנא אמר חזקיה ר' שמעון בר אלעזר הוא וכו' ר' יוחנן אמר אפי' תימא ר' דילכון אמר שאני הכא הואיל וקנאתו ליפסל בו.
+H3: פי' אמר ר' יוחנן לחזקיה בנו של ר' חייא שהוא בבלי דילכון אמר כלומ' רב כהנא החכם שלכם שהוא בבלי דילהון היא מדרבנן ואינה לא הלכה ולא יסוד ושנינן ‹ועי' סוכ' שם וע' ערב האחרון› כי אמר ר' יוחנן הלכה למשה מסיני ויסוד נביאים בזמן שבית המקדש קיים ובגבולין.
+H4: וכי אמר רב כהנא בזמן הזה מדרבנן.
+H5: ומעשה דרב כהנא בהדי ר' יוחנן פירק לו כל קושיא שהיה לו בגוזל בתרא ‹ב"ק קי"ז:› והא דאמר לחזקיה משיב ואמר לו דילכון אמ' מפורש בגיטין.
+H6: וחזקיה בנו של ר' חייא היו קורין אותו בבלי בכמה מקומות מה בבלי אומר בדבר זה.
+H7: ואעפ"י שחזקיה רבו של ר' יוחנן הוא אומר לו דילכון.
+
+E1: *Dilkhon*: In the chapter *Lulav ve-aravah* [Sukkah 44a], and at the end of Bava Kamma [Bava Kamma 117b]: "The one of yours (*dilkhon*) said: it is of theirs (*dilhon*)."
+E2: And in the last chapter of Gittin, in the Gemara on "how shall he do" [Gittin 84b]: "Who is the Tanna?
+E3: Ḥizkiyah said: It is Rabbi Shimon ben Elazar," and so on.
+E4: "Rabbi Yoḥanan said: You may even say the Rabbis; the one of yours said: here it is different, since she was acquired by him so as to become unfit through him."
+E5: Explanation: Rabbi Yoḥanan said to Ḥizkiyah, the son of Rabbi Ḥiyya, who was a Babylonian: the one of yours said, that is, Rav Kahana the sage of yours, who is a Babylonian, [said]: "It is of theirs," of the Rabbis, and it is neither a law nor a foundation.
+E6: And we answer [and see Sukkah, ibid., and the entry *Arav*, the last]: when Rabbi Yoḥanan said a law given to Moses at Sinai and a foundation of the prophets, [it was] at the time when the Temple stood, and in the borderlands.
+E7: And when Rav Kahana said, at this time, of the Rabbis.
+E8: And the story of Rav Kahana with Rabbi Yoḥanan, that he resolved for him every difficulty that he had, is in *Ha-gozel batra* [Bava Kamma 117b].
+E9: And that which he said to Ḥizkiyah, he replied and said to him, "the one of yours said," is explained in Gittin.
+E10: And Ḥizkiyah the son of Rabbi Ḥiyya: they called him a Babylonian in many places: "What does the Babylonian say on this matter?"
+E11: And although Ḥizkiyah was the teacher of Rabbi Yoḥanan, he says to him "the one of yours."
+
+======== u19  (3 H, 3 E)
+H1: ☞ <<דִּלְמָא>> תרג' כי תאמר בלבבך ‹ירו' תרג' א' דברי' ז', י"ז› דלמא תימר בלבך.
+H2: תרג' לו ישטמנו ‹בראשי' נ', ט"ו› דלמא יטר לנא דבבו.
+H3: תרג' פן ‹שופטי' י"ד, ט"ו› דילמא.
+
+E1: (Mussafia's entry) *Dilma*: The Targum of "If you say in your heart" [Jerusalem Targum I, Deut 7:17] is "Perhaps (*dilma*) you will say in your heart."
+E2: The Targum of "It may be that he will hate us" [Gen 50:15] is "Perhaps (*dilma*) he will bear us enmity."
+E3: The Targum of "lest" [Judg 14:15] is *dilma*.

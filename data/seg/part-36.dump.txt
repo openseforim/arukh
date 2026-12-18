@@ -1,0 +1,194 @@
+# Part 36: the letter ד
+# Write the alignment to part-36.align.txt (see scripts/seg_align.py)
+
+======== u1  (4 H, 4 E)
+H1: ☞ <<דַּמָדַּמְנִיוֹת>> ירו' דביצ' פ' אין צדיק ‹פ"ג דס"ב. וכ"ה בירו' שבת פ"א ד"ד.› דמדמניות שבכרם הרי אלו אסורות.
+H2: נ"ל שמלה זו בירושלמי כמו דבדבניות שבתלמוד בבלי.
+H3: ואולי מלת אדמדמני מזה הענין ע"ש.
+H4: פי' ענבים מנטפים מיץ מעצמן ונקראו דבדבניות שהם זבות משקה, ודמדמניות שזבות דם.
+
+E1: (Mussafia's entry) *Damaddamniyot*: Yerushalmi of Beitzah, chapter *Ein tzadin* [Jerusalem Talmud Beitzah 3:2; and so in Jerusalem Talmud Shabbat 1:7]: "The *damdemaniyot* that are in the vineyard: these are forbidden."
+E2: It seems to me that this word in the Yerushalmi is like *davdevaniyot* in the Babylonian Talmud.
+E3: And perhaps the word *admadmeni* ["reddish"] is from this sense; see there.
+E4: Explanation: grapes that drip juice by themselves; and they are called *davdevaniyot*, for they flow (*zavot*) with liquid, and *damdemaniyot*, for they flow with blood (*dam*).
+
+======== u2  (3 H, 3 E)
+H1: <<דּוּמָה>> בר"ג דפ' מי שמתו ‹ברכו' י"ח:› דילמא דומה קדים ומכריז להו.
+H2: ובר"ג דחגיגה ‹ה' רע"א› והדר משלימנא להו לדומה.
+H3: פי' שר הממונה על המתים.
+
+E1: *Dumah*: At the beginning of the Gemara of chapter *Mi she-meto* [Berakhot 18b]: "Perhaps Dumah will come forward and proclaim it to them."
+E2: And at the beginning of the Gemara of Ḥagigah [Chagigah 5a]: "And then I will hand them over to Dumah."
+E3: Explanation: the prince appointed over the dead.
+
+======== u3  (2 H, 3 E)
+H1: <<דְּמַךְ>> בב"ר פע"ג ‹ר"ס ע"ב› אמר ר' שמעון בן יוחי לפי שזלזלה בצדיק לפיכך אינה נכנסת עמו לקבורה הה"ד ‹בראשי' ל', ט"ו› לכן ישכב עמך הלילה אמר לה עמך הוא דמיך עמי לית הוא דמיך.
+H2: תרג' אם תשכב לא תפחד ‹משלי ג', כ"ד› אם תדמיך לא תדחל.
+
+E1: *Demakh*: In Genesis Rabbah, section 73 ⚠1 [Bereshit Rabbah 72:3]: "Rabbi Shimon ben Yoḥai said: Because she slighted the righteous man, therefore she does not enter with him into burial.
+E2: That is what is written: 'Therefore he shall lie with you tonight' [Gen 30:15]: she said to her, With you he lies (*damikh*); with me he does not lie."
+E3: The Targum renders "If you lie down, you shall not be afraid" [Prov 3:24]: "If you lie down (*tidmikh*), you shall not fear."
+
+======== u4  (4 H, 4 E)
+H1: <<דּוּמִינֵי>> בב"ר פרש' ח' נעשה אדם בצלמנו ‹בב"ר ספ"ח› למלך ואפרכוס שהיו בקרוכין והיו בני המדינה מבקשין לומר דומיני.
+H2: ובמגילת איכ' היו צריה לראש ביבי דומינו 『צ"ל דומיני』 אמפרטור.
+H3: ס"א יחי אדוני המלך.
+H4: (א"ב פי' בל"ר אדון עיי"ע אמפרטור).
+
+E1: *Duminei*: In Genesis Rabbah, section 8, on "Let us make man in our image" [Bereshit Rabbah 8:10]: "[It is like] a king and a governor (*eparkhos*) who were in a carriage ⚠2 (*karukhin*), and the people of the province wished to say *domini*."
+E2: And in *Megillat Eikhah*, on "Her adversaries have become the head" [Lam 1:5] ⚠3: "*Bibi domino* (Kohut: read *domini*) *imperator*."
+E3: Another version: "Long live my lord the king."
+E4: (Benjamin [Mussafia] adds: Explanation: in the language of Rome [Latin], lord; see the entry *Imperator*.)
+
+======== u5  (2 H, 2 E)
+H1: ☞ <<דימונקי>> הני קווקי ודימונקי היכי יהבינן להו ‹סנהד' ע"ד:›.
+H2: בעל הערוך גרס רמונקי בע' קווק ע"ש.
+
+E1: (Mussafia's entry) *Dimonki*: "These *kavkei* and *dimonki*, how may we give them?"
+E2: [Sanhedrin 74b]. The author of the *Arukh* read *rimonki* in the entry *Kavak*; see there.
+
+======== u6  (5 H, 6 E)
+H1: <<דָּמוּס>> בר"ג דפ' הבונה ‹שבת ק"ב:› אפי' העלה והניחה ע"ג דימוס של אבנים חייב.
+H2: ובס"ג דפ' הבית והעליה ‹ב"מ קי"ח:› העלום ע"ג דימוס ונפלו והזיקו כולן חייבין.
+H3: ובפ' נגמר הדין בגמ' ולא היו קוברין ‹סנהד' מ"ח.› ת"ש נפש שבנאו לשום חי מותר בהנאה הוסיף בו דימוס אחד לשם מת אסור 『בהנאה』.
+H4: ובס"ג דפ' משוח מלחמה ‹סוט' מ"ד.› אם הוסיף בו דימוס אחר חוזר.
+H5: פי' נדבך. (א"ב פי' דומוס בל"י יסוד ובסיס הבנין וגם נקרא כן סדר לבנים ואבנים לבנות).
+
+E1: *Damus*: At the beginning of the Gemara of chapter *Ha-boneh* [Shabbat 102b]: "Even if he lifted it and placed it on a *dimus* of stones, he is liable."
+E2: And at the end of the Gemara of chapter *Ha-bayit ve-ha-aliyah* [Bava Metzia 118b]: "*He'elum* ⚠4 onto a *dimus*, and they fell and did damage: all are liable."
+E3: And in chapter *Nigmar ha-din*, in the Gemara on "and they did not bury" [Sanhedrin 48a]: "Come and hear: A monument that one built for a living person is permitted for benefit; if he added to it one *dimus* for a dead person, it is forbidden [Kohut adds: for benefit]."
+E4: And at the end of the Gemara of chapter *Mashuaḥ milḥamah* [Sotah 44a]: "If he added to it another ⚠5 *dimus*, he returns [from the battle lines]."
+E5: Explanation: a course [of stones].
+E6: (Benjamin [Mussafia] adds: Explanation: *domos* in Greek, the foundation and base of the building; and a row of bricks and stones for building is also so called.)
+
+======== u7  (2 H, 3 E)
+H1: <<דָּמוּס>> פטור את בפ"ק דע"ז בגמ' אין בונין עמהן ‹ע"ז ט"ז סע"ב› פי' בשבועה.
+H2: (א"ב פי' בל"י מין שבועה שהפרקליט נשבע לפטור איש חייב מיתה).
+
+E1: *Damus*: "[*Dimus*], you are exempt (*patur at*)" ⚠6, in the first chapter of Avodah Zarah, in the Gemara on "one may not build with them" [Avodah Zarah 16b].
+E2: Explanation: by an oath.
+E3: (Benjamin [Mussafia] adds: Explanation: in Greek, a kind of oath that the advocate swore to acquit a man liable to death.)
+
+======== u8  (8 H, 10 E)
+H1: <<דֵּמוּס>> בפ"ק דע"ז אין בונין עמהן בסילקי וגרדום איצטדיא ובימה אבל בונין עמהן דימוסיות ומרחצאות ‹ע"ז פ"א מ"ז דף ט"ז.›.
+H2: ובראש בראשי' רבה עדיין לא בנה בהן דימוסיות.
+H3: ובריש דפסיקתא דפרה ‹צד ל':› למחר אני פותח לכם דימוסיות ומרחצאות.
+H4: ובשבת בס"ג דפ' חבית ‹קמ"ז:› אסור לעמוד בקרקעיתה של דמסית מפני שמעמלת ומרפא.
+H5: כל ימיה של דמסית כ"א יום ועצרת מן המנין .
+H6: . . חמרא דפרוגיתא ומיא דדומסית קפחו עשרת שבטים מישראל ‹שבת שם›.
+H7: ובאבות דר' נתן בס"פ ר"י בן זכאי ‹ספי"ד› הוא אמר אלך לדימסות למקום נאה ומים יפים והן אמרו נלך ליבנה למקום שתלמידי חכמים מרובין ואוהבין את התורה ונגדל שמנו בתורה הוא נתמעט שמו בתורה והן נתגדל שמן בתורה.
+H8: פי' מים חמין שיוצאין מן הקרקע כגון חמי טבריא.
+
+E1: *Demus*: In the first chapter of Avodah Zarah: "One may not build with them a basilica, a scaffold, a stadium or a platform; but one may build with them *dimosiyot* and bathhouses" [Mishnah Avodah Zarah 1:7; Avodah Zarah 16a].
+E2: And at the beginning of *Bereshit Rabbah*: "He had not yet built *dimosiyot* in them" [Bereshit Rabbah 1:12].
+E3: And at the beginning of the Pesikta of *Parah* [Pesikta de-Rav Kahana 4:2]: "Tomorrow I will open for you *dimosiyot* and bathhouses."
+E4: And in Shabbat, at the end of the Gemara of chapter *Ḥavit* [Shabbat 147b]: "It is forbidden to stand on the floor of a *dimsit*, because it loosens [the body] and heals.
+E5: All the days of a *dimsit* are twenty-one days, and Atzeret is in the count ...
+E6: The wine of Perugita and the water of *Dumsit* cut off ten tribes from Israel" [Shabbat 147b].
+E7: And in Avot de-Rabbi Natan, at the end of the chapter of Rabbi Yoḥanan ben Zakkai [Avot DeRabbi Natan 14:6]: "He said: I will go to *Dimsut*, to a pleasant place with beautiful waters.
+E8: And they said: We will go to Yavneh, to the place where the disciples of the sages are many and love the Torah, and our name will become great in the Torah.
+E9: His name became small in the Torah, and their name became great in the Torah."
+E10: Explanation: hot waters that come out of the ground, like the hot springs of Tiberias.
+
+======== u9  (3 H, 4 E)
+H1: <<דֵּמָס>> בב"ר פ"ח נעשה אדם למי היה להן לשאול לא לבני המדינה שהן עסוקין בדימוסיא של מדינה.
+H2: ובסוף פרש' פ"ה ר' הונא אמר ה' אניות נכתבו לו מדנים למצרים ומצרים לדימוסיא ובא פוטיפר ולקחו מדימוסיא.
+H3: ובריש ויק"ר ‹פ"א› אין בני המדינה נענשין עד שתפרש להן בדימוסיא של מדינה.
+
+E1: *Demas*: In Genesis Rabbah, section 8, on "Let us make man" [Bereshit Rabbah 8:2]: "Whom should they have asked?
+E2: Was it not the people of the province, who are busy with the public affairs (*dimosia*) of the province?"
+E3: And at the end of section 85 [Bereshit Rabbah 84:22]: "Rav Huna said: Five bills of sale (*oniyot*) were written for him: from the Midianites to Egypt, and from Egypt to the *dimosia*; and Potiphar came and took him from the *dimosia*."
+E4: And at the beginning of Leviticus Rabbah [Vayikra Rabbah 1:10]: "The people of the province are not punished until it is proclaimed to them in the *dimosia* of the province."
+
+======== u10  (2 H, 2 E)
+H1: <<דֵּמָס>> בב"ר פ"ו גוזרני עליו בשעה שיוצא תהא בּולֵי ודימוס יוצאין עמו.
+H2: (א"ב פי' בל"י המון עם).
+
+E1: *Demas*: In Genesis Rabbah, section 6 [Bereshit Rabbah 6:4]: "I decree concerning him that when he goes out, the council (*bule*) and the people (*dimos*) shall go out with him."
+E2: (Benjamin [Mussafia] adds: Explanation: in Greek, the multitude of the people.)
+
+======== u11  (6 H, 5 E)
+H1: <<דֵּמָס>> בויק"ר אמור אל הכהנים ולקחתם לכם ‹פ"ל› ובפסיקת' ולקחתם ‹פסיק' דר"כ קפ"ב› חד זמן עבר חד לגיון בעי למיגבי דימוסיא מן ההיא מדינה.
+H2: ובריש פסיקתא דכי תשא ‹פסיקת' דר"כ צד י"א. ועיי' ע' ארנון וע' גלגל ז'› כך עשו הרשע מתהפך אייתי גולגלתיך אייתי דימוסיך אייתי ארנוניך.
+H3: בויק"ר 『סמוך』 קדושים תהיו פרשת כשושנה בין החוחים אע"פ שישראל משועבדין בין האומות במסים ובגלגוליות ובדימוסיות.
+H4: ובמגילת איכה ‹פ' גדר› הכביד נחשתי.
+H5: על ידי דימוסיות וארנוניות וגולגליות.
+H6: (א"ב פי' בל"י כלל העם ודברים שייכים לעם בכללות הן בנינים ורחובות הן מרחצאות הן מס כללי. תרג' ותענוגות בני האדם ‹קהלת ב', ח'› ותפנוקי בני אנשא ודימסיא ובי בנאוון. ושלשה ערכים אלו מענין אחד).
+
+E1: *Demas*: In Leviticus Rabbah, *Emor el ha-kohanim*, on "And you shall take for yourselves" [Vayikra Rabbah 30:6], and in the Pesikta of "And you shall take" [Pesikta de-Rav Kahana 27:6]: "Once a legion passed by, wishing to collect the *dimosia* from that province."
+E2: And at the beginning of the Pesikta of *Ki tissa* [Pesikta de-Rav Kahana 2:2]: "So Esau the wicked turns about: Bring your poll tax, bring your *dimosia*, bring your *annona*."
+E3: In Leviticus Rabbah [Kohut adds: near] *Kedoshim tihyu*, the section "As a lily among thorns" [Song 2:2; Vayikra Rabbah 23] ⚠7: "Even though Israel are subjugated among the nations by taxes, by poll taxes and by *dimosiyot*."
+E4: And in *Megillat Eikhah*, [the section] *Gadar* [Eikhah Rabbah 3:3]: "'He has made my chain heavy' [Lam 3:7]: through *dimosiyot*, *annonot* and poll taxes."
+E5: (Benjamin [Mussafia] adds: Explanation: in Greek, the whole of the people, and things that belong to the people as a whole: whether buildings and streets, or bathhouses, or a general tax. The Targum renders "and the delights of the sons of men" [Eccl 2:8]: "and the pleasures of the sons of men, *dimsaya* and bathhouses." And these three entries are of one sense.)
+
+======== u12  (6 H, 9 E)
+H1: <<דֵּמִס>> בב"ר בס' ויבא יעקב שלם פרש' פ' ‹פע"ט› ובפסיקתא דויהי בשלח פרעה ‹צד פ"ח:› חמא חד צייד קאי וצייד ציפרין וכד הוה שמע ברת קלא אמרה מן שמיא דימיס הות פשגא, וכד הוה 『שמע』 ספיקולה הות מיתצדא.
+H2: ס"א מן שמיא דימיס ואשתזיבת.
+H3: פי' דימיס תצלי. בויק"ר בריש קדושים תהיו פרש' ויגבה ‹ר"פ כ"ד›, ובירוש' סוף ברכות ‹פ"ט ד"ד ע"ב›, ובילמדנו בריש אלה הדברים ‹בתנחו' לי'› מלך בשר ודם יושב ודן כשהוא נותן דימוס הכל מקלסין אותו וכשהוא נותן ספיקלא הכל מרננין אחריו למה שיש שטף בדינו וכו'.
+H4: ובפיסקא דשובה ‹פסיקתא דר"כ צד קנ"ט.› 『הודה』 הוא נוטל דימוס הה"ד ‹משלי כ"ח, י"ג› מכסה פשעיו לא יצליח ומודה ועוזב ירוחם.
+H5: בפסיקתא דראש השנה ‹פסיקת' דר"כ בחדש השביעי צד ק"נ:› ובויק"ר באמור אל הכהנים פרש' לעולם ה' ‹ר"פ כ"ט› י"א דנו י"ב נותן לו דימוס.
+H6: (א"ב פי' בל"ר נמחל ונסלח, וספיקולא בל"ר יסורים ועונשי הגוף).
+
+E1: *Demis*: In Genesis Rabbah, in the parashah *Va-yavo Ya'akov shalem*, section 80 [Bereshit Rabbah 79:6], and in the Pesikta of *Va-yehi be-shallaḥ Par'oh* [Pesikta de-Rav Kahana 11:16]: "He saw a fowler standing and catching birds.
+E2: And when he heard a heavenly voice saying from heaven, '*Dimis*,' it escaped; and when [Kohut adds: he heard] '*Spekula*,' it was caught ⚠8."
+E3: Another version: "From heaven, '*Dimis*,' and it was saved."
+E4: Explanation: *dimis*, "you will be saved."
+E5: In Leviticus Rabbah, at the beginning of *Kedoshim tihyu*, the section *Va-yigbah* [Vayikra Rabbah 24:2], and in the Yerushalmi at the end of Berakhot [Jerusalem Talmud Berakhot 9:5], and in Yelamdenu at the beginning of *Elleh ha-devarim* [Kohut: not in the Tanḥuma ⚠9]: "A king of flesh and blood sits and judges: when he grants *dimus*, all praise him; and when he gives *spekula*, all murmur against him.
+E6: Why? Because there is a flaw (*shetef*) in his judgment, etc." And in the *Piska* of *Shuvah* [Pesikta de-Rav Kahana 24:8]: "[Kohut adds: if he confessed,] he receives *dimus*.
+E7: That is what is written: 'He who covers his transgressions will not prosper, but he who confesses and forsakes them will obtain mercy' [Prov 28:13]."
+E8: In the Pesikta of Rosh ha-Shanah [Pesikta de-Rav Kahana 23:1], and in Leviticus Rabbah, in *Emor el ha-kohanim*, the section "Forever, O Lord" [Ps 119:89; Vayikra Rabbah 29:1]: "In the eleventh [hour] he judged him; in the twelfth he gave him *dimus*."
+E9: (Benjamin [Mussafia] adds: Explanation: in the language of Rome [Latin], forgiven and pardoned. And *spekula* in the language of Rome [Latin]: torments and bodily punishments.)
+
+======== u13  (1 H, 2 E)
+H1: <<דָּמָס>> בריש מגילת איכה ‹פתיחתא רבתי סוף סי' כ"ג› עד שהביא כל כסף וזהב שהביא מירושלים ושפכו דומוס על רגליו. (א"ב בל"י חבל וכבל).
+
+E1: *Damas*: At the beginning of *Megillat Eikhah* [Eikhah Rabbah Petichta 23]: "Until he had brought all the silver and gold that he had brought from Jerusalem, and they poured it as a *dumus* at its feet."
+E2: (Benjamin [Mussafia] adds: in Greek, rope and chain.)
+
+======== u14  (2 H, 2 E)
+H1: <<דמסן>> בר"ג דחלק ‹סנהד' צ"א.› איתנטילו דימוסנאי.
+H2: פי' מעוררים. פ"א נטלו שלטונים מיהודה ומירושלים שעד היום ההוא היו בני אפריקא שולטין ביהודה ובירושלם.
+
+E1: *Damsan*: At the beginning of the Gemara of [chapter] *Ḥelek* [Sanhedrin 91a]: "The *dimosnai* were removed."
+E2: Explanation: challengers. Another explanation: rulers were removed from Judah and from Jerusalem, for until that day the people of Africa had ruled in Judah and in Jerusalem.
+
+======== u15  (18 H, 20 E)
+H1: <<דְּמַע>> בפ"ה בתרומות ‹מ"ו› ובפ"ק דתמור' ‹י"ב.› אין המדומע מדמע אלא לפי חשבון.
+H2: גמרא ‹תמור' שם› מאן תנא אמר ר' חייא בר אבא א"ר יוחנן דלא כר"א דתנן בתרומו' פ"ה ‹מ"ו› סאה תרומ' שנפלה לפחות ממאה חולין ונדמעה וכו'.
+H3: ובפרק נוטל אדם ‹שבת קמ"א: במשנה› ר' יהודה אומ' אף מעלין את המדומע באחד ומאה.
+H4: פי' מדומע תרומה שנפלה בחולין ונדמעה מעלין אותה אם יש שם מאה ואחד ואומ' זו התרומה שנפלה והשאר חולין ומותרין.
+H5: ואקשינן ‹בשבת קמ"ב.› אמאי והא קא מתקן טבלא ונמצא עושה מעשה בשבת.
+H6: ופרקינן ר' יהודה כר' אליעזר ס"ל דאמר תרומה בעינא מחתה.
+H7: פי' תרומה שנפלה בחולין אין מחשבין אותה שנתערבה בכל החולין אלא כאלו נתונה במקום אחד היא וכשנוטל ממאה סאה אחד אני אומ' כי היא התרומה אבל שאר החולין מתוקנין היו מקודם ולא היו אסורין אלא זו הסאה שניטלה ממקום התרומ' שנפלה בלבד דתנן סאה תרומ' שנפלה לפחות מק' ונדמעו ונפל מן המדומע למקום אחר ר' אליעזר אומ' מדמע כתרומ' ודאי.
+H8: פי' סאה תרומ' שנפלה לתוך נ' סאין חולין ועוד נפלו מאלו הנ"א סאין סאה אחת לס' סאה חולין ר"א סבר הכל אסור נ' הראשונים וס' האחרונים שאני אומר הסאה של תרומה עצמה היא שנפלה בס' אחרונים לפי שאין המדומע עולה אלא באחד ומאה ואין באחד מהן מאה בשעת נפילתה בהן.
+H9: וחכמים אומרי' אין המדומע מדמע אלא לפי חשבון.
+H10: פי' סאה שנפלה לחמשים סאין ונפלו מאלו הנון סאים לפחות מחמשים מדמעת אבל אם נפלה סאה לששים סאין עולה לפי שאלו היתה סאה במאה סאין ואחד היתה עולה.
+H11: פ"א מדמע כתרום' ודאי שחשוב כמו סאה זו כולה תרומה מחתה בעינה ואין המדומע מדמע אלא לפי חשבון שאם נפל' סאה תרומה לנ' סאין חולין ועכשיו נפל מן המדומע זה לחולין אחרים לפי חשבון מדמע אם נפל ממנו סאה לא נחשוב אותה סאה לדמע אלא אחד מנ' שבה מדמע והשאר הוי חולין.
+H12: בתוספת' דמאי ‹רפ"ה› כשם שאימת שבת על עם הארץ כך אימת דימוע על ע"ה.
+H13: ובר"ג דב"ק ‹ה. ועיי' שם קי"ז.› ובגיטין בפ' הניזקין ‹נ"ב: במשנ'› המטמא והמדמע והמנסך.
+H14: גמר' ‹גיטי' שם› אתמר מנסך רב אמר מנסך ממש ושמואל אמ' מערב:
+H15: יין נסך עם יין כשר וכו' עד אמר לך מערב היינו מדמע וכו' עד אבל מדמע דהפסד מועט ‹גיטין נ"ד.›:
+H16: שיכול למכרו לכהן בדמי תרומה חוץ מדמי אותה סאה.
+H17: בספרי בפרש' ויקח קורח ‹סוף פ' קכ"א› מכל חלבו את מקדשו ממנו ‹במדבי' י"ח, כ"ט› 『שאם נפל לתוכו הרי הוא מקדשו』 מכאן אמרו תרומה עולה בא' וק'.
+H18: פי' תרומת מעשר שנותן הלוי לכהן היא א' מק' אם חזרה לתוך אותן צ"ט מקדשתן אבל במאה תעלה והכי מפרש קרא דכתיב ממנו אותה תרומה שהוצאת ממנו מזה הטבל אם חזר לתוכו מקדשו ואם לק' חזר עולה בא' וק'.
+
+E1: *Dema'*: In the fifth chapter of Terumot [Mishnah Terumot 5:6] and in the first chapter of Temurah [Temurah 12a]: "The mixture (*ha-meduma'*) renders [other produce] mixed only in proportion."
+E2: Gemara [Temurah 12a]: "Who is the tanna?
+E3: Rabbi Ḥiyya bar Abba said in the name of Rabbi Yoḥanan: Not according to Rabbi Eliezer; for we learned in Terumot, chapter five [Mishnah Terumot 5:6]: A se'ah of terumah that fell into less than a hundred [se'ahs] of ordinary produce, and it became mixed (*nidma'ah*), etc." And in chapter *Notel adam* [Mishnah Shabbat 21:1]: "Rabbi Yehudah says: One may also lift out the *meduma'* in one and a hundred."
+E4: Explanation: *meduma'* is terumah that fell into ordinary produce and became mixed; one lifts it out if there are a hundred and one there, and says: This is the terumah that fell, and the rest is ordinary produce and permitted.
+E5: And we objected [Shabbat 142a]: Why?
+E6: But he is putting *tevel* in order, and so he does work on the Sabbath!
+E7: And we answered: Rabbi Yehudah holds like Rabbi Eliezer, who said: The terumah lies there as it is.
+E8: Explanation: terumah that fell into ordinary produce: one does not regard it as mixed into all the ordinary produce, but as if it lay in one place; and when one takes one se'ah out of a hundred, I say that it is the terumah; but the rest of the ordinary produce was in order before, and it was not forbidden, but only this se'ah that was taken from the place of the terumah that fell.
+E9: For we learned [Mishnah Terumot 5:6]: "A se'ah of terumah that fell into less than a hundred, and they became mixed, and some of the mixture fell into another place: Rabbi Eliezer says: It makes [it] mixed like certain terumah."
+E10: Explanation: a se'ah of terumah that fell into fifty se'ahs of ordinary produce, and again one se'ah of these fifty-one se'ahs fell into sixty se'ahs of ordinary produce: Rabbi Eliezer holds that all is forbidden, the first fifty and the last sixty, for I say that the se'ah of terumah itself is what fell into the last sixty; because the mixture is neutralized only in one and a hundred, and in none of them was there a hundred at the time that it fell into them.
+E11: "And the Sages say: The mixture renders mixed only in proportion."
+E12: Explanation: a se'ah that fell into fifty se'ahs, and [a se'ah] of these fifty fell into less than fifty: it renders [them] mixed; but if a se'ah fell into sixty se'ahs, it is neutralized, because if the se'ah had been in a hundred and one se'ahs, it would have been neutralized.
+E13: Another explanation: "It makes [it] mixed like certain terumah": that this se'ah is regarded as if it were wholly terumah, lying there as it is.
+E14: "And the mixture renders mixed only in proportion": that if a se'ah of terumah fell into fifty se'ahs of ordinary produce, and now [a se'ah] of this mixture fell into other ordinary produce, it renders mixed in proportion: if a se'ah of it fell, we do not regard that se'ah as making a mixture, but only the one part in fifty in it makes a mixture, and the rest is ordinary produce.
+E15: In the Tosefta of Demai [Tosefta Demai 5:3]: "Just as the fear of the Sabbath is upon the ignorant, so the fear of mixed produce (*dimua'*) is upon the ignorant."
+E16: And at the beginning of the Gemara of Bava Kamma [Bava Kamma 5a; see also there 117a], and in Gittin, in chapter *Ha-nizakin* [Gittin 52b]: "One who renders impure, one who mixes (*ha-medamme'a*), and one who pours libation wine."
+E17: Gemara [Gittin 52b]: "It was said: [Regarding] one who pours libation wine, Rav said: one who actually pours; and Shmuel said: one who mixes" (libation wine with kosher wine), etc., up to: "He can say to you: one who mixes is the same as one who makes a mixture of terumah," etc., up to: "But one who makes a mixture of terumah, the loss is small" [Gittin 53a]: for he can sell it to a priest at the price of terumah, except for the value of that se'ah.
+E18: In the Sifrei, in the parashah *Va-yikkaḥ Koraḥ* [Sifrei Bamidbar 121:1]: "'From all its best, its hallowed part, from it' [Num 18:29] [Kohut adds: for if it fell into it, it hallows it]: from here they said: Terumah is neutralized in one and a hundred."
+E19: Explanation: the terumah of the tithe that the Levite gives to the priest is one in a hundred; if it returned into those ninety-nine, it hallows them; but in a hundred it is neutralized.
+E20: And so the verse is explained, as it is written "from it": that terumah which you took out of it, from this *tevel* [untithed produce], if it returned into it, it hallows it; and if it returned into a hundred, it is neutralized in one and a hundred.

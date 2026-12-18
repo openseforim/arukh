@@ -1,0 +1,162 @@
+# Part 37: the letter ד
+# Write the alignment to part-37.align.txt (see scripts/seg_align.py)
+
+======== u1  (11 H, 13 E)
+H1: <<דָּן>> בר"ג דפסחים ‹ד' רע"א› דונו דייני, פי' מי שתובע אותו כלום היה אומר לו בוא עמי לדין, פ"א שהיה מזהיר לדיינים.
+H2: בס"ג דפ"ק דסנהדרי' ‹י"ז:› דנין לפני חכמים שמעון בן עזאי ושמעון בן זומא חנן המצרי וחנניה בן חכינאי וכו' דייני גולה קרנא, דייני דא"י רבי אמי ורבי אסי, דייני דפומבדיתא רב פפא בר שמואל 『דייני』 דנהרדעא רב אדא בר מניומי.
+H3: דון מינה ומינה בר"ג דפ' אלו הן הנשרפין ‹סנהדרי' ע"ח: וש"נ›.
+H4: דינא דבר מצרא בפ' המקבל בגמ' המקבל שדה מחברו לזורעה חטין ‹ב"מ ק"ח.›.
+H5: ובפ' חזקת הבתים בגמ' האומנין ‹ב"ב מ"ג רע"א וש"נ› האומר לחברו דין ודברים אין לי על שדה זו.
+H6: דינא רבא ודינא זוטא איכא בינייהו בסוף הלכ' קמ' דפ' האיש מקדש בו ובשלוחו ‹קידושי' מ"ג.›.
+H7: פי' דינא רבה דיני שמים הריגה, דינא זוטא בידי שמים ולא בהורג ממש אלא בגורם להריגה.
+H8: ובחלק בגמ' אנשי דור המבול ‹סנהדר' ק"ח.› לא ידון רוחי באדם לעולם ‹בראשי' ו', ג'› לא דין ולא רוח כלומ' לא חיין ולא נדונין.
+H9: ד"א שלא תהא נשמתן חוזרת לנדנה.
+H10: ובב"ר פכ"ו אין הרוחות נדונות לפני לעולם.
+H11: ד"א בשעה שאחזיר רוח לנדנה איני מחזיר רוחן לנדניהן.
+
+E1: *Dan*: At the beginning of the Gemara of Pesaḥim [Pesachim 4a]: "Judge, judges (*donu dayyanei*)!"
+E2: Explanation: whoever had any claim against him, he would say to him: "Come with me to judgment."
+E3: Another explanation: that he would warn the judges.
+E4: At the end of the Gemara of the first chapter of Sanhedrin [Sanhedrin 17b]: "Those who judge (*danin*) before the Sages: Shimon ben Azzai and Shimon ben Zoma, Ḥanan the Egyptian and Ḥananyah ben Ḥakhinai," etc. "The judges of the Exile: Karna; the judges of the Land of Israel: Rabbi Ammi and Rabbi Assi; the judges of Pumbedita: Rav Pappa bar Shemuel; [Kohut adds: the judges] of Nehardea: Rav Adda bar Minyomi."
+E5: "Infer (*dun*) from it and [all] from it": at the beginning of the Gemara of chapter *Elu hen ha-nisrafin* [Sanhedrin 75b–76a; Kohut: Sanhedrin 78b, and the parallels noted there].
+E6: "The law (*dina*) of the neighbouring owner (*bar metzra*)": in chapter *Ha-mekabbel*, in the Gemara on "one who receives a field from his fellow to sow it with wheat" [Bava Metzia 108a].
+E7: And in chapter *Ḥezkat ha-battim*, in the Gemara on "the craftsmen" [Bava Batra 43a, and the parallels noted there]: "One who says to his fellow: I have no claim (*din*) or matter regarding this field."
+E8: "The great judgment (*dina rabba*) and the small judgment (*dina zuta*) is [the difference] between them": at the end of the first *halakhah* of chapter *Ha-ish mekaddesh bo u-vi-sheluḥo* [Kiddushin 43a].
+E9: Explanation: the great judgment: the judgments of Heaven [as for] killing; the small judgment: at the hands of Heaven, and not as one who actually kills but as one who causes the killing.
+E10: And in *Ḥelek*, in the Gemara on "the people of the generation of the Flood" [Sanhedrin 108a]: "'My spirit shall not judge (*yadon*) man forever' [Gen 6:3]: neither judgment (*din*) nor spirit," that is: they neither live nor are judged.
+E11: Another explanation: that their soul will not return to its sheath (*nadneh*).
+E12: And in Genesis Rabbah, section 26 [Genesis Rabbah 26:6]: "The spirits are not judged (*nidonot*) before Me forever.
+E13: Another explanation: at the time that I return the spirit to its sheath, I do not return their spirits to their sheaths."
+
+======== u2  (4 H, 4 E)
+H1: <<דַּן>> בס"ג דבמה אשה דני דַּנֵּי אין בו משום דרכי האמורי.
+H2: פי' לחש הוא יוחזקו החביות.
+H3: בר"ג דפ' אמר להם הממונה ‹יומ' כ"ח סע"ב› זיהא דשמשא קשי משמשא וסימנך דנא דחלא.
+H4: בס"ג דר' ישמעאל בע"ז ‹ס.› אמר רב פפא גוי אדנא וישראל אכובא חמרא אסיר וכו'.
+
+E1: *Dan*: At the end of the Gemara of [chapter] *Ba-meh ishah* [Shabbat 67b]: "[One who says] '*Dani, dannei*': there is nothing of the ways of the Amorite in it."
+E2: Explanation: it is a whispered charm: "Let the casks hold fast."
+E3: At the beginning of the Gemara of chapter *Amar lahem ha-memunneh* [Yoma 28b]: "The glare (*ziha*) of the sun is harsher than the sun, and your mnemonic: a cask (*dana*) of vinegar."
+E4: At the end of the Gemara of [chapter] *Rabbi Yishma'el* in Avodah Zarah [Avodah Zarah 60a]: "Rav Pappa said: A gentile at the cask (*dana*) and an Israelite at the vat: the wine is forbidden," etc.
+
+======== u3  (1 H, 1 E)
+H1: ☞ <<דֵּין>> תרג' זה דין, דנא דנן, תרג' איזה אידין הידי, תרג' מי אלו היידין, תרג' אז הידין, תרג' כה כדין, תרג' מדוע מדן, תרג' פה בדין, תרג' איך איכדין.
+
+E1: (Mussafia's entry) *Dein*: The Targum of *zeh* ("this") is *dein*, *dena*, *denan*; the Targum of *eizeh* ("which") is *eidin*, *heidei*; the Targum of *mi elu* ("who are these") is *heidein*; the Targum of *az* ("then") is *heidein*; the Targum of *koh* ("thus") is *kedein*; the Targum of *maddua* ("why") is *maddein*; the Targum of *poh* ("here") is *be-dein*; the Targum of *eikh* ("how") is *eikhdein*.
+
+======== u4  (1 H, 1 E)
+H1: ☞ <<דַּנְבָּא>> תרג' ויפן זנב אל זנב ‹שופטי' ט"ו, ד'› וקטר דנבא בריש דנבא.
+
+E1: (Mussafia's entry) *Danba*: The Targum of "and he turned tail (*zanav*) to tail" [Judg 15:4; Targum Jonathan on Judges 15:4] is "and he tied tail (*denaba*) to the head of tail."
+
+======== u5  (1 H, 2 E)
+H1: <<דּנג>> תשקינן דינג בר"ג די' יוחסין ‹קידושי' ע' סע"א› פי' בת רב נחמן קטנה דינג שמה.
+
+E1: *Dang*: "Let Dinag [the Bavli: Donag] give us drink": at the beginning of the Gemara of [chapter] *Asarah yuḥasin* [Kiddushin 70a].
+E2: Explanation: the young daughter of Rav Naḥman was named Dinag.
+
+======== u6  (2 H, 3 E)
+H1: <<דַּנְדַּנָא>> בכלל גדול פרק ז' בשביעית ‹מ"א› ועיקר הדנדנא.
+H2: ובפ' בא סימן התחתון בגמ' כל שיש לו ביעור ‹נדה נ"א:›. (א"ב פי' מינתא).
+
+E1: *Dandana*: In "A great rule," the seventh chapter of Shevi'it [Mishnah Sheviit 7:2; Kohut: 7:1]: "and the root of the *dandana*."
+E2: And in chapter *Ba siman ha-taḥton*, in the Gemara on "whatever is subject to removal" [Niddah 51b].
+E3: (Benjamin [Mussafia] adds: Explanation: mint [*minta*].)
+
+======== u7  (2 H, 3 E)
+H1: <<דְּנַח>> בויק"ר אמור אל הכהנים פרש' צדקתך כהררי אל ‹פכ"ז› באתריכון שמשא דנחא.
+H2: פי' זרחה. (א"ב תרג' ויזרח לו השמש ‹אונקל' לבראשי' ל"ב, ל"ב› ודנח ליה שמשא).
+
+E1: *Denaḥ*: In Leviticus Rabbah, [on] *Emor el ha-kohanim*, the section "Your righteousness is like the mighty mountains" [Leviticus Rabbah 27:1; Ps 36:7]: "In your place the sun shines (*denaḥa*)."
+E2: Explanation: it shone.
+E3: (Benjamin [Mussafia] adds: The Targum of "and the sun rose for him" [Onkelos Genesis 32:32] is "and the sun shone (*u-denaḥ*) for him.")
+
+======== u8  (6 H, 7 E)
+H1: <<דְּנַטִּיב>> בב"ר ספ"י הקב"ה עשה אסטטיבא ונתן דונטיבא ללגיונות וישבות ויברך.
+H2: ובויק"ר זאת תהיה 「ובסוף」 『צ"ל בסוף』 פרש' זכור ‹פי"ח› בשר ודם נותן דונטיבו והקב"ה נותן דונטיבו הה"ד ‹שמות ט"ז, ד'› הנני ממטיר לכם לחם מן השמים.
+H3: ובילמדנו בריש פרש' ואתחנן ‹בתנחומ' לי'› והיו למלך תיסוריות בכל מדינה ושלח המלך לאפיטרופוס לחלק דונטיבה ללגיונות.
+H4: פי' אצטטיבה עמידה לשון לעז כלומ' שנח ממלאכה ונתן מתנה לשון לעז שבירכו במזונות.
+H5: ובמה אקוב: משל ללגיון שמרד במלך ושלח לו דונטיבון ולא עוד אלא עוקרו ומחריבו, ואלו בשעה שמרדו לא הזיקן אלא ליוה עמהן ענני כבוד לא זזו מהן המן והבאר לא מנע מהן וכו'.
+H6: (א"ב פי' בל"ר מתנות שמחלק שר צבא לחילות בעת צאתם נגד אויביהם עיי"ע אסטטיבא).
+
+E1: *Denaṭṭiv*: In Genesis Rabbah, at the end of section 10 [Genesis Rabbah 10:9, in other words]: "The Holy One, blessed be He, made a day of rest (*asṭaṭiva*) and gave a donative (*donaṭiva*) to the legions: 'And He rested … and He blessed' [Gen 2:2–3]."
+E2: And in Leviticus Rabbah, [on] *Zot tihyeh*, (Kohut deletes: and at the end; read: at the end) of the section *Zakhor* [Leviticus Rabbah 18:5]: "Flesh and blood gives a donative (*donaṭivo*), and the Holy One, blessed be He, gives a donative, as it is said [Exod 16:4]: 'Behold, I will rain bread from heaven for you.'"
+E3: And in the Yelamdenu, at the beginning of the portion *Va-etḥanan* [Kohut: not in the Tanhuma]: "And the king had treasuries in every province, and the king sent to the steward (*apiṭropos*) to distribute a donative to the legions."
+E4: Explanation: *asṭaṭiva* is standing, in the vernacular [Italian], that is, He rested from work; and "He gave" [*donativa*]: a gift, in the vernacular [Italian]: that He blessed it with food.
+E5: And in "How shall I curse" [Num 23:8; compare Tanhuma Balak 12, Tanhuma Buber Balak 18, Numbers Rabbah 20:19]: "A parable of a legion that rebelled against the king, and he sent it a donative (*donaṭivon*)?
+E6: And not only that, but he uproots it and destroys it!
+E7: But these, at the time that they rebelled, He did not harm them; rather He escorted them with the clouds of glory, which did not move from them; the manna and the well He did not withhold from them," etc. (Benjamin [Mussafia] adds: Explanation: in the language of Rome [Latin], gifts that the commander distributes to the troops when they go out against their enemies; see the entry *Asṭaṭiva*.)
+
+======== u9  (1 H, 2 E)
+H1: ☞ <<דִּנַמִים>> מדרש שה"ש פ' אתי מלבנון כלה ‹ד', ח'› אכן יש בך דינמים פי' בל"י כח ויכולת.
+
+E1: (Mussafia's entry) *Dinamim* ⚠1: Midrash on the Song of Songs, the section "With me from Lebanon, bride" [Song 4:8; Shir HaShirim Rabbah 4:8:3]: "Indeed, you have *dinamim*."
+E2: Explanation: in Greek, strength and ability.
+
+======== u10  (5 H, 5 E)
+H1: <<דַּנָסְטֵס>> בילמדנו בסוף אשה כי תזריע ‹בתנחומ' לי'› לאחד שהיה חייב לדנסטס.
+H2: ובאל תצר את מואב ‹דברי' ב', ט'; ובתנחו' לי'› למי שלוה משני דנסטין כיון שעשה גרנו ירדו שניהם ותפשו אותה.
+H3: ובצר לך ‹שם ד', ל'; ובתנחו' לי'› אם הנחתם ע"ז ובאתם אצלי אני דינאסטוס ליתן לכם שכר.
+H4: ובס"ג דפ' במה 「אשה」 『צ"ל מדליקין』 ירושלמי ‹פ"ב ד"ה רע"ב› היושב בבית מרועע עושה מלאך המות דינסטוס שלו דכתיב ‹תהלי' נ"ה, ט"ז› ישי מות עלימו כמה דתימא ‹דברי' כ"ד, י'› כי תשה ברעך משאת מאומה.
+H5: פי' מלוה בל"י דנסטים.
+
+E1: *Danastes*: In the Yelamdenu, at the end of *Ishah ki tazria* [Kohut: not in the Tanhuma]: "To one who was in debt to a lender (*danastes*)."
+E2: And on "Do not harass Moab" [Deut 2:9; Kohut: and not in the Tanhuma]: "To one who borrowed from two lenders (*danastin*); when he made his threshing floor, both of them came down and seized it."
+E3: And on "When you are in distress" [Deut 4:30; Kohut: and not in the Tanhuma]: "If you have left idolatry and come to Me, I am a lender (*dinastos*) to give you a reward."
+E4: And at the end of the Gemara of chapter *Ba-meh (Kohut deletes: ishah; read: madlikin)*, in the Yerushalmi [Yerushalmi Shabbat 2:6]: "One who dwells in a ruined house makes the angel of death his creditor (*dinastos*), as it is written [Ps 55:16]: 'Let death come upon them (*yashi mavet*)', as you say [Deut 24:10]: 'When you lend (*tasheh*) your fellow any loan.'"
+E5: Explanation: a lender; in Greek *danastim* ⚠2.
+
+======== u11  (4 H, 6 E)
+H1: <<דַּנְק>> בפ' המקבל בגמ' לשנים מעוטות ‹ב"מ ק"ט:› ריבעא דההוא דנקא.
+H2: פי' המנהג הידוע השתל נוטל החצי ומי שלא שתל אלא עובד השתילים בכלל השדה בלבד נוטל שליש בא השתלא להסתלק דינו ליטול רביע מן הנותר אחר שיטול האריס היורד במקומו לעבוד האילנות שליש והיא כגון שדה אילן שעולה להן בשדה כולה בכל שנה י"ב זהובים חולקין אותן בעל הבית והשתלא זה נוטל ו' וזה נוטל ו' כשבא השתלא להסתלק הוריד אריס במקומו נוטל האריס ד' שהן שליש הכל ונוטל בעל השדה ו' שהן חלקו בכל שנה ושנה נשארו כ' שהן שתות לי"ב.
+H3: ורביע לח' שנשארו אחר שנטל חלקו שליש.
+H4: וזהו פי' ריבעא של ח' הנותרים שהן שתות לי"ב.
+
+E1: *Danq*: In chapter *Ha-mekabbel*, in the Gemara on "for a few years" [Bava Metzia 109b]: "A quarter: that is a *danka* [a sixth]."
+E2: Explanation: the known custom: the planter takes half; and one who did not plant, but only tends the saplings together with the field, takes a third.
+E3: [If] the planter came to withdraw, his due is to take a quarter of what remains after the tenant who comes down in his place to tend the trees takes a third.
+E4: And it is, for instance, a field of trees that yields them, in the whole field, twelve gold pieces each year; the householder and the planter divide them: this one takes six and that one takes six.
+E5: When the planter came to withdraw [and] brought down a tenant in his place, the tenant takes four, which are a third of the whole, and the owner of the field takes six, which are his share each and every year; two [the print: twenty] ⚠3 remain, which are a sixth of twelve, and a quarter of the eight that remained after [the tenant] took his share, a third.
+E6: And this is the explanation of "a quarter": of the eight that remain, which are a sixth of twelve.
+
+======== u12  (1 H, 1 E)
+H1: ☞ <<דְּנַק>> תרג' האנק דום ‹יחזק' כ"ד, י"ז› אידנק שתוק.
+
+E1: (Mussafia's entry) *Denaq*: The Targum of "Sigh (*he'anek*), be silent" [Ezek 24:17] is "sigh (*idneq*), be still" [Targum Jonathan on Ezekiel 24:17].
+
+======== u13  (3 H, 4 E)
+H1: <<דִּנַר>> בפ' גט פשוט בגמ' כתב בו 「מאה זוזי」 『צ"ל זוזי מאה』 ‹ב"ב קס"ו.› אמר רב אשי רישא דכתיב ביה דינרי זהב סיפא דכתיב ביה דינרין הן של כסף ומנא תימרא דשני לן בין דינרי לדינרין דתנן בפ"ק דכריתות ‹ח'. וכן טהרות פ"ד מי"ג› האשה שיש עליה וכו'.
+H2: ובר"ג דפ' הזהב ‹ב"מ מ"ד:› איסר אחד מכ"ד בדינר של כסף 『למאי נפקא מיניה למקח וממכר』 דינר של כסף אחד מכ"ה בדינר של זהב.
+H3: (א"ב פי' בל"ר יוני וישמעאל מין מטבע רומיי ושויו עשרה איסרין, וזה פי' מלה של דינר 『ר"ל denarius נאצל מן deni פי' כולל עשרה』 דבר של עשרה והעלוהו לכ"ד איסרין, כי האיסר היה מטבע של נחושת והדינר של כסף ומשקלו יותר מעט ממשקל דרכמא, כי משקל שבעה דינרין באונקיא אשר משקלה שמנה דרכמין ומשקל מחצית שקל הקדש שני דרכמין א"כ הדינר משקלו כרביעית שקל הקדש. ובזה תבין מאמר דירוש' פרק מצרפין דשקלים ‹פ"ב דמ"ו רע"ב› ובקשו לשקול דינרין קרטין פי' בל"ר דינרין שהם רביעית).
+
+E1: *Dinar*: In chapter *Get pashut*, in the Gemara on "he wrote in it (Kohut deletes: a hundred *zuzei*; read: *zuzei*, a hundred)" [Bava Batra 166a]: "Rav Ashi said: The first clause, in which *dinrei* is written, [is] gold; the latter clause, in which *dinarin* is written, they are of silver.
+E2: And whence do you say that we distinguish between *dinrei* and *dinarin*?
+E3: For we learned in the first chapter of Keritot [Mishnah Keritot 1:7; Keritot 8a; and so Mishnah Tahorot 4:13 (Kohut)]: 'A woman who has upon her,'" etc. And at the beginning of the Gemara of chapter *Ha-zahav* [Bava Metzia 44b]: "An *issar* is one twenty-fourth of a silver *dinar*; [Kohut adds: for what does it matter? For buying and selling;] a silver *dinar* is one twenty-fifth of a gold *dinar*."
+E4: (Benjamin [Mussafia] adds: Explanation: in the language of Rome [Latin], Greek and Arabic, a kind of Roman coin, and its value is ten *issarin*; and this is the explanation of the word *dinar* [Kohut adds: that is, *denarius*, derived from *deni*, meaning "containing ten"]: a thing of ten; and they raised it to twenty-four *issarin*. For the *issar* was a coin of copper and the *dinar* of silver, and its weight is a little more than the weight of a drachma; for the weight of seven *dinarin* is an ounce, whose weight is eight drachmas; and the weight of half the holy shekel is two drachmas; if so, the weight of the *dinar* is about a quarter of the holy shekel. And by this you will understand the saying in the Yerushalmi, chapter *Metzarfin* of Shekalim [Yerushalmi Shekalim 2:3; Kohut: chapter 2, folio 46, beginning of column b]: "And they sought to weigh *dinarin* [as] *qarṭin*": explanation, in the language of Rome [Latin], *dinarin* that are a quarter.)
+
+======== u14  (4 H, 4 E)
+H1: <<דַּסְטוּרַן>> בערכין בגמ' דפ' המקדיש ‹כ"ח.› אבל שדה סגי ליה בדסטורן.
+H2: ובפ' האומ' לחבירו צא וקדש לי בגמ' על מנת שש לי בית כור עפר ‹קידושי' ס' סע"ב› לא צריכ' דאע"ג דנקיט ליה בדסטורן.
+H3: פי' זו השדה היא אצלו באריסות.
+H4: (א"ב בנוסח' דידן כתוב בדסתורין).
+
+E1: *Dasṭuran*: In Arakhin, in the Gemara of chapter *Ha-makdish* [Arakhin 28a]: "But a field: it is enough for him [to hold it] as a tenancy (*be-dasṭuran*)."
+E2: And in chapter *Ha-omer la-ḥavero tze ve-kaddesh li*, in the Gemara on "on condition that I have [the print: six] ⚠4 a *beit kor* of earth" [Kiddushin 60b]: "It is needed only [where], even though he holds it as a tenancy (*be-dasṭuran*)."
+E3: Explanation: this field is with him as tenancy.
+E4: (Benjamin [Mussafia] adds: In our versions *be-dastorin* is written.)
+
+======== u15  (5 H, 8 E)
+H1: <<דּסק>> בר"ג דפ' י' יוחסין ‹קידושי' ע'.› אייתו עליה דסקא דזמינותא.
+H2: ובר"ג דפ' הגוזל ומאכיל ‹ב"ק קי"ב:› כגון דנקיט דסקא מבית דין הגדול.
+H3: ובפ' השולח גט בגמ' העדים חותמין ‹גיטין ל"ו.› מעיקרא במאי אפקעינהו בדייסקי.
+H4: ובפ' אחרון בגיטין 『בגמ'』 「כתבו」 『צ"ל חתמו』 העדים בראש הדף ‹גיטי' פ"ח.› אלא רב בדייסקי הוא דהוה חתים.
+H5: פי' רב בדייסקי הוה חתים מן צד הכתב והן אגרות של רשות שאינן לראיית עדות, אבל בשאר שטרות תחת הכתב היה חותם רב ולא מן הצד הלכך כל מן הצד בין גגו לגבי הכתב בין רגליו כלפי הכתב לא חיישינן להו אלא שניהן פסולין וכן אחורי הגט אם הוא גט פשוט ואם נקרין העדים בסוף אחד מהן שאינו סופו של אחד בין גגו כלפי הכתב הוא כשר.
+
+E1: *Desaq*: At the beginning of the Gemara of chapter *Asarah yuḥasin* [Kiddushin 70b; Kohut: 70a]: "They brought against him a letter (*disqa*) of summons."
+E2: And at the beginning of the Gemara of chapter *Ha-gozel u-ma'akhil* [Bava Kamma 112b]: "For instance, where he holds a letter (*disqa*) from the great court."
+E3: And in chapter *Ha-sholeaḥ get*, in the Gemara on "the witnesses sign" [Gittin 36a]: "At first, by what did they cancel them?
+E4: By letters (*deyasqei*)."
+E5: And in the last chapter of Gittin, [Kohut adds: in the Gemara on] "the witnesses (Kohut deletes: wrote; read: signed) at the top of the sheet" [Gittin 88a]: "Rather, Rav used to sign on letters (*be-deyasqei*)."
+E6: Explanation: Rav used to sign on letters at the side of the writing; and these are letters of authority, which are not for testimony as proof; but on other documents Rav used to sign under the writing, and not at the side.
+E7: Therefore any [signature] at the side, whether its top is toward the writing or its feet toward the writing, we do not take account of them; rather both are invalid.
+E8: And likewise the back of the bill, if it is a plain bill; and if the witnesses are read at the end of one of them that is not the end of the other, whether its top is toward the writing, it is valid.

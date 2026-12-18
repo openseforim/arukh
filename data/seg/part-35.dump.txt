@@ -1,0 +1,314 @@
+# Part 35: the letter ד
+# Write the alignment to part-35.align.txt (see scripts/seg_align.py)
+
+======== u1  (5 H, 5 E)
+H1: <<דַּלְמַטִיקיוֹן>> ומנעלות הפינון לא ילבש בהן עד שיבדק בסוף כלאים ‹ספ"ט דל"ב רע"ד›.
+H2: פי' בלע"ז קלצי' והן מצמר טוב.
+H3: ומנעלות הפונין בלעז פדולי והן מפסולת של צמר.
+H4: ויש אומרי' דלמטיק בלעז קפא וכן קורין דלמטיקא ירושלמי מעפוריין.
+H5: — (א"ב פי' בל"י ורומיי מין כתונת לבנה הבאה מארץ דַּלְמַטְיָא).
+
+E1: *Dalmatikiyon*: "And shoes of *pinon* one may not wear until he has examined [them]," at the end of Kilayim [Mishnah Kilayim 9:7; Kohut: end of chapter 9, Yerushalmi folio 32d].
+E2: Explanation: in the vernacular [Italian] *calzi* [stockings], and they are of good wool.
+E3: "And shoes of *punin*": in the vernacular *peduli* [felt socks], and they are of the refuse of wool.
+E4: And some say: *dalmatik*, in the vernacular *cappa* [cloak]; and so the Yerushalmi calls the *dalmatika* "*ma'aforin*."
+E5: (Benjamin [Mussafia] adds: Explanation: in Greek and Latin, a kind of white tunic that comes from the land of Dalmatia.)
+
+======== u2  (2 H, 2 E)
+H1: ☞ <<דּילניה>> ירו' דב"מ פ' אלו מציאות ‹פ"ב ד"ח ע"ג› אבדת 「מלכותא」 『צ"ל מלכתא』 דילניה דידה.
+H2: פי' המפרש מין תכשיט יקר.
+
+E1: (Mussafia's entry) *Dilneh*: Yerushalmi Bava Metzia, chapter *Elu metzi'ot* [Yerushalmi Bava Metzia 2; Kohut: chapter 2, folio 8c]: "The queen (Kohut deletes: *malkhuta*; read *malketa*) lost her *dilneh*."
+E2: The commentator explains: a kind of precious ornament.
+
+======== u3  (3 H, 4 E)
+H1: <<דָּלִיס>> בס"ג דפ' מקום שנהגו ‹פסחי' נ"ז.› שמלאכתן נאה ואין בהן דלוס.
+H2: פי' דופי. וכן בלש' ערבי.
+H3: — (א"ב וכן בל"ר).
+
+E1: *Dalis*: At the end of the Gemara of chapter *Makom she-nahagu* [Pesachim 57a; the words are not in the Bavli on disk, but in Rabbenu Ḥananel there, who reads *dalam*]: "whose work is beautiful and has no *dolos* in it."
+E2: Explanation: a defect.
+E3: And so in the Arabic language.
+E4: (Benjamin [Mussafia] adds: And so in Latin.)
+
+======== u4  (1 H, 1 E)
+H1: <<דְלוּסְקוֹם>> כבר פירשנו בע' גלסקום.
+
+E1: *Dalusqom*: We have already explained it in the entry *Glasqom*.
+
+======== u5  (3 H, 3 E)
+H1: <<דלע>> בפ"ק דכלאים ‹מ"ה› דלעת יונית עם המצרית.
+H2: פי' קיקיון מר מארץ יון.
+H3: — (א"ב מה לקיקיון את הדלעת).
+
+E1: *Dela*: In the first chapter of Kilayim [Mishnah Kilayim 1:5]: "The Greek gourd (*dela'at*) with the Egyptian."
+E2: Explanation: a bitter *qiqayon* from the land of Greece.
+E3: (Benjamin [Mussafia] adds: What has the *qiqayon* to do with the gourd?)
+
+======== u6  (5 H, 5 E)
+H1: <<דֶּלֶף>> בר"ג דפ' אמר להם הממונ' ‹יומ' כ"ח סע"ב› שברירי דשמשא קשי משמשא וסימן דילפא.
+H2: ובפ' אע"פ שאמרו בגמ' מניקה את בנה ‹כתובו' ס' סע"ב› הוו לה בני דולפני.
+H3: פי' בנים שעיניהם דולפות דמעות תמיד.
+H4: ובפ' מומין אילו בגמ' זגדום ‹בכורות מ"ד:› דולפות דומעות וטורדות.
+H5: פי' דולפות דמע יותר מדומעות.
+
+E1: *Delef*: At the beginning of the Gemara of chapter *Amar lahem ha-memunneh* [Yoma 28b, end]: "The rays of the sun are harsher than the sun; and the sign [is] a leak (*dilpa*)."
+E2: And in chapter *Af al pi she-ameru*, in the Gemara on "she nurses her son" [Ketubot 60b, end]: "She had children with dripping (*dulfanei*) [eyes]."
+E3: Explanation: children whose eyes drip tears always.
+E4: And in chapter *Mumin elu*, in the Gemara on *zagdum* [Bekhorot 44a; Kohut: 44b]: "dripping (*dolfot*), tearing, and streaming."
+E5: Explanation: *dolfot* drip tears more than *dom'ot*.
+
+======== u7  (3 H, 3 E)
+H1: <<דִּלְפָּה>> בפ"ד במדות ‹מ"ו› ואמתים בית דלפה.
+H2: יש מפרשי' תרג' ויחבר ‹שמות ל"ו, י', ט"ז› ולפיף.
+H3: — (א"ב לפי דעת בעל הערוך אות דלת שמושית היא ונקראות כן קורות עליונות נשענות על התחתונה שעל ידן נחברים הנסרים של תקרה. פירוש אחר חלל אשר בו עמדו מים הנוטפים מהקרוי העליון ונקרא כן על שם הדלף).
+
+E1: *Dilpah*: In the fourth chapter of Middot [Mishnah Middot 4:6]: "and two cubits the *beit dilpah*."
+E2: Some explain [it as] the Targum of "and he joined" [Exod 36:10, 16]: *ve-lappif*.
+E3: (Benjamin [Mussafia] adds: According to the opinion of the author of the *Arukh*, the letter *dalet* is a prefix, and the name is given to upper beams that rest on the lower one, by means of which the planks of the ceiling are joined. Another explanation: a hollow in which stood the water that dripped from the upper roof; and it is called so after the leak [*delef*].)
+
+======== u8  (6 H, 6 E)
+H1: <<דָּלְפִּן>> בפ"ק דבכורות ‹ח' רע"א› בגמ' דג טמא:
+H2: הדולפינין פרין ורבין כבני אדם.
+H3: מאי דולפינין אמר רב יהודה בני ימא.
+H4: פי' אדם של ים.
+H5: וכן שמם בלש' ישמעאל.
+H6: — (א"ב פי' בל"י ורומ' שם תנין וחיה של ים יולדת גוריה ומניקתה בדדיה. וזה טעם פרים ורבים כבני אדם נזקקת לזכר פנים אל פנים ואינה יולדת ביצים).
+
+E1: *Dalpin*: In the first chapter of Bekhorot [Bekhorot 8a, beginning], in the Gemara on "an unclean fish": "The *dolfinin* are fruitful and multiply like human beings.
+E2: What are *dolfinin*?
+E3: Rav Yehudah said: sons of the sea."
+E4: Explanation: a man of the sea.
+E5: And so is their name in Arabic.
+E6: (Benjamin [Mussafia] adds: Explanation: in Greek and Latin, the name of a sea monster, a creature of the sea that bears its young and suckles them at its breasts. And this is the meaning of "fruitful and multiply like human beings": it mates with the male face to face, and does not lay eggs.)
+
+======== u9  (5 H, 5 E)
+H1: <<דֶּלְפִּק>> בכלי' בפ' כ"ה ‹מ"א› השולחן והדלפקי יש להן אחוריים ותוך.
+H2: בס"ג דפ' חומר בקודש ‹חגיגי כ"ו:›, ובמנחו' בר"ג דפ' שתי הלחם ‹צ"ו:›, ובפכ"ב בכלים ‹מ"א› השולחן והדלפקי שנפחתו או שחיפן בשיש.
+H3: ובע"ז בפ' השוכר בגמ' המניח נכרי ‹ע"ז ס"ט.› לגין על השולחן ולגין על הדלפקי.
+H4: פי' כלי עץ שמניח בו כלים של יין כמו כוסות ואשישות.
+H5: — (א"ב בל"י ורומי שלחן מוכן לערוך עליו הכוסות).
+
+E1: *Delpiq*: In Kelim, chapter 25 [Mishnah Kelim 25:1]: "The table and the *delpiqi* have backs and insides."
+E2: At the end of the Gemara of chapter *Ḥomer ba-qodesh* [Chagigah 26b], and in Menaḥot at the beginning of the Gemara of chapter *Shtei ha-leḥem* [Menachot 96b], and in chapter 22 of Kelim [Mishnah Kelim 22:1]: "The table and the *delpiqi* that were broken, or that one covered with marble."
+E3: And in Avodah Zarah, in chapter *Ha-sokher*, in the Gemara on "one who leaves a gentile" [Avodah Zarah 69a]: "a flask on the table and a flask on the *delpiqi*."
+E4: Explanation: a wooden stand on which one puts vessels for wine, such as cups and flasks.
+E5: (Benjamin [Mussafia] adds: In Greek and Latin, a table prepared for arranging the cups on it.)
+
+======== u10  (3 H, 3 E)
+H1: <<דּלק>> בסוף ערלה ‹פ"ג מ"ו ששם נסמן› מי שהיו לו חבילי תלתן של כלאי הכרם ידלקו.
+H2: ובפ"ק דמדות ‹פ"א מ"ד› שבדרום שער הַדֶּלֶק.
+H3: 「ובריש」 『צ"ל ובסוף』 גמר' דפ"ק דיומ' ‹י"ט.›.
+
+E1: *Dalaq*: At the end of Orlah [Mishnah Orlah 3:6; Kohut: chapter 3, mishnah 6, where it is cited]: "One who had bundles of fenugreek of diverse kinds of the vineyard: they shall be burned."
+E2: And in the first chapter of Middot [Mishnah Middot 1:4]: "on the south, the Gate of the Kindling (*ha-deleq*)."
+E3: (Kohut deletes: at the beginning; [Kohut adds: read: at the end]) of the Gemara of the first chapter of Yoma [Yoma 19a].
+
+======== u11  (3 H, 3 E)
+H1: <<דּלר>> בסוף רפואות דמי שאחזו ‹גיטין ע'.› היא מלמעלה והוא מלמטה אוחזתו דלריא.
+H2: כבר פירשנו בע' גס 『ג'』.
+H3: — (א"ב פי' בל"ר כאב).
+
+E1: *Delar*: At the end of the remedies of [chapter] *Mi she-aḥazo* [Gittin 70a]: "She is above and he is below: *delarya* seizes him."
+E2: We have already explained it in the entry *Gas* [Kohut adds: 3].
+E3: (Benjamin [Mussafia] adds: Explanation: in Latin, pain.)
+
+======== u12  (10 H, 16 E)
+H1: <<דֶּלֶת>> בפ' מרובה בגמ' אין מגדלין ‹ב"ק פ':› דלת הננעלת לא במהרה תפתח מאי היא מר זוטרא אמ' לסמיכה.
+H2: פי' דלת הננעלת כיון שלא נענה בראשונה לא במהרה נענה כדכתיב ‹איכה ג', ח'› גם כי אזעק ואשוע שתם תפלתי.
+H3: מר זוטרא אמר לסמיכה שכל מי שחזרו עליו לסמכו פעם אחת ולא נסמך שוב לא במהרה הוא נסמך כמפורש בסוף השוכר את הפועלין ‹ב"מ פ"ה סע"ב› שמואל ירחינאה אסיא דר' הוה 『וכו'』 הוה קא מצטער ר' למסמכיה וכו'.
+H4: רב אשי אמר כל המטיבין לו לא במהרה מריעין לו בכינוי אמר וכן רב אחא מדיפתי שאמר לעולם אין מריעין לו בכינוי אמר כלומ' אין מטיבין לו משום מלתיה דנפשיה כמפורש בפ' השותפין ‹ב"ב י"ב:› קרי רב אחא מדיפתי אנפשיה כל המריעין לו לא במהרה מטיבין לו.
+H5: — דלת אלמנה הנגררת אין נועלין בה בשבת היכי דמי דלת אלמנה איכ' דאמרי דחד שיפא איכא דאמרי דחד גשמה.
+H6: פי' שיפא לוח אחד כדכתיב ‹חבקוק ב', י"א› וכפיס מעץ יעננה ומתרגמינן שיפא.
+H7: ואמרי לה דלית לה כשמי ויש שגורסין שיבא וגשמה.
+H8: פי' שיבה שאינה נצמדת משני צדדיה והוא מלש' צמיד「ין」 דמתרגמינן שיבבין.
+H9: פי' נשמה בית קבול של ציר שהוא כמלבן אלא יורדת ומשתקעת בארץ.
+H10: בפ' המוציא תפילין בגמ' דלת שבמוקצה ‹עירובי' ק"א.›.
+
+E1: *Delet*: In chapter *Merubbeh*, in the Gemara on "one may not raise" [Bava Kamma 80b]: "A door that is locked will not soon be opened.
+E2: What is it?
+E3: Mar Zutra said: for ordination."
+E4: Explanation: "a door that is locked": since he was not answered the first time, he will not soon be answered, as it is written [Lam 3:8]: "Also when I cry and call for help, he shuts out my prayer."
+E5: "Mar Zutra said: for ordination": that anyone whom they considered ordaining once, and he was not ordained, will not soon be ordained again, as is explained at the end of [chapter] *Ha-sokher et ha-po'alim* [Bava Metzia 85b, end]: "Shmuel Yarḥina'ah was Rabbi's physician [Kohut adds: etc.].
+E6: Rabbi was distressed that he could not ordain him," etc. "Rav Ashi said: All to whom good is done will not soon have evil done to them."
+E7: "He said with a euphemism": and so Rav Aḥa of Difti, who said, "Never is evil done to him," "said with a euphemism," that is: good is not done to him, on account of his own matter, as is explained in chapter *Ha-shutafin* [Bava Batra 12b]: "Rav Aḥa of Difti applied to himself: All to whom evil is done will not soon have good done to them."
+E8: — "A widow's door that drags: one may not lock with it on the Sabbath.
+E9: What is a widow's door?
+E10: Some say: [a door] of one board; some say: [a door] of one *gashmah*."
+E11: Explanation: *shifa* is one board, as it is written [Hab 2:11]: "And the beam (*kafis*) out of the timber shall answer it," and we translate [*kafis* as] *shifa*.
+E12: "And some say: that it has no *kashmei*" ⚠1.
+E13: And some read *shiva* and *gashmah*.
+E14: Explanation: *shivah* is one that is not attached on its two sides, and it is from the word *tzamid* (Kohut deletes: *-in*), which we translate *shivavin* [bracelets].
+E15: Explanation: *nashmah* ⚠2 is the socket of the hinge, which is like a frame, but it goes down and sinks into the ground.
+E16: In chapter *Ha-motzi tefillin*, in the Gemara: "the door that is in the enclosure" [Eruvin 101a].
+
+======== u13  (9 H, 11 E)
+H1: <<דָּם>> בפ' אלו מגלחין בגמ' ואלו כותבין ‹מ"ק י"ח סע"ב› אמר אביי אמרה לי אם דומי מתא יומא ופלגא.
+H2: וכן בפ' כיצד אשת אחיו בגמ' הנטען על אשת איש ‹יבמו' כ"ה.›.
+H3: ובפ' רב"ג אומר אין גט אחר גט ‹יבמו' נ"ב.› ההוא דחליף אבבא דבי חמיה ונגדיה רב ששת ההוא מִידַּם הוה דְּיָמָה חמתיה מיניה.
+H4: ובס"ג דפ' אלמנה לכה"ג ‹יבמו' ס"ט: וע'.› דדיימא מעלמא.
+H5: פי' מרננין עליה שגם אחר בא עליה זולתי הארוס.
+H6: ובר"ג דתינוקת ‹נדה ס"ו.› 「דמות」 『צ"ל דומת』 עיריך עלתה ביך.
+H7: פי' עין שלטה ביך שחושדין אותך לפי שאת רגילה לטבול ביותר את מרבה בתשמיש המטה לכי והבעלי לו לאלתר כשתעלי מן הנהר שטבלת בו קודם שתראי דם.
+H8: איכא דאמרי א"ל לא תגלי להו לחברותיך שאת מצטערת על כך שאת רואת דם דכי היכי דתהוי עלך בחד גיסא שתמהו עלייך שהיית רגילה לשמש תדיר ונתנו ביך עין נתנוהו עליך לאידך גיסא שכשיראו שאת מרובה לראות דמים הרבה יאמרו סימן יפה הוא לה שהאשה שדמיה מרובין בניה מרובין ‹נדה ח': ס"ד: כתובו' י':› ויתנו בך עין ויפסק הדם.
+H9: — (א"ב פי' רננת בנות עירך עלתה נגדך).
+
+E1: *Dam*: In chapter *Elu megalleḥin*, in the Gemara on "and these may write" [Moed Katan 18b, end]: "Abaye said: Mother told me: the suspicion (*dumei*) of a town [lasts] a day and a half."
+E2: And so in chapter *Keitzad eshet aḥiv*, in the Gemara on "one who is suspected of a married woman" [Yevamot 25a].
+E3: And in chapter *Rabban Gamliel omer: ein get aḥar get* [Yevamot 52a]: "A certain man passed by the gate of his father-in-law's house, and Rav Sheshet had him flogged.
+E4: That man was *midam* [under suspicion]; his mother-in-law was suspected (*deyamah*) of him."
+E5: And at the end of the Gemara of chapter *Almanah le-kohen gadol* [Yevamot 69b and 70a]: "for she is suspected (*de-dayma*) by the world."
+E6: Explanation: they whisper about her that another man too came to her, besides the betrothed.
+E7: And at the beginning of the Gemara of [chapter] *Tinoqet* [Niddah 66a]: "(Kohut deletes: *demut*; [Kohut adds: read *dumat*]) of your town has come up against you."
+E8: Explanation: an eye has had power over you, for they suspect you, because you are used to immerse very often, [that] you engage much in intercourse.
+E9: Go and have intercourse with him at once, when you come up from the river in which you immersed, before you see blood.
+E10: Some say: he said to her, Do not reveal to your companions that you are distressed about this, that you see blood; so that just as it is against you on one side, that they wondered at you that you were used to have intercourse often and they set an eye on you, they will set it on you on the other side: for when they see that you see much blood, they will say, "It is a good sign for her, for a woman whose blood is abundant, her children are many" [Niddah 8b, 64b; Ketubot 10b]; and they will set an eye on you, and the blood will stop.
+E11: (Benjamin [Mussafia] adds: Explanation: the whispering of the daughters of your town has come up against you.)
+
+======== u14  (13 H, 19 E)
+H1: <<דָּם>> בס"ג דפרק בית כור ‹ב"ב ק"ז:› אלא לדמי הכא נמי לדמי.
+H2: אמר ר"ח ז"ל קבלנו מרבותינו קבלה רב מפי רב כי זה לדמי פירוש שמין את השדה שפי' חוץ משדה פלוני וכשיעור דמי אותה שדה שייר לעצמו המוכר בשדה שמכר ואם נשאר בשדה שפי' לו כי מכרה מתשעה קבין ולמעלה המכירה קיימת נוטל המוכר ממנו כשיעור דמי אותה שדה שאמרנו חוץ ממנה והשאר ללוקח ואם הנשאר פחות מתשעה קבין בטלה המכירה שפחות מתשעה קבין אינה נקראת שדה והוא בפירוש א"ל שדה פלוני מכורה לך וזה כגון זו ששנינו ‹ב"ב שם במשנה› האומ' לחברו חצי שדה אני מוכר לך משמנין ביניהן ואמ' ר' יוחנן ולוקח נוטל כחוש ואוקימנא לדמי.
+H3: בכריתות בפ' אמרו לו ‹י"ג:› ת"ר ולהבדיל בין הקודש ובין החול אלו דמים וערכים פי' בערך ערך.
+H4: ובר"ג דפ' איזהו נשך ‹ב"מ ס"ג.› ר' ינאי אומ' מה לי הן מה לי דמיהן.
+H5: פי' נתן לו תשעה כספים בשביל איפה של חטים והוקירה ועמדה בי"ב כשם שמותר ליקח האיפה של חטים כך מותר ליקח י"ב כספים ששוה עכשיו וכן הלכה.
+H6: ובפ' הזהב בגמ' ר' יהודה אומ' המוכר ספר תורה ובהמה ‹ב"מ נ"ח:› אמר אמימר עד כדי דמיהן.
+H7: פי' כפליים בדמיהן. בפ' כל שעה ‹פסחי' ל"א: במשני' ול"ב. בגמ'› פטור מדמי התשלומין ומדמי העצים פי' לא תאמר חשובה זו התרומה 『שאכלת אתה』 כאלו שרפה ונהנה הימנה וחייב לשלם כפי הנאתו אלא אפי' בעצים העומדין לשרפה אינו חייב לשלם דחמץ בפסח איסור הנאה היא.
+H8: בכתובו' בפ' הנושא את האשה ופסקה עמו בסוף הפרק ‹ק"ג:› נכנס רבן גמליאל בנו אצלו מסר לו סדרי נשיאות ואמר לו נהוג נשיאותך בדמים.
+H9: פי' הגאון טעם הדבר שלא תראה כרץ אחר שררה אלא כאדם שמקחו גדול בעיניו ואינו מוכרו אלא בדמים יקרים.
+H10: פ"א אפי' אם תהנה מהם דמים אעפ"כ לא תזלזל בפניהם.
+H11: ס"א נהוג נשיאותך ברמים ברי"ש.
+H12: פי' לא תזלזל נשיאותך בפני התלמידים אלא נהוג בהן ביד רמה.
+H13: — (א"ב תרג' אקנה מאותך 『במחיר』 ‹ש"ב כ"ד, כ"ד› אזבון מנך בדמים).
+
+E1: *Dam*: At the end of the Gemara of chapter *Beit kor* [Bava Batra 107b]: "Rather, for value (*le-dmei*); here too, for value."
+E2: Rabbenu Ḥananel, of blessed memory, said: We have received from our teachers a tradition, master from the mouth of master, that this "for value" is explained thus: they assess the field that he specified, "except for field So-and-so," and the seller reserved for himself, in the field that he sold, the measure of the value of that field.
+E3: And if there remains in the field that he specified to him, when he sold it, from nine *qab* upward, the sale stands: the seller takes from it the measure of the value of that field that we said was excepted, and the rest goes to the buyer.
+E4: And if what remains is less than nine *qab*, the sale is void, for less than nine *qab* is not called a field; and he said to him explicitly, "Field So-and-so is sold to you."
+E5: And this is like that which we learned [Bava Batra, there, in the Mishnah]: "One who says to his fellow, I am selling you half a field: they assess between them," and Rabbi Yoḥanan said: "and the buyer takes the poor part"; and we set it as [a matter of] value.
+E6: In Keritot, in chapter *Ameru lo* [Keritot 13b]: "Our Rabbis taught: 'And to distinguish between the holy and the common' — these are valuations (*damim*) and assessments."
+E7: Explanation: valuation by valuation.
+E8: And at the beginning of the Gemara of chapter *Eizehu neshekh* [Bava Metzia 63a]: "Rabbi Yannai says: What difference to me [the produce] itself, what difference to me its value (*demeihen*)?"
+E9: Explanation: he gave him nine coins for an *eifah* of wheat, and it became dear and stood at twelve: just as it is permitted to take the *eifah* of wheat, so it is permitted to take the twelve coins that it is worth now; and so is the law.
+E10: And in chapter *Ha-zahav*, in the Gemara on "Rabbi Yehudah says: one who sells a Torah scroll and an animal" [Bava Metzia 58b]: "Ameimar said: up to their value."
+E11: Explanation: twice their value.
+E12: In chapter *Kol sha'ah* [Pesachim 31b in the Mishnah, and 32a in the Gemara]: "He is exempt from the value of the payment and from the value of the wood."
+E13: Explanation: do not say: this *terumah* [Kohut adds: that you ate] is regarded as if he burned it and had benefit from it, and he must pay according to his benefit; rather, even [as] wood that stands to be burned he need not pay, for leaven on Passover is forbidden for benefit.
+E14: In Ketubot, in chapter *Ha-nose et ha-ishah u-pasqah immo*, at the end of the chapter [Ketubot 103b]: "Rabban Gamliel his son came in to him; he handed over to him the orders of the patriarchate, and said to him: Conduct your patriarchate with *damim*."
+E15: The Gaon explains: the reason of the matter is that you should not appear as one who runs after rule, but as a man whose goods are great in his eyes, and he sells them only for a high price (*be-damim*).
+E16: Another explanation: even if you have money (*damim*) from them, nevertheless do not belittle yourself before them.
+E17: Another reading: "Conduct your patriarchate with *ramim*," with *resh*.
+E18: Explanation: do not belittle your patriarchate before the students, but conduct yourself with them with a high hand.
+E19: (Benjamin [Mussafia] adds: The Targum of "I will buy it from you [Kohut adds: for a price]" [2 Sam 24:24] is *azbon mennakh be-dmin*.)
+
+======== u15  (14 H, 40 E)
+H1: <<דָּם>> בפ' כיצד צולין בגמ' הפסח שנזרק דמו ‹פסחי' פ':›.
+H2: ובפ' הקומץ רבה בגמ' נטמא הקומץ ‹מנחו' כ"ה.› דם שנטמא וזרקו בשוגג הורצה במזיד לא הורצה.
+H3: רבינא אמר טומאתו בין בשוגג בין במזיד, זריקתו בשוגג הורצה במזיד לא הורצה ר' שילא אמ' זריקתו בין במזיד בין בשוגג, טומאתו בשוגג הורצה במזיד לא הורצה ולר' שילא הא קתני בין בשוגג בין במזיד הכי קאמ' נטמא וכו' ‹מנחו' כ"ה סע"ב›.
+H4: בפ' ד' מיתות בסוף הלכה המגדף ‹סנהד' נ"ט:› כשבאו בני נח התיר להם דכתיב ‹בראשי' ט', ג'› כירק עשב נתתי לכם את כל, יכול לא יהא אבר מן החי נוהג בו ת"ל ‹שם ד'› אך בשר בנפשו דמו לא תאכלו, יכול אף בשרצים כן ת"ל אך מאי תלמודא אמר רב הונא דמו מי שדמו חלוק מבשרו יצאו שרצים שאין דמן חלוק מבשרם.
+H5: ובפ"ק דכריתות בגמ' האוכל חלב ‹ד':› כל חלב וכל דם לא תאכלו ‹ויקר' ג', י"ז› ר' אומר מה חלב מיוחד שחלבו חלוק מבשרו ואין מצטרפין זה עם זה אף דם שדמו חלוק מבשרו אוציא דם שרצים הואיל ואין דמן חלוק מבשרן שמצטרפין זה עם זה והא מהכא נפקא מהתם נפקא וזה לכם הטמא ‹שם י"א, כ"ט› לימד על דם שרץ ובשרו שמצטרפין ולא מן היקישא סלקא דעתך אמינא הני מילי לטומאה אבל לאכילה לימא לא אשמעינן היקישא לאכילה, אמר רבינא הואיל וכך דם נחש ובשרו מצטרפין מאי קמ"ל היקישא סד"א שרץ דאיתרבי לטומאה אתרבי לאכילה אבל נחש דלא איתרבי לטומאה לא איתרבי לאכילה קמ"ל היקישא כל מילי דאין דמו חלוק מבשרו משמע.
+H6: פי' מה חלב מיוחד שחלבו חלוק מבשרו שחלב אסור ובשר מותר ואין מצטרף זה עם זה שאם אכל חצי זית חלב וחצי זית בשר אין מצטרפין זה עם זה דכל איסורין שבתורה אין היתר מצטרף לאיסור ואפי' בקדשים כדתניא ‹פסחי' ע"ט. זבחי' כ"ה: ק"ט סע"א; מנחו' ט' סע"א, כ"ו. בכורו' ל"ט. מעילי' ט"ו: תוספתא פסחי' פ"ו, תוספתי' דזבחי' פ"ד› ר' יהושע אומ' כל הזבחי' שבתורה נשתייר מהן כזית בשר כזית חלב זורק את הדם כחצי זית בשר כחצי זית חלב אין זורק את הדם, אף כל שדמו חלוק מבשרו 『אין מצטרף』 אההוא אוציא דם שרצים שאין דמן חלוק מבשרן דזה וזה אסורין באכילה מצטרפין זה עם זה, כדתנן במסכת מעילה ‹י"ז.› דם השרץ ובשרו מצטרפין בכעדשה.
+H7: בפ' השוחט אחד בעוף בגמ' השוחט את המסוכנת ‹חולי' ל"ז.› מסוכנת דשריא מהכא וחלב נבלה וחלב טרפה ‹ויקר' ז', כ"ד› חלב חלב למה לי זו היא שאין חלבה חלוק מבשרה ואי זו זו מסוכנת ‹ל"ז: ושם בקצת שינויים› פי' זו היא שאין חלבה חלוק מבשרה אלא הכל אסור וכל שכן החלב, יש לך אחרת כיוצא בה חולה וסופה למות שנשחטה חלבה אסור ובשרו מותר.
+H8: דם היוצא מפיו ומפי האמה טהור בר"ג דפ' דם הנדה ‹נדה נ"ו רע"א ע"ש›.
+H9: ובס"ג דפ"ק דר"ה ‹כ"א.› 『מהיכא את』 א"ל מדמהריא א"ל דם תהא אחריתי.
+H10: דמים לו ‹שמות כ"ב, ב'› בין בחול בין בשבת בגמ' דפ' בן סורר ומורה ‹סנהד' ע"ב רע"ב›.
+H11: פי' חיים לו דמיו בתוכו.
+H12: בילמדנו ויאמר משה לחובב ‹בתנחומ' וילק' בהעלתך ל"י› כי לדם אעשך ודם ירדפך אם לא דם שנאת ‹יחזק' ל"ה, ו'› בשביל כך דם ירדפך וכי שונא היה עשו את הדם הרי אין מעשיו אלא שפיכות דמים שנאמ' ‹בראשי' כ"ז, מ'› ועל חרבך תחיה.
+H13: ומה הוא אם לא דם שנאת זה דם המלה.
+H14: ובפרש' נקום נקמת ‹בתנחומ' ובילק' מטות ל"י› כשם שהיה שונא דם המלה ודם הקרבנות ואוהב דם להרוג נפשות שנ' ועל חרבך תחיה כך אף דם ירדפך.
+
+E1: *Dam*: In chapter *Keitzad tzolin*, in the Gemara on "the Passover offering whose blood was sprinkled" [Pesachim 80b].
+E2: And in chapter *Ha-qometz rabbah*, in the Gemara on "the handful became unclean" [Menachot 25a]: "Blood that became unclean and one sprinkled it: unwittingly, it is accepted; deliberately, it is not accepted.
+E3: Ravina said: its uncleanness, whether unwitting or deliberate; its sprinkling, unwitting, it is accepted, deliberate, it is not accepted.
+E4: Rabbi Shila said: its sprinkling, whether deliberate or unwitting; its uncleanness, unwitting, it is accepted, deliberate, it is not accepted.
+E5: And according to Rabbi Shila, does it not teach 'whether unwitting or deliberate'?
+E6: This is what it means: it became unclean," etc. [Menachot 25b, end].
+E7: In chapter *Arba mitot*, at the end of the section on the blasphemer [Sanhedrin 59b]: "When the sons of Noah came, He permitted to them, as it is written [Gen 9:3]: 'Like the green herb I have given you all.'
+E8: One might think that [the law of] a limb from a living [animal] would not apply to them; therefore Scripture says [ibid. 4]: 'Only flesh with its life, its blood, you shall not eat.'
+E9: One might think, even creeping things likewise; therefore Scripture says 'only.'
+E10: What is the inference?
+E11: Rav Huna said: 'its blood': one whose blood is distinct from its flesh; creeping things are excluded, whose blood is not distinct from their flesh."
+E12: And in the first chapter of Keritot, in the Gemara on "one who eats forbidden fat" [Keritot 4b]: "'All fat and all blood you shall not eat' [Lev 3:17].
+E13: Rabbi says: Just as fat is special in that its fat is distinct from its flesh, and they do not combine with one another, so blood whose blood is distinct from its flesh; I exclude the blood of creeping things, since their blood is not distinct from their flesh, for they combine with one another.
+E14: But is it derived from here?
+E15: It is derived from there: 'And these are unclean to you' [ibid. 11:29] teaches about the blood of a creeping thing and its flesh, that they combine.
+E16: — And not from the juxtaposition?
+E17: You might have thought: that holds for uncleanness, but for eating, say no; [therefore] the juxtaposition teaches us for eating.
+E18: Ravina said: Since this is so, the blood of a snake and its flesh combine.
+E19: What does the juxtaposition teach us?
+E20: You might have said: the creeping thing, which was included for uncleanness, was included for eating; but the snake, which was not included for uncleanness, was not included for eating; [therefore] the juxtaposition teaches us: anything whose blood is not distinct from its flesh is meant."
+E21: Explanation: "Just as fat is special in that its fat is distinct from its flesh": for the fat is forbidden and the flesh is permitted, and they do not combine with one another: for if one ate half an olive's bulk of fat and half an olive's bulk of flesh, they do not combine with one another; for in all the prohibitions of the Torah, the permitted does not combine with the forbidden, and even in sacrifices, as it is taught [Pesachim 79a; Zevachim 25b, 109a end; Menachot 9a end, 26a; Bekhorot 39a; Meilah 15b; Tosefta Pesachim chapter 6; Tosefta Zevachim chapter 4]: "Rabbi Yehoshua says: In all the sacrifices of the Torah, if there remained of them an olive's bulk of flesh or an olive's bulk of fat, one sprinkles the blood; half an olive's bulk of flesh and half an olive's bulk of fat, one does not sprinkle the blood."
+E22: "So too all whose blood is distinct from its flesh" [Kohut adds: does not combine]; "on this: I exclude the blood of creeping things, whose blood is not distinct from their flesh," for this and that are forbidden to eat; they combine with one another, as we learned in Tractate Meilah [Meilah 17a]: "The blood of a creeping thing and its flesh combine to [the measure of] a lentil."
+E23: In chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "one who slaughters an animal in danger of death" [Chullin 37a]: "An animal in danger of death: that it is permitted, [is learned] from here: 'And the fat of a carcass and the fat of a torn animal' [Lev 7:24].
+E24: Why do I need 'fat' twice?
+E25: This is one whose fat is not distinct from its flesh.
+E26: And which is it?
+E27: An animal in danger of death" [37b, and there with some changes].
+E28: Explanation: this is one whose fat is not distinct from its flesh, but all is forbidden, and all the more so the fat.
+E29: You have another like it: [an animal] that is sick and about to die, which was slaughtered: its fat is forbidden and its flesh is permitted.
+E30: "Blood that comes out of his mouth and out of the member is clean": at the beginning of the Gemara of chapter *Dam ha-niddah* [Niddah 56a, beginning; see there].
+E31: And at the end of the Gemara of the first chapter of Rosh Hashanah [Rosh Hashanah 21a]: "[Kohut adds: Where are you from?] He said to him: From Mehorya.
+E32: He said to him: May your end be blood (*dam*)."
+E33: "There is bloodguilt (*damim*) for him" [Exod 22:1]: whether on a weekday or on the Sabbath, in the Gemara of chapter *Ben sorer u-moreh* [Sanhedrin 72b, beginning].
+E34: Explanation: he has life, his blood is in him.
+E35: In the *Yelammedenu*, on "And Moses said to Ḥovav" [Kohut: not in the Tanḥuma and the Yalkut, *Beha'alotekha*; a parallel is in Bamidbar Rabbah 4:8]: "'For I will make you blood, and blood shall pursue you; surely you have hated blood' [Ezek 35:6]; therefore blood shall pursue you.
+E36: And did Esau hate blood?
+E37: Surely his deeds were only the shedding of blood, as it is said [Gen 27:40]: 'And by your sword shall you live.'
+E38: And what is 'surely you have hated blood'?
+E39: This is the blood of circumcision."
+E40: And in the section *Neqom niqmat* [Kohut: not in the Tanḥuma and the Yalkut, *Mattot*]: "Just as he hated the blood of circumcision and the blood of the sacrifices, and loved blood to kill souls, as it is said, 'And by your sword shall you live,' so too blood shall pursue you."
+
+======== u16  (2 H, 3 E)
+H1: <<דּם>> בפ' מרובה בגמ' ר"ש אומר בקדשים ‹ב"ק ע"ז סע"ב› ובפ' השוחט אחד בעוף בגמ' השוחט את המסוכנת ‹חולי' ל"ח רע"ב›, ובס"ג דפ"ק דבכורות ‹י"ב. וכ"ה שם י"ז. נ"ז. ונדה מ"א.› שור או כשב ‹ויקר' כ"ב, כ"ז› פרט לכלאים או עז פרט לנדמה.
+H2: ובס"ג דפרק בהמה שהיא מקשה ‹חולין ע"ז:› ומאי ניהו נדמה הנולד מן התישה ודומה לכבש או הנולד מן הכבשה ודומה לתייש.
+
+E1: *Dam*: In chapter *Merubbeh*, in the Gemara on "Rabbi Shimon says: in sacrifices" [Bava Kamma 77b, end], and in chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "one who slaughters an animal in danger of death" [Chullin 38b, beginning], and at the end of the Gemara of the first chapter of Bekhorot [Bekhorot 12a; and so there 17a, 57a, and Niddah 41a]: "'An ox or a sheep' [Lev 22:27]: to exclude a hybrid; 'or a goat': to exclude a *nidmeh*."
+E2: And at the end of the Gemara of chapter *Behemah she-hi maqshah* [Chullin 77b]: "And what is a *nidmeh*?
+E3: One born of a she-goat and resembling (*domeh*) a sheep, or one born of a ewe and resembling a goat."
+
+======== u17  (1 H, 2 E)
+H1: ☞ <<דְּמָא>> תרג' ויעש אפוד ותרפים ‹שופטי' י"ז, ה'› ועבד אפוד ודמאין פי' בל"י ורומי רוחות ודמות רוחות הן רוחות טהרה הן רוחות טומאה.
+
+E1: (Mussafia's entry) *Dema*: The Targum of "And he made an ephod and teraphim" [Judg 17:5] is "and he made an ephod and *dema'in*."
+E2: Explanation: in Greek and Latin, spirits and images of spirits, whether spirits of purity or spirits of impurity.
+
+======== u18  (13 H, 13 E)
+H1: <<דַּמַאי>> בפ' הזהב בגמ' ונותנה למעשר שני ‹ב"מ נ"ד רע"א› ת"ש מהא דתנן בריש מסכת דמאי ‹פ"א מ"ב› דדמאי אין לו חומש ואין לו ביעור הא קרן יש לו וכו'.
+H2: ובפ' אלו הן הלוקין בגמ' אכל טבל ‹מכו' ט"ז סע"ב› כתנאי תנן בפ"ד בדמאי ‹מ"ג› ר' אליעז' אומ' אין אדם צריך לקרות שם על מעשר עני של דמאי וחכ"א קורא שם ואינו צריך להפריש וכו'.
+H3: ובפ' בהמה המקשה בגמ' ר' שמעון שזורי אומר ‹חולין ע"ה סע"ב ועיי' מנחו' ל' סע"ב› דתנן בפ"ד דמאי ‹מ"א› תרומת מעשר של דמאי שחזרה למקומה ר"ש שזורי אומר אף בחול שואלו ואוכלו על פיו.
+H4: פי' שואל את עם הארץ שקנה ממנו ואומר הפרשת תרומה אם יאמר לו מעושרין הן אוכל על פיו.
+H5: ותניא בתוספת' דמאי ‹רפ"ה› יותר על כן אמ' ר' שמעון שזורי הפריש תרומ' ומעשר וכו' עד שכשם שאימת שבת על עם הארץ כך אימת דימוע על עם הארץ ואם אמר כבר הוצאתי אני ממנו מעשר נאמן.
+H6: פי' כיון דידע עם הארץ עונג שבת וסעודת שבת קבע וקובעת למעשר אם לא הפריש מעשר אינו משקר שאימת שבת עליו כך יש אימת דימוע עליו וכיון שהפריש החבר תרומת מעשר מן הדמאי ואח"כ חזרה למקומה ונתערבה ואומר לעם הארץ כך וכך אירע לי שמא הפרשת ממנה תרומת מעשר אימת דימוע עליו מימר אמר כיון שהפריש ממנה ואח"כ נדמעה חמורה היא ואינו משקר.
+H7: פי' דמאי כבר פירשנו בע' ד.
+H8: פי' אחר מלשון דימיתי אם יצא ממנו מעשר אם לאו.
+H9: ס"א דין מאי מתוקן או לא.
+H10: ובגמ' דבני מערבא ‹ירושלמי מעשר שני ספ"ה דנ"ו סע"ד וירושלמי סוטה פרק ט' דכ"ד רע"ב› מפורש דמי תיקן דמי לא תיקן.
+H11: בריש דמאי ‹מ"א› הקלין שבדמאי.
+H12: פי' שנהנין מהן ואין צריך להפריש מהן דמאי שבאין מההפקר.
+H13: — (א"ב פי' בל"י דבר של המון ויש ספק אם המון העם מעשרים תבואתם).
+
+E1: *Demai*: In chapter *Ha-zahav*, in the Gemara on "and he gives it as second tithe" [Bava Metzia 54a, beginning]: "Come and hear from what we learned at the beginning of Tractate Demai [Mishnah Demai 1:2]: *Demai* has no fifth and no removal — the principal it does have," etc. And in chapter *Elu hen ha-loqin*, in the Gemara on "one who ate *tevel*" [Makkot 16b, end]: "It is [a dispute of] Tannaim: we learned in the fourth chapter of Demai [Mishnah Demai 4:3]: Rabbi Eliezer says: A man need not designate a name for the poor man's tithe of *demai*; and the Sages say: he designates a name, but he need not separate it," etc. And in chapter *Behemah ha-maqshah*, in the Gemara on "Rabbi Shimon Shezuri says" [Chullin 75b, end; and see Menachot 30b, end]: "For we learned in the fourth chapter of Demai [Mishnah Demai 4:1]: Tithe-*terumah* of *demai* that returned to its place: Rabbi Shimon Shezuri says: even on a weekday he asks him and eats on his word."
+E2: Explanation: he asks the *am ha-aretz* from whom he bought, and says, "Did you separate *terumah*?"
+E3: If he says to him, "They are tithed," he eats on his word.
+E4: And it is taught in the Tosefta of Demai [Tosefta Demai, beginning of chapter 5]: "Moreover, Rabbi Shimon Shezuri said: He separated *terumah* and tithe," etc., until: "for just as the fear of the Sabbath is upon the *am ha-aretz*, so the fear of *dimu'a* [mixed *terumah*] is upon the *am ha-aretz*; and if he said, I have already taken tithe out of it, he is believed."
+E5: Explanation: since the *am ha-aretz* knows [that] the delight of the Sabbath and the Sabbath meal fix [produce] and make it liable to tithe, if he did not separate tithe he does not lie, for the fear of the Sabbath is upon him; so too there is fear of *dimu'a* upon him.
+E6: And since the *ḥaver* separated tithe-*terumah* from the *demai*, and afterwards it returned to its place and was mixed, and he says to the *am ha-aretz*, "Such and such happened to me: perhaps you separated tithe-*terumah* from it?" — the fear of *dimu'a* is upon him; he says to himself: since he separated from it and afterwards it became mixed, it is a grave matter; and he does not lie.
+E7: Explanation: *demai* we have already explained in the entry *D* ⚠3.
+E8: Another explanation: from the expression *dimmiti* [I thought], whether tithe went out of it or not.
+E9: Another reading: *din mai*, [is it] set in order or not?
+E10: And in the Gemara of the people of the West [Yerushalmi Maaser Sheni, end of chapter 5, folio 56d end; and Yerushalmi Sotah, chapter 9, folio 24b, beginning] it is explained: "*demai* — perhaps he set it in order, perhaps he did not set it in order."
+E11: At the beginning of Demai [Mishnah Demai 1:1]: "The light [kinds] of *demai*."
+E12: Explanation: that one benefits from them and need not separate *demai* from them, for they come from ownerless [produce].
+E13: (Benjamin [Mussafia] adds: Explanation: in Greek, a thing of the common people; and there is doubt whether the common people tithe their produce.)
+
+======== u19  (3 H, 7 E)
+H1: <<דִּמְדּוּם>> בפ' תפלת השחר בגמ' ר' אליעזר אומ' העושה 『תפלתו קבע』 ‹ברכו' כ"ט:› ובפ' כל כתבי הקודש במימרות דר' יוסי ‹שבת קי"ח:› אמר ר' חייא בר אבא מצוה להתפלל עם דמדומי חמה אמ' ר' זירא מאי קראה ייראוך עם שמש ולפני ירח דור דורים ‹תהלי' ע"ב, ה'›.
+H2: פי' יראוך עם שמש בשחר ולפני ירח היינו דמדום ערב כלומ' קודם שקיעת החמה.
+H3: ובב"ר פי"א ויברך אלהים את יום השביעי אבל יעקב שכתוב ביה שמירת שבת 『שנאמר』 ויחן את פני העיר ‹בראשי' ל"ג, י"ח› נכנס עם דמדומי חמה וקבע תחומין מבעוד יום וירש את העולם שלא במדה.
+
+E1: *Dimdum*: In chapter *Tefillat ha-shaḥar*, in the Gemara on "Rabbi Eliezer says: one who makes [Kohut adds: his prayer fixed]" [Berakhot 29b].
+E2: And in chapter *Kol kitvei ha-qodesh*, in the sayings of Rabbi Yose [Shabbat 118b]: "Rabbi Ḥiyya bar Abba said: It is a commandment to pray with the reddening (*dimdumei*) of the sun.
+E3: Rabbi Zeira said: What is the verse?
+E4: 'They shall fear You with the sun, and before the moon, throughout all generations' [Ps 72:5]."
+E5: Explanation: "They shall fear You with the sun": in the morning; "and before the moon": that is, the evening twilight (*dimdum*), that is, before the setting of the sun.
+E6: And in Bereshit Rabbah, chapter 11: "'And God blessed the seventh day' . . .
+E7: But Jacob, of whom the keeping of the Sabbath is written, [Kohut adds: as it is said,] 'and he encamped before the city' [Gen 33:18]: he entered with the reddening of the sun, and fixed Sabbath limits while it was still day, and inherited the world without measure."

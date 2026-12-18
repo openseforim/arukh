@@ -135,3 +135,30 @@ all three verses and the form in one of them.
 So group A's item "a full Palestinian Targum (Neofiti)" has a source that can be read page by page. Not yet looked
 up there: the other readings of question group E (`EXTERNAL-REVIEW-QUESTIONS.md`: E1, E3–E5, E8, E9, E11). The site
 states no terms for copying, so we read and cite single verses and do not copy the text.
+
+## Added from the letter ד, parts 33–37 (18-Dec-2026)
+
+**A. Known works that are not on Sefaria**
+- Rav Hai Gaon: the responsum on Shabbat 108a (דל, part 34) and the commentary on Tohorot, Nega'im (דלדולין, part
+  34; Kohut's note). Rabbenu Ḥananel on Bava Batra 107b (דם, part 35, named) and on Bava Metzia 109b (דנק, part 37).
+- The "commentator" (המפרש) on the Yerushalmi, Bava Metzia (part 35, row 2). "פי' הגאון" on Ketubot 103b (דם, part
+  35): unnamed.
+- A full Palestinian Targum: the readings of דיין and דיתק (part 33).
+
+**B. Works that scholars do not have**
+- *Yelamdenu* as Nathan had it: דיתק, דכי, דכן, דכסן (part 33; for חלי דכסן Kohut says it is in none of the Tanḥuma,
+  the Yalkut on *Ḥayyei Sarah* and Yalkut 1 Kings 195); דם (part 35: on ויאמר משה לחובב and on נקום נקמת); דמס (part
+  36: the beginning of אלה הדברים); דנטיב (part 37: the beginning of ואתחנן); דנסטס (part 37: the end of אשה כי תזריע,
+  אל תצר את מואב, בצר לך).
+
+**C. On the disk, but Nathan's words are not in our text**
+- Eikhah Rabbah on Lam 1:5, "ביבי דומינו אמפרטור" (דומיני, part 36).
+- Pesikta de-Rav Kahana 4, "פותח לכם דימוסיות"; Leviticus Rabbah 29, "נותן לו דימוס"; Leviticus Rabbah 1, "עד שתפרש
+  להן בדימוסיא" (only in Yalkut on the Torah 432); Pesikta 11, "אייתי גולגלתיך אייתי דימוסיך" (in Yalkut on the Torah
+  386 and Ruth Rabbah, Petiḥta 3) (the entries דמס, part 36).
+- Bava Metzia 118b, "העלוה ע"ג דימוס" (part 36): not in the Bavli on disk; Or Zarua III, Bava Metzia 383 quotes it.
+- "ואין בהן דלוס" (דליס, part 35): not in the Bavli on disk (Rabbenu Ḥananel: בלי דלם).
+- Genesis Rabbah, the end of section 10, in Nathan's words (דנטיב, part 37): the passage is 10:9 in other words.
+- Leviticus Rabbah 30 and the Pesikta of Ve-zot ha-Berakhah by Buber's p. 196 (part 33): not compared.
+
+**Found after a second search (not missing):** "ות"י תיהי וקיים ליה" (part 34) is Pseudo-Jonathan on Gen 25:33.

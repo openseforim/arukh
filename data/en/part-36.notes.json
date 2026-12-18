@@ -1,0 +1,38 @@
+{
+ "1": {
+  "he": "בב\"ר פע\"ג",
+  "note": "Nathan's text (large type in Kohut, leaf 915) gives section 73; Kohut's reference is ר\"ס ע\"ב (start of section 72), and the search tool finds the passage at Bereshit Rabbah 72:3 (Sefaria's numbering). The section number is kept as printed."
+ },
+ "2": {
+  "he": "שהיו בקרוכין",
+  "note": "Kohut prints בקרוכין, and so does Bereshit Rabbah 8:10 on disk; Sefaria's text of the Arukh reads בקרונין (carriages, Greek/Latin carruca). Translated as 'in a carriage'."
+ },
+ "3": {
+  "he": "ובמגילת איכ' היו צריה לראש ביבי דומינו",
+  "note": "The words ביבי דומינו אמפרטור were not found in Eikhah Rabbah on disk (the search tool found no passage with דומיני/דומינו/אמפרטור there). Only the verse (Lam 1:5) is given in the bracket."
+ },
+ "4": {
+  "he": "העלום ע\"ג דימוס",
+  "note": "Kohut prints העלום (with final mem, clear on the strip); Sefaria's text of the Arukh reads העלוה, the usual form of the Gemara ('he raised it'). Probably a misprint of the print; the word is transliterated, not translated. The search tool did not find the passage at Bava Metzia 118b, so Kohut's reference is kept unchecked."
+ },
+ "5": {
+  "he": "אם הוסיף בו דימוס אחר חוזר",
+  "note": "Kohut prints אחר ('another'); Sotah 44a on disk and Sefaria's text of the Arukh read אחד ('one'). Kohut's footnote mentions the reading אחד. Kept as printed."
+ },
+ "6": {
+  "he": "פטור את",
+  "note": "Kohut prints פטור את; Avodah Zarah 16b on disk and Sefaria's text of the Arukh read דימוס פטור אתה. The headword itself is the first word of the phrase; 'at' is an Aramaic/short form of 'you'. Kohut's „…\" marks around the phrase are dropped."
+ },
+ "7": {
+  "he": "במסים ובגלגוליות ובדימוסיות",
+  "note": "Not found in Vayikra Rabbah 23 on disk; the nearest wording is Vayikra Rabbah 29:2 (במסים ובארנוניות ובזימיות ובגלגליות). Kohut's footnote says that the present Vayikra Rabbah has another reading and that the saying is in Shir ha-Shirim Rabbah on 'As a lily'. The bracket gives only the chapter that Nathan names."
+ },
+ "8": {
+  "he": "הות מיתצדא",
+  "note": "Kohut prints מיתצדא; Sefaria's text of the Arukh reads מיחצדא (ת and ח look alike in this type, but the strip shows ת). Translated 'it was caught' from the sense (Aramaic צד, to hunt)."
+ },
+ "9": {
+  "he": "‹בתנחו' לי'›",
+  "note": "Kohut's small-type reference reads בתנחו' לי' (probably 'in the Tanḥuma it is not there', ליתא). The search tool did not find the saying in either Tanḥuma on disk; it is in Vayikra Rabbah 24:2, Yerushalmi Berakhot 9:5 and Yalkut Shimoni on Nach 843."
+ }
+}
