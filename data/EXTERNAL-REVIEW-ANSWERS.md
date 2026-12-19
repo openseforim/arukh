@@ -150,7 +150,7 @@ What bears on our letters:
 | וה (1, row 7) | 165 | the passage (וה a term of joy; "I said the reverse") is treated in his *Yerushalmi ki-Feshuto* I, p. 83 |
 | זיטא (4, row 1) | 170 | Krauss says it is still unexplained; Lieberman holds the best reading is Crusius's, cited by L. Cohn in his review of Krauss's *Lehnwörter* (MGWJ 44, p. 569): ζῇ τὰ ἑπτὰ [μᾶλλον] ἢ τὰ ὀκτώ, "probably near the truth" |
 | חזק (12, row 3) | 181 | the whole entry is in *Yerushalmi ki-Feshuto* I, p. 153 |
-| חלף, חילפי דימא (17, row 7) | 185 | Krauss calls Rosmarin a mistake; Lieberman adds a gloss in an *Arukh* manuscript (Lewin, *Ginzei Kedem* 5, p. 64 n. 11): Rav Amram bar Sheshna Gaon, חילפי ימא is קרנפל in Arabic (cloves). **Added as note ⚠2 of part 17** |
+| חלף, חילפי דימא (17, row 7) | 185 | Krauss calls Rosmarin a mistake; Lieberman adds a gloss in an *Arukh* manuscript (Lewin, *Ginzei Kedem* 5, p. 64 n. 11): Rav Amram bar Sheshna Gaon, חילפי ימא is קרנפל in Arabic (cloves). **Checked on the page** (HebrewBooks 9304): the main text there, a Geonic word list on Berakhot, also has "חלפי דימא בלשון רומנים שפיגא ויש אומרין גירופלו" (*gerofalo*, clove). **Added as note ⚠2 of part 17** |
 | דחון (31, row 13) | 140 | Krauss refers to his *Talmudische Archäologie* I, p. 378 and *Kadmoniyot ha-Talmud* II, p. 10; Lieberman: before Kohut, already S. Buber (*Otsar Ḥokhmah*, ed. Kohen Tzedek, III, p. 60) from Rashi, Dunash's *Teshuvot*, Radak and Tosefta Kelim |
 | דיו (31–32) | 140 | Krauss drops Kohut's דיו4 altogether; Lieberman: the whole entry should be struck out; later scholars garbled the plain words of the Yerushalmi, which he explained in *Tarbiz* 3, p. 455. Which of our דיו rows is Kohut's דיו4 is still to check |
 
@@ -160,3 +160,8 @@ Lieberman's *Tosefet Rishonim* I, p. 53); דרבון (p. 150: Krauss finds דר�
 the passage into Hebrew to show that it makes no sense); דרך2 (p. 151, Kohut 148a "השערות רחוקות": a scribal error in
 Leviticus Rabbah; Radal's and Buber's correction ארכת is right, as in a Leviticus Rabbah manuscript). For ה: הבר[א]
 (p. 155, Mekhilta ed. Horovitz–Rabin p. 225), המיין (p. 159), הני (p. 161, Ben Sira in Syriac).
+
+**Found on HebrewBooks (19-Dec-2026):** Lewin's *Ginzei Kedem* I–VI (HebrewBooks 9216, 9301–9304, 9217; and 1370 for
+all six). It prints Geonic commentaries and word lists (Lieberman cites vol. 5, p. 2, a word list on *Mi she-aḥazo*
+attributed to Rav Sherira Gaon): a source for group D. Not on Sefaria or HebrewBooks: Lieberman's *Yerushalmi
+ki-Feshuto* (1934) and *Tosefet Rishonim* (1937–39); Sefaria has only his Tosefta works.
