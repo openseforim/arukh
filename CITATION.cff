@@ -9,10 +9,21 @@ abstract: "The first great dictionary of the Talmud and the Midrash, in the text
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/arukh/"
 repository-code: "https://github.com/openseforim/arukh"
+languages:
+  - eng
+  - heb
+  - arc
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Nathan ben Jehiel"
+  - "Arukh"
+  - "Talmud lexicography"
+  - "Midrash"
+  - "Alexander Kohut"
+  - "dictionary"
+  - "Aramaic"
 doi: "10.5281/zenodo.25419196"
