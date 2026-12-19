@@ -83,3 +83,23 @@ for the history of the Geonim, less for single entries.
 - **VI:** chapters of Saadia's polemics; sayings of Saadia; chapters of Rav Nissim's *Megillat Setarim*; sayings of
   Joseph ibn Abitur; an old midrash; *Halakhot Kezuvot*; fragment of Samuel ben Ḥofni on the Torah; Samuel ben Ḥofni's
   *Sefer ha-Shutafut*; word explanations on Tohorot; corrections.
+
+## OCR of V, א (Rav Sherira on *Mi she-aḥazo*), 19-Dec-2026
+
+- Pages: PDF pp. 5–16 = printed pp. 1–12, extracted as the 1-bit 300-dpi images of the PDF to
+  `D:\Claude\judaica\openseforim-scans\scans\ginzei-kedem\v5-sherira\pages\` (`p001`–`p012` = printed page).
+- Kraken 7.1.1 + PP-OCRv6 medium, scale 1.0, no segmentation, with a line splitter that also cuts a tall box at its
+  emptiest row: in this print a line often runs over in small type below itself, and the plain splitter put both in
+  one box (so Kraken lost the run-over). Output: `v5-sherira\ocr2\text\` per page and
+  `v5-sherira\sherira-mi-sheahazo.ocr.txt` (412 lines, page markers, 39 junk lines of fragments dropped). The first
+  run without the cut is in `v5-sherira\ocr\`.
+- Quality: about one wrong letter in 20–30 (ה/ח, ב/כ, ד/ר, ט/מ); margin line numbers and running heads dropped;
+  a line with a note beside it (for example p. 8, "[אסמאת] למפתח" and "[עמ' כ']") comes out garbled. Needs a
+  proofread against the scan before any use.
+- The scripts were in the session scratchpad (a copy of `maagal-tov\scripts\ocr_images.py` that runs Kraken through
+  the venv's `python.exe` with a launcher guarded by `if __name__ == "__main__":`; `kraken.exe` in the venv moved to
+  D fails with "uv trampoline failed to canonicalize script path").
+- Not online as text (search of 19-Dec-2026): not on Sefaria, Wikisource or archive.org; HebrewBooks has only the scan.
+  Related text on Sefaria: Harkavy, *Teshuvot ha-Geonim* no. 47 (a Judeo-Arabic glossary of medical words in Avodah
+  Zarah 28a–b), no. 245 (קורדייקוס), no. 394. Related study: D. Greenberger, "Perush milim mi-masekhet Shabbat le-Rav
+  Sherira Ga'on", *Ginzei Kedem* 9 (2003), 116–18 (a sister glossary on Shabbat ch. 2).
