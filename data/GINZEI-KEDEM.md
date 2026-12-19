@@ -96,7 +96,7 @@ for the history of the Geonim, less for single entries.
 - Quality: about one wrong letter in 20–30 (ה/ח, ב/כ, ד/ר, ט/מ); margin line numbers and running heads dropped;
   a line with a note beside it (for example p. 8, "[אסמאת] למפתח" and "[עמ' כ']") comes out garbled. Needs a
   proofread against the scan before any use.
-- The scripts were in the session scratchpad (a copy of `maagal-tov\scripts\ocr_images.py` that runs Kraken through
+- The scripts are in `v5-sherira\scripts\` (`ocr_gk.py`, a copy of `maagal-tov\scripts\ocr_images.py` that runs Kraken through
   the venv's `python.exe` with a launcher guarded by `if __name__ == "__main__":`; `kraken.exe` in the venv moved to
   D fails with "uv trampoline failed to canonicalize script path").
 - Not online as text (search of 19-Dec-2026): not on Sefaria, Wikisource or archive.org; HebrewBooks has only the scan.
