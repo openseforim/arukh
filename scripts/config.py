@@ -161,5 +161,5 @@ WORK = {"schema": 1, "slug": "arukh", "order": 40, "kind": "translation",
         "method": "Hebrew and English in aligned rows, one row for each entry; Hebrew read from the scan, with the "
                   "OCR text as a draft and Sefaria's text as a second witness. Published letter by letter.",
         "cite": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/arukh/", "repo": "https://github.com/openseforim/arukh",
+        "url": "https://openseforim.org/arukh/", "repo": "https://github.com/openseforim/arukh", "doi": "10.5281/zenodo.25419196",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
