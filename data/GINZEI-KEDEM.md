@@ -103,3 +103,15 @@ for the history of the Geonim, less for single entries.
   Related text on Sefaria: Harkavy, *Teshuvot ha-Geonim* no. 47 (a Judeo-Arabic glossary of medical words in Avodah
   Zarah 28a–b), no. 245 (קורדייקוס), no. 394. Related study: D. Greenberger, "Perush milim mi-masekhet Shabbat le-Rav
   Sherira Ga'on", *Ginzei Kedem* 9 (2003), 116–18 (a sister glossary on Shabbat ch. 2).
+
+### Proofread, 19-Dec-2026
+
+Three subagents read the 12 pages against the scan (four pages each); I checked pp. 3 and 8 against the image.
+Output: `v5-sherira\proof\pNNN.txt` (one file per printed page) and `v5-sherira\sherira-mi-sheahazo.proof.txt` (all).
+Format of a page: `## text` (one printed line per line, run-overs joined to their line, so Epstein's line numbers
+match; leaf marks of the Oxford manuscript such as `[דף 46 a]` on a line of their own, not counted), `## translation`
+(pp. 7–12: the Hebrew rendering printed under the Arabic, "וכתב יוסף בן מנשה …"), `## notes` (Epstein's notes,
+page-then-line references as printed), `## doubts` (every unsure reading, with the alternatives). The letter-spaced
+headwords are in braces, `{פרידא}`: 228 in text and translation, the basis for a glossary table. Print misprints are
+kept and listed under doubts; superscript marks over letters are not transcribed (listed). The OCR had 60–90% of
+lines wrong in at least one letter, so the proofread text, not the OCR, is the base for any edition.
