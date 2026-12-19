@@ -50,7 +50,7 @@ E1: *Ḥalaf*: In chapter *Keitzad mevarekhin*, in the Gemara on "wine came to t
 E2: And in chapter *Mi she-aḥazo* [Gittin 68b]: "For blood of the head let him bring *shurbina*, and myrtle, and *dara*, and olive, and *ḥilfa*, and *ḥilfei de-yamma*."
 E3: Explanation: even though they are soft, they are called "woods," for the flax stalks of the wood [Josh 2:6] are soft and they are called "wood."
 E4: And the earlier [authorities] explained: these *ḥilfei de-yamma*, it is not clear to us for certain what they are; and we hold according to this *baraita*, that whatever at the start of its growth puts out wood is a tree, and over whatever is of this kind we bless "who creates fragrant woods."
-E5: And they said that its name in the vernacular [Italian] is *rosmarino*.
+E5: And they said that its name in the vernacular [Italian] is *rosmarino* ⚠2.
 
 ======== u5  (3 H, 5 E)
 H1: ☞ <<חְלֶפְּסֻדְרָא>> ב"ר פ' המכסה אני מאברהם ‹ס"פ מ"ט› אמר 『ר'』 לוי חלפסדרא מלאה מים פי' בל"י כלי שעות מלא מים ובתחתיתו נקב קטן ובתוך שעה נשאר הכלי רק ונהגו הקדמונים שבעוד מים בכלי היה הסניגור או קטיגור מליץ לזכות או לחובה ובכלותם היה שותק וממלאים אותו הכלי מים והיה מתחיל האחד לדבר.
@@ -61,7 +61,7 @@ E1: (Mussafia's entry) *Ḥlepsudra*: In Genesis Rabbah, at the section "Shall I
 E2: Explanation: in Greek, a vessel of hours full of water, and in its bottom a small hole, and within an hour the vessel remains empty.
 E3: And the ancients were accustomed [that] while there was water in the vessel the defender or the accuser would plead for acquittal or for guilt, and when it ran out he would fall silent, and they would fill that vessel with water and the other would begin to speak.
 E4: And the sense of the word *klepsudra* is "stealer of water."
-E5: And in the versions there is a double error: the first, the division of the word into two words; and the second, that it is written *ḥalaf sarda*; and it should be corrected to *sadrah* ⚠2.
+E5: And in the versions there is a double error: the first, the division of the word into two words; and the second, that it is written *ḥalaf sarda*; and it should be corrected to *sadrah* ⚠3.
 
 ======== u6  (14 H, 12 E)
 H1: <<חָלַץ>> בס"ג דפ' ואלו מגלחין ‹מ"ק כ"ב רע"ב› על כל המתים רצה חולץ רצה אינו חולץ על אביו ועל אמו חולץ.
@@ -182,9 +182,9 @@ H12: פ"א חלוקת נפש שכל כך נלעס יפה שכבר נחלק מן 
 
 E1: *Ḥalak*: In Niddah, in chapter *Ha-ishah* [Mishnah Niddah 9:6; Niddah 62a, in the Mishnah]: "Water of grits; the chewing of grits of beans, *ḥalukat nefesh*."
 E2: Explanation: *ḥalukat nefesh*: [saliva of one] who has not tasted food since the evening; this is the explanation of Rabbenu Ḥananel.
-E3: And Rabbenu Gershom, of blessed memory, explained: *geris*: broken ⚠3, as "bruised corn (*geres karmel*)" [Lev 2:14], which the Targum renders "soft groats."
+E3: And Rabbenu Gershom, of blessed memory, explained: *geris*: broken ⚠4, as "bruised corn (*geres karmel*)" [Lev 2:14], which the Targum renders "soft groats."
 E4: "Chewing": as "a man may not chew wheat" [Pesachim 39b].
-E5: "Of beans *ḥalukat* ⚠4 *nefesh*": that is, from chewing that bean, which was cooked so much that of itself it is divided in two; and this *nefesh* is as *mi-nafsheih*, "of itself."
+E5: "Of beans *ḥalukat* ⚠5 *nefesh*": that is, from chewing that bean, which was cooked so much that of itself it is divided in two; and this *nefesh* is as *mi-nafsheih*, "of itself."
 E6: And moreover my master told us: *ḥalukat nefesh*, that it divides of itself inside its husk, that is, its *nefesh*, like the *nefesh* (monument) that is over a grave [see Mishnah Shekalim 2:5; Sanhedrin 48a].
 E7: And he told us in the name of Rav Hai Gaon two reasons: *ukat nefesh*, that is, that it is chewed so much that it already stands to be swallowed into the hollow of the throat, which is the *nefesh*.
 E8: Another explanation: *ḥalukat nefesh*, that it is chewed so well that it has already parted from the teeth and stands to enter the *nefesh*, into the throat.
@@ -199,7 +199,7 @@ H6: ובשלש פרק כ"ח בכלים ‹מ"ט› חלוק של יוצאת הח
 H7: פי' חלוק יפה הלובשת אותו כשיוצאה בשוק ולא בבית.
 H8: בריש מגילת איכה ‹פתיחתא סי' י"ז ד"ה ר' אבהו פתח› ובהייתי שחוק ‹שם איכה ג', י"ד באיכ"ר פ' הביא בכליותי› מכניסין את הגמל לתייטרון שלהן והחלוקין שלו עליו והן אומרין אלו לאלו על מה זה מתאבל וכו'.
 
-E1: *Ḥaluk*: In chapter *Ha-matzni'a* [Shabbat 92a]: "Between his money-belt and his *ḥaluk*, and in the hem ⚠5 of his *ḥaluk*."
+E1: *Ḥaluk*: In chapter *Ha-matzni'a* [Shabbat 92a]: "Between his money-belt and his *ḥaluk*, and in the hem ⚠6 of his *ḥaluk*."
 E2: And in chapter *Kol kitvei ha-kodesh*, in the Gemara on "and to where may they rescue" [Shabbat 120a]: "*Kanbus* of linen and a *ḥaluk*."
 E3: Explanation: the upper garment, and in the vernacular [Italian] *perurilo* [Kohut: read *ferrariolo*].
 E4: And in chapter *Rabbi Eliezer omer im lo hevi* [Mishnah Shabbat 19:2; Shabbat 133a]: "And one does not make a *ḥaluk* for it at the outset."

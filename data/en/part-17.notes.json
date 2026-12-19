@@ -4,18 +4,22 @@
     "note": "Kohut's note 5 gives the readings קרטקא and (MS B\"R) קטרטא and, on the next leaf, thinks of Latin cortex / Italian corteccia (bark, bast) or carta (leaf). Hirsch and Löw (Jewish Encyclopedia, \"Plants\", on Kohut iii. 408a) read instead caretto, not corteccia. This is probably right: medieval Italian caretto is a sedge (Carex; Tesoro della Lingua Italiana delle Origini, s.v. caretto (2), Zanobi da Strada, 1361), a marsh plant, which fits Nathan's grass for ropes and mats. The transliteration follows the print."
   },
   "2": {
+    "he": "ואמרו ששמו בלעז רוזמרינ\"ו",
+    "note": "Krauss (Additamenta, 1937, p. 185, on this entry) calls the gloss Rosmarin a mistake. S. Lieberman, in his review of Krauss (Kiryat Sefer, bibliography item 904, pp. 218–228, here p. 225), adds a gloss from an Arukh manuscript, printed by B. M. Lewin, Ginzei Kedem 5, p. 64 n. 11: \"פי' רב עמרם בר שישנא גאון זצ\"ל חילפי ימא קורין אותו בלש' ישמעאל קרנפל\", that is, Rav Amram bar Sheshna Gaon called ḥilfei de-yamma by the Arabic qaranful, cloves. Neither Krauss's volume nor Ginzei Kedem was seen by us; the translation follows the print."
+  },
+  "3": {
     "he": "והשני שכתוב חלף סרדא ותתכן סדרה",
     "note": "Mussafia's sense is not quite clear: he seems to say that the second error is the reading סרדא, and that it should be corrected to סדרה (that is, to the -sydra/-sudra of klepsudra). Sefaria's Genesis Rabbah 49:12 reads לחלף סרדה."
   },
-  "3": {
+  "4": {
     "he": "גרים: שכור",
     "note": "The print has שכור with a clear כ (compared with the כ and ב of the same line on the 600-dpi page), a misprint for שבור, 'broken', as the sense and Sefaria's text require (Rabbenu Gershom's gloss on גריס, with גרש כרמל). The Hebrew keeps the print; translated as שבור."
   },
-  "4": {
+  "5": {
     "he": "של פול הלוקת נפש",
     "note": "The print has הלוקת with ה (clear on the 600-dpi page), a misprint for חלוקת, as in the Mishnah and in the lines before and after. Translated as חלוקת."
   },
-  "5": {
+  "6": {
     "he": "ובחפת חלוקו",
     "note": "Kohut prints ובחפת (his note 1: see the entry חפת); the Bavli and the Mishnah on disk (Shabbat 92a; Mishnah Shabbat 10:3) read ובשפת חלוקו, 'in the hem of his shirt'. Rendered 'hem' for both."
   }

@@ -134,3 +134,29 @@ The printed Hebrew and its transliteration are not changed.
   (*Carex*), from Latin *carectum*; one witness, Zanobi da Strada's *Moralia* (1361), "quell'altra erba pantanosa".
   The TLIO does not speak of mats or ropes; the fit with Nathan's "a grass, and they make from it rope and mats" is
   ours. Marked in the note as probable.
+
+## 8. Lieberman's review of Krauss's *Additamenta* (read 19-Dec-2026)
+
+S. Lieberman, review of S. Krauss, *Tosefot he-Arukh ha-Shalem* (Vienna: Kohut Foundation, תרצ"ז = 1937; [2] leaves,
+X, 438 pp.; Latin title *Additamenta ad librum Aruch completum*, with B. Geiger, L. Ginzberg, I. Löw and
+B. Murmelstein), in *Kiryat Sefer*, bibliography item 904, pp. 218–228 (NLI, RAMBI 990005819380705171; the owner's
+PDF). The Latin title page has 1937; the Hebrew year תרצ"ז is 1936/37, which explains the two dates in our sources. The review does not name Blondheim. Lieberman's page numbers are
+Krauss's; the review is a reader's list, not the volume, so what it says of Krauss is second hand.
+
+What bears on our letters:
+
+| Entry (our part) | Krauss p. | Lieberman |
+|---|---|---|
+| וה (1, row 7) | 165 | the passage (וה a term of joy; "I said the reverse") is treated in his *Yerushalmi ki-Feshuto* I, p. 83 |
+| זיטא (4, row 1) | 170 | Krauss says it is still unexplained; Lieberman holds the best reading is Crusius's, cited by L. Cohn in his review of Krauss's *Lehnwörter* (MGWJ 44, p. 569): ζῇ τὰ ἑπτὰ [μᾶλλον] ἢ τὰ ὀκτώ, "probably near the truth" |
+| חזק (12, row 3) | 181 | the whole entry is in *Yerushalmi ki-Feshuto* I, p. 153 |
+| חלף, חילפי דימא (17, row 7) | 185 | Krauss calls Rosmarin a mistake; Lieberman adds a gloss in an *Arukh* manuscript (Lewin, *Ginzei Kedem* 5, p. 64 n. 11): Rav Amram bar Sheshna Gaon, חילפי ימא is קרנפל in Arabic (cloves). **Added as note ⚠2 of part 17** |
+| דחון (31, row 13) | 140 | Krauss refers to his *Talmudische Archäologie* I, p. 378 and *Kadmoniyot ha-Talmud* II, p. 10; Lieberman: before Kohut, already S. Buber (*Otsar Ḥokhmah*, ed. Kohen Tzedek, III, p. 60) from Rashi, Dunash's *Teshuvot*, Radak and Tosefta Kelim |
+| דיו (31–32) | 140 | Krauss drops Kohut's דיו4 altogether; Lieberman: the whole entry should be struck out; later scholars garbled the plain words of the Yerushalmi, which he explained in *Tarbiz* 3, p. 455. Which of our דיו rows is Kohut's דיו4 is still to check |
+
+For the parts of ד still to come (give these to the makers): דרא (Krauss p. 149: Kohut's correction is right; add
+Lieberman's *Tosefet Rishonim* I, p. 53); דרבון (p. 150: Krauss finds דרבון "road guard" in Yerushalmi Shabbat 6:9, 8c,
+דריבוי; Lieberman, who reads דריבוי as "one blow" (*Yerushalmi ki-Feshuto* I, p. 113), translates Krauss's reading of
+the passage into Hebrew to show that it makes no sense); דרך2 (p. 151, Kohut 148a "השערות רחוקות": a scribal error in
+Leviticus Rabbah; Radal's and Buber's correction ארכת is right, as in a Leviticus Rabbah manuscript). For ה: הבר[א]
+(p. 155, Mekhilta ed. Horovitz–Rabin p. 225), המיין (p. 159), הני (p. 161, Ben Sira in Syriac).
