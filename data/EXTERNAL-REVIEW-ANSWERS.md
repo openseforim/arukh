@@ -67,9 +67,9 @@ Ferretti Cuomo's study of the *Arukh*'s vernacular glosses):**
 | A3 | ייזבא | *zizziba*, jujube (Italian *giuggiola*) |
 | A7 | וינינ"ו | *venino*, an old form of *veleno* (said to be in the *Tesoro della Lingua Italiana delle Origini*) |
 | A8 | דנטא / רוט"ה | *rota*, a round dance, fits the image of the righteous in a ring |
-| A13 | לזרו פודולינטו | *lasero pudolento*, "stinking laser" = asafoetida. Kohut's *laserpitium* leaves the second word out. A strong proposal |
+| A13 | לזרו פודולינטו | *lasero pudolento*, "stinking laser" = asafoetida. Kohut's *laserpitium* leaves the second word out. A strong proposal; supported in round 2 (section 7) |
 | A14 | קטארט"א | *cataratta* in the eye sense came into Latin with Constantine the African (d. 1087): Nathan would be an early witness |
-| A2, A6, A10, A11 | רידא, דשטולצ"ו, קרטקא, קומפלינו | not solved |
+| A2, A6, A10, A11 | רידא, דשטולצ"ו, קרטקא, קומפלינו | not solved (A10: a lead in round 2, section 7) |
 
 **Other leads:**
 - **A15:** Mussafia's בל"ר = Latin, as we render it.
@@ -112,3 +112,25 @@ Ferretti Cuomo's study of the *Arukh*'s vernacular glosses):**
 4. ***Dikdukei Soferim*** for the readings of group G (public domain, scans on HebrewBooks).
 5. **Epstein's Geonic commentary on Tohorot** (already a candidate of ours) for the בטיית glosses, and Lewin's
    *Otsar ha-Geonim* for group D.
+
+## 7. Round 2 (GPT, 19-Dec-2026): sources for two Italian glosses
+
+The owner passed on a note of an outside model (GPT) with links. Checked on 19-Dec-2026: Sekhel Tov on disk with
+`tools\corpus_find.py`; the two web pages read in the browser (the Jewish Encyclopedia's
+wording below is verbatim). The Jewish Encyclopedia gives its Hebrew words as images, so its entries were tied to ours by Kohut's page numbers: iii. 408a = leaf 1241 (חלף), iii. 421a =
+leaf 1254 (Kohut's note on חלתית), by `data\pages.json`. Both notes in the reader were changed (parts 17 and 18).
+The printed Hebrew and its transliteration are not changed.
+
+- **A13 חלתית, "לזרו פודולינטו": confirmed on disk, and a printed source.** Menahem ben Solomon, *Sekhel Tov*
+  (1139), Sefaria's address Bereshit 37:7: "חלתית בלעז [לזרו] פולאנטו" (the first word is in the editor's
+  brackets). E. G. Hirsch and I. Löw, "Plants", *Jewish Encyclopedia* (jewishencyclopedia.com/articles/12203), cite
+  that parallel ("Menahem, l.c.") and read *lasero puzzolento* or *purulento*, "not laserpitium (iii. 421a)". This
+  supports two words for asafoetida, as round 1 proposed; it does not settle the Italian spelling (*pudolento*,
+  *puzzolento*, *purulento*). The same list has "Assafetida (error for 'lasero')", with no page reference; Sefaria's
+  text of the *Arukh* reads אס"א פיטי"דא here. "Menahem, l.c." is the list of
+  plant names in Buber's introduction to *Sekhel Tov*, p. xi.
+- **A10 חלף, "קרטקא": a probable lead.** The same article: "Caretto, not corteccia (iii. 408a)". The *Tesoro della
+  Lingua Italiana delle Origini* (tlio.ovi.cnr.it/voci/023279.htm), *caretto* (2): a sedge, "lo stesso che carice"
+  (*Carex*), from Latin *carectum*; one witness, Zanobi da Strada's *Moralia* (1361), "quell'altra erba pantanosa".
+  The TLIO does not speak of mats or ropes; the fit with Nathan's "a grass, and they make from it rope and mats" is
+  ours. Marked in the note as probable.
