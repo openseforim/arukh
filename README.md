@@ -17,7 +17,7 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ח | 9–27 | vol. 3, pp. 328–523 | Translated and reviewed (16–17-Dec-2026): 431 entries and the closing rhyme. This completes volume 3 from ו on; the letters ד and ה of the same volume (pp. 1–252) are next, with the OCR draft of issue #2 |
 | ט | 52–61 | vol. 4, pp. 1–102 | Translated and reviewed (22-Dec-2026): 264 entries and the closing rhyme |
 | י | 62–64 | vol. 4, pp. 103–176 | Translated and reviewed (22-Dec-2026): 119 entries and the closing rhyme |
-| כ | 65–81 | vol. 4, pp. 177 to the end | Translated and reviewed (22-Dec-2026): 426 entries and the closing rhyme. This completes volume 4 (ט–כ) |
+| כ | 65–81 | vol. 4, to its end | Translated and reviewed (22-Dec-2026): 426 entries and the closing rhyme. This completes volume 4 (ט–כ) |
 | ל–ת | | vols. 5–8 | Not started |
 | א–ג | | vols. 1–2 | Not started |
 

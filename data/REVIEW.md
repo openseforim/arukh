@@ -515,7 +515,7 @@ reviews (about 568,000 tokens), all Opus 5.6.
 
 # Parts 65–81 (the letter כ), 22-Dec-2026
 
-Leaves 1538–1737 (vol. 4, from p. 177 to its end), 426 entries and the closing rhyme. Seventeen makers and seventeen full reviews, all Opus 5.6
+Leaves 1546–1737 (the end of vol. 4), 426 entries and the closing rhyme. Seventeen makers and seventeen full reviews, all Opus 5.6
 (most used 250,000–350,000 tokens each). The letter was published in four pieces, as the reviews came in.
 
 | Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
@@ -525,7 +525,7 @@ Leaves 1538–1737 (vol. 4, from p. 177 to its end), 426 entries and the closing
 | 67 | 1561–1572 | 29 | כבש … כהחלונות | Hebrew 2 (השלמה; the print's misprint החולין), sense, form, notes | 12 |
 | 68 | 1573–1579 | 17 | כהיל … כוך | sense 4, reference 1, form, notes (17 in all) | 13 |
 | 69 | 1580–1591 | 31 | כונתא … ככלא | Hebrew 1 (Kohut's reference), sense 8 | 11 |
-| 70 | 1593–1600 | 18 | ככלי … כלב | Hebrew 1 (points), references 2, sense 6 | 13 |
+| 70 | 1592–1600 | 18 | ככלי … כלב | Hebrew 1 (points), references 2, sense 6 | 13 |
 | 71 | 1601–1611 | 36 | כולבאי … כלפי | Kohut's references 2, sense 4, references 7, notes 6 | 14 |
 | 72 | 1612–1623 | 21 | כלתא … כן | English only: sense 9, form | 14 |
 | 73 | 1624–1635 | 28 | כן … כס | Hebrew 1 (הורין, a misprint of the print), sense 5, form 1, notes 4 | 9 |
