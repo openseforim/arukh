@@ -68,3 +68,11 @@ List of editions: https://shas.alhatorah.org/Editions (all rights reserved: sing
   דלדולין (34, Nega'im 6:7) agrees nearly word for word. The editor restores some words from the Arukh: they are no independent evidence.
 - **Rabbenu Ḥananel** on 18 tractates (`R. Chananel/Bavli <tractate>/<leaf>`). More than Sefaria for Berakhot (from the Genizah), Ketubot, Gittin, Kiddushin,
   Bava Batra and others. No text on Bava Batra 107b, Bava Metzia 109b, Ketubot 103b. On Bava Batra 4a the text is taken from the Arukh itself (it says so): no evidence.
+
+## AlHaTorah: two Targum texts (the owner's hint, 22-Dec-2026)
+
+- **Targum Yerushalmi (fragments), MS Paris** (edition of Uri Ben-Simon; `Targum Yerushalmi (Fragmentary) MS Paris/Bereshit/19`): the same manuscript as our "Fragment
+  Targum P", and nearly the same text in the chapters compared (parts of Genesis 3, 19 and 44, Exodus 15, Leviticus 19). Its own value: the editor's corrections and notes. Use it to check a doubtful letter of P
+  (Exod 15:8: בזיקיא there, כזיקיא in P). It has nothing on Deuteronomy 7:15 (part 78).
+- **Toseftot Targum to the Prophets** (edition of Rimon Kasher; `Toseftot Targum/Shemuel I/17`): not in our texts. Looked up in 15 chapters, most of them where Nathan's Targum
+  to the Prophets differs from ours: none of his readings was found. Look there when he quotes a Targum to the Prophets that ours does not have.
