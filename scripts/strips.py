@@ -23,21 +23,37 @@ OUT = ROOT / "data" / "work" / "strips"
 STRIP, OVER = 0.093, 0.022      # height of a strip without its overlap, and the overlap, as shares of the page height
 
 
+def text_width(body, g):
+    """Left and right edge of the text: outward from the gutter to the first wide white margin. So a black bar at the
+    edge of a scan (volume 4) does not count."""
+    on = np.convolve(body.mean(axis=0), np.ones(15) / 15, "same") > .02
+    gap = body.shape[1] // 45
+    edges = []
+    for step in (-1, 1):
+        x = last = g + step * 60
+        while 0 <= x < len(on) and abs(x - last) < gap:
+            if on[x]:
+                last = x
+            x += step
+        edges.append(last)
+    return max(0, edges[0]), min(len(on), edges[1])
+
+
 def rule_of(ink, top, bot, x0, x1):
     """The y of the rule above the footnotes, or None: a thin line of ink over most of the text's width."""
     h = ink.shape[0]
     a = top + int((bot - top) * .12)
     body = ink[a:bot, x0:x1]
-    n = 14                                   # the rule can be a little askew: look at bands of 14 rows
+    n = 26                                   # the rule can be a little askew: look at bands of 26 rows
     best = None
     for y in range(0, body.shape[0] - n, 7):
         cover = body[y:y + n].any(axis=0).mean()
         if cover > .80:
             # a line of text also covers much of a band; a rule has white above and below it
-            up = body[max(0, y - 34):max(1, y - 8)].mean() if y > 40 else 1
-            down = body[y + n + 8:y + n + 26].mean()
-            if up < .035 and down < .05:
-                best = a + y
+            up = body[max(0, y - 26):max(1, y - 4)].mean() if y > 40 else 1
+            down = body[y + n + 4:y + n + 20].mean()
+            if up < .05 and down < .06 and body[y:y + n].mean() < .45:
+                best = a + y if best is None else best
     return best
 
 
@@ -51,13 +67,12 @@ def geometry(leaf, ink=None):
     cols = ink[int(h * .05):int(h * .95)].sum(axis=0)
     lo, hi = int(w * .38), int(w * .62)
     g = lo + int(np.convolve(cols[lo:hi], np.ones(30), "valid").argmin()) + 15
-    mid = np.where(ink[top:bot].sum(axis=0) > (bot - top) * .03)[0]
-    x0, x1 = (int(mid.min()), int(mid.max())) if len(mid) else (0, w)
+    x0, x1 = text_width(ink[top:bot], g)
     rule = rule_of(ink, top, bot, x0, x1)
     end = rule if rule else bot
     n = max(1, round((end - top) / (STRIP * h)))
     step = (end - top) / n
-    cuts = [(max(0, int(top + k * step - OVER * h)), min(h, int(top + (k + 1) * step + (OVER * h if k + 1 < n or not rule else 0))))
+    cuts = [(max(0, int(top + k * step - OVER * h)), min(h, int(top + (k + 1) * step + (OVER * h if k + 1 < n or not rule else 45))))
             for k in range(n)]
     return {"size": (w, h), "top": top, "bottom": end, "rule": rule, "gutter": g,
             "columns": [("r", g - 10, w, cuts), ("l", 0, g + 10, cuts)]}

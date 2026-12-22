@@ -9,8 +9,8 @@ Hebrew: data/he/part-NN.he.txt, one block per row (a blank line between blocks):
   '☞ '            at the start: an entry of Mussafia's own
   '(א"ב …)'       Mussafia's addition, in place (shown in its own colour)
   '‹ref›'         Kohut's reference to the source (shown in small type)
-  '{page:l1087}'  where leaf 1087 of the scan begins (the Scan panel of the site loads the page image from
-                  archive.org, from the link of the page box; the repository keeps no page images)
+  '{page:l1087}'  where leaf 1087 of the scan begins (the Scan panel shows docs/scans/l1087.png, made by
+                  scripts/make_scans.py; without that file it loads the image of archive.org)
 English: data/en/part-NN.en.txt, one block per Hebrew block; ⚠n = uncertain, explained in data/en/part-NN.notes.json.
 Printed page numbers: data/pages.json (leaf -> page as printed). The same entries in Sefaria's text:
 data/sefaria/part-NN.json. The parts and their letters: PARTS in scripts/config.py; a part whose files are not there
@@ -43,7 +43,9 @@ def page_label(stem):
 def scan_box(m):
     stem = m.group(1)
     lab = page_label(stem)
-    return (f'<a class="scanlink" href="{C.scan_url(stem)}" '
+    own = next((f"scans/{stem}.{x}" for x in ("png", "webp") if (DOCS / "scans" / f"{stem}.{x}").exists()), None)
+    img = f'data-scan-img="{own}" ' if own else ""      # else the panel takes the archive.org image
+    return (f'<a class="scanlink" href="{C.scan_url(stem)}" {img}'
             f'data-scan-label="p. {lab}" title="Page {lab} ({C.SCAN_NAME})">p. {lab}</a>')
 
 

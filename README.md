@@ -51,8 +51,8 @@ is in the order of the alphabet.
 
 - **Base text:** Kohut, *Aruch Completum* (*Arukh ha-Shalem*), public domain. Scans: all eight volumes in one item on
   [archive.org](https://archive.org/details/arukh-hashalem-vienna-1892-images) (the page links of the reader go
-  there), and HebrewBooks (48229–48236, 51750; up to 600 dpi: the pages are read from these, `scripts/prep_part.py`). The Scan panel of the reader loads
-  each page image from archive.org; the repository keeps no page images. Survey of editions, scans and typed
+  there), and HebrewBooks (48229–48236, 51750; up to 600 dpi: the pages are read from these, `scripts/prep_part.py`). The Scan panel of the reader shows our own
+  page images (`docs/scans/`, black and white, made from the HebrewBooks scans by `scripts/make_scans.py`). Survey of editions, scans and typed
   texts: [RESEARCH.md](RESEARCH.md).
 - **What is given:** Nathan's entries, Mussafia's additions `(א"ב …)` in place, and Kohut's short references to the
   sources. Kohut's own entries (marked with an asterisk), his etymologies and his notes are left out.
