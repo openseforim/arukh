@@ -512,3 +512,36 @@ reviews (about 568,000 tokens), all Opus 5.6.
 - **Order:** Sefaria 2 (יאו) stands in part 63 as ייאו (leaf 1488), where Kohut moved it.
 - **No Sefaria number:** part 63 row 47 (יציב, Daniel; Sefaria has it inside 78); part 64 ירך and ירקומי (inside 97 and 102). 118 is the closing line.
 - **"Ishmael" in part 64** is meant: Yeter the Ishmaelite, Yevamot 77a.
+
+# Parts 65–81 (the letter כ), 22-Dec-2026
+
+Leaves 1538–1737 (vol. 4, from p. 177 to its end), 426 entries and the closing rhyme. Seventeen makers and seventeen full reviews, all Opus 5.6
+(most used 250,000–350,000 tokens each). The letter was published in four pieces, as the reviews came in.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 65 | 1546–1554 | 17 | כא … כבל | sense 4, reference 1, form 3, notes; five ⚠ settled | 8 |
+| 66 | 1555–1560 | 12 | כובלת … כבש | points of a headword 1 (כָּבָשׂ), sense 4, form 2, notes 2 | 12 |
+| 67 | 1561–1572 | 29 | כבש … כהחלונות | Hebrew 2 (השלמה; the print's misprint החולין), sense, form, notes | 12 |
+| 68 | 1573–1579 | 17 | כהיל … כוך | sense 4, reference 1, form, notes (17 in all) | 13 |
+| 69 | 1580–1591 | 31 | כונתא … ככלא | Hebrew 1 (Kohut's reference), sense 8 | 11 |
+| 70 | 1593–1600 | 18 | ככלי … כלב | Hebrew 1 (points), references 2, sense 6 | 13 |
+| 71 | 1601–1611 | 36 | כולבאי … כלפי | Kohut's references 2, sense 4, references 7, notes 6 | 14 |
+| 72 | 1612–1623 | 21 | כלתא … כן | English only: sense 9, form | 14 |
+| 73 | 1624–1635 | 28 | כן … כס | Hebrew 1 (הורין, a misprint of the print), sense 5, form 1, notes 4 | 9 |
+| 74 | 1636–1646 | 25 | כס … כסף | Hebrew 1 (גזזטר), sense 8, reference 1, form 3, notes 3 | 19 |
+| 75 | 1647–1659 | 25 | כסף … כף | Hebrew 2, sense 8, references 2, notes 14 | 27 |
+| 76 | 1660–1671 | 20 | כף … כפר | Hebrew 1 (שכיט, as printed), sense 7, notes 3 | 11 |
+| 77 | 1672–1677 | 10 | כפר … כפת | sense 7, form 6, reference 1, notes 3 | 9 |
+| 78 | 1678–1694 | 46 | כפת … כרכד | points of a headword 1, sense 10, references 5, notes 4 | 21 |
+| 79 | 1695–1708 | 37 | כרכדון … כרע | sense 12, form 3, notes 6 | 19 |
+| 80 | 1709–1720 | 29 | כרף … כשף | order of two rows, sense 2, reference 1, notes 3 | 22 |
+| 81 | 1721–1736 | 25 | כשר … כתות, the rhyme | Hebrew 1 (a reference), sense 5, reference 1, form 3, notes 4 | 16 |
+
+- **Sefaria's numbers without a row, on purpose:** 98 (כיצד), 273 (כפר, joined to 272 in the print), 288 (the end of כפת), 319 and 330 (second halves of
+  כרדוט and כרך), 358 (כרמלית), 426 (the closing line).
+- **Entries without a star that are Kohut's own, left out:** כרופסלה (1710), כַּישׁ (1719), כֶּרֶךְ "drinking glass" (1692): not in Sefaria, and Kohut speaks in them.
+- **Geonic commentary on Tohorot** (Rabbi Ezra Korach's edition, on AlHaTorah; see `MANUSCRIPT-SOURCES.md`): it has בחפירה in כובד, as Nathan, against Kohut's change.
+  It was found after most reviews: the other quotations of the order of Tohorot in כ are not yet compared with it.
+- **Open:** the readings of the Bavli manuscripts are not yet looked up for ט, י and כ; part 52 row 15 has הרדולים, perhaps הרדולוס (as in part 78 and in Sefaria's text).
+- **The rhyme** (part 81): two phrases are obscure; the translation is a proposal and the note says so.
