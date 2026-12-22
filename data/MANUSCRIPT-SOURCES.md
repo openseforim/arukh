@@ -17,6 +17,26 @@ Searched and tried on 22-Dec-2026, for one question: where Nathan's wording diff
 | Yerushalmi | [Talmud Yerushalmi, digital edition](https://talmudyerushalmi.com/) (M. Katz, H. Gershuni), beta | Leiden, with other witnesses and corrections | opened | not checked |
 | The *Arukh* itself; most tractates of the Bavli | [MiDRASH manuscript search](https://mssearch-erc.netlify.app/) | five *Arukh* manuscripts | yes, 2 words | none stated: ask before more than single look-ups |
 
+## AlHaTorah's own editions
+
+Its [list of editions](https://shas.alhatorah.org/Editions) (read 22-Dec-2026) has more than the Bavli manuscripts. All rights are
+reserved for most of them: single look-ups and short quotations with a credit.
+
+| Work | Edition on AlHaTorah |
+|---|---|
+| **The *Arukh* itself** | its own edition, in preparation, from **MS London 26881** (the site dates it near Nathan's lifetime; the British Library's record: 1000–1199), with notes on MS Vienna and the Rome print. By entry in its [library](https://library.alhatorah.org/), and [in the order of the Talmud](https://shas.alhatorah.org/Dual/Collected_from_HeArukh/Berakhot/2a) |
+| Tosefta | Zeraim to Bava Batra: Lieberman, from MS Vienna with the variants of Erfurt, the Genizah and the first print; also Zevaḥim and Me'ilah |
+| Yerushalmi | in preparation, from MS Leiden, with notes on corrections and other witnesses |
+| Mekhilta; Sifra; Sifrei Numbers; Sifrei Deuteronomy | from MS Oxford; MS Vatican 66; MS Vatican 32 (in preparation); Finkelstein's edition (in preparation) |
+| Mishnah | Kaufmann A50; for most of Kodashim and for Toharot, D. Be'eri's text, which is based on it |
+| Targum | Neofiti and Pseudo-Jonathan (both from the CAL), the Fragment Targum of MS Paris |
+| Alfasi; Halakhot Gedolot; Rav Hai on Berakhot; the Geonic commentary on Toharot | editions from manuscripts or with notes |
+
+First look at eight entries of its *Arukh* (22-Dec-2026): six answered. Its entries also keep Landau's German glosses and the later
+additions, and not every entry has notes on the manuscripts yet, so an entry without a note is not proof of a manuscript reading.
+Two points for us: in זק it has זיקין דמיין, as Neofiti at Gen 21:14 (Kohut: דמיא); it marks the second יציב (Daniel) as a later
+addition that is not in MS London.
+
 ## What the first tests gave (places of `MISSING-SOURCES.md`, group C)
 
 | Place | Nathan | Result |
