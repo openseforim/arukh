@@ -33,7 +33,7 @@
  },
  "9": {
   "he": "「כאן וכאן」 『צ\"ל כך וכך』",
-  "note": "Kohut deletes כאן וכאן and adds 'read: כך וכך'; the Bavli (Bava Metzia 94a) has כך וכך … זוקתא. The English follows Kohut's reading."
+  "note": "Kohut deletes כאן וכאן and adds 'read: כך וכך'; the Bavli (Bava Metzia 94a) has כך וכך … זוקתא. The English follows Kohut's reading. But a fragment, MS Pécs U VI 17, has Nathan's words, וכאן וכאן זיקתא, and MS Vatican 115 has כן וכן (Friedberg / Hachi Garsinan, via AlHaTorah): they may be a real reading."
  },
  "10": {
   "he": "<<זֶר>>",
@@ -41,6 +41,6 @@
  },
  "11": {
   "he": "「טרגים」 『וצריך להיות טרגוס』",
-  "note": "Kohut's correction in Nathan's type: delete טרגים, 'it should be טרגוס'. The Bavli on disk (Berakhot 37a) has טרגיס."
+  "note": "Kohut's correction in Nathan's type: delete טרגים, 'it should be טרגוס'. The Bavli on disk (Berakhot 37a) has טרגיס. MS Florence 7 seems to have טרגים (the last letter is doubtful), and MS Paris 671 has טריגוס, near Kohut's form (Friedberg / Hachi Garsinan, via AlHaTorah)."
  }
 }

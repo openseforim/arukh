@@ -449,3 +449,20 @@ reviewers (about 2.59 million tokens, 5–7 minutes each), all Opus 5.6.
   הפיא, Sukkah 32a, and הרג, Pesaḥim 50a (about 20 each); הוייא, Sukkah 28a (about 18); הלקט, Shabbat 134a (11); הדק, Shabbat 141a (11).
   Rabbenu Gershom: הדר, Ḥullin 59b (about 14). Maimonides quotes about half of the entry הסת in *Teshuvot ha-Rambam* 142.
 - **Two spellings to settle with later letters:** *Akhleson* (part 47, row 17), and *Guzma*, *Betaḥ*, *Ogan*, *Agan*, *Gashash* (part 45).
+
+# The manuscripts of the Bavli in the notes, parts 1–51 (22-Dec-2026)
+
+Where Nathan's wording of a Talmud passage differs from the printed Talmud, the note now says what the manuscripts read, from the
+transcriptions of the Friedberg Jewish Manuscript Society (Hachi Garsinan) as AlHaTorah shows them (`scripts/manuscripts.js`).
+Only the few words concerned are quoted. The table: `data/sources/bavli-manuscripts.csv` (65 places).
+
+- **Results:** at least one witness has Nathan's reading, 28 places (2 of them settle a doubtful letter); a witness comes near it, 14;
+  no witness has it, 22; no witnesses on the site, 1. These are only places where a note already saw a difference, so the counts say nothing
+  about his Talmud text as a whole; the number of witnesses is uneven; and the transcriptions were read, not the manuscripts.
+- **Not misprints of Kohut's edition, as the notes had said:** העלום ע"ג דימוס (36, Bava Metzia 118b: Hamburg 165, Escorial) and the dalet
+  of דייספק (33, Gittin 57a: Munich 95, Vatican 130 and 140).
+- **A second witness to use:** the MiDRASH project's synopsis of five manuscripts of the *Arukh* itself
+  (<https://mssearch-erc.netlify.app/#syn=143&at=200000&view=text>: Vat. ebr. 418, BnF hébr. 1218 and 1219, Bodl. Can. Or. 2, Hunt. 70; machine
+  reading, unchecked). Tried on two words: דיתאה (44) and מרשוניא (39) stand in four of them, so they are Nathan's words.
+- **Corrected on the way:** part 20, Horayot 13b: חמשה דברים משיבין את התלמוד is "Five things restore learning" (the English had
+  "make one forget").
