@@ -117,16 +117,20 @@ INDEX_BODY = """<h2>The Hebrew text</h2>
 <li><b>Base text:</b> Alexander Kohut, <i>Aruch Completum</i> (<i>Arukh ha-Shalem</i>), 8 vols., Vienna
 1878–92, the text of Nathan with the additions of Mussafia. Scan: all eight volumes on
 <a href="https://archive.org/details/arukh-hashalem-vienna-1892-images">archive.org</a> (public domain). The page
-boxes in the Hebrew link to the page of that scan.</li>
+boxes in the Hebrew link to the page of that scan, and the Scan button shows a clear image of the page beside the
+text.</li>
 <li><b>What is given:</b> Nathan's entries, in the order of the print; Mussafia's additions in their place, in
 parentheses that begin <span lang="he" dir="rtl">א"ב</span> ("Benjamin says"); and Kohut's short references to the
 sources (in small type in the Hebrew). <b>Not given:</b> the entries that Kohut added (marked with an asterisk in his
 edition), his etymologies and his long notes. They are on the scan of each page.</li>
-<li><b>Checked against the scan:</b> every page was read from the scan (the 600-dpi pages of HebrewBooks for the
-small type and the vowel points); the OCR text was only a draft.
-The text of <a href="https://www.sefaria.org/Sefer_HeArukh">Sefaria</a> (a 19th-century popular print with
+<li><b>Checked against the print:</b> each part was read twice against the printed page, the headwords and their
+vowel points from close views. The text of <a href="https://www.sefaria.org/Sefer_HeArukh">Sefaria</a> (a 19th-century popular print with
 Mussafia's additions and a German gloss) was compared as a second witness. Spelling and abbreviations are as
 printed; a reading that looks wrong is kept and has a ⚠ note.</li>
+<li><b>Nathan's Talmud and ours:</b> Nathan quotes a Talmud that is centuries older than the printed one, and his words
+often differ from it. In many of these places the note says whether a manuscript of the Talmud has his reading. The
+manuscript readings are from the transcriptions of the Friedberg Jewish Manuscript Society (Hachi Garsinan), as
+<a href="https://shas.alhatorah.org/">AlHaTorah</a> shows them.</li>
 <li><b>Rows:</b> one row for each entry. Each entry has its own address (for example
 <a href="part-01.html#valei">part-01.html#valei</a>) and a link to the same entry in Sefaria's text.</li>
 <li><b>Kohut's corrections</b> of Nathan's words stand in the Hebrew as he prints them: the words he would delete
@@ -141,9 +145,9 @@ from Sefaria. The names of languages are given in their plain modern form: "Lati
 Rome", "Italian" for Nathan's <i>la'az</i>.</li>
 <li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
 <li><b>Order of the work.</b> The reader grows letter by letter; a long letter is in several parts. The
-contents list shows what is there. The first part made was the short letter <span lang="he" dir="rtl">ו</span>
-(December 2026); the work then goes on from <span lang="he" dir="rtl">ז</span> to the end of the alphabet, and
-<span lang="he" dir="rtl">א–ה</span> come last.</li>
+contents list shows what is there. The work began in December 2026 with the third volume of Kohut
+(<span lang="he" dir="rtl">ד–ח</span>), which is complete. It goes on from <span lang="he" dir="rtl">ט</span> to the end of
+the alphabet, and <span lang="he" dir="rtl">א–ג</span> come last.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
 </ul>
 

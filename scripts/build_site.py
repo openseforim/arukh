@@ -255,7 +255,7 @@ spelling and abbreviations are as printed.</p>
 
 # The lookup box of the index page: type a headword (Hebrew, points or not) or its transliteration (marks or not).
 FIND = """<p class="hw-find"><label>Find an entry: <input id="hw-find" type="search" autocomplete="off" spellcheck="false"
-placeholder="זבל or zevel" dir="auto"></label> <span id="hw-count"></span></p>
+placeholder="דבש or devash" dir="auto"></label> <span id="hw-count"></span></p>
 <script>
 (function () {
   var box = document.getElementById('hw-find'), count = document.getElementById('hw-count');
