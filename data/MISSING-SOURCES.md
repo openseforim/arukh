@@ -176,3 +176,5 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Batch 3 (the same day):** הרני (part 16) may be the אדאני of Shabbat 35b; לזירנא ולבוטנא (part 44) is "swelling" in Nathan's entry בט; the third Temple (part 47) is also in Tosafot on Nazir 32b;
   אסקוטלא (part 61) is described by Rabbenu Ḥananel on Ta'anit 25a. Not yet checked: that Epstein lists "Panim aḥerim of Va-yishlaḥu" (part 53) as a name of *Sifrei Zuta*.
 - **Second search of all "not found" passages (22-Dec-2026):** 25 notes against 239 midrash, Targum, Yerushalmi and Tosefta texts, by runs of four words: no new source.
+- **Batch 4 (the same day):** דוולא (part 30): בענן is בעינן, "we require" (so *Hafla'ah*, Dalet 14; the explanation is Rabbenu Ḥananel's in Tosafot on Bava Batra 12a);
+  פולח (part 38) is a soldier or guard (Nathan's entries פגן and פלח); ענבי דכדום at Nazir 38b (part 67) is quoted also in Tosafot on Chullin 58b.
