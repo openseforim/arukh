@@ -15,7 +15,8 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ד | 28–44 | vol. 3, pp. 1–170 | Translated and reviewed (17-, 18- and 22-Dec-2026): 302 entries and the closing rhyme. The pages have our own OCR (issue #2); checks: `scripts/check_ocr.py` |
 | ה | 45–51 | vol. 3, pp. 171–252 | Translated and reviewed (22-Dec-2026): 188 entries and the closing rhyme. With it volume 3 (ד–ח) is complete |
 | ח | 9–27 | vol. 3, pp. 328–523 | Translated and reviewed (16–17-Dec-2026): 431 entries and the closing rhyme. This completes volume 3 from ו on; the letters ד and ה of the same volume (pp. 1–252) are next, with the OCR draft of issue #2 |
-| ט–ת | | vols. 4–8 | Not started. Volume 4 (ט–כ) is prepared: page numbers checked, ט rendered and cut |
+| ט | 52–61 | vol. 4, pp. 1–102 | Translated and reviewed (22-Dec-2026): 264 entries and the closing rhyme |
+| י–ת | | vols. 4–8 | In work: י. The pages of volume 4 (ט–כ) are rendered, cut and marked |
 | א–ג | | vols. 1–2 | Not started |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader

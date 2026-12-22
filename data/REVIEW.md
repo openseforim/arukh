@@ -466,3 +466,34 @@ Only the few words concerned are quoted. The table: `data/sources/bavli-manuscri
   reading, unchecked). Tried on two words: דיתאה (44) and מרשוניא (39) stand in four of them, so they are Nathan's words.
 - **Corrected on the way:** part 20, Horayot 13b: חמשה דברים משיבין את התלמוד is "Five things restore learning" (the English had
   "make one forget").
+
+# Parts 52–61 (the letter ט), 22-Dec-2026
+
+Leaves 1362–1463 (vol. 4, pp. 1–102), 264 entries and the closing rhyme. Ten makers (about 3.24 million tokens) and ten full
+reviews (about 3.23 million tokens), all Opus 5.6. The agents opened only the strips that `where.py` marks as Nathan's text; a maker
+used about 320,000 tokens a part (440,000 in ה).
+
+| Part | Leaves | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 52 | 1362–1370 | 15 | to טבל | Kohut's list of the places of טבול יום taken out; sense 9, references 2, form 2, notes 4 | 6 |
+| 53 | 1371–1381 | 24 | | Hebrew 1 (נעלס, not נעלם), sense 6, references 2, notes 4 | 9 |
+| 54 | 1381–1391 | 27 | טח … טייר | Hebrew 1, sense 3, form 5, notes | 6 |
+| 55 | 1391–1400 | 35 | טכטך … טם | Hebrew 1, points in the text 3, sense 3, reference 1, form 1, note 1 | 13 |
+| 56 | 1401–1412 | 33 | טמא … טעם | sense 11, reference 1, form 9, notes 5 | 16 |
+| 57 | 1413–1423 | 19 | טען … טפח | references 3 (one in the Hebrew), sense 4, form 2, notes 5, refs file 1; and 4 from the light review | 8 |
+| 58 | 1423–1431 | 22 | טפיח … טקס | sense 3, reference 1, notes 7 | 4 |
+| 59 | 1432–1440 | 25 | טקסיוטי … טרטקל | English and notes only; and 3 from the light review | 17 |
+| 60 | 1441–1453 | 31 | טרטות … טרף | Hebrew 2, sense 6, form 6, notes 4 | 13 |
+| 61 | 1453–1463 | 33 | טרף … טשטק, the rhyme | Hebrew 1 (כוכא, not כובא), sense 9, reference 1, notes 15 | 17 |
+
+- **Sefaria's numbers without a row, on purpose:** 16 (Kohut joins it to טבל, after the Prague print), 52 (טטפראות, inside טפף), 141 (the
+  end of טף), 163 (טפס, inside 160), 227 (טרסוס, joined to 226's row by Kohut), 266 (the closing line).
+- **Agreement with commentaries, not named by Nathan (the longest):** Rabbenu Ḥananel: Makkot 11a, Shabbat 111a, Moed Katan 16a, Shabbat
+  138a, Eruvin 21a, Ḥagigah 8a, Bava Metzia 42a. Rabbenu Gershom: Ta'anit 10a and 31a, Ḥullin 25a and 57b, Bava Batra 8a.
+- **The headword טַנְדּוּר** (part 56): the resh is clear in the print, but the entry and Sefaria have טנדו. The print is kept, with a note.
+
+**The test of a lighter review.** Two parts (57 and 59) got two independent reviews: the full one, and a light one that reads the Hebrew
+against the strips only in doubtful places. In the Hebrew both made the same single change. In the English, 13 places were changed by both, 21 only by
+the full review and 16 only by the light one. The light review cost about 263,000 tokens a part, the full one about 288,000, so it saves
+little. **The full review stays.** The low agreement says something else: one review does not find every point of the English, so a second reading
+of the English of a finished letter is worth more than a second reading of its Hebrew.

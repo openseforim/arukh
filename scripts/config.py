@@ -70,6 +70,9 @@ PARTS = {
     # ה = pp. 170-252 of vol. 3 (leaves 1003-1085), 193 entries in Sefaria's list
     45: ("ה", 3, 1004), 46: ("ה", 3, 1016), 47: ("ה", 3, 1031), 48: ("ה", 3, 1042), 49: ("ה", 3, 1052),
     50: ("ה", 3, 1064), 51: ("ה", 3, 1074),
+    # ט = pp. 1-102 of vol. 4 (leaves 1362-1463), 265 entries in Sefaria's list
+    52: ("ט", 4, 1362), 53: ("ט", 4, 1371), 54: ("ט", 4, 1381), 55: ("ט", 4, 1391), 56: ("ט", 4, 1401),
+    57: ("ט", 4, 1413), 58: ("ט", 4, 1423), 59: ("ט", 4, 1432), 60: ("ט", 4, 1441), 61: ("ט", 4, 1453),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
 PARTIAL = {}
