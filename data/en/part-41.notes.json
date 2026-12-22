@@ -1,0 +1,34 @@
+{
+ "1": {
+  "he": "כי מדואר דריא ומוביל סחורתא",
+  "note": "Nathan's reading. Rosh Hashanah 9b and the Sifra (Behar, Chapter 2:2) on disk read כמדייר בי דיירא, 'like one who lodges in a lodging'. Nathan takes medo'ar as a carrier who runs from place to place; Kohut proposes to read 'bei do'ar' (the post) in the explanation."
+ },
+ "2": {
+  "he": "מאי פקיעה מדוורתא",
+  "note": "Yoma 23a on disk reads מאי פקיע אמר רב מדורא, and then explains it as the whip of the Arabs. Nathan's form madvarta comes from the root דור, which he explains as running and overtaking: a strap that 'reaches' the man (שמשגת, as Kohut prints; Sefaria's text of the Arukh has שמלקין בו, 'with which they flog')."
+ },
+ "3": {
+  "he": "דלי זיקא דרא לטייעא",
+  "note": "Bava Metzia 86a on disk reads דלייה זעפא ודרי לההוא טייעא, 'a storm lifted up and carried off a certain Arab'. The words of Kohut's print are translated."
+ },
+ "4": {
+  "he": "תרג' ירו' [ב'] דרי להלאה",
+  "note": "Pseudo-Jonathan on Num 17:2 reads בדרי להאל. Kohut's added ב' seems to mean a second Targum Yerushalmi (the Fragment Targum); the text of the Fragment Targum on disk has nothing on this verse, so the words were not checked."
+ },
+ "5": {
+  "he": "ואתי דמי מדרריה",
+  "note": "Kohut prints מדרריה; the Talmud on disk has מבי דרי (Yoma 84a, Avodah Zarah 28a), 'from the rows [of the teeth]'. In his note Kohut prefers the reading מדרדיה, from a Persian word for pain. Nathan explains the word as the row of the teeth."
+ },
+ "6": {
+  "he": "וכן בל' ישמעאל קורין לתולעת דרן",
+  "note": "Kohut prints the sentence in his round brackets: it is not in Rav Hai Gaon's commentary, from which he says the rest of the entry is copied, nor in the first print of the Arukh, and he takes it for the addition of a copyist, Mevorakh; he knows no Arabic word of this form with this sense."
+ },
+ "7": {
+  "he": "פי' אחר דרבוני שומרין",
+  "note": "In the prints and manuscripts these words stand at the end of the entry; Kohut moved them here after the commentary of Rabbenu Gershom, which gives the same second explanation (Bekhorot 8b: ואית דאמרי דרבוני שומרים, 'and some say: darbunei are guards'). He prints the opening bracket but no closing one; it is supplied. Another word darbun, 'a guard of the roads', which Krauss found in Yerushalmi Shabbat 6:9, was rejected by S. Lieberman (in his review of Krauss's additions to the Arukh), who reads there דריבוי, 'one blow'."
+ },
+ "8": {
+  "he": "ויעדו דורבנא",
+  "note": "The Targum on Job 34:20 on disk reads ויעדון דורבני. Mussafia takes durbana as the rendering of 'the mighty'; Kohut holds it for a corruption of רברבנא, 'the great ones'."
+ }
+}

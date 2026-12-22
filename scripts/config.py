@@ -60,9 +60,11 @@ PARTS = {
     # ד = pp. 1-169 of vol. 3 (leaves 834-1002), 306 entries in Sefaria's list
     28: ("ד", 3, 834), 29: ("ד", 3, 844), 30: ("ד", 3, 854), 31: ("ד", 3, 864), 32: ("ד", 3, 874),
     33: ("ד", 3, 884), 34: ("ד", 3, 894), 35: ("ד", 3, 904), 36: ("ד", 3, 914), 37: ("ד", 3, 923),
+    38: ("ד", 3, 934), 39: ("ד", 3, 945), 40: ("ד", 3, 954), 41: ("ד", 3, 964), 42: ("ד", 3, 974),
+    43: ("ד", 3, 983), 44: ("ד", 3, 994),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
-PARTIAL = {"ד": "to p. 101 of vol. 3"}
+PARTIAL = {}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 

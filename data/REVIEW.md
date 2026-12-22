@@ -389,3 +389,36 @@ start to the last report (15:42–16:47).
   runs; Kohut's note says so), דכן (Rabbenu Gershom on Bava Batra 21a, 8 words). Named: Rav Hai in דוכססטוס (the
   same words stand in Rabbenu Ḥananel on Shabbat 79b, who quotes the Gaon) and in דל (a responsum on Shabbat 108a);
   Rabbenu Ḥananel in דם (Bava Batra 107b, "קבלנו מרבותינו").
+
+# Parts 38–44 (the letter ד, third run), 22-Dec-2026
+
+Leaves 934–1003 (pp. 101–170), 116 entries (Sefaria 188–305) and the closing rhyme: the letter ד is complete (parts 28–44).
+Seven makers (about 2.86 million tokens, 8–10 minutes each) and seven reviewers (about 2.44 million tokens, 6–10
+minutes each), all Opus 5.6.
+
+| Part | Leaves | Rows | First … last | Sefaria | Maker tokens | Faults corrected by the reviewer | Reviewer tokens | ⚠ left |
+|---|---|---|---|---|---|---|---|---|
+| 38 | 934–944 | 17 | דסקס … דפן | 188–204 | 415,000 | 6 (Hebrew points 2, sense 2, a quotation 1, a reference 1), and 12 notes settled | 393,000 | 2 |
+| 39 | 945–953 | 17 | דפן … דק | 205–223 | 392,000 | 12 (sense 5, a reference 1, notes 4, form 2) | 308,000 | 11 |
+| 40 | 954–963 | 15 | דקא … דקר | 224–238 | 364,000 | 6 (form 3, notes 3) | 304,000 | 4 |
+| 41 | 964–974 | 17 | דקרטיס … דרבון | 239–255 | 384,000 | 9 (Hebrew 2, sense 2, a reference 1, form 1, notes 3) | 342,000 | 8 |
+| 42 | 974–982 | 17 | דרג … דרום | 256–272 | 401,000 | 7 (Hebrew 1: a word left out; sense 3, a reference 1, form 2) | 287,000 | 4 |
+| 43 | 983–993 | 9 | דרמליס … דרס | 273–281 | 451,000 | 12 (sense 5, references added 4, form 3) | 431,000 | 10 |
+| 44 | 994–1003 | 25 | דרע[א] … דתבריא, the rhyme | 282–305 | 454,000 | 11 (Hebrew points 2, sense 2, form 1, references added 3, notes 3) | 373,000 | 12 |
+
+- **The Hebrew of the makers is now very good:** one word left out and six wrong points or letters in 116 entries, and no
+  place of Sefaria's wording. Most corrections are the sense of the English and the notes.
+- **The parts cost about half as much again as in the second run** (makers 409,000 tokens on average against 262,000;
+  reviewers 348,000 against 236,000), with the same brief and the same kind of draft. The cause is not measured.
+- **Sefaria 219 and 220 (דק) have no row on purpose:** Kohut prints both passages inside the entry 218 (part 39, row 14); seen
+  on leaf 951. Sefaria 306 is only the closing line of the letter.
+- **"4 דש" (leaves 999–1000) is left out as Kohut's,** although the print has no star: its form and its references are his, and
+  Sefaria has no such entry.
+- **The closing rhyme** has the acrostic נתן יח[י]אל (Nathan, Yeḥiel).
+- **Agreement with Rabbenu Ḥananel, not named by Nathan:** דרס (2), Bava Kamma 16b, about 85 words; דש, Shabbat 74a, about 34; דקל
+  (3), Bava Batra 36b (known through Rashbam), about 35; דרס (3), Shabbat 84a, about 25; דקר (1), Sukkah 13a, about 15; דק,
+  Shabbat 152a and 76a, about 11 each. `overlap.py` misses some of them because of spelling.
+- **The third דרס (part 43)** is one block of about 2,000 words, a Gaon's commentary on Mishnah Parah 8; the commentary was not
+  found on disk. Its sentence pairs come from `data/work/r43_seg.py`: do not run `refapply 43`.
+- **Page marks:** leaves 983–987 stand at the head of part 43 (983–986 have only Kohut's note to דרום).
+- **Checks before publishing:** `check_part.py` no faults in all seven; `check_joins.py ד`: no gap; `overlap.py all` run.

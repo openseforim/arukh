@@ -6,13 +6,13 @@ Hebrew text with an English translation of the first great dictionary of the Tal
 ## Status
 
 In progress: the reader grows letter by letter. The first part made was the short letter ו (15-Dec-2026); the work
-goes on from ז to ת, and א–ה come last. A long letter is in several parts of about ten pages of Kohut.
+goes on from ז to ת; ד and ה were made next, because their pages of volume 3 have our own OCR; א–ג come last. A long letter is in several parts of about ten pages of Kohut.
 
 | Letter | Parts | Kohut | Status |
 |---|---|---|---|
 | ו | 1 | vol. 3, pp. 253–261 | Translated, reviewed twice (15-Dec-2026) |
 | ז | 2–8 | vol. 3, pp. 262–327 | Translated and reviewed (16-Dec-2026) |
-| ד | 28–37 (to the entry דסק) | vol. 3, pp. 1–101 of 1–169 | Parts 28–32 translated and reviewed on 17-Dec-2026, parts 33–37 on 18-Dec-2026: 186 entries of 306. Next: from leaf 934 (p. 101, Sefaria 188), about 7 more parts. The pages have our own OCR (issue #2); checks: `scripts/check_ocr.py` |
+| ד | 28–44 | vol. 3, pp. 1–170 | Translated and reviewed (17-, 18- and 22-Dec-2026): 302 entries and the closing rhyme. The pages have our own OCR (issue #2); checks: `scripts/check_ocr.py` |
 | ח | 9–27 | vol. 3, pp. 328–523 | Translated and reviewed (16–17-Dec-2026): 431 entries and the closing rhyme. This completes volume 3 from ו on; the letters ד and ה of the same volume (pp. 1–252) are next, with the OCR draft of issue #2 |
 | ט–ת | | vols. 4–8 | Not started |
 | א–ה | | vols. 1–3 | Not started |

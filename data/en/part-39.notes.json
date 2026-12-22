@@ -1,0 +1,46 @@
+{
+ "1": {
+  "he": "בני מרשוניא",
+  "note": "Kohut prints מרשוניא; Bava Metzia 107b on disk reads משרוניא, and Rashi there says that it is the name of a town. Kept as printed."
+ },
+ "2": {
+  "he": "בא וישא לו בדפני",
+  "note": "Kohut prints וישא with alef; Eikhah Rabbah 2:14 and Vayikra Rabbah 19:6 on disk, and Sefaria's text of the Arukh, read וישב (‘and sat’). Probably a misprint of the print; translated by the sense of the Midrash."
+ },
+ "3": {
+  "he": "והוא מדמי לדפוס ענבין",
+  "note": "The Fragment Targum on disk reads והוא מדמי לרפוס עינבין, with resh. Kohut glosses דפוס here with the German Pressbrett, ‘pressing-board’."
+ },
+ "4": {
+  "he": "דיצו עלה דציצין",
+  "note": "Kohut prints דציצין (so also Sefaria's text of the Arukh), perhaps for דיצין. Targum Jonathan on disk reads דוצו עמה דיץ."
+ },
+ "5": {
+  "he": "שומן מדה דקה",
+  "note": "Kohut prints שומן, and notes that the entry גס has it too, but that the right reading is לימן; the Yerushalmi on disk reads נימן. The word is transliterated."
+ },
+ "6": {
+  "he": "ודקדקו בשילשלן",
+  "note": "Targum Jonathan on Nahum 3:10 on disk reads ידקדקון בשלשלן, ‘they shall crush in chains’. The subject of Nathan's form is not certain."
+ },
+ "7": {
+  "he": "דקיתא",
+  "note": "Pseudo-Jonathan on disk reads ולוחיא ארעיא ולוחיא דרקיתא וקיבתא (‘and the lower jaw and the jaw of rakita and the maw’). Kohut's note calls רקיתא a scribal error; it says that Nathan shortened the quotation, which should read ולוחא ארעיא ולוחא דדקיתא, ‘the lower jaw and the upper jaw’, and explains dakita as the place where the food is ground."
+ },
+ "8": {
+  "he": "מדקיקיהון עד סביהון",
+  "note": "These words are not in the Targums on disk: Pseudo-Jonathan on Genesis 19:11 reads מטליא ועד סבא, and the Fragment Targum has only another word of the verse. Kohut has the reading מדקיקיהון from a manuscript and an early print of the Arukh and names no Targum text that has it."
+ },
+ "9": {
+  "he": "לארורה מיבעיא",
+  "note": "Kohut prints לארורה, ‘for the accursed thing’; Avodah Zarah 51a on disk reads לעבודה זרה, ‘for an idol’."
+ },
+ "10": {
+  "he": "חריץ של עין",
+  "note": "Kohut prints חריץ, ‘groove, slit’; the Mishnah that this Gemara explains (Bekhorot 6:2) reads ריס של עין, ‘the eyelid’."
+ },
+ "11": {
+  "he": "בלעז מליא",
+  "note": "The print has מליא in Kohut's parentheses, and Kohut proposes טליא, by the gloss טייל\"א that Rashi gives for the same word. Probably Italian tela, ‘web’; the identification is Kohut's."
+ }
+}
