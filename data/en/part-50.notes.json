@@ -1,0 +1,46 @@
+{
+ "1": {
+  "he": "האי הוצא דירקא",
+  "note": "Kohut prints הוצא; Shabbat 140b on disk reads כישתא (‘a bundle’ of greens). Kohut's footnote cites older authorities with Nathan's reading, and gives בישתא and כישתא as the other readings. The word is therefore transliterated, not translated as ‘palm leaf’."
+ },
+ "2": {
+  "he": "דסליק מחד הוצא כבעל מום הוא ופסול",
+  "note": "Kohut prints מחד … כבעל מום; Sukkah 32a on disk reads בחד הוצא בעל מום הוא. Rabbenu Ḥananel there explains: a palm branch whose leaves do not come up on both sides."
+ },
+ "3": {
+  "he": "בדיל הוצא לקי כרבא",
+  "note": "Kohut prints בדיל (‘because of’); Bava Kamma 92a on disk and Sefaria's text of the Arukh read בהדי (‘along with’ the hutza the cabbage is smitten). Kohut's footnote gives the reading בהדי. Hutza is here the thorn or weed that grows beside the cabbage."
+ },
+ "4": {
+  "he": "הוצין וצינין",
+  "note": "Kohut prints צינין, from the first edition of the Arukh, and defends it; the other editions, Sefaria's text of the Arukh and Bava Batra 69b on disk read ציצין. Rabbenu Gershom there explains ציצין as small date palms, ‘like the tzinyata of Babylonia’. The word is transliterated."
+ },
+ "5": {
+  "he": "אינה הייב במלאכה",
+  "note": "So the print, with ה in both words. Sefaria's text of the Arukh reads אינו חייב, and so does Rabbenu Ḥananel on Ḥagigah 10b, whose words these are. Translated by that reading."
+ },
+ "6": {
+  "he": "בב\"ב פי\"ב",
+  "note": "Misprint of the print for בב\"ר (Genesis Rabbah): the passage is Bereshit Rabbah 12:9, and Sefaria's text of the Arukh reads בב\"ר."
+ },
+ "7": {
+  "he": "וכו' עד שני אחין דלוד",
+  "note": "The words ‘the two brothers of Lod’ are not in the Gemara of Pesachim 50a on disk (Bava Batra 10b has ‘the slain of Lod’). Kohut notes that Nathan copies Rabbenu Ḥananel on Pesaḥim, who has them: ‘two brothers who were in Lod’."
+ },
+ "8": {
+  "he": "「הרדוליס」 『הדרוליס』 『לא היה』 במקדש",
+  "note": "The words ‘there was not’ (לא היה) are Kohut's addition, and so is the order of the letters in hidroleis; Nathan's text as transmitted has only ‘hirdoleis in the Temple’. Arakhin 10b on disk: הרדולים לא היה במקדש, a saying of Rabban Shimon ben Gamliel."
+ },
+ "9": {
+  "he": "מפני שקולו עב",
+  "note": "Kohut prints עב (‘thick’) and defends it in his footnote; Arakhin 10b on disk reads ערב (‘pleasant’)."
+ },
+ "10": {
+  "he": "ערדבלין וכרבלין",
+  "note": "Bereshit Rabbah 23:3 on disk reads אדריכולין ובורבלין. The vowels of karbelin are not certain: Mussafia takes the word as the name of a hand organ."
+ },
+ "11": {
+  "he": "ארהבלין וכרבלין במדינה ומדינה נהפכת?",
+  "note": "So the print, with ה on a close crop; probably a misprint for ארדבלין. Bereshit Rabbah 50:9 on disk reads אדרכולין וכרבלין, and Sefaria's text of the Arukh ערדבלין. The question mark is Kohut's: the sons-in-law speak in mockery, ‘there is music in the city, and it is to be overthrown?’"
+ }
+}

@@ -1,0 +1,13 @@
+# Part 50: The letter Heh (leaves 1064-1074). Rows left as one paragraph (one piece on a side): u1, u7, u10.
+u2: H1=E1-2 | H2=E3-10 | H3=E11 | H4=E12-14
+u3: H1=E1-2 | H2=E3
+u4: H1=E1 | H2=E2
+u5: H1=E1 | H2=E2 | H3=E3
+u6: H1=E1 | H2=E2 | H3=E3
+u8: H1=E1 | H2=E2-3 | H3=E4 | H4=E5-7 | H5=E8-10 | H6=E11 | H7=E12-13 | H8=E14 | H9=E15 | H10=E16
+u9: H1=E1 | H2=E2-4 | H3=E5 | H4=E6 | H5=E7 | H6=E8 | H7=E9 | H8=E10 | H9=E11-14 | H10-11=E15-18 | H12=E19-20 | H13=E21-23 | H14=E24-26 | H15=E27-31
+u11: H1-2=E1 | H3=E2 | H4=E3 | H5=E4-5 | H6=E6
+u12: H1=E1 | H2=E2 | H3=E3
+u13: H1=E1 | H2=E2
+u14: H1=E1 | H2=E2
+u15: H1=E1-3 | H2=E4 | H3-4=E5-6 | H5=E7

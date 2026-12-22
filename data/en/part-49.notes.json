@@ -1,0 +1,70 @@
+{
+ "1": {
+  "he": "שהרי המרוד שבהן … עדה דיעדי מינה",
+  "note": "Nathan gives no explanation of marud; the word is left untranslated. Bereshit Rabbah 23:2 on disk reads הברור שבהן (\"the choicest among them\"), the reading that Mussafia reports; Kohut's note says that the Paris manuscript of the Midrash has Nathan's reading, and derives it from Arabic. For דיעדי מינה the Midrash on disk reads דעדה מניה. Nathan's section number 24 is kept; the passage is in section 23, as Kohut notes."
+ },
+ "2": {
+  "he": "תר\"י [א'] אִדבר להוני",
+  "note": "Targum Pseudo-Jonathan on Genesis 33:14 on disk reads אידבר בנייחא (\"I will lead gently\"), without להוני. Kohut's footnote says that the Meturgeman has Nathan's reading."
+ },
+ "3": {
+  "he": "דילמא איתהני למלכא",
+  "note": "Nathan does not explain the word. Targum Jonathan on 2 Samuel 17:16 on disk reads דילמא יתהני למלכא, which can be read \"lest it be of benefit to the king\"; Kohut derives the word from an Arabic verb and explains \"lest it bring ruin\", as the Hebrew verse requires."
+ },
+ "4": {
+  "he": "ובלע\"ז ביצי",
+  "note": "Probably Italian veccia, plural vecce (vetch), as Kohut's note says; Sefaria's text of the Arukh has ביצ\"י."
+ },
+ "5": {
+  "he": "(סינצוני) [– ? אינדובי]",
+  "note": "The vernacular word סינצוני is not identified. Kohut puts it in parentheses and proposes, with a question mark, אינדובי, i.e. Italian indivia / endivia (endive)."
+ },
+ "6": {
+  "he": "את כל ארץ החוילה",
+  "note": "The verse stands in the print without its Targum; Kohut's footnote says that the words are only in two of his witnesses. Targum Pseudo-Jonathan on Genesis 2:11 on disk has הינדקי, and on 25:18 מן הנדקי (Nathan: הנדוין)."
+ },
+ "7": {
+  "he": "אבל באתרא דמהנדזי כמה דלא מהנדזי לא שקיל",
+  "note": "Bava Batra 89b on disk reads only אבל מהנדסי לית לן בה (\"but if they check, we have no objection to it\"), and Kohut's footnote says that our editions do not have Nathan's words. She'iltot 102 has the passage with באתרא, nearly as Nathan has it (באתרא דלא מהנדזי אבל באתרא דמהנדזי לית לן בה), but not the end, \"as long as they have not checked it …\"."
+ },
+ "8": {
+  "he": "מהודו ועד כוש",
+  "note": "The verse stands without its Targum in Kohut's text. Sefaria's text of the Arukh makes a separate entry of it (הנדיקי) and reads תרגום מהנדיקי ועד כוש. The Aramaic Targum to Esther 8:9 on disk has מן הנדיא רבא ועד כוש."
+ },
+ "9": {
+  "he": "(ותאר) [נ\"ל וירד] הגבול לא כתיב",
+  "note": "Zevachim 54b on disk supports Kohut's correction: of Benjamin \"went up\" is written and \"went down\" is not written. Kohut adds that the difficulty remains, because \"went down\" does stand in the borders of Benjamin (Joshua 18)."
+ },
+ "10": {
+  "he": "קריתא דמנמנמא בא כלתא",
+  "note": "בא is the print's spelling for בה. The meaning of קריתא is disputed: \"veil\" follows Rashi, as Kohut's note reports him; Kohut himself explains it as a chair or carriage. Nathan does not translate the word."
+ },
+ "11": {
+  "he": "הנפק בל\"י מליץ ומשתדל",
+  "note": "The Greek word that Mussafia means is not identified; Kohut puts a question mark after \"in Greek\" and derives the word from the Aramaic נפק, as Nathan does."
+ },
+ "12": {
+  "he": "להדרם",
+  "note": "The print has a final mem. Kiddushin 12a on disk reads להדריס (the coin hadris). Kohut's note takes the word as הרדם, Latin hordeum, a small weight."
+ },
+ "13": {
+  "he": "שאת, מחר, משוקדים ארור וקם",
+  "note": "The five biblical verses of which the Talmud says that it is undecided whether a word belongs to what stands before it or after it (Yoma 52b): Gen 4:7, Exod 17:9, Exod 25:34, Gen 49:7 and Deut 31:16."
+ },
+ "14": {
+  "he": "הנתובין",
+  "note": "Targum Jonathan on 1 Kings 6:9 on disk reads בהנתוכין, with kaf; Kohut's note reports the same reading from two manuscripts and rejects it. He explains the word as a water-channel on the roof."
+ },
+ "15": {
+  "he": "בגמ' מי שנשרו",
+  "note": "The words of the Mishnah (Shabbat 22:4) are \"one whose clothes fell (nashru) into water on the way\"; the lemma is cut short."
+ },
+ "16": {
+  "he": "לשון כבדות שהיסת בטיית כבדות",
+  "note": "The sentence is difficult. The responsum of Maimonides that quotes this entry (Teshuvot HaRambam 142) reads לשון כבדות שהיסט בטי\"ת כבדות; the English follows this sense: heset, as if written with a tet, means heaviness."
+ },
+ "17": {
+  "he": "די\"ל (כרחה) [כרכא] שבועה ואתיא מנהון לחוטא",
+  "note": "די\"ל is resolved as דיש לומר. Kohut's correction כרכא is taken as a verb, the feminine participle that goes with שבועה (\"the oath wraps itself round\"), parallel to ואתיא (\"and comes\"): the oath clings to their garments and passes to the one who touches them. The passage from \"And this applies\" to \"you be swept away\" comes only from manuscripts, according to Kohut's footnotes, and is not in Sefaria's text of the Arukh; no parallel was found."
+ }
+}

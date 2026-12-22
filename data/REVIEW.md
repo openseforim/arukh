@@ -422,3 +422,30 @@ minutes each), all Opus 5.6.
   found on disk. Its sentence pairs come from `data/work/r43_seg.py`: do not run `refapply 43`.
 - **Page marks:** leaves 983–987 stand at the head of part 43 (983–986 have only Kohut's note to דרום).
 - **Checks before publishing:** `check_part.py` no faults in all seven; `check_joins.py ד`: no gap; `overlap.py all` run.
+
+# Parts 45–51 (the letter ה), 22-Dec-2026
+
+Leaves 1004–1085 (pp. 171–252), 188 entries (Sefaria 2–192) and the closing rhyme. The parts were divided by the number of
+Nathan's words (about 1,170 each), not by leaves. Seven makers (about 3.08 million tokens, 10–13 minutes each) and seven
+reviewers (about 2.59 million tokens, 5–7 minutes each), all Opus 5.6.
+
+| Part | Leaves | Rows | First … last | Sefaria | Maker tokens | Faults corrected by the reviewer | Reviewer tokens | ⚠ left |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 1004–1015 | 29 | הא … הדו | 2–29 | 453,000 | 14 (Hebrew 2, sense 6, form 6) | 331,000 | 13 |
+| 46 | 1016–1030 | 32 | הדיא … הטב | 30–61 | 498,000 | 9 (sense 1, form 8), and 12 notes settled | 392,000 | 5 |
+| 47 | 1031–1041 | 29 | הטליס … הלך | 62–90 | 400,000 | 15 (sense 7, references 5, form 3), and 11 notes settled | 407,000 | 5 |
+| 48 | 1042–1052 | 31 | הלך … המר | 91–121 | 466,000 | 5 (sense 1, form 3, a reference added) | 305,000 | 9 |
+| 49 | 1052–1063 | 24 | המרוד … הסת | 122–147 | 384,000 | 16 (Hebrew 2, sense 6, form 6, notes 2) | 453,000 | 17 |
+| 50 | 1064–1074 | 15 | הפג … הרדוליס | 148–162 | 400,000 | 5 (Hebrew 1: a full stop; sense 2, form 2) | 321,000 | 11 |
+| 51 | 1074–1085 | 30 | הרדוס … התליטים, the rhyme | 163–192 | 483,000 | 3 (sense 2, a note 1) | 384,000 | 12 |
+
+- **Five faults in the Hebrew of 188 entries,** none of them Sefaria's wording. The full second reading of the Hebrew now finds very
+  little; the English and the notes still gain from it. So a lighter review is to be tested on two parts of ט (see
+  `REVIEW-BRIEF.md`).
+- **No row on purpose:** Sefaria 133 and 136 stand inside the entries 132 and 135 in Kohut; 191 (השתא) is Kohut's own, starred; 193 is
+  the closing line. The unstarred השקה (leaf 1083) is left out as Kohut's (its form, and Sefaria has no such entry).
+- **The closing rhyme** has the acrostic נתן ברבי יחיאל חזק, dotted in the print.
+- **Agreement with commentaries, not named by Nathan:** Rabbenu Ḥananel: הר, Ḥagigah 10b (about 60 words); הנאתו, Sukkah 40a (about 35);
+  הפיא, Sukkah 32a, and הרג, Pesaḥim 50a (about 20 each); הוייא, Sukkah 28a (about 18); הלקט, Shabbat 134a (11); הדק, Shabbat 141a (11).
+  Rabbenu Gershom: הדר, Ḥullin 59b (about 14). Maimonides quotes about half of the entry הסת in *Teshuvot ha-Rambam* 142.
+- **Two spellings to settle with later letters:** *Akhleson* (part 47, row 17), and *Guzma*, *Betaḥ*, *Ogan*, *Agan*, *Gashash* (part 45).

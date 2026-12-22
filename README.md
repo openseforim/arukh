@@ -13,26 +13,26 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ו | 1 | vol. 3, pp. 253–261 | Translated, reviewed twice (15-Dec-2026) |
 | ז | 2–8 | vol. 3, pp. 262–327 | Translated and reviewed (16-Dec-2026) |
 | ד | 28–44 | vol. 3, pp. 1–170 | Translated and reviewed (17-, 18- and 22-Dec-2026): 302 entries and the closing rhyme. The pages have our own OCR (issue #2); checks: `scripts/check_ocr.py` |
+| ה | 45–51 | vol. 3, pp. 171–252 | Translated and reviewed (22-Dec-2026): 188 entries and the closing rhyme. With it volume 3 (ד–ח) is complete |
 | ח | 9–27 | vol. 3, pp. 328–523 | Translated and reviewed (16–17-Dec-2026): 431 entries and the closing rhyme. This completes volume 3 from ו on; the letters ד and ה of the same volume (pp. 1–252) are next, with the OCR draft of issue #2 |
-| ט–ת | | vols. 4–8 | Not started |
-| א–ה | | vols. 1–3 | Not started |
+| ט–ת | | vols. 4–8 | Not started. Volume 4 (ט–כ) is prepared: page numbers checked, ט rendered and cut |
+| א–ג | | vols. 1–2 | Not started |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader
 is in the order of the alphabet.
 
 ### A new part
 
-1. **Pages.** `py -3.13 -I scripts/prep_part.py <first leaf> <last leaf>` renders the pages of the HebrewBooks PDF of
-   the volume (600 dpi) for reading, saves the PDF's text layer as a draft, and adds the printed page numbers (`data/pages.json`). A new volume first gets a line in
-   `VOLUMES` (`scripts/config.py`; the PDFs are listed in [RESEARCH.md](RESEARCH.md)); check on one page that the
-   printed number matches.
-   **The PDF can lack pages.** The PDF of vol. 3 (51750) has no pp. 313–320: after p. 312 its pages are 8 lower than
-   the leaves. This was found only when an agent read the page numbers. So, before the parts of a letter are planned,
-   print the page number at the top of every tenth page of the range and compare it with `leaf − page_offset`. Pages
-   that the PDF lacks are saved from archive.org as `<scans>/img/leaf_<leaf>.jpg`
-   (`https://archive.org/download/arukh-hashalem-vienna-1892-images/page/n<leaf>.jpg`, 2342 px wide; through the
-   browser, with the owner's OK); `scripts/crop.py` reads them when there is no HebrewBooks render.
-2. **Plan.** Add the parts to `PARTS` in `scripts/config.py` (letter, volume, first leaf): about ten leaves each. The
+1. **Pages** (a new volume, once): `py -3.13 -I scripts/pdf_heads.py <pdf> 0 700 14` makes a sheet of the page heads of the
+   HebrewBooks PDF: compare the printed numbers with the PDF index over the whole volume, because a PDF can lack pages (the PDF of
+   vol. 3 has no pp. 313–320). Find the leaves of the archive.org set for the same pages (its bindings add blank leaves inside
+   vol. 4), and give the volume its lines in `VOLUMES` (`scripts/config.py`). Pages that a PDF lacks come from archive.org as
+   `<scans>/img/leaf_<leaf>.jpg` (through the browser, with the owner's OK).
+   Then, for each letter: `scripts/prep_part.py <first> <last>` renders the pages (600 dpi) and saves the PDF's text layer;
+   `scripts/strips.py <first> <last>` cuts the strips above the footnote rule and a small view of each page;
+   `scripts/where.py <first> <last> <letter>` lists the strips that have Nathan's text (`data/work/where/`), so that an agent
+   does not open the strips of Kohut's notes.
+2. **Plan.** Add the parts to `PARTS` in `scripts/config.py` (letter, volume, first leaf): about 1,200 words of Nathan's text each (count them in Sefaria's text), not a fixed number of leaves. The
    build passes over a part whose text is not there yet.
 3. **Text and translation.** One agent per part, with [BRIEF.md](BRIEF.md) and the values of the part (number, letter,
    Sefaria key, leaves, first or last part of the letter). It writes `data/he/part-NN.he.txt`,

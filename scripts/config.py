@@ -27,6 +27,11 @@ VOLUMES = [
     # checked there. ח = pp. 328-523 (leaves 1161-1356): the page numbers were checked on every tenth page, 16-Dec-2026.
     {"vol": 3, "pdf": 51750, "leaves": (831, 1145), "index_offset": 831, "page_offset": 833},
     {"vol": 3, "pdf": 51750, "leaves": (1154, 1357), "index_offset": 839, "page_offset": 833},
+    # vol. 4 = ט (pp. 1-), י (pp. 103-), כ (pp. 177-366), checked 22-Dec-2026: the PDF (printed page = PDF index - 1) on every
+    # 14th page (scripts/pdf_heads.py), the archive.org leaves on every third leaf of 1462-1561 and on 12 others. The archive.org
+    # set has a new binding before כ (leaves 1539-1545 are blank or covers): from there the leaf is 8 higher.
+    {"vol": 4, "pdf": 48231, "leaves": (1362, 1537), "index_offset": 1360, "page_offset": 1361},
+    {"vol": 4, "pdf": 48231, "leaves": (1546, 1737), "index_offset": 1368, "page_offset": 1369},
 ]
 
 
@@ -62,6 +67,9 @@ PARTS = {
     33: ("ד", 3, 884), 34: ("ד", 3, 894), 35: ("ד", 3, 904), 36: ("ד", 3, 914), 37: ("ד", 3, 923),
     38: ("ד", 3, 934), 39: ("ד", 3, 945), 40: ("ד", 3, 954), 41: ("ד", 3, 964), 42: ("ד", 3, 974),
     43: ("ד", 3, 983), 44: ("ד", 3, 994),
+    # ה = pp. 170-252 of vol. 3 (leaves 1003-1085), 193 entries in Sefaria's list
+    45: ("ה", 3, 1004), 46: ("ה", 3, 1016), 47: ("ה", 3, 1031), 48: ("ה", 3, 1042), 49: ("ה", 3, 1052),
+    50: ("ה", 3, 1064), 51: ("ה", 3, 1074),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
 PARTIAL = {}

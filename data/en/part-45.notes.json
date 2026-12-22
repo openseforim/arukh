@@ -1,0 +1,54 @@
+{
+ "1": {
+  "he": "איה בת נדיב",
+  "note": "Kohut prints בת, a misprint: Job 21:28 has בית נדיב. The English follows the verse."
+ },
+ "2": {
+  "he": "האן בית טרכונא",
+  "note": "The Targum of Job on disk reads בית ארכונא (\"the house of the archon\"). Kept as printed and transliterated. Nathan has an entry טרכונא, but there it is the name of a district."
+ },
+ "3": {
+  "he": "תרג' ירו' 『א'』 מהבהב",
+  "note": "Kohut's \"first Targum Yerushalmi\" is Pseudo-Jonathan, but there our text has כד חי (\"when it is raw\"), as Kohut says in his note. The word מהבהב is in the Fragment Targum (on disk placed at Exodus 12:8)."
+ },
+ "4": {
+  "he": "לא תיכלון יתיה מהבהב",
+  "note": "The Pesikta on disk reads לא תבעונה מהבהבה (\"do not ask for it singed\"), applied to the fall of a kingdom, and not these words. Kohut's note gives several other readings of the place."
+ },
+ "5": {
+  "he": "פי' נענע",
+  "note": "Sefaria's text of the Arukh adds בראשו (\"he shook his head\"). Kohut, who prints the shorter text from a manuscript, thinks that addition an error, and proposes \"he moved himself\"."
+ },
+ "6": {
+  "he": "רוח היום רוח דקה",
+  "note": "It is not certain which foreign word Mussafia means. Kohut supposes Greek euros and Latin eurus (the east wind), or that one should read רוח הים (\"the wind of the sea\"), Greek ouros. He rejects the derivation."
+ },
+ "7": {
+  "he": "לא ליעול איניש בביתא דאית ביה שונרא בהברא בלא מסאני",
+  "note": "The Talmud on disk has two versions here: a house with a cat is not to be entered without shoes; and a house without a cat is not to be entered in the dark (בהכרא). Nathan's text joins them. Kohut quotes a manuscript that also joins them, but of a house without a cat."
+ },
+ "8": {
+  "he": "ובחלק בענין סנחריב",
+  "note": "The words were not found in Sanhedrin on disk. Kohut's reference is Sanhedrin 101a, and his note says that they are absent there from our editions and from the manuscripts he used."
+ },
+ "9": {
+  "he": "הגמון וקומון",
+  "note": "Shabbat 145b on disk reads אגמון וקמטון. Kohut's note takes the second word for a corruption of קמטורי. Kept as printed and transliterated."
+ },
+ "10": {
+  "he": "הוגני מדין וחלד",
+  "note": "Kohut prints וחלד. The Targum on disk reads והולד, and Kohut's note says that one should read חולד. A place name in the Targum for Ephah."
+ },
+ "11": {
+  "he": "「ונוטיהם נטיהם כתיב」",
+  "note": "The printed words are out of order, and Kohut corrects them; the English follows his reading. The midrash reads the word as if it were \"their sailors\" (nautai). In the print the closing round bracket is missing."
+ },
+ "12": {
+  "he": "יש מפרש ואומר",
+  "note": "Kohut says in his note that the passage from \"There is one who explains\" on is in none of his manuscripts, and that it is Rashi's explanation, perhaps written by a copyist in the margin. He kept it because it stands in the first printed edition."
+ },
+ "13": {
+  "he": "גררי שדי בהדי",
+  "note": "Kohut prints גררי; the Targum of Job on disk reads גירי (\"the arrows of\"). The English follows the Targum."
+ }
+}
