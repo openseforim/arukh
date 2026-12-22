@@ -73,6 +73,8 @@ PARTS = {
     # ט = pp. 1-102 of vol. 4 (leaves 1362-1463), 265 entries in Sefaria's list
     52: ("ט", 4, 1362), 53: ("ט", 4, 1371), 54: ("ט", 4, 1381), 55: ("ט", 4, 1391), 56: ("ט", 4, 1401),
     57: ("ט", 4, 1414), 58: ("ט", 4, 1423), 59: ("ט", 4, 1432), 60: ("ט", 4, 1441), 61: ("ט", 4, 1453),
+    # י = pp. 103-176 of vol. 4 (leaves 1464-1537), 117 entries in Sefaria's list
+    62: ("י", 4, 1464), 63: ("י", 4, 1482), 64: ("י", 4, 1513),
 }
 # Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
 PARTIAL = {}

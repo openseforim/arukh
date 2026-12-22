@@ -497,3 +497,18 @@ against the strips only in doubtful places. In the Hebrew both made the same sin
 the full review and 16 only by the light one. The light review cost about 263,000 tokens a part, the full one about 288,000, so it saves
 little. **The full review stays.** The low agreement says something else: one review does not find every point of the English, so a second reading
 of the English of a finished letter is worth more than a second reading of its Hebrew.
+
+# Parts 62–64 (the letter י), 22-Dec-2026
+
+Leaves 1464–1537 (vol. 4, pp. 103–176), 119 entries and the closing rhyme. Three makers (about 712,000 tokens) and three full
+reviews (about 568,000 tokens), all Opus 5.6.
+
+| Part | Leaves | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 62 | 1464–1481 | 31 | יאי … יורה | sense 4, form 3, notes 2 | 9 |
+| 63 | 1482–1512 | 49 | יחיד … יציע | Hebrew 1, English in 10 rows, notes 29 → 19 | 19 |
+| 64 | 1513–1537 | 39 | יצף … יתוש, the rhyme | Hebrew 1, sense 5, form 8 | 18 |
+
+- **Order:** Sefaria 2 (יאו) stands in part 63 as ייאו (leaf 1488), where Kohut moved it.
+- **No Sefaria number:** part 63 row 47 (יציב, Daniel; Sefaria has it inside 78); part 64 ירך and ירקומי (inside 97 and 102). 118 is the closing line.
+- **"Ishmael" in part 64** is meant: Yeter the Ishmaelite, Yevamot 77a.
