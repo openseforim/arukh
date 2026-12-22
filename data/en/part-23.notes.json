@@ -29,11 +29,11 @@
  },
  "8": {
   "he": "אפס כי עז העם תרג' ירוש' [א'] חציפין",
-  "note": "Not found in Targum Jonathan (Pseudo-Jonathan) or in the Fragment Targum on Numbers 13:28 on disk; Kohut's note 2 says the reading is like Onkelos. Reference to the Targum not given."
+  "note": "Neofiti on Num 13:28 has ארום חציפין אינון עמה, 'for the people are brazen'; its margin has תקיפין, 'strong', like Pseudo-Jonathan (text of the Comprehensive Aramaic Lexicon, via the ETCBC Targum corpus). Kohut's note 2 says that the reading is like Onkelos."
  },
  "9": {
   "he": "בפסיקתא דשובה ‹קס\"א.› חציפא נצח לבישא",
-  "note": "Buber's leaf 161a falls in piska 24 (Shuvah), section 11 of Sefaria's Pesikta de-Rav Kahana (160a–163b), but the words were not found in Sefaria's text (Mandelbaum's edition). The same saying is in Yalkut Shimoni on Nach 550 (Jonah), in the name of R. Yosi ben Ḥalafta."
+  "note": "The words were not found in the Pesikta de-Rav Kahana (Buber's leaf 161a is in piska 24, Shuvah). The proverb is in Yerushalmi Taanit 2:1 (65b): the Darmstadt manuscript has it as Nathan does, חציפא נצח לבישא, 'the brazen defeats the bad'; the Leiden manuscript has לכשירא, 'the worthy' (Maagarim, the Historical Dictionary Project of the Academy of the Hebrew Language). The saying is also in Yalkut Shimoni on Nach 550 (Jonah)."
  },
  "10": {
   "he": "מקום שהכותים מורעים מעם הארץ",
@@ -45,6 +45,6 @@
  },
  "12": {
   "he": "תר\"י [א'] גלף חקיין ... תר\"י [א'] חקיין",
-  "note": "The words were not found in Targum Jonathan (Pseudo-Jonathan) or the Fragment Targum on Exodus 28:11 and Leviticus 19:28 on disk; references to the Targum not given."
+  "note": "Kohut's bracket names Pseudo-Jonathan. Neofiti has גליף חקיק at Exod 28:11 and וכתב חקיק at Lev 19:28, and Pseudo-Jonathan has the same words (text of the Comprehensive Aramaic Lexicon, via the ETCBC Targum corpus): the same roots as Nathan's חקיין, in another form."
  }
 }

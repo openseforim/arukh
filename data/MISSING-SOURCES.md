@@ -21,7 +21,7 @@ A doubt about the group of an item is said in its line.
 | Work | What Sefaria lacks | Cited in |
 |---|---|---|
 | Pesikta de-Rav Kahana, ed. Buber (Lyck 1868) | Buber's page numbers, by which Kohut cites; Sefaria has the text by piska only (the piska was found each time) | 1 וה; 3 זהיין, זחל; 5 זמיון, זמר; 6 זן, זנם, זנס |
-| Targum Neofiti | Sefaria has only Genesis 1 (fetched and looked at, 16-Dec-2026). Needed to test Nathan's "Targum Yerushalmi" words that are in no printed Targum (group C) | 6 זעטוטי; 5 זמרגד; 8 זרז |
+| Targum Neofiti | **On disk since 22-Dec-2026** (`corpora\targum-etcbc`, whole, with its margin; results in `data/sources/other-witnesses.csv`). Before: Sefaria has only Genesis 1 (fetched and looked at, 16-Dec-2026). Needed to test Nathan's "Targum Yerushalmi" words that are in no printed Targum (group C) | 6 זעטוטי; 5 זמרגד; 8 זרז |
 | Rabbenu Ḥananel on Bava Batra and on Berakhot | Sefaria has Rabbenu Ḥananel on 18 tractates (fetched); these two are not among them | 4 זין (Bava Batra 4a); 7 זק, זקן (Berakhot) |
 | *Halakhot Pesukot*; *Seder Tannaim ve-Amoraim* | Not in Sefaria's export (listing of 16-Dec-2026). Named by Rapoport among the works of Nathan's time; not yet met in an entry | — |
 | Kohut's Yerushalmi references by leaf and column of the Venice print | Sefaria numbers the Yerushalmi by chapter and halakhah; the leaf was not checked, the passage was found by its words | 2 and later, passim |

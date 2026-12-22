@@ -50,4 +50,7 @@ addition that is not in MS London.
 | Targum Yerushalmi, Exod 24:11; Num 31:50; Gen 37:9 | זעטוטי; זמרגדין; זיהרא | not found (at Gen 37:9 Neofiti has וזהרא) |
 | Midrash Tehillim 22, קונעתך; Sifrei Numbers 1, אין מזרזין | | not found in Maagarim (the saying itself is there from Makkot, in a manuscript, and Numbers Rabbah) |
 
-The notes of the parts are not changed yet.
+**Second round, the same day:** the Targum corpus is on disk (`corpora\targum-etcbc`, in the search index), and the open places of parts
+1–64 were checked. The table is `data/sources/other-witnesses.csv`; the notes of the parts give the readings with a credit.
+Of 20 Targum places, 18 have Nathan's words or nearly so in Neofiti, a Fragment Targum or a Genizah fragment. The two that are left:
+זעטוטי (Exod 24:11) and זמרגדין (Num 31:50).

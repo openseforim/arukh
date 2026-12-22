@@ -1,7 +1,7 @@
 {
   "1": {
     "he": "תרג' ירו' 『ב'』 הכו בסנורים ... מחו בחברברי",
-    "note": "Not found: the Fragment Targum on disk (Targum Jerusalem, Gen 19:11) has בחדברה, and Pseudo-Jonathan has בחוודרוריא. Mussafia speaks of 'some copies'."
+    "note": "The Fragment Targum on Gen 19:11 has the word in one manuscript: בסנורים בחברבריא (MS Paris); the Vatican manuscript has בחברייה (text of the Comprehensive Aramaic Lexicon, via the ETCBC Targum corpus). Pseudo-Jonathan has בחוורווריא. Mussafia speaks of 'some copies'."
   },
   "2": {
     "he": "כללא דמילתא כל דחביש חיישינן",
@@ -17,7 +17,7 @@
   },
   "5": {
     "he": "ערל שפתים ‹שם ו', י\"ב ופ' ל'› תרג' 『ירושלי'』 חגר ממלל",
-    "note": "Not found: Pseudo-Jonathan has קשי ממלל at Exod 6:12 and 6:30, and the Fragment Targum on disk has no text there. At Exod 4:10 Pseudo-Jonathan has חגר פום וחגר ממלל (as Nathan), and the Fragment Targum has חגיר פום וקשי ממלל."
+    "note": "Neofiti has Nathan's words in both verses: ואנה חגר ממלל (Exod 6:12) and אנה חגר ממלל (6:30). Its margin gives קשי, the word that Pseudo-Jonathan has (text of the Comprehensive Aramaic Lexicon, via the ETCBC Targum corpus)."
   },
   "6": {
     "he": "עושין לה חגירה גבוה י' טפחים",
@@ -33,7 +33,7 @@
   },
   "9": {
     "he": "תרג' ירו' 『א'』 חדודי עיינין",
-    "note": "Pseudo-Jonathan on disk at Lev 19:26 has אחודי עיינין, with the variant אחורי סנהדרין עיינין; at Deut 18:10 it has חרורי עיינין. Kohut's note (left out) proposes אחודי עיינין. The reading חדודי was not found."
+    "note": "The Fragment Targum on Lev 19:26 (MS Paris) has Nathan's words, ולא חדודי עיינין. In Neofiti the manuscript has חרודי, which the editors correct to חדודי (text of the Comprehensive Aramaic Lexicon, via the ETCBC Targum corpus). The text of Pseudo-Jonathan on disk has אחודי עיינין, which Kohut's note (left out) proposes to read."
   },
   "10": {
     "he": "אנא חדוותא דהדרי מיומא",

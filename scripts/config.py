@@ -148,6 +148,11 @@ printed; a reading that looks wrong is kept and has a ⚠ note.</li>
 often differ from it. In many of these places the note says whether a manuscript of the Talmud has his reading. The
 manuscript readings are from the transcriptions of the Friedberg Jewish Manuscript Society (Hachi Garsinan), as
 <a href="https://shas.alhatorah.org/">AlHaTorah</a> shows them.</li>
+<li><b>Nathan's Targum:</b> many of his quotations from the "Targum Yerushalmi" are not in the printed Targums. The notes
+give the readings of Targum Neofiti, the Fragment Targums and the Cairo Genizah, from the texts of the
+<a href="https://cal.huc.edu/">Comprehensive Aramaic Lexicon</a> in the <a href="https://github.com/ETCBC/targum">ETCBC Targum
+corpus</a> (CC BY-NC 4.0). Some notes also compare AlHaTorah's edition of the <i>Arukh</i>, which is based on a manuscript in
+London, and other manuscripts.</li>
 <li><b>Rows:</b> one row for each entry. Each entry has its own address (for example
 <a href="part-01.html#valei">part-01.html#valei</a>) and a link to the same entry in Sefaria's text.</li>
 <li><b>Kohut's corrections</b> of Nathan's words stand in the Hebrew as he prints them: the words he would delete
