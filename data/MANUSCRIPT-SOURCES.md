@@ -52,5 +52,5 @@ addition that is not in MS London.
 
 **Second round, the same day:** the Targum corpus is on disk (`corpora\targum-etcbc`, in the search index), and the open places of parts
 1–64 were checked. The table is `data/sources/other-witnesses.csv`; the notes of the parts give the readings with a credit.
-Of 20 Targum places, 18 have Nathan's words or nearly so in Neofiti, a Fragment Targum or a Genizah fragment. The two that are left:
-זעטוטי (Exod 24:11) and זמרגדין (Num 31:50).
+Of 20 Targum places, 19 have Nathan's words or nearly so in Neofiti, a Fragment Targum or a Genizah fragment. The one that is left:
+זעטוטי (Exod 24:11; an entry of Mussafia). זמרגדין is Neofiti's word for *kumaz* at Exod 35:22; Kohut's reference, Num 31:50, is probably wrong.

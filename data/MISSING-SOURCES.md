@@ -51,7 +51,7 @@ A doubt about the group of an item is said in its line.
 | Bavli, Berakhot 37a | "חילקא חיטי דמתברי באסיתא ב' ב'…": not in the Bavli; a like list is in Yerushalmi Sotah 2:1 and Nedarim 6:2 | 7 זריד |
 | Rabbenu Ḥananel on Yoma 80b | Kohut's note says Nathan's words are Rabbenu Ḥananel's "in the Vilna Talmud"; not in the text on the disk | 7 זק |
 | Targum Yerushalmi, Exod 24:11 | "זעטוטי": not in Pseudo-Jonathan or the Fragment Targum | 6 זעטוטי |
-| Targum Yerushalmi, Num 31:50 | "זמרגדין" for *kumaz*: Pseudo-Jonathan has מחוכיא | 5 זמרגד |
+| Targum Yerushalmi, Num 31:50 | "זמרגדין" for *kumaz*: Pseudo-Jonathan has מחוכיא. **Found 22-Dec-2026** in Neofiti at Exod 35:22 | 5 זמרגד |
 | Targum, Exod 12:33 | "למזרזא": in no Targum on the disk | 8 זרז |
 | Targum Yerushalmi, Lev 8:21 | "שזג": the words שזג במיא are in the Fragment Targum at Deut 23:12 | 2 זג |
 | Targum Yerushalmi, Gen 37:9 | "זיהרא": Pseudo-Jonathan has סיהרא there (and at Deut 17:3) | 3 זהר |

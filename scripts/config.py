@@ -77,13 +77,13 @@ PARTS = {
     62: ("י", 4, 1464), 63: ("י", 4, 1482), 64: ("י", 4, 1513),
     # כ = pp. 177-368 of vol. 4 (leaves 1546-1737), 426 entries in Sefaria's list
     65: ("כ", 4, 1546), 66: ("כ", 4, 1554), 67: ("כ", 4, 1561), 68: ("כ", 4, 1572), 69: ("כ", 4, 1580),
-    70: ("כ", 4, 1592), 71: ("כ", 4, 1600), 72: ("כ", 4, 1611), 73: ("כ", 4, 1623), 74: ("כ", 4, 1635),
+    70: ("כ", 4, 1592), 71: ("כ", 4, 1600), 72: ("כ", 4, 1612), 73: ("כ", 4, 1623), 74: ("כ", 4, 1635),
     75: ("כ", 4, 1647), 76: ("כ", 4, 1660), 77: ("כ", 4, 1672), 78: ("כ", 4, 1677), 79: ("כ", 4, 1694),
     80: ("כ", 4, 1709), 81: ("כ", 4, 1721),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
-PARTIAL = {"כ": ("כהחלונות", 3362)}
+PARTIAL = {"כ": ("כלב", 6728)}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
