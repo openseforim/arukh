@@ -66,6 +66,8 @@ List of editions: https://shas.alhatorah.org/Editions (all rights reserved: sing
 - **Geonic commentary on Tohorot** (Rabbi Ezra Korach): `Peirush HaGeonim LeSeder Taharot/Mishna Keilim/<chapter>` in the same database
   (`Negaim`, `Parah`, `Tevul Yom`, `Uktzin`, `Oholot`). Nathan copies it often. Used for כובד (65), דרדור (42), דרא (41), חלתית (18), חזינא (12);
   דלדולין (34, Nega'im 6:7) agrees nearly word for word. The editor restores some words from the Arukh: they are no independent evidence.
+  All of parts 1-81 compared on 22-Dec-2026: 232 entries quote Mishnah Tohorot (93 chapters; the commentary has text on 89). In 54 entries the
+  explanation agrees with the commentary for six words or more; most differences are small. New from it: חרם (25), חרב (24), המטהרת (53), טמיא (56), טרבל (59), כס (74), כוש (80).
 - **Rabbenu Ḥananel** on 18 tractates (`R. Chananel/Bavli <tractate>/<leaf>`). More than Sefaria for Berakhot (from the Genizah), Ketubot, Gittin, Kiddushin,
   Bava Batra and others. No text on Bava Batra 107b, Bava Metzia 109b, Ketubot 103b. On Bava Batra 4a the text is taken from the Arukh itself (it says so): no evidence.
 
