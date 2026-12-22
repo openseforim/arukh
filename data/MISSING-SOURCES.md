@@ -162,3 +162,12 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - Leviticus Rabbah 30 and the Pesikta of Ve-zot ha-Berakhah by Buber's p. 196 (part 33): not compared.
 
 **Found after a second search (not missing):** "ות"י תיהי וקיים ליה" (part 34) is Pseudo-Jonathan on Gen 25:33.
+
+## Found after an outside review (GPT, batch 1, 22-Dec-2026; each point checked by us)
+
+- **Yelamdenu, beginning of Pinḥas** (part 8, זרוע): the whole passage is in *Midrash Aggadah* (ed. Buber) on Numbers 25:13, nearly word for word. No other Yelamdenu passage of
+  parts 1–81 has a long agreement with that midrash (runs of four words compared).
+- **חמיטה** (part 18): מלה בטיי"ת is the Arabic *malla*, not "a word with *tet*": so the Geonic commentary on Tevul Yom 1:1.
+- **"Wheat bread and not barley bread"** (part 43, דרס): Mishnah Negaim 13:9.
+- **The Italian glosses:** L. Ferretti Cuomo, *Le glosse volgari contenute nell'Arukh di Rabbi Natan Ben Yeḥiˀel di Roma* (libreriauniversitaria.it, 2025, 518 pp., ISBN 9788833598116).
+  Not seen by us. It is the first book to look in for every doubtful בלעז.
