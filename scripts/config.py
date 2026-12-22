@@ -83,7 +83,7 @@ PARTS = {
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
-PARTIAL = {"כ": ("כלב", 6728)}
+PARTIAL = {"כ": ("כפת", 16075)}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
@@ -158,8 +158,8 @@ manuscript readings are from the transcriptions of the Friedberg Jewish Manuscri
 <li><b>Nathan's Targum:</b> many of his quotations from the "Targum Yerushalmi" are not in the printed Targums. The notes
 give the readings of Targum Neofiti, the Fragment Targums and the Cairo Genizah, from the texts of the
 <a href="https://cal.huc.edu/">Comprehensive Aramaic Lexicon</a> in the <a href="https://github.com/ETCBC/targum">ETCBC Targum
-corpus</a> (CC BY-NC 4.0). Some notes also compare AlHaTorah's edition of the <i>Arukh</i>, which is based on a manuscript in
-London, and other manuscripts.</li>
+corpus</a> (CC BY-NC 4.0). Some notes also compare AlHaTorah's edition of the <i>Arukh</i>, which is in
+preparation from a manuscript in London, and the Geonic commentary on Tohorot (edition of Rabbi Ezra Korach, on AlHaTorah).</li>
 <li><b>Rows:</b> one row for each entry. Each entry has its own address (for example
 <a href="part-01.html#valei">part-01.html#valei</a>) and a link to the same entry in Sefaria's text.</li>
 <li><b>Kohut's corrections</b> of Nathan's words stand in the Hebrew as he prints them: the words he would delete

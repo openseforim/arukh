@@ -34,6 +34,10 @@ reserved for most of them: single look-ups and short quotations with a credit.
 
 First look at eight entries of its *Arukh* (22-Dec-2026): six answered. Its entries also keep Landau's German glosses and the later
 additions, and not every entry has notes on the manuscripts yet, so an entry without a note is not proof of a manuscript reading.
+**Caution (found 22-Dec-2026):** the text by entry in its library is called "a provisional edition based on the Lublin print of 1883" (the text that
+Sefaria has), and the text in the order of the Talmud has the same words, with the German glosses. It is corrected from the manuscript only in part. So a reading
+of AlHaTorah counts as a manuscript reading only where it differs from the Lublin print or has a note.
+
 Two points for us: in זק it has זיקין דמיין, as Neofiti at Gen 21:14 (Kohut: דמיא); it marks the second יציב (Daniel) as a later
 addition that is not in MS London.
 
@@ -54,3 +58,13 @@ addition that is not in MS London.
 1–64 were checked. The table is `data/sources/other-witnesses.csv`; the notes of the parts give the readings with a credit.
 Of 20 Targum places, 19 have Nathan's words or nearly so in Neofiti, a Fragment Targum or a Genizah fragment. The one that is left:
 זעטוטי (Exod 24:11; an entry of Mussafia). זמרגדין is Neofiti's word for *kumaz* at Exod 35:22; Kohut's reference, Num 31:50, is probably wrong.
+
+## AlHaTorah: Rabbenu Ḥananel and the Geonic commentary on Tohorot (the owner's hint, 22-Dec-2026)
+
+List of editions: https://shas.alhatorah.org/Editions (all rights reserved: single look-ups and short quotations with a credit only).
+
+- **Geonic commentary on Tohorot** (Rabbi Ezra Korach): `Peirush HaGeonim LeSeder Taharot/Mishna Keilim/<chapter>` in the same database
+  (`Negaim`, `Parah`, `Tevul Yom`, `Uktzin`, `Oholot`). Nathan copies it often. Used for כובד (65), דרדור (42), דרא (41), חלתית (18), חזינא (12);
+  דלדולין (34, Nega'im 6:7) agrees nearly word for word. The editor restores some words from the Arukh: they are no independent evidence.
+- **Rabbenu Ḥananel** on 18 tractates (`R. Chananel/Bavli <tractate>/<leaf>`). More than Sefaria for Berakhot (from the Genizah), Ketubot, Gittin, Kiddushin,
+  Bava Batra and others. No text on Bava Batra 107b, Bava Metzia 109b, Ketubot 103b. On Bava Batra 4a the text is taken from the Arukh itself (it says so): no evidence.
