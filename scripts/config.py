@@ -75,9 +75,15 @@ PARTS = {
     57: ("ט", 4, 1414), 58: ("ט", 4, 1423), 59: ("ט", 4, 1432), 60: ("ט", 4, 1441), 61: ("ט", 4, 1453),
     # י = pp. 103-176 of vol. 4 (leaves 1464-1537), 117 entries in Sefaria's list
     62: ("י", 4, 1464), 63: ("י", 4, 1482), 64: ("י", 4, 1513),
+    # כ = pp. 177-368 of vol. 4 (leaves 1546-1737), 426 entries in Sefaria's list
+    65: ("כ", 4, 1546), 66: ("כ", 4, 1554), 67: ("כ", 4, 1561), 68: ("כ", 4, 1572), 69: ("כ", 4, 1580),
+    70: ("כ", 4, 1592), 71: ("כ", 4, 1600), 72: ("כ", 4, 1611), 73: ("כ", 4, 1623), 74: ("כ", 4, 1635),
+    75: ("כ", 4, 1647), 76: ("כ", 4, 1660), 77: ("כ", 4, 1672), 78: ("כ", 4, 1677), 79: ("כ", 4, 1694),
+    80: ("כ", 4, 1709), 81: ("כ", 4, 1721),
 }
-# Letters of which only the first parts are made: letter -> where the text stops now. Take a letter out when it is whole.
-PARTIAL = {}
+# Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
+# parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
+PARTIAL = {"כ": ("כהחלונות", 3362)}
 SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
@@ -104,8 +110,8 @@ def letter_runs(letters):
 _done = letters_done()
 _rest = [h for h, _, _ in LETTERS if h not in _done]
 _whole = [h for h in _done if h not in PARTIAL]
-REST = "; ".join(x for x in [("The letters " + letter_runs(_rest)) if _rest else "",
-                             ", ".join(f"the rest of {h} (the reader has it {w})" for h, w in PARTIAL.items())] if x)
+REST = " ".join(x for x in [("The letters " + letter_runs(_rest)) if _rest else "",
+                             ", ".join(f"and {h} after the entry {w}" for h, (w, _) in PARTIAL.items())] if x)
 
 # Words of each letter in Sefaria's text (tags taken off), to say how much of the work is done.
 LETTER_WORDS = {"א": 52574, "ב": 25329, "ג": 27198, "ד": 20446, "ה": 8121, "ו": 1325, "ז": 10041, "ח": 26846, "ט": 13903,
@@ -114,8 +120,9 @@ LETTER_WORDS = {"א": 52574, "ב": 25329, "ג": 27198, "ד": 20446, "ה": 8121, 
 
 
 def percent_done():
-    """The share of the words in the letters that are complete; a letter in work is not counted."""
-    return round(100 * sum(LETTER_WORDS[h] for h in _whole) / sum(LETTER_WORDS.values()))
+    """The share of the words that is published: the whole letters, and the published part of a letter in work."""
+    done = sum(LETTER_WORDS[h] for h in _whole) + sum(n for _, n in PARTIAL.values())
+    return round(100 * done / sum(LETTER_WORDS.values()))
 
 
 _first = min(k for k, v in PARTS.items() if v[0] == _done[0])   # where "Start reading" goes

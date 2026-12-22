@@ -26,6 +26,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
+import talmud_index  # noqa: E402
 from oskit import cite, oslib, talmud_seg  # noqa: E402  (the shared build kit, openseforim/kit)
 
 DOCS = ROOT / "docs"
@@ -205,6 +206,8 @@ def part_page(num):
         if slug:
             anchor = f'<a class="anc" id="{slug}" aria-hidden="true"></a>'
             ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
+        if not head:
+            talmud_index.add(en_html, f"part-{num:02d}.html#{slug or f'u{i}'}", bare(hw.group(1)) if hw else f"row {i}", translit)
         if i in sef_map:
             ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
             badge = (f'<a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
@@ -313,7 +316,8 @@ def main():
                             f'<i>{e(t)}</i></a></li>' for p, sl, hw, t in ENTRIES if p in ks)
         lists.append(f'<details class="entry-list"><summary><span lang="he" dir="rtl">{h}</span> {name}: {n} entries</summary>\n'
                      f'<ul class="entries">\n{items}\n</ul></details>')
-    entries = ('<h2 id="entries">Entries</h2>\n' + FIND + "\n".join(lists)) if lists else ""
+    talmud_index.write(DOCS, HEAD, C)
+    entries = ('<h2 id="entries">Entries</h2>\n<p><a href="talmud.html">Index by Talmud page →</a> which entries quote the page you study</p>\n' + FIND + "\n".join(lists)) if lists else ""
     from oskit import toc as toc_mod
     contents = toc_mod.render(groups, note=f"{C.REST}: not yet translated. About {C.percent_done()}% of the work is done, counted in words." if C.REST else None)
     oslib.index_page(ROOT, DOCS, C, contents + entries)

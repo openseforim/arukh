@@ -16,3 +16,10 @@ details.entry-list { margin: 0.3rem 0; }
 details.entry-list summary { cursor: pointer; }
 .hw-find input { font: inherit; padding: 0.2em 0.5em; width: 14rem; max-width: 60vw; }
 #hw-count { color: #666; font-size: 0.9em; }
+
+/* the index by Talmud page (talmud.html) */
+details.daf-list { margin: 0.3rem 0; }
+details.daf-list summary { cursor: pointer; }
+ul.daf { list-style: none; padding-left: 1.2rem; }
+ul.daf li { margin: 0.25rem 0; padding-left: 3.2rem; text-indent: -3.2rem; scroll-margin-top: 5rem; }
+ul.daf li b { display: inline-block; min-width: 3.2rem; text-indent: 0; }
