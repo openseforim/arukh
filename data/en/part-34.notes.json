@@ -1,23 +1,23 @@
 {
  "1": {
   "he": "פירשנו בע' טרזין",
-  "note": "The Bavli on disk (Megillah 27a) reads 'מאי דוכסוסיא? פרשא דמתא'; Nathan's form is פרשה דמתא. The cross-reference is to the entry טרזין (letter ט). None of the six manuscripts there has the spelling with he (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "The Bavli in Sefaria's text (Megillah 27a) reads 'מאי דוכסוסיא? פרשא דמתא'; Nathan's form is פרשה דמתא. The cross-reference is to the entry טרזין (letter ט). None of the six manuscripts there has the spelling with he (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "2": {
   "he": "תרג' ירו' של אוב דכורו ואנקלס תרג' זכורו",
-  "note": "The texts on disk have it the other way: Onkelos, Leviticus 19:31, reads 'בדין ודכורו', and the Targum Jonathan (Pseudo-Jonathan) on the same verse reads 'ומסיק זכורו'. Kept as printed; Kohut's note also points to the Jerusalem Targum on Lev 19:31 and 20:6."
+  "note": "The texts that we searched have it the other way: Onkelos, Leviticus 19:31, reads 'בדין ודכורו', and the Targum Jonathan (Pseudo-Jonathan) on the same verse reads 'ומסיק זכורו'. Kept as printed; Kohut's note also points to the Jerusalem Targum on Lev 19:31 and 20:6."
  },
  "3": {
   "he": "רבינו משולם ברבי משה ברבי איתיאל מעיר מגנצא",
-  "note": "מגנצא = Mainz (Magenza). Rabbenu Meshullam son of Moses (eleventh century). The explanation quoted before his name is close to the Sifra (Kedoshim, chapter 3:6 on disk) and to the Yerushalmi, Peah 4:1."
+  "note": "מגנצא = Mainz (Magenza). Rabbenu Meshullam son of Moses (eleventh century). The explanation quoted before his name is close to the Sifra (Kedoshim, chapter 3:6 in Sefaria's text) and to the Yerushalmi, Peah 4:1."
  },
  "4": {
   "he": "שאלו מלפני רה\"ג ... ונפיק ליה קרנא דבשרא בעיניה",
-  "note": "A responsum of Rav Hai Gaon on Shabbat 108a. The Bavli on disk reads 'חזונהו למיא דקא דלו ועכירי' and 'יהא רעוא דתיפוק ליה קרנא בעיניה'. The story of Rav's curse and his putting Shemuel over himself is in Bava Kamma 80b ('משום ההוא מעשה דלטייה, אדבריה רב עליה'). The words כמאן דנקיט בת תיהא are in Avodah Zarah 66b. MS Oxford 366 and MS Vatican 108 also tell the outcome, נפק ליה קרנא בעיניה, but none has דבשרא (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "A responsum of Rav Hai Gaon on Shabbat 108a. The Bavli in Sefaria's text reads 'חזונהו למיא דקא דלו ועכירי' and 'יהא רעוא דתיפוק ליה קרנא בעיניה'. The story of Rav's curse and his putting Shemuel over himself is in Bava Kamma 80b ('משום ההוא מעשה דלטייה, אדבריה רב עליה'). The words כמאן דנקיט בת תיהא are in Avodah Zarah 66b. MS Oxford 366 and MS Vatican 108 also tell the outcome, נפק ליה קרנא בעיניה, but none has דבשרא (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "5": {
   "he": "אמר רב נחמן בדלי יומי",
-  "note": "The Bavli on disk (Bava Batra 12a) reads 'דוולא – אמר רב נחמן: בי דאלו יומא'. Nathan's form בדלי יומי is kept. So too, nearly: MS Escorial has בי דלי יומא (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "The Bavli in Sefaria's text (Bava Batra 12a) reads 'דוולא – אמר רב נחמן: בי דאלו יומא'. Nathan's form בדלי יומי is kept. So too, nearly: MS Escorial has בי דלי יומא (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "6": {
   "he": "ובלש' ישמעאל קורין לעניצי פשתן דליל ולמסתוריתא 「מחלה」 『צ\"ל מעזלה』 ובלעז אשפה",
@@ -25,7 +25,7 @@
  },
  "7": {
   "he": "תרג' ודדלוב",
-  "note": "Onkelos on disk (Genesis 30:37) reads 'ודדלוף'; Kohut's note says to read ודדולב. Kohut's headword is דֻּלְבָ[א], with the alef as his addition."
+  "note": "Onkelos in Sefaria's text (Genesis 30:37) reads 'ודדלוף'; Kohut's note says to read ודדולב. Kohut's headword is דֻּלְבָ[א], with the alef as his addition."
  },
  "8": {
   "he": "ות\"י תיהי וקיים ליה",
@@ -33,6 +33,6 @@
  },
  "9": {
   "he": "תרג' פחד דלוחא ... תרג' דלוחכון",
-  "note": "The Targum of Proverbs on disk has דלוחא at 1:26 and דלוחיכון at 1:27 (not at 1:26). Kohut's references note that the first prints read אשחק for אלעג (Prov 1:26) and לא תירא for אל תירא (Prov 3:25)."
+  "note": "The Targum of Proverbs in Sefaria's text has דלוחא at 1:26 and דלוחיכון at 1:27 (not at 1:26). Kohut's references note that the first prints read אשחק for אלעג (Prov 1:26) and לא תירא for אל תירא (Prov 3:25)."
  }
 }

@@ -1,15 +1,15 @@
 {
  "1": {
   "he": "שהרי המרוד שבהן … עדה דיעדי מינה",
-  "note": "Nathan gives no explanation of marud; the word is left untranslated. Bereshit Rabbah 23:2 on disk reads הברור שבהן (\"the choicest among them\"), the reading that Mussafia reports; Kohut's note says that the Paris manuscript of the Midrash has Nathan's reading, and derives it from Arabic. For דיעדי מינה the Midrash on disk reads דעדה מניה. Nathan's section number 24 is kept; the passage is in section 23, as Kohut notes."
+  "note": "Nathan gives no explanation of marud; the word is left untranslated. Bereshit Rabbah 23:2 in Sefaria's text reads הברור שבהן (\"the choicest among them\"), the reading that Mussafia reports; Kohut's note says that the Paris manuscript of the Midrash has Nathan's reading, and derives it from Arabic. For דיעדי מינה the Midrash in Sefaria's text reads דעדה מניה. Nathan's section number 24 is kept; the passage is in section 23, as Kohut notes."
  },
  "2": {
   "he": "תר\"י [א'] אִדבר להוני",
-  "note": "Targum Pseudo-Jonathan on Genesis 33:14 on disk reads אידבר בנייחא (\"I will lead gently\"), without להוני. Kohut's footnote says that the Meturgeman has Nathan's reading."
+  "note": "Targum Pseudo-Jonathan on Genesis 33:14 in Sefaria's text reads אידבר בנייחא (\"I will lead gently\"), without להוני. Kohut's footnote says that the Meturgeman has Nathan's reading."
  },
  "3": {
   "he": "דילמא איתהני למלכא",
-  "note": "Nathan does not explain the word. Targum Jonathan on 2 Samuel 17:16 on disk reads דילמא יתהני למלכא, which can be read \"lest it be of benefit to the king\"; Kohut derives the word from an Arabic verb and explains \"lest it bring ruin\", as the Hebrew verse requires."
+  "note": "Nathan does not explain the word. Targum Jonathan on 2 Samuel 17:16 in Sefaria's text reads דילמא יתהני למלכא, which can be read \"lest it be of benefit to the king\"; Kohut derives the word from an Arabic verb and explains \"lest it bring ruin\", as the Hebrew verse requires."
  },
  "4": {
   "he": "ובלע\"ז ביצי",
@@ -21,19 +21,19 @@
  },
  "6": {
   "he": "את כל ארץ החוילה",
-  "note": "The verse stands in the print without its Targum; Kohut's footnote says that the words are only in two of his witnesses. Targum Pseudo-Jonathan on Genesis 2:11 on disk has הינדקי, and on 25:18 מן הנדקי (Nathan: הנדוין)."
+  "note": "The verse stands in the print without its Targum; Kohut's footnote says that the words are only in two of his witnesses. Targum Pseudo-Jonathan on Genesis 2:11 in Sefaria's text has הינדקי, and on 25:18 מן הנדקי (Nathan: הנדוין)."
  },
  "7": {
   "he": "אבל באתרא דמהנדזי כמה דלא מהנדזי לא שקיל",
-  "note": "Bava Batra 89b on disk reads only אבל מהנדסי לית לן בה (\"but if they check, we have no objection to it\"), and Kohut's footnote says that our editions do not have Nathan's words. She'iltot 102 has the passage with באתרא, nearly as Nathan has it (באתרא דלא מהנדזי אבל באתרא דמהנדזי לית לן בה), but not the end, \"as long as they have not checked it …\". MS Vatican 115 also has אבל באתרא דמהנדזי, and MS Hamburg 165 has an end like Nathan's, כמה דלא חזי הינדוא לא שקיל (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "Bava Batra 89b in Sefaria's text reads only אבל מהנדסי לית לן בה (\"but if they check, we have no objection to it\"), and Kohut's footnote says that our editions do not have Nathan's words. She'iltot 102 has the passage with באתרא, nearly as Nathan has it (באתרא דלא מהנדזי אבל באתרא דמהנדזי לית לן בה), but not the end, \"as long as they have not checked it …\". MS Vatican 115 also has אבל באתרא דמהנדזי, and MS Hamburg 165 has an end like Nathan's, כמה דלא חזי הינדוא לא שקיל (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "8": {
   "he": "מהודו ועד כוש",
-  "note": "The verse stands without its Targum in Kohut's text. Sefaria's text of the Arukh makes a separate entry of it (הנדיקי) and reads תרגום מהנדיקי ועד כוש. The Aramaic Targum to Esther 8:9 on disk has מן הנדיא רבא ועד כוש."
+  "note": "The verse stands without its Targum in Kohut's text. Sefaria's text of the Arukh makes a separate entry of it (הנדיקי) and reads תרגום מהנדיקי ועד כוש. The Aramaic Targum to Esther 8:9 in Sefaria's text has מן הנדיא רבא ועד כוש."
  },
  "9": {
   "he": "(ותאר) [נ\"ל וירד] הגבול לא כתיב",
-  "note": "Zevachim 54b on disk supports Kohut's correction: of Benjamin \"went up\" is written and \"went down\" is not written. Kohut adds that the difficulty remains, because \"went down\" does stand in the borders of Benjamin (Joshua 18)."
+  "note": "Zevachim 54b in Sefaria's text supports Kohut's correction: of Benjamin \"went up\" is written and \"went down\" is not written. Kohut adds that the difficulty remains, because \"went down\" does stand in the borders of Benjamin (Joshua 18)."
  },
  "10": {
   "he": "קריתא דמנמנמא בא כלתא",
@@ -45,7 +45,7 @@
  },
  "12": {
   "he": "להדרם",
-  "note": "The print has a final mem. Kiddushin 12a on disk reads להדריס (the coin hadris). Kohut's note takes the word as הרדם, Latin hordeum, a small weight. All the manuscripts there have a samekh, not a mem: MS Vatican 110–111 has להדרס (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "The print has a final mem. Kiddushin 12a in Sefaria's text reads להדריס (the coin hadris). Kohut's note takes the word as הרדם, Latin hordeum, a small weight. All the manuscripts there have a samekh, not a mem: MS Vatican 110–111 has להדרס (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "13": {
   "he": "שאת, מחר, משוקדים ארור וקם",
@@ -53,7 +53,7 @@
  },
  "14": {
   "he": "הנתובין",
-  "note": "Targum Jonathan on 1 Kings 6:9 on disk reads בהנתוכין, with kaf; Kohut's note reports the same reading from two manuscripts and rejects it. He explains the word as a water-channel on the roof."
+  "note": "Targum Jonathan on 1 Kings 6:9 in Sefaria's text reads בהנתוכין, with kaf; Kohut's note reports the same reading from two manuscripts and rejects it. He explains the word as a water-channel on the roof."
  },
  "15": {
   "he": "בגמ' מי שנשרו",

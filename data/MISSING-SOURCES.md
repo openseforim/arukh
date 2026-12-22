@@ -173,3 +173,6 @@ states no terms for copying, so we read and cite single verses and do not copy t
   Not seen by us. It is the first book to look in for every doubtful בלעז.
 - **Batch 2 (glosses, the same day):** compare Nathan's own later entries before a gloss is called unknown: עדלר (Ayin 52) settles הטני, עלש (Ayin 137) supports סינצוני in הנדבי,
   סתר (Samekh 445) supports מעזלה in דל. For an old Italian form: the *Tesoro della Lingua Italiana delle Origini* (tlio.ovi.cnr.it), open to all.
+- **Batch 3 (the same day):** הרני (part 16) may be the אדאני of Shabbat 35b; לזירנא ולבוטנא (part 44) is "swelling" in Nathan's entry בט; the third Temple (part 47) is also in Tosafot on Nazir 32b;
+  אסקוטלא (part 61) is described by Rabbenu Ḥananel on Ta'anit 25a. Not yet checked: that Epstein lists "Panim aḥerim of Va-yishlaḥu" (part 53) as a name of *Sifrei Zuta*.
+- **Second search of all "not found" passages (22-Dec-2026):** 25 notes against 239 midrash, Targum, Yerushalmi and Tosefta texts, by runs of four words: no new source.

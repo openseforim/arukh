@@ -5,7 +5,7 @@
  },
  "2": {
   "he": "שנחטטה עינה ‹זבחים ס\"ח רע\"ב› בע' נף",
-  "note": "Kohut's print has בע' נף (clear on the 600-dpi page); Sefaria's text has בערך גף. The entry גף (Sefaria, Letter Gimel 306) quotes Zevachim 68b, שיבשה גפה ונסמית עינה, with the variant (ס\"א שנחטטה): so the cross-reference is to גף, and נף is a misprint. The Bavli on disk reads שנסמית. None of the five manuscripts there has שנחטטה (Friedberg / Hachi Garsinan, via AlHaTorah)."
+  "note": "Kohut's print has בע' נף (clear on the 600-dpi page); Sefaria's text has בערך גף. The entry גף (Sefaria, Letter Gimel 306) quotes Zevachim 68b, שיבשה גפה ונסמית עינה, with the variant (ס\"א שנחטטה): so the cross-reference is to גף, and נף is a misprint. The Bavli in Sefaria's text reads שנסמית. None of the five manuscripts there has שנחטטה (Friedberg / Hachi Garsinan, via AlHaTorah)."
  },
  "3": {
   "he": "בויק\"ר פ' לעולם ה' דברך נצב ‹פ' כ\"ט›",
@@ -13,6 +13,6 @@
  },
  "4": {
   "he": "(א\"ב חטוטרת כתוב)",
-  "note": "Mussafia's short remark: the word is spelled חטוטרת (as in Mishnah Bekhorot 7:1 on disk), not חטורת as in Nathan's text."
+  "note": "Mussafia's short remark: the word is spelled חטוטרת (as in Mishnah Bekhorot 7:1 in Sefaria's text), not חטורת as in Nathan's text."
  }
 }
