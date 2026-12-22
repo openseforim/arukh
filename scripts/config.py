@@ -106,6 +106,18 @@ _rest = [h for h, _, _ in LETTERS if h not in _done]
 _whole = [h for h in _done if h not in PARTIAL]
 REST = "; ".join(x for x in [("The letters " + letter_runs(_rest)) if _rest else "",
                              ", ".join(f"the rest of {h} (the reader has it {w})" for h, w in PARTIAL.items())] if x)
+
+# Words of each letter in Sefaria's text (tags taken off), to say how much of the work is done.
+LETTER_WORDS = {"א": 52574, "ב": 25329, "ג": 27198, "ד": 20446, "ה": 8121, "ו": 1325, "ז": 10041, "ח": 26846, "ט": 13903,
+                "י": 4530, "כ": 22407, "ל": 8014, "מ": 25280, "נ": 12925, "ס": 21261, "ע": 18103, "פ": 30701, "צ": 10199,
+                "ק": 31994, "ר": 13073, "ש": 23471, "ת": 12991}
+
+
+def percent_done():
+    """The share of the words in the letters that are complete; a letter in work is not counted."""
+    return round(100 * sum(LETTER_WORDS[h] for h in _whole) / sum(LETTER_WORDS.values()))
+
+
 _first = min(k for k, v in PARTS.items() if v[0] == _done[0])   # where "Start reading" goes
 
 ABOUT = """Nathan ben Jehiel of Rome (c. 1035–1106) finished his <i>Arukh</i> in 1101: a dictionary of the words

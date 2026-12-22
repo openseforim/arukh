@@ -315,7 +315,7 @@ def main():
                      f'<ul class="entries">\n{items}\n</ul></details>')
     entries = ('<h2 id="entries">Entries</h2>\n' + FIND + "\n".join(lists)) if lists else ""
     from oskit import toc as toc_mod
-    contents = toc_mod.render(groups, note=f"{C.REST}: not yet translated." if C.REST else None)
+    contents = toc_mod.render(groups, note=f"{C.REST}: not yet translated. About {C.percent_done()}% of the work is done, counted in words." if C.REST else None)
     oslib.index_page(ROOT, DOCS, C, contents + entries)
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
