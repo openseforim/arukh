@@ -171,3 +171,5 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **"Wheat bread and not barley bread"** (part 43, דרס): Mishnah Negaim 13:9.
 - **The Italian glosses:** L. Ferretti Cuomo, *Le glosse volgari contenute nell'Arukh di Rabbi Natan Ben Yeḥiˀel di Roma* (libreriauniversitaria.it, 2025, 518 pp., ISBN 9788833598116).
   Not seen by us. It is the first book to look in for every doubtful בלעז.
+- **Batch 2 (glosses, the same day):** compare Nathan's own later entries before a gloss is called unknown: עדלר (Ayin 52) settles הטני, עלש (Ayin 137) supports סינצוני in הנדבי,
+  סתר (Samekh 445) supports מעזלה in דל. For an old Italian form: the *Tesoro della Lingua Italiana delle Origini* (tlio.ovi.cnr.it), open to all.
