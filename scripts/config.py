@@ -38,10 +38,11 @@ VOLUMES = [
     # the dedication after p. 72 (leaves 1816-1823): from p. 73 the leaf is 8 higher.
     {"vol": 5, "pdf": 48232, "leaves": (1744, 1815), "index_offset": 1739, "page_offset": 1743},
     {"vol": 5, "pdf": 48232, "leaves": (1824, 2151), "index_offset": 1747, "page_offset": 1751},
-    # vol. 6 = ס (pp. 1-152), checked 23-Dec-2026: the PDF (printed page = PDF index - 109; it begins with the last pages of
-    # vol. 5) on every 14th page, the archive.org leaves on every 14th leaf of 2175-2301 and to 2313. The PDF also has ע and פ:
+    # vol. 6 = ס (pp. 1-152) and ע (pp. 153-284), checked 23-Dec-2026: the PDF (printed page = PDF index - 109; it begins with the last pages of
+    # vol. 5) on every 14th page, the archive.org leaves on every 14th leaf of 2175-2301, to 2313, and on
+    # every 7th leaf of 2320-2452. The PDF also has פ to p. 468:
     # check the leaves before the range is made longer.
-    {"vol": 6, "pdf": 48233, "leaves": (2168, 2319), "index_offset": 2058, "page_offset": 2167},
+    {"vol": 6, "pdf": 48233, "leaves": (2168, 2451), "index_offset": 2058, "page_offset": 2167},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
@@ -114,6 +115,10 @@ PARTS = {
     123: ("ס", 6, 2208), 124: ("ס", 6, 2220), 125: ("ס", 6, 2229), 126: ("ס", 6, 2241), 127: ("ס", 6, 2250),
     128: ("ס", 6, 2258), 129: ("ס", 6, 2264), 130: ("ס", 6, 2270), 131: ("ס", 6, 2277), 132: ("ס", 6, 2286),
     133: ("ס", 6, 2296), 134: ("ס", 6, 2306),
+    # ע = pp. 153-284 of vol. 6 (leaves 2320-2451), 340 entries in Sefaria's list
+    135: ("ע", 6, 2320), 136: ("ע", 6, 2326), 137: ("ע", 6, 2338), 138: ("ע", 6, 2350), 139: ("ע", 6, 2361),
+    140: ("ע", 6, 2367), 141: ("ע", 6, 2383), 142: ("ע", 6, 2391), 143: ("ע", 6, 2399), 144: ("ע", 6, 2406),
+    145: ("ע", 6, 2421), 146: ("ע", 6, 2433), 147: ("ע", 6, 2441),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.

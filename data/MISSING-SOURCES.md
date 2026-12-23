@@ -204,3 +204,11 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not found:** Yelamdenu passages (121, row 2; 122; 125, row 20; 126, row 14; 130, rows 6 and 20); "העבירו דרך סטיו" (122, row 15); the fish story (129, row 10); the saying in 128, row 12
   (*Magen Avot* 3:16 quotes it as a midrash).
 - **Foreign words not identified:** קוילא / קיולא (119), אנינו and מטסדו (124), ספונזולי (129), רונצי"ר (128).
+
+## Added from the letter ע, parts 135–147 (23-Dec-2026)
+
+- **Fetched for this letter:** Bartenura on the whole Mishnah (`corpora\sefaria\Mishnah commentary`).
+- **Not on the disk:** Rabbenu Ḥananel on Gittin, Sotah, Kiddushin, Yevamot, Ketubot, Bava Batra, Chullin 19b, Berakhot, and on Bava Kamma 72b in full; Rabbenu Gershom on Sotah, Gittin, Ketubot, Yevamot; Raavan
+  (136, row 26); Saadiah on Bava Batra 115b (141).
+- **Not found:** the Geonic responsum on עססיות (142, row 18); a Yelamdenu passage (144, leaf 2406).
+- **Foreign words not identified:** רומזי"ש (139, row 4), פורשטקי and סינצונ"י (140).

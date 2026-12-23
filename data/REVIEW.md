@@ -719,3 +719,28 @@ Leaves 2168–2319 (vol. 6, pp. 1–152), 447 entries in Sefaria's list. Sevente
 
 Each row with six or more words in common (29 rows) was compared with the scan of Epstein's edition: 16 new notes and 7 longer notes in 17 parts; six rows left out, because both texts only quote the same source, or because
 Epstein supplied the words from the *Arukh*. Changed later: part 34, note 6 (Kohut takes back his correction of מחלה at סתר, leaf 2316) and *mastorita*, now "reel" in parts 34 and 124.
+
+# Parts 135–147 (the letter ע), 23-Dec-2026
+
+Leaves 2320–2451 (vol. 6, pp. 153–284), 340 entries in Sefaria's list. Thirteen makers and thirteen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 135 | 2320–2325 | 13 | עב … עבוף | Hebrew 2 (יאמרו, אותין: the print, silently corrected before), sense 5 ("bars", not "a mill"), reference 1, notes 7 | 17 |
+| 136 | 2326–2338 | 29 | עבץ … עד | sense 7, reference 1, notes 3, form 5 | 28 |
+| 137 | 2339–2350 | 32 | עד … עזב | sense 6 ("barleycorns", not "hairs"), form 1, notes 2 | 16 |
+| 138 | 2351–2360 | 27 | עזגד … עין | headword 1 (עַיִּן, seen on the scan by the editor), sense 3, reference 1, form 2, notes 5 | 22 |
+| 139 | 2361–2366 | 15 | עין כל … עכר | headword 1, Hebrew 2 (בעכורין; והצי as printed), sense 4, reference 1 (Isa 59:5), notes 4 | 11 |
+| 140 | 2367–2382 | 35 | עכשיו … עמון | sense 6, reference 1, notes 3; second look: notes 3; the editor: Hebrew 1 (בקומוס, "gum", was read בקומום by both) | 29 |
+| 141 | 2383–2391 | 27 | עמוס … ענה | sense 3, reference 1, notes 2 | 18 |
+| 142 | 2392–2398 | 21 | ענו … עסק | Hebrew 2 (עניצי stands only in Kohut's gloss, now marked), sense 3, form 2, notes 3 | 17 |
+| 143 | 2399–2405 | 15 | עשר … עפש | headword 1 (עֶפְרֹן), Hebrew 1 (הדס), sense 1, notes 3; the editor: note 9 (Bartenura) | 17 |
+| 144 | 2406–2420 | 37 | עץ … ער | Hebrew 2 (המוריס, פיקס, both ס by the measure too), sense 7, reference 1, form 4, notes 7; second look: 18 rows read again at full size, no new error | 23 |
+| 145 | 2421–2432 | 26 | ער … ערדבלין | Hebrew 1 (בשבת, as printed), references 4, sense 5, form 11, notes 8 | 19 |
+| 146 | 2433–2440 | 25 | ערדילין … ערף | Hebrew 1, sense 2, notes 3 | 22 |
+| 147 | 2441–2451 | 34 and the closing line | ערפד … עתר | Hebrew 2 (הול, מעמא, as printed), sense 2, notes 10 | 32 |
+
+- **Sefaria's numbers without a row, on purpose:** 21 (inside row 6 of part 136), 64 (the end of row 14 of part 137), 204 (joined to 203), 286–288 (Kohut prints them inside 285, ערך), 308 (עורפילא), 340 (the closing line).
+- **Entry with a star that is Nathan's, taken in:** ערפה (Sefaria 307). **Without a star and not in Sefaria, taken in:** עלג / עלז / עלט (2373): by Kohut's note Nathan brought these roots without references.
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words looked at beside sure letters. לגרוס (2329), נמס (2339) and הדס (2404) have a worn corner and stay ס by the sense. ערדסקים (2433) ends in ם.
+- **The Geonic commentary on Tohorot** was compared on the scan in the reviews.
