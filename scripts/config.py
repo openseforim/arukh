@@ -102,6 +102,9 @@ PARTS = {
     93: ("מ", 5, 1863), 94: ("מ", 5, 1873), 95: ("מ", 5, 1884), 96: ("מ", 5, 1893), 97: ("מ", 5, 1900),
     98: ("מ", 5, 1909), 99: ("מ", 5, 1922), 100: ("מ", 5, 1936), 101: ("מ", 5, 1947), 102: ("מ", 5, 1962),
     103: ("מ", 5, 1978), 104: ("מ", 5, 1990), 105: ("מ", 5, 2003), 106: ("מ", 5, 2016), 107: ("מ", 5, 2031),
+    # נ = pp. 295-400 of vol. 5 (leaves 2046-2151), 326 entries in Sefaria's list
+    108: ("נ", 5, 2046), 109: ("נ", 5, 2055), 110: ("נ", 5, 2064), 111: ("נ", 5, 2079), 112: ("נ", 5, 2094),
+    113: ("נ", 5, 2103), 114: ("נ", 5, 2112), 115: ("נ", 5, 2123), 116: ("נ", 5, 2133), 117: ("נ", 5, 2139),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.

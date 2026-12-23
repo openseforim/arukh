@@ -186,3 +186,11 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Chullin, Bava Batra and Niddah; Rabbenu Gershom on Avodah Zarah, Niddah, Eruvin and Bava Metzia; Ibn Ghiyyat; Levita's *Meturgeman*.
 - **Not found:** passages that Nathan quotes from *Yelamdenu* (parts 92–95, 97–99, 106, 107); "Targum Yerushalmi" on Gen 42:12 (part 101; the Fragment Targum is to be looked at).
 - **Found:** the "masters of Scripture" on אפר (part 101, *Ma'aforet*) are Menaḥem ben Saruk, *Maḥberet*, root אפר (`corpora\sefaria\Reference`).
+
+## Added from the letter נ, parts 108–117 (23-Dec-2026)
+
+- **On the disk, not yet compared with Nathan's words:** the Geonic commentary on Tohorot (Epstein's edition). Rows: part 108: 25; 109: 14, 16; 110: 4; 111: 12, 32; 112: 5, 27; 113: 12, 24, 25, 26;
+  114: 2, 10, 20, 26; 115: 8, 16, 21, 25, 29, 33; 116: 1, 7, 16; 117: 7, 8, 15, 46.
+- **Not on the disk:** Rabbenu Ḥananel on Bava Batra 10b, Chullin 51b, Berakhot 8a, 12b, 28b, Ketubot 75a, Yevamot 118b and Gittin 19b; Rabbenu Gershom on Niddah and on Berakhot 8a;
+  Rav Sherira on Eruvin 29b; Levita's *Meturgeman*.
+- **Not found:** Yelamdenu passages (part 116, row 7; part 117, rows 2 and 25); "Targum Yerushalmi" on Deut 21:3 (part 108, row 5).

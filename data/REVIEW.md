@@ -652,3 +652,29 @@ Leaves 1807–2045 (vol. 5, pp. 64–294), 643 entries. Twenty makers and twenty
 - **Sefaria's numbers without a row, on purpose:** 12 (joined to 11, מבגאי), 165 (joined to 166, מטליות), 282 (joined to 281, ממחה), 406 (joined to 405, מעל), 463 (joined to 462, מק),
   561 (מורסינטון) and 630 (מתמהא), which are Kohut's own entries, and 643 (the closing line).
 - **Leaf 1962 has no page mark:** it opens with Kohut's note on the last entry of part 101, and part 102 begins on it.
+
+# Parts 108–117 (the letter נ), 23-Dec-2026
+
+Leaves 2046–2151 (vol. 5, pp. 295–400), 326 entries. Ten makers and ten full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 108 | 2046–2055 | 32 | נא … נברש | sense 3 (the fangs are the dog's), bounds of a quotation 1, form 7 | 10 |
+| 109 | 2056–2063 | 24 | נגאן … נדא | sense 5, form 7 | 7 |
+| 110 | 2064–2078 | 38 | נדבך … נחל | Hebrew 2 (משרק), sense 6, reference 1, note 1 | 15 |
+| 111 | 2079–2093 | 41 | נחיל … נכת | headword 1 (נֶכֶס), sense 6, reference 1, form 4, a wrong ⚠ note removed | 4 |
+| 112 | 2094–2102 | 32 | נכתם … נסח | sense 1, transliteration 1, glosses 2, notes 5 | 10 |
+| 113 | 2103–2111 | 31 | נסח … נער | sense 5, form 5, a wrong note removed | 13 |
+| 114 | 2112–2123 | 28 | נעתא … נץ | points 2 (headword נֶפֶשׁ), sense 2, form 2, transliteration 2 | 13 |
+| 115 | 2124–2132 | 36 | נץ … נקמז | sense 3, clearness 3, reference 1, form 3 | 12 |
+| 116 | 2133–2138 | 16 | נקן … נר | sense and transliteration 3, reference 1, notes 2 | 12 |
+| 117 | 2139–2151 | 50 | ניר … נתש | Hebrew 2 (headword נָתַש, ורומיי), sense 4, form 4, the rhyme made literal | 20 |
+
+- **Sefaria's numbers without a row, on purpose:** 261 (נוקניקא: Kohut's own entry נקאניקא has another text) and 326 (the closing line).
+- **Entries without a star that are Kohut's own, left out:** נגח, ניגמי (2059), נטיל, ניר (2085, 2090), נימוס (2098), ניעות (2108), נרש (2141).
+- **An entry with a star that is Nathan's, taken in:** the first נח (2078, Sefaria 89) and נשר (2146, Sefaria 306).
+- **Kohut's low-high quotation marks** inside Nathan's text are not kept; the last ten (parts 94 and 100) were taken out on the same day.
+- **The print kept against the sense, with a note:** nine cubits for ten (part 113, row 12), פי' for י' "ten dots" (part 115, row 23).
+- **Agreements with a commentary that Nathan does not name:** Rabbenu Gershom on Keritot 6a (111, row 20), Bekhorot 22b (115, row 24) and Bava Batra 89a (114); Rabbenu Ḥananel on
+  Beitzah 16a and Ta'anit 3b (114), on Shabbat 97b (113, row 4), and in Or Zarua I 92 (113, row 15).
+- **A named source:** Rabbi Moses the Preacher of Narbonne (part 109, row 4).

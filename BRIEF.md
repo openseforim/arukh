@@ -54,6 +54,8 @@ An entry with no star that Sefaria lacks, with a German gloss and bare reference
 3. `data\en\part-NN.notes.json`: `{"1": {"he": "…", "note": "…"}}` for each `⚠1`, `⚠2` … of the English (only real doubts).
 4. `data\sefaria\part-NN.json`: `{"section": "Letter …", "rows": {"1": 2, …}}`, block number → number of the entry in Sefaria's list (entry 1 is the
    letter's title). Match the headword and the first words.
+   An entry whose text stands INSIDE a longer Sefaria entry (another number, or a number of the part before) goes in a second list:
+   `"inside": {"1": 300}`. Search the letter in Sefaria before you leave an entry without a number.
 5. `data\work\refs-NN.tsv`: every reference, one a line: 4 to 8 words of the passage, TAB, the place, TAB, scope or nothing. Check all in one
    call: `py -3.13 -I ..\tools\corpus_find.py --batch data\work\refs-NN.tsv --not "Sefer HeArukh"`. "At the cited place" is enough; read the
    others, and every "near" or "fuzzy" one, in place. The same tool answers single questions (`"words" --in Bavli`, `--work`, `--expect`).
@@ -67,7 +69,7 @@ Close, literal, academic, in clear modern sentences; the order of the Hebrew whe
 - **Short Aramaic phrases: read the passage in its context on disk first.** Most errors of sense were made here.
 - References with the full name and Sefaria's numbers: `[Nedarim 8a]`, `[Mishnah Shabbat 6:1]`, `[Yerushalmi Berakhot 2:3]`, `[Genesis Rabbah 12:3]`,
   `[Tosefta Shabbat 4:2]`, `[Num 25:12]`. Every quoted verse has one. Pesikta by Buber's leaves: `..\corpora\pesikta-buber\buber_page_map.csv`.
-- A Midrash passage stands in double quotation marks, its verses in single ones; Nathan's own words stay outside.
+- A Midrash passage stands in double quotation marks, its verses in single ones; Nathan's own words stay outside. Kohut's own marks „…" are not kept in the Hebrew.
 - Arabic, not "the language of Ishmael"; Muslims or Arabs; the Christians for a medieval אדום; Hebrew for לשון הקודש. A Jewish date gets its
   common-era year in brackets. After a quotation in marks, nothing for עכ"ל.
 
