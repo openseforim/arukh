@@ -9,3 +9,7 @@ docs/work.json
 
 # blog drafts and their screenshots
 blog/
+
+# work files of the sentence alignment (scripts/seg_align.py writes them again)
+data/seg/*.dump.txt
+data/seg/*.refjobs.txt
