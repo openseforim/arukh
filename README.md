@@ -19,7 +19,8 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | י | 62–64 | vol. 4, pp. 103–176 | Translated and reviewed (22-Dec-2026): 119 entries and the closing rhyme |
 | כ | 65–81 | vol. 4, to its end | Translated and reviewed (22-Dec-2026): 426 entries and the closing rhyme. This completes volume 4 (ט–כ) |
 | ל | 82–87 | vol. 5, pp. 1–63 | Translated and reviewed (23-Dec-2026): 199 entries and the closing rhyme |
-| מ–ת | | vols. 5–8 | In work: מ (parts 88–107) |
+| מ | 88–107 | vol. 5, pp. 64–294 | Translated and reviewed (23-Dec-2026): 643 entries and the closing rhyme |
+| נ–ת | | vols. 5–8 | Not started |
 | א–ג | | vols. 1–2 | Not started |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader

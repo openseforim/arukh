@@ -621,3 +621,34 @@ Leaves 1744–1806 (vol. 5, pp. 1–63), 199 entries and the closing rhyme. Six 
 - **Samekh and final mem** have one shape in part of this scan: לבדקס is decided by Kohut's note 7 on leaf 1750, לכיס by a close crop.
 - **Runs of words shared with a commentary** (`overlap.py`, seven words or more): Rabbenu Ḥananel in לא, לבלר, לד, ליכא, למד, לק; Rabbenu Gershom in לא, לשון; Rav Nissim in לא.
 - **Open:** the readings of the Bavli manuscripts are not yet looked up; the Geonic commentary on Tohorot is not yet compared; the unsolved notes of part 84 are 4, 6, 11, 13, 18.
+
+# Parts 88–107 (the letter מ), 23-Dec-2026
+
+Leaves 1807–2045 (vol. 5, pp. 64–294), 643 entries. Twenty makers and twenty full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 88 | 1807–1826 | 30 | מא … מגל | sense 2, references 2, form | 16 |
+| 89 | 1827–1833 | 22 | מגל … מגרף | reference 1 (Eccl 1:3), sense, form | 20 |
+| 90 | 1834–1841 | 20 | מגוש … מדף | Hebrew 1 (שות), sense 1 ("swim"), references 2, form | 12 |
+| 91 | 1842–1851 | 30 | מדר … מזחל | Hebrew 1 (מוריים, a misprint kept), references, sense 1 | 15 |
+| 92 | 1852–1862 | 36 | מזלג … מחס | headword 1 (מֵחַם), Hebrew 1 (דמפשי), sense 1 | 19 |
+| 93 | 1863–1872 | 25 | מחספס … מטול | sense 5 (Keritot: Rabbi Akiva is the one who asks) | 17 |
+| 94 | 1873–1883 | 31 | מטליא … מך | Hebrew 1, sense (peki'a, matreka), form, notes | 8 |
+| 95 | 1884–1893 | 32 | מכבד … מל | Hebrew 1 (שיער), reference 1, sense 2, form | 9 |
+| 96 | 1894–1900 | 14 | מל … מלבן | form, sense 1, notes 2 | 16 |
+| 97 | 1901–1909 | 30 | מלג … מלפפון | Hebrew 1, points of a headword 1 (מֶלִימַלָה), form | 23 |
+| 98 | 1910–1921 | 32 | מלק … מן | Hebrew 3 (אח"ך), headword 1 (מֻמְחֶה), reference 1, form | 7 |
+| 99 | 1922–1935 | 41 | מן … מסו | Hebrew 4 (חיא, ופרים), form | 22 |
+| 100 | 1936–1947 | 37 | מסוי … מסרדי | form only; all 106 references at the cited place | 18 |
+| 101 | 1948–1961 | 45 | מסרק … מפלם | Hebrew 1, sense 1, term 1, form; the editor: the "masters of Scripture" are Menaḥem ben Saruk | 10 |
+| 102 | 1963–1977 | 48 | מפלצת … מקלס | sense 4 (מצוי = making its sound), form | 21 |
+| 103 | 1978–1989 | 38 | מקום … מרביות | form, sense 4; the editor: וכעסים as in the print | 9 |
+| 104 | 1990–2002 | 35 | מרבניית … מרך | Hebrew 2 (כשיעטיף, כבמרזופין), sense, form | 7 |
+| 105 | 2003–2015 | 37 | מרכוותא … מש | Hebrew 6 (samekh for final mem: מרקוליס, קוליס, מרקוריס, וכפיס, עסיס), sense 3, form 5, notes 5 | 12 |
+| 106 | 2016–2031 | 28 | משא … משניתא | sense 5, references 1, form 4, notes 7 (note 9 was wrong); also part 19 row 22: לשחתא is hemorrhoids (entry שחתא) | 15 |
+| 107 | 2032–2045 | 34 | משעכן … מתרין | Hebrew 2 (מוכח, a misprint kept; פ' for ס'), sense 7, notes 3 | 15 |
+
+- **Sefaria's numbers without a row, on purpose:** 12 (joined to 11, מבגאי), 165 (joined to 166, מטליות), 282 (joined to 281, ממחה), 406 (joined to 405, מעל), 463 (joined to 462, מק),
+  561 (מורסינטון) and 630 (מתמהא), which are Kohut's own entries, and 643 (the closing line).
+- **Leaf 1962 has no page mark:** it opens with Kohut's note on the last entry of part 101, and part 102 begins on it.

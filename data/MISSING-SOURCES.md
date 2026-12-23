@@ -178,3 +178,11 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Second search of all "not found" passages (22-Dec-2026):** 25 notes against 239 midrash, Targum, Yerushalmi and Tosefta texts, by runs of four words: no new source.
 - **Batch 4 (the same day):** דוולא (part 30): בענן is בעינן, "we require" (so *Hafla'ah*, Dalet 14; the explanation is Rabbenu Ḥananel's in Tosafot on Bava Batra 12a);
   פולח (part 38) is a soldier or guard (Nathan's entries פגן and פלח); ענבי דכדום at Nazir 38b (part 67) is quoted also in Tosafot on Chullin 58b.
+
+## Added from the letter מ, parts 88–107 (23-Dec-2026)
+
+- **On the disk, not yet compared with Nathan's words:** the Geonic commentary on Tohorot (Epstein's edition; `openseforim-scans\scans\arukh\pdf\Hebrewbooks_org_69850.pdf`).
+  It matters for the entries of Kelim, Oholot, Parah and Uktzin in ל and מ, whose notes call it missing (for example part 105, rows 4, 5, 20, 21, 24, 30; part 106, rows 14, 28).
+- **Not on the disk:** Rabbenu Ḥananel on Chullin, Bava Batra and Niddah; Rabbenu Gershom on Avodah Zarah, Niddah, Eruvin and Bava Metzia; Ibn Ghiyyat; Levita's *Meturgeman*.
+- **Not found:** passages that Nathan quotes from *Yelamdenu* (parts 92–95, 97–99, 106, 107); "Targum Yerushalmi" on Gen 42:12 (part 101; the Fragment Targum is to be looked at).
+- **Found:** the "masters of Scripture" on אפר (part 101, *Ma'aforet*) are Menaḥem ben Saruk, *Maḥberet*, root אפר (`corpora\sefaria\Reference`).
