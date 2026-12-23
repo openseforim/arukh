@@ -24,6 +24,8 @@ A leaf = the leaf number of the archive.org set, used in the marks `{page:lNNNN}
 3. **Type Nathan's words from the strip.** Drafts to save typing: `data\work\ocr\l<leaf>.page.txt` if it is there, else
    `data\work\hb_text\l<leaf>.txt` (the PDF's text layer, 6 or 7 words in 10 right), and Sefaria's text,
    `..\corpora\sefaria\Reference\Sefer HeArukh.json`. They help you find and type; the print decides every word, also a misprint.
+- **Never correct a printed letter silently.** A letter that is only worn and can be the right one is the right one; where the print clearly has another letter, keep it and write a short note.
+- **Mishnah Tohorot (Kelim to Uktzin):** Nathan often copies the Geonic commentary. Run `py -3.13 -I scripts/geonic.py part NN` once when the English is complete, and `ref "Kelim 11:3"` for a single place. Where it settles a word, names a foreign word or is clearly his source, say so in a note: a few words at most, "(Geonic commentary on Tohorot, ed. Epstein, p. NN)". Its text layer has errors: look at the page of the scan before you quote it. Its footnotes quote the *Arukh* themselves and prove nothing.
 4. **Every headword and its points on a close crop** (`py -3.13 -I scripts\crop.py <leaf> <left> <top> <right> <bottom> pNN_name`, percent of the
    page). The points of headwords are the most frequent fault. A headword without points stays without.
 5. Letters that look alike here: ג/נ, ב/כ, ד/ר, ה/ח, ט/מ, ס/ם. Decide by the Talmud text, and by Kohut's note.
