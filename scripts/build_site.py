@@ -74,6 +74,12 @@ def balanced_musaf(text, start='(א"ב'):
     return "".join(out)
 
 
+def head_plain(text):
+    """A headword as plain text (labels, titles): without the words that Kohut deletes, with those that he adds."""
+    text = re.sub(r"『צ\"ל ", "『", re.sub(r"「[^」]*」", "", text))
+    return " ".join(re.sub("[「」『』]", "", text).split())
+
+
 def fmt_he(text):
     out = e(text, quote=False)
     out = re.sub(r"&lt;&lt;(.+?)&gt;&gt;", r'<b class="hw">\1</b>', out)
@@ -134,7 +140,7 @@ def entry_slug(en_block, used):
 
 
 def bare(text):
-    return re.sub(r"[\u0591-\u05C7]", "", text)
+    return re.sub(r"[\u0591-\u05C7]", "", head_plain(text) or text)
 
 
 INFO = {}   # part -> title, subtitle, leaves ... (part_info)
@@ -206,7 +212,7 @@ def part_page(num):
         cur = starts[-1] if starts else cur
         nums = [page_label(s) for s in pg] if pg else []
         hw = re.search(r"<<(.+?)>>", h)
-        lab = (f"entry {hw.group(1)}" if hw else f"row {i}") + (
+        lab = (f"entry {head_plain(hw.group(1))}" if hw else f"row {i}") + (
             (f", p. {nums[0]}" if len(nums) == 1 else f", pp. {nums[0]}–{nums[-1]}") if nums else "")
         cls = "row head" if head else "row"
         sg = None if head else segs.get(f"u{i}")
@@ -227,7 +233,7 @@ def part_page(num):
         anchor = ""
         if slug:
             anchor = f'<a class="anc" id="{slug}" aria-hidden="true"></a>'
-            ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
+            ENTRIES.append((num, slug, bare(hw.group(1)) if hw else "", translit))
         if not head:
             talmud_index.add(en_html, f"part-{num:02d}.html#{slug or f'u{i}'}", bare(hw.group(1)) if hw else f"row {i}", translit)
         if i == first_entry and not TOK.match(raw.lstrip("☞ ")):
@@ -250,8 +256,8 @@ def part_page(num):
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     if any("{page:" in r for r in rows):      # a mark that the pattern did not read would show as text
         sys.exit(f"part {num}: a page mark was left in the text (see TOK)")
-    warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-                          f' — {cite.link(oslib.italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
+    warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{fmt_he(v["he"])}</span>'
+                          f' — {cite.link(oslib.italics(e(v["note"], quote=False).replace("‹", "(").replace("›", ")")))}</li>' for k, v in warn.items())
     pages = [page_label(f"l{x}") for x in leaves]
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All letters</a> · {e(title)}</span></nav>
