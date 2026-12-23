@@ -587,3 +587,23 @@ readings with the scan (leaves 1124, 1228, 1665, 1677: the Hebrew is right in al
 - **With other wording:** 13.6, Keritot 6:5: "it is never eaten" stays, as printed, and the note says that the argument needs "it is always eaten";
   04.22 (כאילו = "as if", with a note); 19.14 (the ending of the masculine form); 72.18; 74.20 (a shorter note).
 - **Left as it was:** the end of Rav Sherira's responsum (68.12) and ופרין (81.4), which the reviewer could not decide either.
+
+# Parts 82–87 (the letter ל), 23-Dec-2026
+
+Leaves 1744–1806 (vol. 5, pp. 1–63), 199 entries and the closing rhyme. Six makers and six full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 82 | 1744–1751 | 14 | לא … לבדקס | sense 1 (Kiddushin 72a: they flooded a fish pit), reference 1, form 1, notes 3 | 13 |
+| 83 | 1752–1762 | 37 | לבך … לה | points of a headword 1 (לֶבֶס), sense, form, notes | 14 |
+| 84 | 1763–1776 | 45 | להב … לחמניות | Hebrew 1 (בדקא), sense 3, reference 1, form 3, notes 5 | 21 |
+| 85 | 1777–1785 | 36 | לחנת … למד | headword 1 (לֶכִיס, with samekh), sense and references 2, form 1, notes 5 | 19 |
+| 86 | 1786–1797 | 39 | למד … לפת | English only: sense, form | 4 |
+| 87 | 1798–1806 | 28 | לפתא … לתת, the rhyme | points of a headword 1, sense 2, form 1, notes 2 | 13 |
+
+- **Sefaria's numbers without a row, on purpose:** 8 (a Pesikta passage inside the entry לב), 47 and 48 (three entries לד are one, לֻד, in Kohut), 183 (joined to 182, לקט),
+  202 (the closing line).
+- **Entries without a star that are Kohut's own, left out:** לימון and ליפוד (1782): not in Sefaria, with Kohut's Greek and German glosses.
+- **Samekh and final mem** have one shape in part of this scan: לבדקס is decided by Kohut's note 7 on leaf 1750, לכיס by a close crop.
+- **Runs of words shared with a commentary** (`overlap.py`, seven words or more): Rabbenu Ḥananel in לא, לבלר, לד, ליכא, למד, לק; Rabbenu Gershom in לא, לשון; Rav Nissim in לא.
+- **Open:** the readings of the Bavli manuscripts are not yet looked up; the Geonic commentary on Tohorot is not yet compared; the unsolved notes of part 84 are 4, 6, 11, 13, 18.

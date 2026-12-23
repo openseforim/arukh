@@ -131,7 +131,7 @@ def part_info(num):
     entries = [b for b in he if not b.startswith("#")]
     # the first entry starts lower on its page: the page has no mark in this part
     leaves = marks if TOK.match(entries[0].lstrip("☞ ")) else [first_leaf] + marks
-    if leaves != list(range(first_leaf, leaves[-1] + 1)):
+    if leaves != C.leaf_run(first_leaf, leaves[-1]):
         sys.exit(f"part {num}: page marks {marks}; expected the leaves from {first_leaf} on, in order")
     heads = [bare(m.group(1)) for b in entries for m in [re.search(r"<<(.+?)>>", b)] if m]
     sibs = sorted(k for k, v in PARTS.items() if v[0] == letter)

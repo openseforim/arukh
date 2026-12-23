@@ -1,7 +1,7 @@
 """The page images of the Scan panel: docs/scans/l<leaf>.png, from the 600-dpi pages (scripts/prep_part.py).
 
   py -3.13 -I scripts/make_scans.py               every leaf that has a page mark in data/he and no image yet
-  py -3.13 -I scripts/make_scans.py 934 1003      only these leaves (made again)
+  py -3.13 -I scripts/make_scans.py 934 1003      the leaves from 934 to 1003 (made again)
 
 The scans of HebrewBooks are pure black and white. Each page is cut to its text and saved as a 1-bit PNG, 1,800 px wide: about
 115 KB, sharper than the 900 px image of archive.org (320 KB) that the panel used before, with no yellow ground and no

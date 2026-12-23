@@ -6,6 +6,9 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import config as C  # noqa: E402
+
 n = int(sys.argv[1])
 bad = []
 
@@ -60,7 +63,7 @@ if sef:
         bad.append("two rows point at the same Sefaria entry")
 marks = [int(x) for x in re.findall(r"\{page:l(\d+)\}", he_raw)]
 print("page marks:", marks)
-if not marks or marks != list(range(marks[0], marks[-1] + 1)):
+if not marks or marks != C.leaf_run(marks[0], marks[-1]):
     bad.append("page marks not in order or a leaf missing")
 warns = sorted({int(x) for x in re.findall(r"⚠(\d+)", en_raw)})
 notes = json.loads((ROOT / "data" / "en" / f"part-{n:02d}.notes.json").read_text(encoding="utf-8"))

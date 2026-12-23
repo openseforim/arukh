@@ -1,4 +1,5 @@
 """Settings of the Arukh reader, used by build_site.py, prep_part.py and the checks."""
+from pathlib import Path
 
 SHORT = "Nathan of Rome, Arukh"
 TITLE_HE = "ספר הערוך"
@@ -32,7 +33,20 @@ VOLUMES = [
     # set has a new binding before כ (leaves 1539-1545 are blank or covers): from there the leaf is 8 higher.
     {"vol": 4, "pdf": 48231, "leaves": (1362, 1537), "index_offset": 1360, "page_offset": 1361},
     {"vol": 4, "pdf": 48231, "leaves": (1546, 1737), "index_offset": 1368, "page_offset": 1369},
+    # vol. 5 = ל (pp. 1-), מ, נ (to p. 400), checked 23-Dec-2026: the PDF (printed page = PDF index - 4) on every 14th page, the
+    # archive.org leaves on every 15th leaf of 1746-2140 and on all of 1808-1828. The archive.org set has a second title and
+    # the dedication after p. 72 (leaves 1816-1823): from p. 73 the leaf is 8 higher.
+    {"vol": 5, "pdf": 48232, "leaves": (1744, 1815), "index_offset": 1739, "page_offset": 1743},
+    {"vol": 5, "pdf": 48232, "leaves": (1824, 2151), "index_offset": 1747, "page_offset": 1751},
 ]
+
+# Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
+NO_PAGE = {*range(1539, 1546), *range(1816, 1824)}
+
+
+def leaf_run(first, last):
+    """The leaves of the text from first to last, without NO_PAGE."""
+    return [n for n in range(first, last + 1) if n not in NO_PAGE]
 
 
 def volume_of(leaf):
@@ -80,6 +94,14 @@ PARTS = {
     70: ("כ", 4, 1592), 71: ("כ", 4, 1600), 72: ("כ", 4, 1612), 73: ("כ", 4, 1623), 74: ("כ", 4, 1635),
     75: ("כ", 4, 1647), 76: ("כ", 4, 1660), 77: ("כ", 4, 1672), 78: ("כ", 4, 1677), 79: ("כ", 4, 1694),
     80: ("כ", 4, 1709), 81: ("כ", 4, 1721),
+    # ל = pp. 1-63 of vol. 5 (leaves 1744-1806), 202 entries in Sefaria's list
+    82: ("ל", 5, 1744), 83: ("ל", 5, 1752), 84: ("ל", 5, 1763), 85: ("ל", 5, 1777), 86: ("ל", 5, 1786),
+    87: ("ל", 5, 1797),
+    # מ = pp. 64-294 of vol. 5 (leaves 1807-2045), 643 entries in Sefaria's list
+    88: ("מ", 5, 1807), 89: ("מ", 5, 1826), 90: ("מ", 5, 1833), 91: ("מ", 5, 1842), 92: ("מ", 5, 1852),
+    93: ("מ", 5, 1863), 94: ("מ", 5, 1873), 95: ("מ", 5, 1884), 96: ("מ", 5, 1893), 97: ("מ", 5, 1900),
+    98: ("מ", 5, 1909), 99: ("מ", 5, 1922), 100: ("מ", 5, 1936), 101: ("מ", 5, 1947), 102: ("מ", 5, 1962),
+    103: ("מ", 5, 1978), 104: ("מ", 5, 1990), 105: ("מ", 5, 2003), 106: ("מ", 5, 2016), 107: ("מ", 5, 2031),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
@@ -88,9 +110,12 @@ SEFARIA_URL = "https://www.sefaria.org/Sefer_HeArukh%2C_{sec}.{n}"
 
 
 def letters_done():
-    """The letters that have a part, in the order of the alphabet."""
+    """The letters of which every part has its English file, and those in PARTIAL, in the order of the alphabet. So the parts
+    of a letter in work can stand in PARTS before they are made."""
+    en = Path(__file__).resolve().parents[1] / "data" / "en"
     have = {v[0] for v in PARTS.values()}
-    return [h for h, _, _ in LETTERS if h in have]
+    open_ = {v[0] for k, v in PARTS.items() if not (en / f"part-{k:02d}.en.txt").exists()}
+    return [h for h, _, _ in LETTERS if h in have and (h not in open_ or h in PARTIAL)]
 
 
 def letter_runs(letters):
