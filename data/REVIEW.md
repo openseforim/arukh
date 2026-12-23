@@ -744,3 +744,39 @@ Leaves 2320–2451 (vol. 6, pp. 153–284), 340 entries in Sefaria's list. Thirt
 - **Entry with a star that is Nathan's, taken in:** ערפה (Sefaria 307). **Without a star and not in Sefaria, taken in:** עלג / עלז / עלט (2373): by Kohut's note Nathan brought these roots without references.
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words looked at beside sure letters. לגרוס (2329), נמס (2339) and הדס (2404) have a worn corner and stay ס by the sense. ערדסקים (2433) ends in ם.
 - **The Geonic commentary on Tohorot** was compared on the scan in the reviews.
+
+# Parts 148–169 (the letter פ), 24-Dec-2026
+
+Leaves 2452–2637 (vol. 6, pp. 285–468; the archive.org set has a blank page and a second title at leaves 2568–2569), 680 entries in Sefaria's list. Twenty-two makers and twenty-two full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 148 | 2452–2456 | 14 and the heading | פאה … פג | Hebrew 1 (אסטים, as printed), reference 1 (סנהד'), sense 1, form 1, note 1 | 13 |
+| 149 | 2457–2463 | 23 | פגי … פדאמי | Hebrew 1 (במצותו), sense 3, form 1, notes 2 | 23 |
+| 150 | 2464–2475 | 35 | פדגוג … פחם | sense 8, references 2, form 5, transliteration 1, notes 7 (the proems of Lamentations Rabbah are on disk) | 27 |
+| 151 | 2476–2484 | 26 | פחם … פטר | Hebrew 1 (לגרגתנו), printed reference 1, sense 3, references 2, form 1, notes 5 | 34 |
+| 152 | 2485–2495 | 26 | פטר … פירשע | sense 2 (קטנים is urine, not "small vessels"), gloss 2, form 1, notes 8; the editor: Hebrew 1 (יחפור, a worn ח) | 27 |
+| 153 | 2496–2501 | 18 | פי תקרה … פלא | Hebrew 1 (יחלוק, a worn ח), sense 2, reference 1, notes 7 | 24 |
+| 154 | 2502–2510 | 29 | פלא … פלטר | sense 5, reference 1 (Lev 25:14), form 1, notes 3 | 15 |
+| 155 | 2511–2520 | 34 | פלטר … פלס | Hebrew 5 (פליום, three times as printed; לעו"ה, twice), form 2, cross-reference 1, sense 1, notes 4 | 28 |
+| 156 | 2521–2529 | 31 | פלס … פן | reference 1, notes 6; second look: the remaining references read, no change | 34 |
+| 157 | 2530–2542 | 45 | פן … פס | sense 5, references 3, form 3, notes 7 | 24 |
+| 158 | 2543–2552 | 36 | פס … פסק | Hebrew 1 (שטר פסטים, as printed), sense 3, references 6, form 5, notes 11 | 32 |
+| 159 | 2553–2559 | 28 | פסקטר … פצח | Hebrew 1 (וצר בו), sense 3, form 4, reference 1, notes 2 | 23 |
+| 160 | 2560–2564 | 16 | פצח … פקד | sense 4, notes 5 | 27 |
+| 161 | 2565–2575 | 35 | פקדון … פר | headword 1, Hebrew 1, sense 5, form 4, notes 6 | 35 |
+| 162 | 2576–2581 | 25 | פר … פרד | sense 2, form 3, note 1 | 15 |
+| 163 | 2582–2586 | 30 | פרד … פרזג | headword 1 (פְּרֶזְבִּין), printed references 3, sense 3, form 2, notes 2 | 28 |
+| 164 | 2587–2596 | 49 | פרזדאות … פרכין | headword points 3 (among them פְּרֶזְדָּאוֹת), English 9 (Tosefta Shabbat 11:6), notes 7 | 30 |
+| 165 | 2597–2603 | 32 | פרכין … פרס | sense 3, form 1, notes 5 | 32 |
+| 166 | 2604–2613 | 48 | פרס … פרצד | sense 2, references 2 (two sources identified: Eccl 12:1, Leviticus Rabbah 24:7), form 2, notes 7 | 36 |
+| 167 | 2614–2618 | 26 | פרצד … פרקופי | Hebrew 1 (שהקריס, ס by the measure too), sense 2, omission 1, notes 3 | 37 |
+| 168 | 2619–2630 | 42 | פרר … פשש | Hebrew 1 (תירוס), printed reference 1, English 10, notes 7 | 26 |
+| 169 | 2631–2637 | 35 and the closing line | פשוש … פתשגן | sense 6, form 3, notes 3 | 24 |
+
+- **Sefaria's numbers without a row, on purpose:** 43 (Mussafia's addition inside row 5 of part 150), 313 (the end of the last row of part 158), 321 (joined to 320), 356 (inside row 13 of part 160), 443 (inside row 24 of part 163), 519 (joined to 518), 679 (פתשגר), 680 (the closing line).
+- **Entries with a star taken in, because Sefaria's Nathan has them:** פסקוליה (316), פרוזבול (446).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words looked at beside sure letters. Printed with a final mem against the sense, and kept: אסטים (2453), פליום (2512), פסטים (2545).
+- **Look-alike letters:** all leads looked at. The print really has הוטרא for חוטרא (2534) and והעוזררין (2619; Kohut's footnote gives והעוזרדין as another reading).
+- **The Geonic commentary on Tohorot** was compared on the scan in the reviews; it is Nathan's silent source in several entries (parts 157, 161, 165).
+- **Found on the way:** part 29, *Dubsak*: רבי at Shabbat 21a is the verb "it grows", not the name of a Sage (corrected).

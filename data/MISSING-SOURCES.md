@@ -212,3 +212,10 @@ states no terms for copying, so we read and cite single verses and do not copy t
   (136, row 26); Saadiah on Bava Batra 115b (141).
 - **Not found:** the Geonic responsum on עססיות (142, row 18); a Yelamdenu passage (144, leaf 2406).
 - **Foreign words not identified:** רומזי"ש (139, row 4), פורשטקי and סינצונ"י (140).
+
+## Added from the letter פ, parts 148–169 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Gittin (28a, 89b), Kiddushin, Ketubot, Yevamot, Berakhot (25a and others), Niddah (21b), Sotah, Bava Batra (144b), and on Bava Kamma 113b; Rabbenu Gershom on Sukkah;
+  the Geonic responsum on Yevamot 115b (157); Rav Amram on Bava Metzia 117b (158, row 6).
+- **Not found:** Yelamdenu passages (151, row 8; 152, row 13; 158, rows 7 and 9; 159, row 22; 167, row 26); the "new version" of Genesis Rabbah on Gen 49 (167, row 26).
+- **Words not explained:** פלחיה (154, row 16), פרושת פירא (163, note 3), פרסטקולין (166, row 18).

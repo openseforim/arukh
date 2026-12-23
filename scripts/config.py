@@ -38,15 +38,19 @@ VOLUMES = [
     # the dedication after p. 72 (leaves 1816-1823): from p. 73 the leaf is 8 higher.
     {"vol": 5, "pdf": 48232, "leaves": (1744, 1815), "index_offset": 1739, "page_offset": 1743},
     {"vol": 5, "pdf": 48232, "leaves": (1824, 2151), "index_offset": 1747, "page_offset": 1751},
-    # vol. 6 = ס (pp. 1-152) and ע (pp. 153-284), checked 23-Dec-2026: the PDF (printed page = PDF index - 109; it begins with the last pages of
+    # vol. 6 = ס (pp. 1-152), ע (pp. 153-284) and פ (pp. 285-468), checked 23-Dec-2026: the PDF (printed page = PDF index - 109; it begins with the last pages of
     # vol. 5) on every 14th page, the archive.org leaves on every 14th leaf of 2175-2301, to 2313, and on
-    # every 7th leaf of 2320-2452. The PDF also has פ to p. 468:
-    # check the leaves before the range is made longer.
-    {"vol": 6, "pdf": 48233, "leaves": (2168, 2451), "index_offset": 2058, "page_offset": 2167},
+    # every 7th leaf of 2320-2452. The PDF 48234 is a second scan of vol. 6 (printed page = PDF index - 4).
+    # The archive.org set has a blank page and a second title after p. 400 (leaves 2568-2569): from p. 401 the leaf is 2 higher.
+    {"vol": 6, "pdf": 48233, "leaves": (2168, 2567), "index_offset": 2058, "page_offset": 2167},
+    {"vol": 6, "pdf": 48233, "leaves": (2570, 2637), "index_offset": 2060, "page_offset": 2169},
+    # vol. 7 = צ (pp. 1-52), ק (pp. 53-230), ר (from p. 231, leaf 2872), checked 24-Dec-2026: the PDF (printed page = PDF index - 4) on every 12th page,
+    # the archive.org leaves on 2642-2648 and on every 5th to 8th leaf to 2873. Check the leaves before the range is made longer.
+    {"vol": 7, "pdf": 48235, "leaves": (2642, 2871), "index_offset": 2637, "page_offset": 2641},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
-NO_PAGE = {*range(1539, 1546), *range(1816, 1824), *range(2152, 2168)}
+NO_PAGE = {*range(1539, 1546), *range(1816, 1824), *range(2152, 2168), 2568, 2569, *range(2638, 2642)}
 
 
 def leaf_run(first, last):
@@ -119,6 +123,19 @@ PARTS = {
     135: ("ע", 6, 2320), 136: ("ע", 6, 2326), 137: ("ע", 6, 2338), 138: ("ע", 6, 2350), 139: ("ע", 6, 2361),
     140: ("ע", 6, 2367), 141: ("ע", 6, 2383), 142: ("ע", 6, 2391), 143: ("ע", 6, 2399), 144: ("ע", 6, 2406),
     145: ("ע", 6, 2421), 146: ("ע", 6, 2433), 147: ("ע", 6, 2441),
+    # פ = pp. 285-468 of vol. 6 (leaves 2452-2637), 680 entries in Sefaria's list
+    148: ("פ", 6, 2452), 149: ("פ", 6, 2457), 150: ("פ", 6, 2464), 151: ("פ", 6, 2476), 152: ("פ", 6, 2485),
+    153: ("פ", 6, 2495), 154: ("פ", 6, 2502), 155: ("פ", 6, 2511), 156: ("פ", 6, 2521), 157: ("פ", 6, 2530),
+    158: ("פ", 6, 2543), 159: ("פ", 6, 2553), 160: ("פ", 6, 2560), 161: ("פ", 6, 2565), 162: ("פ", 6, 2575),
+    163: ("פ", 6, 2581), 164: ("פ", 6, 2587), 165: ("פ", 6, 2596), 166: ("פ", 6, 2603), 167: ("פ", 6, 2613),
+    168: ("פ", 6, 2619), 169: ("פ", 6, 2630),
+    # צ = pp. 1-52 of vol. 7 (leaves 2642-2693), 210 entries in Sefaria's list
+    170: ("צ", 7, 2642), 171: ("צ", 7, 2651), 172: ("צ", 7, 2660), 173: ("צ", 7, 2668), 174: ("צ", 7, 2678), 175: ("צ", 7, 2684),
+    # ק = pp. 53-230 of vol. 7 (leaves 2694-2871), 646 entries in Sefaria's list
+    176: ("ק", 7, 2694), 177: ("ק", 7, 2700), 178: ("ק", 7, 2706), 179: ("ק", 7, 2714), 180: ("ק", 7, 2722), 181: ("ק", 7, 2731),
+    182: ("ק", 7, 2737), 183: ("ק", 7, 2744), 184: ("ק", 7, 2751), 185: ("ק", 7, 2758), 186: ("ק", 7, 2770), 187: ("ק", 7, 2781),
+    188: ("ק", 7, 2794), 189: ("ק", 7, 2803), 190: ("ק", 7, 2813), 191: ("ק", 7, 2823), 192: ("ק", 7, 2836), 193: ("ק", 7, 2846),
+    194: ("ק", 7, 2859),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
