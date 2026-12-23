@@ -212,8 +212,7 @@ the alphabet, and <span lang="he" dir="rtl">א–ג</span> come last.</li>
 <ul>
 <li>No translation of the <i>Arukh</i> into any language was found. The site also has S. J. L. Rapoport's
 biography of Nathan, <a href="/rapoport-toladot/"><i>Toladot</i></a>, in English.</li>
-<li>Kohut's edition is still the scholarly standard; its Persian etymologies and some of its Greek ones were
-corrected by later scholars, and S. Abramson called for a new edition from more manuscripts. The supplement
+<li>Kohut's edition is still the scholarly standard. The supplement
 <i>Tosefet he-Arukh ha-Shalem</i> (S. Krauss and others, Vienna 1937) is in copyright and is not used.</li>
 </ul>"""
 
