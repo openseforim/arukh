@@ -8,6 +8,10 @@
   "note": "The print clearly reads נשמה here, but וגשמה in the line before. Sefaria's text of the Arukh reads גשמה, and Rabbenu Ḥananel reads גשמא. Probably a misprint of ג as נ; kept as printed."
  },
  "3": {
+  "he": "אלו דמים וערכים פי' בערך ערך",
+  "note": "The prints of the Arukh do not have this explanation in the entry Arakh. Kohut says in his note that one of his manuscripts (ק\"ט) has it there, and that he will give the added words when he comes to that entry."
+ },
+ "4": {
   "he": "פי' דמאי כבר פירשנו בע' ד",
   "note": "Kohut's footnote says this is the right reading (the entry ד, in his edition also called דד); the Amsterdam print and Sefaria's text read בערך דד."
  }

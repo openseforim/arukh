@@ -556,3 +556,21 @@ Nineteen long paragraphs with Geonic passages (issue #8). Of 35 findings, 34 wer
 - **New notes:** 10 (⚠11, ⚠12), 14 (⚠2), 16 (⚠9), 17 (⚠7), 26 (⚠2).
 - **Not used:** 29.14, "[Italian]" stays: לשון לעז is usually Nathan's Italian vernacular (מורטרו, אגרו).
 - **Less certain:** 16.18 ("here it is said that one mentions it as it is written") and 32.13 ("the one formed in him").
+
+## Outside review of the English, batch 2 (Gemini; checked and applied 23-Dec-2026)
+
+Fourteen long paragraphs (issue #8), among them 43.9 (*Deras*, 1,960 words). Sixteen findings and three small points; each was compared with the
+texts on disk. Eleven findings were used as proposed or nearly so, five with other wording.
+
+- **As proposed, or nearly:** 35.14 (פי' בערך ערך = "I have explained it in the entry *Arakh*"; Kohut's note 3 read on the scan), 43.9 (the word השורף;
+  "it made him impure"; twice "except through liquid", אלא במשקה), 49.24 (one question, "surely we objected"; "they send him away at once"),
+  62.20 ("that Yadkart"), 40.4 ("drifts down"), 34.9 (*ta'an* = "carry"),
+  62.29 ("plenty of vegetables"; הולך read as an imperative, less certain).
+- **With other wording:** 34.9 (*bat tiha* = the smelling-hole in the stopper of the cask), 41.7 (a new sentence begins at "And similar to"), and these three:
+  61.32: "the earth over them was smeared and effaced", which does not decide if the mud covers the stones or was washed off;
+  43.9, Mishnah Chagigah 3:1: "for in the holy" stays, with [...] and a note on the words that are missing in the print;
+  49.24, מיחייבה: the statement stays as Kohut prints it, and a note gives the Talmud's objection (נחייביה).
+- **New notes:** 35 (⚠3), 43 (⚠4, ⚠8), 49 (⚠16); the later notes of these parts moved up by one or two.
+- **One spelling in all parts:** Shmuel (was also Shemuel, 27 times), Yose (was also Yosei, 5 times).
+- **Small point 41.7** ("when they see"): right for Kohut's print, חזו; but Shabbat 66b in Sefaria's text has the singular חזי, not חזו as the report says.
+- **Searched in all parts, no other case:** "from upon", "According to whom? According to", פי' גאון before a name with ד.

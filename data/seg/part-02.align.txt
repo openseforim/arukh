@@ -1,4 +1,3 @@
-# Part 2: the letter Zayin (leaves 1095-1104). Rows left as one paragraph: u3, u21 (one piece on each side).
 u2: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5-6=E5
 u4: H1=E1-2 | H2-3=E3-9 | H4=E10
 u5: H1=E1-2 | H2=E3-6 | H3=E7 | H4=E8-11 | H5=E12-13 | H6=E14 | H7=E15 | H8-9=E16-20
