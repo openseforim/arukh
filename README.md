@@ -21,7 +21,8 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ל | 82–87 | vol. 5, pp. 1–63 | Translated and reviewed (23-Dec-2026): 199 entries and the closing rhyme |
 | מ | 88–107 | vol. 5, pp. 64–294 | Translated and reviewed (23-Dec-2026): 643 entries and the closing rhyme |
 | נ | 108–117 | vol. 5, pp. 295–400 | Translated and reviewed (23-Dec-2026): 326 entries and the closing rhyme |
-| ס–ת | | vols. 5–8 | Not started |
+| ס | 118–134 | vol. 6, pp. 1–152 | Translated and reviewed (23-Dec-2026): 446 entries and the closing line |
+| ע–ת | | vols. 6–8 | Not started |
 | א–ג | | vols. 1–2 | Not started |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader

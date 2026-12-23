@@ -24,70 +24,74 @@
   "note": "The Yerushalmi in Sefaria's text has רב חיננא, without a second name. Kohut's note says that other copies of the Arukh read ר' יאשיה ענתוניה, and that a Rabbi Ḥaninah with this by-name is found elsewhere in the Yerushalmi."
  },
  "7": {
+  "he": "חפירה שתהא בארץ ויהיה באותה חפירה",
+  "note": "This explanation follows the Geonic commentary on Tohorot (ed. Epstein, p. 83), nearly word for word. Where Nathan has ותחתך הכותל, 'and it cuts through the wall', it has only ותחתר, 'and it burrows'."
+ },
+ "8": {
   "he": "כל סעודה שאין בה מליח",
   "note": "Our Talmud reads מלח, 'salt', and not מליח, 'salted food'. Kohut's note names manuscripts that agree with the reading of the Arukh."
  },
- "8": {
+ "9": {
   "he": "כלומ' שלא שבעו שאין יכולין לאכול אלא מליח אינה סעודה שלא שבעה",
   "note": "So the print; the sentence repeats itself. The sense follows from the lines before it, on those who eat the sweet fruits of Gennesaret: they need salted food to go on eating. So also Or Zarua (I, 161), which cites Rabbenu Ḥananel and the Arukh for this explanation."
  },
- "9": {
+ "10": {
   "he": "אבותינו כשעשו המשכן",
   "note": "In our Talmud King Yannai speaks of the time 'when they were busy with the building of the Temple', and not of the Tabernacle in the wilderness."
  },
- "10": {
+ "11": {
   "he": "פרפיסא של עצמות",
   "note": "Kohut's note explains the word by the Greek παροψίς, a bowl or dish; the sense would then be a bowl full of bones. Maimonides, on this Mishnah, divides the word into מלא טמיא, 'full of bones', and explains it as a pit full of bones."
  },
- "11": {
+ "12": {
   "he": "ט' סאין איפה",
   "note": "So the print, איפה, 'an ephah'; but an ephah is three se'ahs, not nine. Genesis Rabbah in Sefaria's text reads תשע סאין אפתה, 'she baked nine se'ahs', and Kohut's note cites that reading."
  },
- "12": {
+ "13": {
   "he": "ומים בעליו",
   "note": "So the print. Sefaria's text of the Arukh has בעליון, 'in the upper part', as in the sentence before; translated by that reading."
  },
- "13": {
+ "14": {
   "he": "אבל בי דודי הנשמט",
   "note": "In our Talmud (Shabbat 41a) the one who says 'of cauldrons' forbids all the more so 'of stoves', and the one who says 'of stoves' permits 'of cauldrons'. Nathan explains the two opinions together."
  },
- "14": {
+ "15": {
   "he": "שמחזר בבית בבית הגרנות",
   "note": "So the print, with the word בבית twice, at the end of one line and the beginning of the next; translated once. Our Talmud reads על הגרנות."
  },
- "15": {
+ "16": {
   "he": "לתלמידו של רופא שעלת מלכיא לראותו",
   "note": "The passage goes on: 'and he brought her to his teacher'. Mussafia therefore takes the word as a sick woman. Kohut's note prefers the Greek μαλακία, 'sickness'."
  },
- "16": {
+ "17": {
   "he": "מלכניקי",
   "note": "The Yerushalmi in Sefaria's text reads מלבניקי, with bet. The word is transliterated, not translated."
  },
- "17": {
+ "18": {
   "he": "יום שחר",
   "note": "So the print, for יום שחור, as Sefaria's text of the Arukh has it: Greek μέλαινα ἡμέρα, 'black day'."
  },
- "18": {
+ "19": {
   "he": "לא מכר מילוסא של חצר",
   "note": "Kohut prints 'he has not sold the milusa of the courtyard'. The word אלא, 'only', is in our Talmud and in Sefaria's text of the Arukh, and Nathan's explanation needs it; translated by that reading."
  },
- "19": {
+ "20": {
   "he": "ובשלו במילסא",
   "note": "This rendering was not found in the Targums compared: Pseudo-Jonathan has בלאפוסיא and the Fragment Targum בלפדיא. Kohut's note finds it in the Meturgeman (Elijah Levita's dictionary of the Targums)."
  },
- "20": {
+ "21": {
   "he": "מיטמין ומטמאין ומצטרפין",
   "note": "Our Mishnah and Talmud read 'and do not combine' (ולא מצטרפין, ואינן מצטרפין) for the awns."
  },
- "21": {
+ "22": {
   "he": "סכינא חריפא דמיא לסאסא כשרה",
   "note": "These words are not in our Talmud. There Rav Aḥa son of Rav Avya asks, 'What if it is like a sasa?', and Rav Ashi answers, 'Who will give us of its meat, that we may eat!'; Rashi explains the sasa as the awn, the beard of the ears of grain."
  },
- "22": {
+ "23": {
   "he": "ומטלל בכו כי מילפפונא",
   "note": "Our Talmud reads כי כופתא, 'like a ball of dung' (Rashi). Kohut's note cites the reading of the Arukh from its early copies."
  },
- "23": {
+ "24": {
   "he": "צנון בתמוז ומלפפון בניסן",
   "note": "The Tanḥuma in Sefaria's text has קח בתמוז ומלספנון בניסן; Kohut's note gives קרח or מרור from other sources."
  }

@@ -38,10 +38,14 @@ VOLUMES = [
     # the dedication after p. 72 (leaves 1816-1823): from p. 73 the leaf is 8 higher.
     {"vol": 5, "pdf": 48232, "leaves": (1744, 1815), "index_offset": 1739, "page_offset": 1743},
     {"vol": 5, "pdf": 48232, "leaves": (1824, 2151), "index_offset": 1747, "page_offset": 1751},
+    # vol. 6 = ס (pp. 1-152), checked 23-Dec-2026: the PDF (printed page = PDF index - 109; it begins with the last pages of
+    # vol. 5) on every 14th page, the archive.org leaves on every 14th leaf of 2175-2301 and to 2313. The PDF also has ע and פ:
+    # check the leaves before the range is made longer.
+    {"vol": 6, "pdf": 48233, "leaves": (2168, 2319), "index_offset": 2058, "page_offset": 2167},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
-NO_PAGE = {*range(1539, 1546), *range(1816, 1824)}
+NO_PAGE = {*range(1539, 1546), *range(1816, 1824), *range(2152, 2168)}
 
 
 def leaf_run(first, last):
@@ -105,6 +109,11 @@ PARTS = {
     # נ = pp. 295-400 of vol. 5 (leaves 2046-2151), 326 entries in Sefaria's list
     108: ("נ", 5, 2046), 109: ("נ", 5, 2055), 110: ("נ", 5, 2064), 111: ("נ", 5, 2079), 112: ("נ", 5, 2094),
     113: ("נ", 5, 2103), 114: ("נ", 5, 2112), 115: ("נ", 5, 2123), 116: ("נ", 5, 2133), 117: ("נ", 5, 2139),
+    # ס = pp. 1-152 of vol. 6 (leaves 2168-2319), 447 entries in Sefaria's list
+    118: ("ס", 6, 2168), 119: ("ס", 6, 2174), 120: ("ס", 6, 2181), 121: ("ס", 6, 2190), 122: ("ס", 6, 2199),
+    123: ("ס", 6, 2208), 124: ("ס", 6, 2220), 125: ("ס", 6, 2229), 126: ("ס", 6, 2241), 127: ("ס", 6, 2250),
+    128: ("ס", 6, 2258), 129: ("ס", 6, 2264), 130: ("ס", 6, 2270), 131: ("ס", 6, 2277), 132: ("ס", 6, 2286),
+    133: ("ס", 6, 2296), 134: ("ס", 6, 2306),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.

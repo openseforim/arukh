@@ -194,3 +194,13 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Bava Batra 10b, Chullin 51b, Berakhot 8a, 12b, 28b, Ketubot 75a, Yevamot 118b and Gittin 19b; Rabbenu Gershom on Niddah and on Berakhot 8a;
   Rav Sherira on Eruvin 29b; Levita's *Meturgeman*.
 - **Not found:** Yelamdenu passages (part 116, row 7; part 117, rows 2 and 25); "Targum Yerushalmi" on Deut 21:3 (part 108, row 5).
+
+## Added from the letter ס, parts 118–134 (23-Dec-2026)
+
+- **Fetched for this letter:** Nahmanides on the Talmud, *Magen Avot* on Avot, Mizraḥi on Rashi (`corpora\sefaria`).
+- **Done:** the Geonic commentary on Tohorot is compared for parts 83–134 (the lists above of rows in נ and מ are out of date).
+- **Not on the disk:** Rabbenu Ḥananel on Gittin, Ketubot, Yevamot, Berakhot 44a, Niddah, Chullin, Bava Batra, and on Bava Metzia chapters 6–8; Rabbenu Gershom on Gittin and Avodah Zarah; the Mainz commentary on
+  Pesachim 94b; *Ḥemdah Genuzah* no. 1; *Teshuvot ha-Geonim*, ed. Lyck, no. 33; Rav Hai's *Sefer ha-Mekaḥ ve-ha-Mimkar*; *Baraita de-Melekhet ha-Mishkan*; *Midrash Hashkem*; *Paḥad Yitzḥak*, entry בת קול.
+- **Not found:** Yelamdenu passages (121, row 2; 122; 125, row 20; 126, row 14; 130, rows 6 and 20); "העבירו דרך סטיו" (122, row 15); the fish story (129, row 10); the saying in 128, row 12
+  (*Magen Avot* 3:16 quotes it as a midrash).
+- **Foreign words not identified:** קוילא / קיולא (119), אנינו and מטסדו (124), ספונזולי (129), רונצי"ר (128).

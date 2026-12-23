@@ -13,7 +13,7 @@
  },
  "4": {
   "he": "מדוכה המדית",
-  "note": "Nathan explains the word as a mortar. The Mishnah lists it among things that are impure as a riding seat (merkav), between a girth and a camel's saddle-cushion. The print gives the verse that follows as Num 11:5; the words are in Num 11:8."
+  "note": "Nathan explains the word as a mortar. The Mishnah lists it among things that are impure as a riding seat (merkav), between a girth and a camel's saddle-cushion. The print gives the verse that follows as Num 11:5; the words are in Num 11:8. The words 'it is from Media and Persia, and it is called by the name of its place' are those of the Geonic commentary on Tohorot (ed. Epstein, p. 63), which explains the object as a kind of saddle (ממין סראגי)."
  },
  "5": {
   "he": "הילכך נותן פיאה מן הנשאר לבד ומן הנעקר לבד",
@@ -44,6 +44,10 @@
   "note": "So the print. Sefaria's text of the Arukh reads קל, 'light', which suits the words before it, 'a light impurity'; Rashi (on Niddah 4b) also explains the driven leaf as 'a light thing' (דבר הקל)."
  },
  "12": {
+  "he": "שהוא כסוי לזב שמו מדף",
+  "note": "The board before the beehive, the board of the hunters and the covering of the zav are explained nearly word for word as in the Geonic commentary on Tohorot (ed. Epstein, pp. 46–47, 64 and 106). On the zav it calls what is beneath him משכב, 'a couch', where Nathan has מושב, 'a seat'."
+ },
+ "13": {
   "he": "אם אינה חוצצת",
   "note": "The Mishnah reads רוצצת, of a chest full of garments: 'if it does not press down [on them]'."
  }

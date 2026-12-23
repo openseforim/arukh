@@ -1,11 +1,14 @@
 {
- "1": {"he": "אחד שיכבשם", "note": "So Kohut prints: 'one that he presses them'. Sefaria's text of the Arukh reads אחר שיכבסם, 'after he washes them'. Translated as אחר, 'after', with Kohut's verb."},
- "2": {"he": "בר מכללא", "note": "Kohut notes that the editions of the midrash read בר מכילאן, and so Sefaria's text (Leviticus Rabbah 3:1): 'a master of measures', that is, of halakhic midrash, which is the sense that Nathan's explanation needs."},
- "3": {"he": "בנין שגלגל סביבותיו", "note": "The sentence is not clear. Kohut's text, with Sefaria's, reads שגלגל, 'that a wheel is about it'; Kohut's note cites early prints with סגלגל, 'round'. Translated by that reading."},
- "4": {"he": "סדנא דפחרא", "note": "Our Talmud (Chullin 16a) reads סרנא, 'wheel', for סדנא, both of the potter and of water. The potter's wheel stands here beside the water that turns the knife, although Nathan at once distinguishes the two; perhaps סדנא דמיא, the water wheel, was meant."},
- "5": {"he": "מסכת הערכך", "note": "A misprint for מכסת הערכך, as the verse reads and as the entry itself has at its end."},
- "6": {"he": "מסכנותא", "note": "So Kohut prints. The Targum in Sefaria's text reads ומכסנותא, the word of this entry; the letters are transposed."},
- "7": {"he": "ותעשה המכסירין", "note": "The passage was not found in the midrashim compared, and the word is not translated. Kohut notes that other prints read המכסורין; from Nathan's akhsarah he suggests 'make the reckoning by estimate' or 'make a loss'."},
- "8": {"he": "ננשא", "note": "So Kohut prints; the form gives no clear sense. He notes that the editions of the midrash read נסב, 'took', as does Sefaria's text of the Arukh, and the translation follows them."},
- "9": {"he": "חירם מלך צור", "note": "The Yalkut has only the second identification, the Ishmaelites; Hiram is not named there. Kohut notes that the words are not in the Yalkut."}
+ "1": {"he": "ומפני שני דברים נקראת מכבדת", "note": "The two reasons for the name are those of the Geonic commentary on Tohorot (ed. Epstein, p. 138)."},
+ "2": {"he": "כל דבר שהוא לכיבוש דבר אחר באמצעו שמו מכבש", "note": "This definition, and the proof from Mishnah Shabbat below, follow the Geonic commentary on Tohorot (ed. Epstein, p. 61)."},
+ "3": {"he": "אחד שיכבשם", "note": "So Kohut prints: 'one that he presses them'. Sefaria's text of the Arukh reads אחר שיכבסם, 'after he washes them'. Translated as אחר, 'after', with Kohut's verb."},
+ "4": {"he": "בר מכללא", "note": "Kohut notes that the editions of the midrash read בר מכילאן, and so Sefaria's text (Leviticus Rabbah 3:1): 'a master of measures', that is, of halakhic midrash, which is the sense that Nathan's explanation needs."},
+ "5": {"he": "בנין שגלגל סביבותיו", "note": "The sentence is not clear. Kohut's text, with Sefaria's, reads שגלגל, 'that a wheel is about it'; Kohut's note cites early prints with סגלגל, 'round'. Translated by that reading."},
+ "6": {"he": "סדנא דפחרא", "note": "Our Talmud (Chullin 16a) reads סרנא, 'wheel', for סדנא, both of the potter and of water. The potter's wheel stands here beside the water that turns the knife, although Nathan at once distinguishes the two; perhaps סדנא דמיא, the water wheel, was meant."},
+ "7": {"he": "שעושה לה חיה בית מקום לבנה", "note": "This second explanation is that of the Geonic commentary on Tohorot (ed. Epstein, p. 86), nearly word for word."},
+ "8": {"he": "מסכת הערכך", "note": "A misprint for מכסת הערכך, as the verse reads and as the entry itself has at its end."},
+ "9": {"he": "מסכנותא", "note": "So Kohut prints. The Targum in Sefaria's text reads ומכסנותא, the word of this entry; the letters are transposed."},
+ "10": {"he": "ותעשה המכסירין", "note": "The passage was not found in the midrashim compared, and the word is not translated. Kohut notes that other prints read המכסורין; from Nathan's akhsarah he suggests 'make the reckoning by estimate' or 'make a loss'."},
+ "11": {"he": "ננשא", "note": "So Kohut prints; the form gives no clear sense. He notes that the editions of the midrash read נסב, 'took', as does Sefaria's text of the Arukh, and the translation follows them."},
+ "12": {"he": "חירם מלך צור", "note": "The Yalkut has only the second identification, the Ishmaelites; Hiram is not named there. Kohut notes that the words are not in the Yalkut."}
 }

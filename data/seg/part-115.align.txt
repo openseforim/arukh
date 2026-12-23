@@ -1,4 +1,3 @@
-# Part 115: the letter נ (leaves 2123-2132).
 u1: H1=E1-2
 u2: H1=E1-2
 u4: H1=E1 | H2=E2

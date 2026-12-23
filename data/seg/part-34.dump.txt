@@ -84,18 +84,18 @@ H8: ופי' תהי בקנקניה חזי אי גמריה נקי אי לא כמא
 
 E1: *Dal*: "The reward of a eulogy is in raising [the voice] (*dalluyei*)" [Berakhot 6b]: I have already explained it in the entry *Agar*.
 E2: And at the end of the Gemara of the chapter *Ve-elu megallehin* [Moed Katan 28b]: "One who raises, others will raise him (*de-dal yadluneh*)"; and the explanation is like "the reward of a eulogy is in raising [the voice]."
-E3: Another explanation: one who carries the dead, others will carry him, as is explained in [the chapter] *Ha-madir* [Ketubot 72a]: "One who loads [the bier], others will load him."
+E3: Another explanation: one who carries the dead, others will carry him, as is explained in [the chapter] *Ha-madir* [Ketubot 72a]: "One who carries [the bier], others will carry him."
 E4: There are those who say [Moed Katan 28b]: "One who does not raise himself, others will raise him."
 E5: Explanation: one who does not raise himself up, others raise him up, as it is said [Prov 25:7]: "For it is better that it be said to you, Come up here," and so on.
-E6: And at the beginning of the Gemara of the chapter *Shemonah sheratzim* [Shabbat 108a]: "Shemuel and Karna were sitting," and so on; "they saw the water rising (*de-dalu*) and turbid."
-E7: They asked of Rav Hai Gaon: From where did Shemuel know that a great man was coming from the West and suffered in his bowels?
+E6: And at the beginning of the Gemara of the chapter *Shemonah sheratzim* [Shabbat 108a]: "Shmuel and Karna were sitting," and so on; "they saw the water rising (*de-dalu*) and turbid."
+E7: They asked of Rav Hai Gaon: From where did Shmuel know that a great man was coming from the West and suffered in his bowels?
 E8: And he answered: He saw that the waters were rising more, and adding to rise in their increase, as it is written, "And the waters prevailed" [Gen 7:19], that they rose in their increase.
-E9: And Shemuel had heard that a great man was coming from the West on that day.
+E9: And Shmuel had heard that a great man was coming from the West on that day.
 E10: And when he saw that the waters were turbid, he knew that the man who was coming could not avoid drinking of them; and it is a known custom that whoever drinks of those turbid waters suffers in his bowels.
 E11: From what he had heard he said, "A great man is coming"; and from the turbidity of the water he said that he suffered in his bowels.
-E12: And the explanation of "Examine his jar (*tehei be-kankaneh*)": see whether his learning is clean or not, like one who holds the dregs (*bat tiha*) [Avodah Zarah 66b], and smells and sniffs (Kohut deletes: *tehei*; read *tiha*) from a jar of wine.
-E13: And Shemuel ordered Karna to feed him laxative foods and kept him from the privy, for he intended to cure him of the ailment in his bowels.
-E14: And since Rav was distressed and did not know that he intended to cure him, he cursed him, that he should have no son to survive him; and no son survived Shemuel, only daughters.
+E12: And the explanation of "Examine his jar (*tehei be-kankaneh*)": see whether his learning is clean or not, like one who holds the smelling-hole (*bat tiha*, a hole in the stopper of the cask) [Avodah Zarah 66b], and smells and sniffs the scent (Kohut: read *tiha*, for *tehei*) from a jar of wine.
+E13: And Shmuel ordered Karna to feed him laxative foods and kept him from the privy, for he intended to cure him of the ailment in his bowels.
+E14: And since Rav was distressed and did not know that he intended to cure him, he cursed him, that he should have no son to survive him; and no son survived Shmuel, only daughters.
 E15: And when it became known to Rav that he had intended to cure him, and his curse had been fulfilled on him, he took care that he not be disheartened, and he placed him in authority over himself, as is explained at the end of the chapter *Merubbeh* [Bava Kamma 80b].
 E16: And he also cursed Karna, and a horn (*karna*) of flesh grew out in his eye ⚠4.
 
@@ -150,7 +150,7 @@ E3: And in the chapter *Mumin elu* [Bekhorot 45b]: "Those with hanging growths (
 E4: And in the third chapter of Keritot [Keritot 15a]: "A limb hanging loose on a beast; but one hanging loose on a man is pure."
 E5: And in *Gufah shel baheret*, chapter 6 of Nega'im [Mishnah Negaim 6:7]: "The warts and the hanging growths (*ha-dildulin*)"; there are those who say *ha-taltulin*, and it is like a mound (*tel*) of flesh, and they hang down.
 E6: And in *Elu ḥotzetzin*, chapter 9 of Mikva'ot [Mishnah Mikvaot 9:4]: "And a fingernail that hangs loose."
-E7: And at the beginning of the Gemara of the chapter *Elu terefot* [Chullin 44a]: "Shemuel said: Signs that were loosened (*she-nidaldelu*) in their greater part [Kohut adds: are *terefah*] … here it is where they were loosened."
+E7: And at the beginning of the Gemara of the chapter *Elu terefot* [Chullin 44a]: "Shmuel said: Signs that were loosened (*she-nidaldelu*) in their greater part [Kohut adds: are *terefah*] … here it is where they were loosened."
 E8: And in the Gemara on "if the liver was removed" [Chullin 46a]: "If the liver was loosened and attached at the diaphragm, what is it?"
 E9: Explanation: *nidaldel*: it came apart and remained hanging, as we learned [Chullin 127a and 129b]: "The limb and the flesh that hang loose."
 
@@ -176,9 +176,9 @@ H6: ובלש' ישמעאל קורין לעניצי פשתן דליל ולמסת�
 E1: *Dal*: In the second chapter of Bava Kamma [Mishnah 1; Bava Kamma 17a]: "If a *dalil* was tied to its leg."
 E2: Explanation: a rope or a thread.
 E3: — And in the chapter *Ha-ba al yevimto*, in the Gemara on "he shall not neglect" [Yevamot 63a]: "Buy, and do not *tidvil*."
-E4: (Benjamin [Mussafia] adds: In the copies it is written "Buy (*zevin*) and do not *tizul*," and Rashi explained: sell and do not come to poverty. And Rabbenu Ḥananel, as the Tosafot wrote, explained: buy and do not weave; and he brought a proof from [Chullin 60a] "he unraveled *zulla* in the market." But the author of the *Arukh* read "and he unraveled *dulla*," and according to his view the explanation will be: buy a garment already made, and do not prepare the flax to weave it.) And in the chapter *Elu terefot*, in the Gemara on the signs of a wild beast [Chullin 60a]: "They were accustomed in Rome that whoever was stricken [with leprosy] was given a spindle, and he unraveled *dulla* and sat in the market."
+E4: (Benjamin [Mussafia] adds: In the copies it is written "Buy (*zevin*) and do not *tizul*," and Rashi explained: sell and do not come to poverty. And Rabbenu Ḥananel, as the Tosafot wrote, explained: buy and do not weave; and he brought a proof from [Chullin 60a] "he unraveled *zulla* in the market." But the author of the *Arukh* read "and he unraveled *dulla*," and according to his view the explanation will be: buy a garment already made, and do not prepare the flax to weave it.) And in the chapter *Elu terefot*, in the Gemara on the signs of a wild beast [Chullin 60a]: "They were accustomed in Rome that whoever was stricken [with leprosy] was given a reel, and he unraveled *dulla* and sat in the market."
 E5: And I have already explained it in the entry *Bistarkei*.
-E6: And in Arabic they call flax threads *dalil*, and the spindle (Kohut deletes: *maḥalah*; read *mi'zalah*); and in the vernacular, *aspa* ⚠6.
+E6: And in Arabic they call flax threads *dalil*, and the reel (Kohut deletes: *maḥalah*; read *mi'zalah*); and in the vernacular, *aspa* ⚠6.
 
 ======== u14  (2 H, 2 E)
 H1: <<דֻּלְבָ『א』>> בר"ה אם אינן מכירין ‹ר"ה כ"ג.› ערמונים דולבי.

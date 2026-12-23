@@ -678,3 +678,44 @@ Leaves 2046–2151 (vol. 5, pp. 295–400), 326 entries. Ten makers and ten full
 - **Agreements with a commentary that Nathan does not name:** Rabbenu Gershom on Keritot 6a (111, row 20), Bekhorot 22b (115, row 24) and Bava Batra 89a (114); Rabbenu Ḥananel on
   Beitzah 16a and Ta'anit 3b (114), on Shabbat 97b (113, row 4), and in Or Zarua I 92 (113, row 15).
 - **A named source:** Rabbi Moses the Preacher of Narbonne (part 109, row 4).
+
+# Parts 118–134 (the letter ס), 23-Dec-2026
+
+Leaves 2168–2319 (vol. 6, pp. 1–152), 447 entries in Sefaria's list. Seventeen makers and seventeen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 118 | 2168–2173 | 19 | סא … סב | headword sign 1 (*Saʼah*), form only | 11 |
+| 119 | 2174–2180 | 19 | סבהלום … סבר | Hebrew 1 (דבהא), sense 1 (*polpa*), a guess removed from a note | 12 |
+| 120 | 2181–2190 | 31 | סבר … סד | Hebrew 4, sense 2, terms and form 9 | 17 |
+| 121 | 2191–2198 | 26 | סדה … סח | sense 2 (bounds of a quotation), form 4, notes on the print | 21 |
+| 122 | 2199–2207 | 35 | סח … סייבא | sense 4 (two thirds of a span; the thumb), form 6, notes 15 | 24 |
+| 123 | 2208–2220 | 32 | סיח … סכין | reference 1 (1 Sam 24:4), sense and wording 9, brackets 2 | 12 |
+| 124 | 2221–2228 | 31 | סכין … סלע | sense or wording 3, notes 7 | 21 |
+| 125 | 2229–2240 | 37 | סלעם … סמן | Hebrew 1 (במנעל, as printed), reference 1 (Gittin 69a), wording 2 | 21 |
+| 126 | 2241–2249 | 26 | סמנטר … סנדל | sense 2, form 1, notes | 16 |
+| 127 | 2250–2257 | 22 | סנדלכין … סנר | Hebrew 1 (בגבשושית, as printed), sense 2, notes 4 | 25 |
+| 128 | 2258–2264 | 19 | סנתא … שעיר | Hebrew 2 (וחנווני, ואמ), sense 2, wording 2 | 22 |
+| 129 | 2265–2269 | 14 | סער … ספט | Hebrew 1 (a full stop), sense 2, notes 6 (Neofiti has the verb סייף) | 13 |
+| 130 | 2270–2277 | 22 | ספל … ספקלטור | headword 1 (סְפֵקְלַטור), sense 5, form 6, notes 5 | 20 |
+| 131 | 2278–2285 | 27 | ספקלר … סקימיון | sense 1, cross-reference 1 (*Uman*), notes 6; the editor: note 16 (Buber's Pesikta) | 22 |
+| 132 | 2286–2295 | 29 | סקונדרי … סרבל | English 7, entry names 3, references 3, notes 7 | 27 |
+| 133 | 2296–2305 | 29 | סרבק … סרמיסין | headwords 2 (סֶרֶט, סָרֶטְנָא), sense 2, notes 4 | 15 |
+| 134 | 2306–2319 | 26 and the closing line | סורין … סתת | Hebrew 2 (הסרסור, דשכיחי), sense 4, references 2, notes 12 (ייפם is no misprint: "he embellished them") | 29 |
+
+- **Sefaria's numbers without a row, on purpose:** 71 (the end of סדה, cut off in Sefaria's text), 107 and 125 (joined to 106 סחר and 124 סטר), 307 (joined to 306, ספוג), 331 (joined to 330, ספק),
+  186 (סליון: Kohut gives it to R. Isaac of Siponto) and 360 (סקלא: Kohut's own entry סקילא), and 447 (Sefaria's closing line).
+- **Not found in Kohut's print:** 284 (סיססא, "sign", from Midrash Shmuel 9:1). Looked for on leaves 2211–2212, 2258–2264 and 2301, and in the weak page text of the whole letter.
+- **Entries with a star that are Nathan's, taken in:** סוורק (2197, Sefaria 91), סמניא (2242, Sefaria 232).
+- **Kohut's own entries without a star, left out:** סיטנא (2205), סמא (2235), סנסן (2254), the second סרב (2294).
+- **ס and final ם:** every word in -ס and -ם was measured (`samekh_mem.py`) or looked at beside sure letters. A clear final mem against the usual form: the headword ספרגום (2282), המירום (2278), ייפם (2312).
+- **Look-alike letters** (`lookalike.py`): no error left.
+- **The Geonic commentary on Tohorot:** compared for the whole letter, on the scan. It is Nathan's source, or very near to him, in parts 118 (rows 16, 17), 120 (4, 21), 121 (1, 21), 122 (12, 13, 22), 123 (13), 124 (17), 125 (28), 127 (17),
+  129 (11, 14), 130 (19) and 133 (3, 8, 17).
+- **Agreements with a commentary that Nathan does not name:** Rabbenu Ḥananel on Pesachim 51a–b (129, row 13), Shabbat 138b, 74b, Megillah 2a and Beitzah 29a–b (123), Megillah 25b and Moed Katan 17a (126, row 17);
+  Rabbenu Gershom on Chullin 50b and 16b (126) and Bava Batra 4b (127, row 15).
+
+# The Geonic commentary on Tohorot in parts 83–117, 23-Dec-2026
+
+Each row with six or more words in common (29 rows) was compared with the scan of Epstein's edition: 16 new notes and 7 longer notes in 17 parts; six rows left out, because both texts only quote the same source, or because
+Epstein supplied the words from the *Arukh*. Changed later: part 34, note 6 (Kohut takes back his correction of מחלה at סתר, leaf 2316) and *mastorita*, now "reel" in parts 34 and 124.
