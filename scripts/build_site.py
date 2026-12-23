@@ -42,7 +42,10 @@ def page_label(stem):
 
 
 def scan_box(m):
-    stem = m.group(1)
+    return scan_mark(m.group(1))
+
+
+def scan_mark(stem):
     lab = page_label(stem)
     own = next((f"scans/{stem}.{x}" for x in ("png", "webp") if (DOCS / "scans" / f"{stem}.{x}").exists()), None)
     img = f'data-scan-img="{own}" ' if own else ""      # else the panel takes the archive.org image
@@ -174,6 +177,9 @@ def part_page(num):
     sef_file = ROOT / "data" / "sefaria" / f"part-{num:02d}.json"
     sef = json.loads(sef_file.read_text(encoding="utf-8")) if sef_file.exists() else {"section": None, "rows": {}}
     sef_sec, sef_map = sef["section"], {int(k): v for k, v in sef["rows"].items()}
+    # "inside": Nathan's entry stands inside a longer entry of Sefaria's text (the Lublin print), under another number
+    sef_in = {int(k): v for k, v in sef.get("inside", {}).items()}
+    first_entry = next(k for k, h in enumerate(he, 1) if not h.startswith("#"))
     for i, (h, x) in enumerate(zip(he, en), 1):
         raw = h
         head = h.startswith("#")
@@ -208,10 +214,16 @@ def part_page(num):
             ENTRIES.append((num, slug, re.sub(r"[\u0591-\u05C7]", "", hw.group(1)) if hw else "", translit))
         if not head:
             talmud_index.add(en_html, f"part-{num:02d}.html#{slug or f'u{i}'}", bare(hw.group(1)) if hw else f"row {i}", translit)
-        if i in sef_map:
-            ref = f"Sefer HeArukh, {sef_sec} {sef_map[i]}"
-            badge = (f'<a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_map[i])}"'
-                     f' lang="en" dir="ltr" title="{e(ref)}: the same entry in the Lublin print, on Sefaria">Sefaria</a> ')
+        if i == first_entry and not TOK.match(raw.lstrip("☞ ")):
+            # the page begins in the part before, so the text has no mark here: show the page where the entry starts
+            k = he_html.index(">") + 1 if sg else 0
+            he_html = he_html[:k] + scan_mark(want[0]) + " " + he_html[k:]
+        if i in sef_map or i in sef_in:
+            sef_n = sef_map.get(i) or sef_in[i]
+            ref = f"Sefer HeArukh, {sef_sec} {sef_n}"
+            what = "the same entry" if i in sef_map else "this text is inside that entry"
+            badge = (f'<a class="sef-entry" href="{C.SEFARIA_URL.format(sec=sef_sec.replace(" ", "_"), n=sef_n)}"'
+                     f' lang="en" dir="ltr" title="{e(ref)}: {what} in the Lublin print, on Sefaria">Sefaria</a> ')
             # at the start of the entry (owner, 16-Dec-2026), and before the Hebrew, not the English: Sefaria has only
             # the Hebrew (owner, 17-Dec-2026). In a sentence row the reader rebuilds the row from the pieces: the
             # badge goes inside the first piece
