@@ -82,8 +82,24 @@ def fmt_he(text):
     out = re.sub(r"「(.+?)」", r'<span class="kdel" title="Kohut: delete">(\1)</span>', out)
     out = re.sub(r"『(.+?)』", r'<span class="kadd" title="Kohut: add"><bdi>[\1]</bdi></span>', out)
     out = balanced_musaf(out)
-    out = re.sub(r"^☞\s*", '<span class="hand" title="An entry of Mussafia">☞</span> ', out)
+    out = re.sub(r"^☞\s*", HAND, out)
     return TOK.sub(scan_box, out)
+
+
+# The mark of an entry of Mussafia's own. The hand points left, to the headword, because the Hebrew runs from right to
+# left; style.css draws it as a solid shape (the character of the fonts is too thin on a coarse screen).
+HAND = '<span class="hand" title="An entry of Mussafia">☜</span> '
+
+
+def hand_to_headword(he_html):
+    """Put the hand directly before the headword: after the page box and the Sefaria badge, not between them."""
+    if HAND not in he_html:
+        return he_html
+    he_html = he_html.replace(HAND, "", 1)
+    k = he_html.find('<b class="hw">')
+    if k < 0:
+        sys.exit("an entry of Mussafia has no headword, so the hand has no place: " + he_html[:200])
+    return he_html[:k] + HAND + he_html[k:]
 
 
 def fmt_en(text):
@@ -229,6 +245,7 @@ def part_page(num):
             # badge goes inside the first piece
             k = he_html.index(">") + 1 if sg else 0
             he_html = he_html[:k] + badge + he_html[k:]
+        he_html = hand_to_headword(he_html)
         rows.append(f'{anchor}<div class="{cls}" id="u{i}" data-label="{e(lab)}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     if any("{page:" in r for r in rows):      # a mark that the pattern did not read would show as text
@@ -245,7 +262,8 @@ def part_page(num):
 <details class="about"><summary>About this text</summary>
 <p class="meta">Kohut's edition, vol. {vol}, pp. {pages[0]}–{pages[-1]}. One row is one entry of Nathan. The
 headword is in bold; <span class="musaf">Mussafia's additions</span> (<span lang="he" dir="rtl">א"ב</span>,
-"Benjamin says") are in their own colour; Kohut's references to the sources are in small type in the Hebrew and in
+"Benjamin says") are in their own colour, and a hand <span class="hand">☜</span> stands before an entry that is all
+his; Kohut's references to the sources are in small type in the Hebrew and in
 <span class="ref">[gray brackets]</span> in the English. Not given: the entries that Kohut added, his etymologies
 and his notes (see the scan). Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
 {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows the page beside the text.
