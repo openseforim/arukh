@@ -26,7 +26,7 @@ H1: <<דָּלִיס>> בס"ג דפ' מקום שנהגו ‹פסחי' נ"ז.› 
 H2: פי' דופי. וכן בלש' ערבי.
 H3: — (א"ב וכן בל"ר).
 
-E1: *Dalis*: At the end of the Gemara of chapter *Makom she-nahagu* [Pesachim 57a; the words are not in the Bavli on disk, but in Rabbenu Ḥananel there, who reads *dalam*]: "whose work is beautiful and has no *dolos* in it."
+E1: *Dalis*: At the end of the Gemara of chapter *Makom she-nahagu* [Pesachim 57a; the words are not in our Bavli, but in Rabbenu Ḥananel there, who reads *dalam*]: "whose work is beautiful and has no *dolos* in it."
 E2: Explanation: a defect.
 E3: And so in the Arabic language.
 E4: (Benjamin [Mussafia] adds: And so in Latin.)
@@ -186,7 +186,7 @@ E3: And if there remains in the field that he specified to him, when he sold it,
 E4: And if what remains is less than nine *qab*, the sale is void, for less than nine *qab* is not called a field; and he said to him explicitly, "Field So-and-so is sold to you."
 E5: And this is like that which we learned [Bava Batra, there, in the Mishnah]: "One who says to his fellow, I am selling you half a field: they assess between them," and Rabbi Yoḥanan said: "and the buyer takes the poor part"; and we set it as [a matter of] value.
 E6: In Keritot, in chapter *Ameru lo* [Keritot 13b]: "Our Rabbis taught: 'And to distinguish between the holy and the common' — these are valuations (*damim*) and assessments."
-E7: Explanation: valuation by valuation.
+E7: I have explained it in the entry *Arakh* ⚠3.
 E8: And at the beginning of the Gemara of chapter *Eizehu neshekh* [Bava Metzia 63a]: "Rabbi Yannai says: What difference to me [the produce] itself, what difference to me its value (*demeihen*)?"
 E9: Explanation: he gave him nine coins for an *eifah* of wheat, and it became dear and stood at twelve: just as it is permitted to take the *eifah* of wheat, so it is permitted to take the twelve coins that it is worth now; and so is the law.
 E10: And in chapter *Ha-zahav*, in the Gemara on "Rabbi Yehudah says: one who sells a Torah scroll and an animal" [Bava Metzia 58b]: "Ameimar said: up to their value."
@@ -200,7 +200,7 @@ E17: Another reading: "Conduct your patriarchate with *ramim*," with *resh*.
 E18: Explanation: do not belittle your patriarchate before the students, but conduct yourself with them with a high hand.
 E19: (Benjamin [Mussafia] adds: The Targum of "I will buy it from you [Kohut adds: for a price]" [2 Sam 24:24] is *azbon mennakh be-dmin*.)
 
-======== u15  (14 H, 40 E)
+======== u15  (14 H, 39 E)
 H1: <<דָּם>> בפ' כיצד צולין בגמ' הפסח שנזרק דמו ‹פסחי' פ':›.
 H2: ובפ' הקומץ רבה בגמ' נטמא הקומץ ‹מנחו' כ"ה.› דם שנטמא וזרקו בשוגג הורצה במזיד לא הורצה.
 H3: רבינא אמר טומאתו בין בשוגג בין במזיד, זריקתו בשוגג הורצה במזיד לא הורצה ר' שילא אמ' זריקתו בין במזיד בין בשוגג, טומאתו בשוגג הורצה במזיד לא הורצה ולר' שילא הא קתני בין בשוגג בין במזיד הכי קאמ' נטמא וכו' ‹מנחו' כ"ה סע"ב›.
@@ -231,31 +231,30 @@ E12: And in the first chapter of Keritot, in the Gemara on "one who eats forbidd
 E13: Rabbi says: Just as fat is special in that its fat is distinct from its flesh, and they do not combine with one another, so blood whose blood is distinct from its flesh; I exclude the blood of creeping things, since their blood is not distinct from their flesh, for they combine with one another.
 E14: But is it derived from here?
 E15: It is derived from there: 'And these are unclean to you' [ibid. 11:29] teaches about the blood of a creeping thing and its flesh, that they combine.
-E16: — And not from the juxtaposition?
-E17: You might have thought: that holds for uncleanness, but for eating, say no; [therefore] the juxtaposition teaches us for eating.
-E18: Ravina said: Since this is so, the blood of a snake and its flesh combine.
-E19: What does the juxtaposition teach us?
-E20: You might have said: the creeping thing, which was included for uncleanness, was included for eating; but the snake, which was not included for uncleanness, was not included for eating; [therefore] the juxtaposition teaches us: anything whose blood is not distinct from its flesh is meant."
-E21: Explanation: "Just as fat is special in that its fat is distinct from its flesh": for the fat is forbidden and the flesh is permitted, and they do not combine with one another: for if one ate half an olive's bulk of fat and half an olive's bulk of flesh, they do not combine with one another; for in all the prohibitions of the Torah, the permitted does not combine with the forbidden, and even in sacrifices, as it is taught [Pesachim 79a; Zevachim 25b, 109a end; Menachot 9a end, 26a; Bekhorot 39a; Meilah 15b; Tosefta Pesachim chapter 6; Tosefta Zevachim chapter 4]: "Rabbi Yehoshua says: In all the sacrifices of the Torah, if there remained of them an olive's bulk of flesh or an olive's bulk of fat, one sprinkles the blood; half an olive's bulk of flesh and half an olive's bulk of fat, one does not sprinkle the blood."
-E22: "So too all whose blood is distinct from its flesh" [Kohut adds: does not combine]; "on this: I exclude the blood of creeping things, whose blood is not distinct from their flesh," for this and that are forbidden to eat; they combine with one another, as we learned in Tractate Meilah [Meilah 17a]: "The blood of a creeping thing and its flesh combine to [the measure of] a lentil."
-E23: In chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "one who slaughters an animal in danger of death" [Chullin 37a]: "An animal in danger of death: that it is permitted, [is learned] from here: 'And the fat of a carcass and the fat of a torn animal' [Lev 7:24].
-E24: Why do I need 'fat' twice?
-E25: This is one whose fat is not distinct from its flesh.
-E26: And which is it?
-E27: An animal in danger of death" [37b, and there with some changes].
-E28: Explanation: this is one whose fat is not distinct from its flesh, but all is forbidden, and all the more so the fat.
-E29: You have another like it: [an animal] that is sick and about to die, which was slaughtered: its fat is forbidden and its flesh is permitted.
-E30: "Blood that comes out of his mouth and out of the member is clean": at the beginning of the Gemara of chapter *Dam ha-niddah* [Niddah 56a, beginning; see there].
-E31: And at the end of the Gemara of the first chapter of Rosh Hashanah [Rosh Hashanah 21a]: "[Kohut adds: Where are you from?] He said to him: From Mehorya.
-E32: He said to him: May your end be blood (*dam*)."
-E33: "There is bloodguilt (*damim*) for him" [Exod 22:1]: whether on a weekday or on the Sabbath, in the Gemara of chapter *Ben sorer u-moreh* [Sanhedrin 72b, beginning].
-E34: Explanation: he has life, his blood is in him.
-E35: In the *Yelammedenu*, on "And Moses said to Ḥovav" [Kohut: not in the Tanḥuma and the Yalkut, *Beha'alotekha*; a parallel is in Bamidbar Rabbah 4:8]: "'For I will make you blood, and blood shall pursue you; surely you have hated blood' [Ezek 35:6]; therefore blood shall pursue you.
-E36: And did Esau hate blood?
-E37: Surely his deeds were only the shedding of blood, as it is said [Gen 27:40]: 'And by your sword shall you live.'
-E38: And what is 'surely you have hated blood'?
-E39: This is the blood of circumcision."
-E40: And in the section *Neqom niqmat* [Kohut: not in the Tanḥuma and the Yalkut, *Mattot*]: "Just as he hated the blood of circumcision and the blood of the sacrifices, and loved blood to kill souls, as it is said, 'And by your sword shall you live,' so too blood shall pursue you."
+E16: — And not from the juxtaposition? ⚠5 You might have thought: that holds for uncleanness, but for eating, say no; [therefore] the juxtaposition teaches us for eating.
+E17: Ravina said: Since this is so, the blood of a snake and its flesh combine.
+E18: What does the juxtaposition teach us?
+E19: You might have said: the creeping thing, which was included for uncleanness, was included for eating; but the snake, which was not included for uncleanness, was not included for eating; [therefore] the juxtaposition teaches us: anything whose blood is not distinct from its flesh is meant."
+E20: Explanation: "Just as fat is special in that its fat is distinct from its flesh": for the fat is forbidden and the flesh is permitted, and they do not combine with one another: for if one ate half an olive's bulk of fat and half an olive's bulk of flesh, they do not combine with one another; for in all the prohibitions of the Torah, the permitted does not combine with the forbidden, and even in sacrifices, as it is taught [Pesachim 79a; Zevachim 25b, 109a end; Menachot 9a end, 26a; Bekhorot 39a; Meilah 15b; Tosefta Pesachim chapter 6; Tosefta Zevachim chapter 4]: "Rabbi Yehoshua says: In all the sacrifices of the Torah, if there remained of them an olive's bulk of flesh or an olive's bulk of fat, one sprinkles the blood; half an olive's bulk of flesh and half an olive's bulk of fat, one does not sprinkle the blood."
+E21: "So too all whose blood is distinct from its flesh" [Kohut adds: does not combine], on that one ⚠6; "I exclude the blood of creeping things, whose blood is not distinct from their flesh," for this and that are forbidden to eat; they combine with one another, as we learned in Tractate Meilah [Meilah 17a]: "The blood of a creeping thing and its flesh combine to [the measure of] a lentil."
+E22: In chapter *Ha-shoḥet eḥad ba-of*, in the Gemara on "one who slaughters an animal in danger of death" [Chullin 37a]: "An animal in danger of death: that it is permitted, [is learned] from here: 'And the fat of a carcass and the fat of a torn animal' [Lev 7:24].
+E23: Why do I need 'fat' twice?
+E24: This is one whose fat is not distinct from its flesh.
+E25: And which is it?
+E26: An animal in danger of death" [37b, and there with some changes].
+E27: Explanation: this is one whose fat is not distinct from its flesh, but all is forbidden, and all the more so the fat.
+E28: You have another like it: [an animal] that is sick and about to die, which was slaughtered: its fat is forbidden and its flesh is permitted.
+E29: "Blood that comes out of his mouth and out of the member is clean": at the beginning of the Gemara of chapter *Dam ha-niddah* [Niddah 56a, beginning; see there].
+E30: And at the end of the Gemara of the first chapter of Rosh Hashanah [Rosh Hashanah 21a]: "[Kohut adds: Where are you from?] He said to him: From Demeharia ⚠7.
+E31: He said to him: May my end be blood (*dam*)."
+E32: "There is bloodguilt (*damim*) for him" [Exod 22:2]: whether on a weekday or on the Sabbath, in the Gemara of chapter *Ben sorer u-moreh* [Sanhedrin 72b, beginning].
+E33: Explanation: he has life, his blood is in him.
+E34: In the *Yelammedenu*, on "And Moses said to Ḥovav" [Kohut: not in the Tanḥuma and the Yalkut, *Beha'alotekha*; a parallel is in Bamidbar Rabbah 4:8]: "'For I will make you blood, and blood shall pursue you; surely you have hated blood' [Ezek 35:6]; therefore blood shall pursue you.
+E35: And did Esau hate blood?
+E36: Surely his deeds were only the shedding of blood, as it is said [Gen 27:40]: 'And by your sword shall you live.'
+E37: And what is 'surely you have hated blood'?
+E38: This is the blood of circumcision."
+E39: And in the section *Neqom niqmat* [Kohut: not in the Tanḥuma and the Yalkut, *Mattot*]: "Just as he hated the blood of circumcision and the blood of the sacrifices, and loved blood to kill souls, as it is said, 'And by your sword shall you live,' so too blood shall pursue you."
 
 ======== u16  (2 H, 3 E)
 H1: <<דּם>> בפ' מרובה בגמ' ר"ש אומר בקדשים ‹ב"ק ע"ז סע"ב› ובפ' השוחט אחד בעוף בגמ' השוחט את המסוכנת ‹חולי' ל"ח רע"ב›, ובס"ג דפ"ק דבכורות ‹י"ב. וכ"ה שם י"ז. נ"ז. ונדה מ"א.› שור או כשב ‹ויקר' כ"ב, כ"ז› פרט לכלאים או עז פרט לנדמה.
@@ -292,7 +291,7 @@ E3: If he says to him, "They are tithed," he eats on his word.
 E4: And it is taught in the Tosefta of Demai [Tosefta Demai, beginning of chapter 5]: "Moreover, Rabbi Shimon Shezuri said: He separated *terumah* and tithe," etc., until: "for just as the fear of the Sabbath is upon the *am ha-aretz*, so the fear of *dimu'a* [mixed *terumah*] is upon the *am ha-aretz*; and if he said, I have already taken tithe out of it, he is believed."
 E5: Explanation: since the *am ha-aretz* knows [that] the delight of the Sabbath and the Sabbath meal fix [produce] and make it liable to tithe, if he did not separate tithe he does not lie, for the fear of the Sabbath is upon him; so too there is fear of *dimu'a* upon him.
 E6: And since the *ḥaver* separated tithe-*terumah* from the *demai*, and afterwards it returned to its place and was mixed, and he says to the *am ha-aretz*, "Such and such happened to me: perhaps you separated tithe-*terumah* from it?" — the fear of *dimu'a* is upon him; he says to himself: since he separated from it and afterwards it became mixed, it is a grave matter; and he does not lie.
-E7: Explanation: *demai* we have already explained in the entry *D* ⚠3.
+E7: Explanation: *demai* we have already explained in the entry *D* ⚠4.
 E8: Another explanation: from the expression *dimmiti* [I thought], whether tithe went out of it or not.
 E9: Another reading: *din mai*, [is it] set in order or not?
 E10: And in the Gemara of the people of the West [Yerushalmi Maaser Sheni, end of chapter 5, folio 56d end; and Yerushalmi Sotah, chapter 9, folio 24b, beginning] it is explained: "*demai* — perhaps he set it in order, perhaps he did not set it in order."

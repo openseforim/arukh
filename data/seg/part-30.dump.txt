@@ -50,15 +50,15 @@ H26: (א"ב אין זה עיקר ערך ודאי, כי עקרו ידה אם הו
 E1: *Dad*: In the first chapter of Bava Metzia, in the Gemara on "this one shall swear" [Bava Metzia 7a].
 E2: And in the last chapter of Bava Batra, in the Gemara on "one whose bond of debt was erased" [Bava Batra 170a]: "Rav Naḥman said: In [a bond] that is confirmed, all agree that they divide.
 E3: Where they disagree is in [a bond] that is not confirmed.
-E4: Rabbi holds: One who admits (*modeh*) a document that he wrote must confirm it; and if he confirms it, they disagree, and if he does not confirm it, they do not disagree.
+E4: Rabbi holds: One who admits (*modeh*) a document that he wrote must confirm it; and if he confirms it, they divide, and if he does not confirm it, they do not divide.
 E5: And Rabban Shimon ben Gamliel holds: One who admits a document that he wrote need not confirm it."
 E6: Explanation: a document that has the confirmation of a court is regarded like a cloak, and lender and borrower hold on to it, and they divide.
-E7: And [a document] that is not confirmed: if the lender confirms it, he makes it money, and they divide, according to the words of Rabbi, for he holds that one who admits a document that he wrote must confirm it; and the law is according to Rabbi.
+E7: And [a document] that is not confirmed: if the lender confirms it, he makes it money, and they divide, according to the words of Rabbi, for he holds that one who admits a document that he wrote must confirm it; and the law is according to Rabbi ⚠2.
 E8: Rabban Shimon ben Gamliel holds: even though the lender cannot confirm it, they divide, for it is money; for since the borrower admits the document that he wrote, the lender need not confirm it; nor does the borrower need to say to him "I have paid"; and even if he says "I have paid," he is not believed, after he admitted and said, "This document I wrote against myself," it is confirmed.
 E9: But when he denies, "I have never known this document," then it needs confirmation.
 E10: And in *Ha-ishah*, the second chapter of Ketubot, in the Gemara on "the witnesses who said" [Ketubot 19a]: "For Rav Huna said in the name of Rav: One who admits a document that he wrote (Kohut deletes: must; and read: need not) confirm it."
 E11: And in chapter *Ha-motzi yayin*, in the Gemara on "paper" [Shabbat 78b]: "And here they disagree about one who admits a document that he wrote, [whether] he must confirm it."
-E12: And in chapter *Eizehu neshekh*, in the Gemara on "an Israelite may lend his money" [Bava Metzia 72a–b]: "Rav Yosei ⚠1 said: One who admits a document that he wrote need not confirm it, and [the lender] collects from mortgaged property."
+E12: And in chapter *Eizehu neshekh*, in the Gemara on "an Israelite may lend his money" [Bava Metzia 72a–b]: "Rav Yose ⚠1 said: One who admits a document that he wrote need not confirm it, and [the lender] collects from mortgaged property."
 E13: Explanation: a borrower who admits a document that he wrote: the lender need not confirm it; even though the borrower claims "I have paid," he is not believed, and the lender collects even from mortgaged property; for he admits that it is a valid document and was written lawfully, and this one who claims "I have paid" does not invalidate the document, and he is found to be one who makes another claim, and it is on him to bring proof how he paid it.
 E14: "When the prayer leader says *modim*, the people say: 'We give thanks (*modim*) to You'" etc., in Sotah, in chapter *Elu ne'emarin*, in the Gemara on "the priestly blessing" [Sotah 40a].
 E15: Rav Moshe, head of the academy, son of Maran Ya'akov, explained: This implies that the congregation, who give thanks, rely on the prayer leader; and what is "for that we give thanks to You"?
@@ -76,17 +76,17 @@ E26: And why did he abolish it?
 E27: For the Merciful One said: Give the first tithe to the Levite, and they used to give it to the priest.
 E28: And if you say: let them confess over the other tithes, any house that does not confess over the first tithe no longer confesses over the other tithes; therefore he abolished the confession.
 E29: "And decreed concerning *demai*": explanation: *demai* [is] one in a hundred, which the *ḥaver* should give to the priest; because he sent through all the territory of Israel and saw that the common people set aside only the great heave-offering alone, because death is written concerning it, as it is said: "And they die by it, if they profane it" [Lev 22:9]; and moreover it is a small thing, for out of a hundred *se'ah* they used to give two; and therefore it is called heave-offering, "two from a hundred."
-E30: And he decreed that a *ḥaver* who takes heave-offering from a common person should set aside from it the heave-offering of the tithe and give it to the priest.
+E30: And he decreed that a *ḥaver* who buys heave-offering ⚠7 from a common person should set aside from it the heave-offering of the tithe and give it to the priest.
 E31: And how much is the heave-offering of the tithe?
 E32: One in a hundred; for one who has a hundred *se'ah* must give from them ten *se'ah* to the Levite, and the Levite sets aside from those ten one and gives it to the priest; and this is called the heave-offering of the tithe, as it is written at the end of [the portion] *Va-yikkaḥ Koraḥ* [Num 18:26; and see also the entry *Tavla*]: "And you shall speak to the Levites and say to them: When you take from the children of Israel the tithe that I have given you from them as your inheritance, you shall set aside from it a heave-offering of the Lord, a tithe of the tithe."
 E33: He said to them: My sons, come and I will tell you: just as the great heave-offering carries the sin of death, so the heave-offering of the tithe carries the sin of death, as it is written there, in the portion *Va-yikkaḥ Koraḥ* [Num 18:32]: "And you shall not profane the holy things of the children of Israel, and you shall not die."
 E34: Therefore set it aside and give it to the priest.
 E35: The second tithe: bring it up and eat it in Jerusalem, for you have no loss in it.
-E36: The first tithe and the poor man's tithe, which are [under] a prohibition: the one who takes from his fellow bears the burden of proof; and if the Levites and the poor bring proof that the common person did not set them aside, he gives them to them, and if not, not.
+E36: The first tithe and the poor man's tithe, which are [under] a prohibition: he who would take from his fellow bears the burden of proof; and if the Levites and the poor bring proof that the common person did not set them aside, he gives them to them, and if not, not.
 E37: "*Modin* was said": I have explained it in the entry *Tet* [Kohut: Nathan has Berakhot 33b in view].
 E38: "One does not tithe the certain (*ha-vadai*)," in chapter *Ba-meh madlikin* [Shabbat 34a].
 E39: Explanation: doubtful darkness, doubtful not darkness: this is twilight; and it is forbidden by rabbinic law to do work [then]; and certainly untithed produce may not be put in order, for it is full work, the putting in order of untithed produce; but *demai*, which is doubtful, may be put in order, since it is doubtful work, and twilight is forbidden by rabbinic law; so far we did not decree.
-E40: (Benjamin [Mussafia] adds: This is not the proper entry for *vadai*, for its root is *yadah*, whether it is from the language of admission (*hoda'ah*), or its root is *vadai*, if it is a foreign word.)
+E40: (Benjamin [Mussafia] adds: This is not the proper entry for *vadai*, for its root is *yadah*, if it is from the language of admission (*hoda'ah*), or its root is *vadai*, if it is a foreign word.)
 
 ======== u4  (4 H, 5 E)
 H1: <<דַּד>> בפ' מפנין ‹שבת קכ"ח:› ומדדין עגלים וסייחים האשה מדדה את בנה.
@@ -115,8 +115,8 @@ H4: ובפ' תינוקת שלא הגיע זמנה בגמ' ראתה ועודה ב
 H5: תרג' על סיר הבשר ‹שמות ט"ז, ג'› על דודי בישרא.
 
 E1: *Dad*: At the beginning of the Gemara of the chapter *Ba lo kohen gadol* [Yoma 69b], and in chapter *Arba mitot*, in the Gemara on "one who vows by its name" [Sanhedrin 64a]: "They threw it into a pot (*dudda*) and covered it with lead, for lead absorbs the sound."
-E2: And in chapter *Eizehu neshekh*, in the Gemara of *de-mafrin* ⚠2 [Bava Metzia 70a]: "That pot that belonged to the house of Mar Ukba."
-E3: And at the end of the Gemara of Avodah Zarah [Avodah Zarah 76a]: "Rav Ukba bought a pot from a gentile; he made for it a rim of dough and filled it with water." ⚠3 And in chapter *Tinoket she-lo higgi'a zemannah*, in the Gemara on "she saw [blood] while still in her father's house" [Niddah 68a]: "He said to her: Have you lacked my slaves?
+E2: And in chapter *Eizehu neshekh*, in the Gemara of *de-mafrin* ⚠3 [Bava Metzia 70a]: "That pot that belonged to the house of Mar Ukba."
+E3: And at the end of the Gemara of Avodah Zarah [Avodah Zarah 76a]: "Rav Ukba bought a pot from a gentile; he made for it a rim of dough and filled it with water." ⚠4 And in chapter *Tinoket she-lo higgi'a zemannah*, in the Gemara on "she saw [blood] while still in her father's house" [Niddah 68a]: "He said to her: Have you lacked my slaves?
 E4: Have you lacked my pots?"
 E5: The Targum of "by the fleshpot" [Exod 16:3]: "by the pots (*dudei*) of meat."
 
@@ -236,7 +236,7 @@ E2: But Solomon too said [Prov 12:25]: 'Care in the heart of a man bows it down.
 E3: And in chapter *Ha-ḥoletz*, in the Gemara on "one who takes back his divorced wife" [Yevamot 47a]: "Israel at this time are afflicted (*devuyim*) and oppressed."
 E4: And in chapter *Ha-mappelet*, in the Gemara on "one who miscarries a kind of beast" [Niddah 23b]: "'For he is the first of his strength' [Deut 21:17]: one whose heart is sick (*daveh*) over him; this excludes one whose heart is not sick over him."
 E5: And in Avot, in chapter *Rabbi omer* [Mishnah Pirkei Avot 2:7]: "The more flesh, the more worms; the more possessions, the more sorrow (*devan*)."
-E6: (Benjamin [Mussafia] adds: *de'avah* is written.) ⚠4 And in chapter *Elu terefot*, [Kohut adds: in the Gemara on] "it fell from the roof" [Chullin 51a; Kohut: 51b; and see the entry *Tzemer* 5]: "Even though they are in pain (*midavu*) and stand."
+E6: (Benjamin [Mussafia] adds: *de'avah* is written.) ⚠5 And in chapter *Elu terefot*, [Kohut adds: in the Gemara on] "it fell from the roof" [Chullin 51a; Kohut: 51b; and see the entry *Tzemer* 5]: "Even though they are in pain (*midavu*) and stand."
 E7: Explanation: the Targum of "grief" [Gen 42:38; Ps 31:11] is *davona*; as [Kohut adds: and every] "heart is faint (*davai*)" [Isa 1:5].
 
 ======== u18  (3 H, 3 E)
@@ -272,4 +272,4 @@ H1: <<דַּוְלָא>> א"ר נחמן בדלי יומי ‹ב"ב י"ב.›.
 H2: פי' שמשקין אותה בדלי בענן לכל אחד ארץ שדולין לה יום אחד כרב נחמן. (א"ב תרג' כמר מדלי ‹ישעי' מ', ט"ו› כטיפא מדוול).
 
 E1: *Davla*: "Rav Naḥman said: buckets of a day" [Bava Batra 12a].
-E2: Explanation: that they water it with a bucket, in turn, for each one, a plot of ground that they draw for it one day, according to Rav Naḥman. ⚠5 (Benjamin [Mussafia] adds: The Targum of "as a drop from a bucket" [Isa 40:15]: "like a drop of a bucket (*madval*).")
+E2: Explanation: that they water it with a bucket; we require for each one [of the partners] a plot of ground for which they draw [water] one day, according to Rav Naḥman. ⚠6 (Benjamin [Mussafia] adds: The Targum of "as a drop from a bucket" [Isa 40:15]: "like a drop of a bucket (*madval*).")

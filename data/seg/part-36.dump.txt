@@ -55,7 +55,7 @@ H4: ובס"ג דפ' משוח מלחמה ‹סוט' מ"ד.› אם הוסיף ב�
 H5: פי' נדבך. (א"ב פי' דומוס בל"י יסוד ובסיס הבנין וגם נקרא כן סדר לבנים ואבנים לבנות).
 
 E1: *Damus*: At the beginning of the Gemara of chapter *Ha-boneh* [Shabbat 102b]: "Even if he lifted it and placed it on a *dimus* of stones, he is liable."
-E2: And at the end of the Gemara of chapter *Ha-bayit ve-ha-aliyah* [Bava Metzia 118b]: "*He'elum* ⚠4 onto a *dimus*, and they fell and did damage: all are liable."
+E2: And at the end of the Gemara of chapter *Ha-bayit ve-ha-aliyah* [Bava Metzia 118b]: "They raised them (*he'elum*) ⚠4 onto a *dimus*, and they fell and did damage: all are liable."
 E3: And in chapter *Nigmar ha-din*, in the Gemara on "and they did not bury" [Sanhedrin 48a]: "Come and hear: A monument that one built for a living person is permitted for benefit; if he added to it one *dimus* for a dead person, it is forbidden [Kohut adds: for benefit]."
 E4: And at the end of the Gemara of chapter *Mashuaḥ milḥamah* [Sotah 44a]: "If he added to it another ⚠5 *dimus*, he returns [from the battle lines]."
 E5: Explanation: a course [of stones].
@@ -179,7 +179,7 @@ E4: Explanation: *meduma'* is terumah that fell into ordinary produce and became
 E5: And we objected [Shabbat 142a]: Why?
 E6: But he is putting *tevel* in order, and so he does work on the Sabbath!
 E7: And we answered: Rabbi Yehudah holds like Rabbi Eliezer, who said: The terumah lies there as it is.
-E8: Explanation: terumah that fell into ordinary produce: one does not regard it as mixed into all the ordinary produce, but as if it lay in one place; and when one takes one se'ah out of a hundred, I say that it is the terumah; but the rest of the ordinary produce was in order before, and it was not forbidden, but only this se'ah that was taken from the place of the terumah that fell.
+E8: Explanation: terumah that fell into ordinary produce: one does not regard it as mixed into all the ordinary produce, but as if it lay in one place; and when one takes one se'ah out of a hundred ⚠10, I say that it is the terumah; but the rest of the ordinary produce was in order before, and it was not forbidden, but only this se'ah that was taken from the place of the terumah that fell.
 E9: For we learned [Mishnah Terumot 5:6]: "A se'ah of terumah that fell into less than a hundred, and they became mixed, and some of the mixture fell into another place: Rabbi Eliezer says: It makes [it] mixed like certain terumah."
 E10: Explanation: a se'ah of terumah that fell into fifty se'ahs of ordinary produce, and again one se'ah of these fifty-one se'ahs fell into sixty se'ahs of ordinary produce: Rabbi Eliezer holds that all is forbidden, the first fifty and the last sixty, for I say that the se'ah of terumah itself is what fell into the last sixty; because the mixture is neutralized only in one and a hundred, and in none of them was there a hundred at the time that it fell into them.
 E11: "And the Sages say: The mixture renders mixed only in proportion."

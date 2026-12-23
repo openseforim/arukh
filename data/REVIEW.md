@@ -588,6 +588,20 @@ readings with the scan (leaves 1124, 1228, 1665, 1677: the Hebrew is right in al
   04.22 (כאילו = "as if", with a note); 19.14 (the ending of the masculine form); 72.18; 74.20 (a shorter note).
 - **Left as it was:** the end of Rav Sherira's responsum (68.12) and ופרין (81.4), which the reviewer could not decide either.
 
+## Outside review of the English, batch 4 (Gemini; checked and applied 23-Dec-2026)
+
+Seven long paragraphs (issue #8). Thirteen findings and five small points; the quotations were compared with the texts on disk, and five readings
+with the scan (leaves 842, 910, 911, 922, 1272: the Hebrew is right in all five). All were used.
+
+- **Sense:** 30.3 ("they divide", not "they disagree"; "he who would take from his fellow"; "if it is from the language"), 28.20 ("if this too is
+  work"; "'His anger' against 'his anger'"; "How is it different from"), 35.15 ("May my end be blood"; [Exod 22:2]; the added words "does not
+  combine" and what follows them), 20.1 (*megulgelet*, a roasted egg; *me-immanu*), 38.9 (a dash before "deliberately").
+- **New notes on the print:** 20 (⚠7), 28 (⚠3), 30 (⚠7), 35 (⚠5–7), 36 (⚠10). Kohut's own footnotes were read on the scan for 35 ⚠5 (the Talmud's
+  אי לאו היקישא), 35 ⚠7 (he prefers מדמתריא, Demetria near Arbela) and 36 ⚠10 (the other prints have ממאה ואחד סאין סאה).
+- **Town name in 35.15:** "Demeharia", as printed (מדמהריא), not "Mehorya": the answer is a play on *dam*.
+- **Small correction of the report:** the Shabbat passage is on 94b, not 94a.
+- **Left as it was:** the two open questions on 30.3, which the reviewer could not decide either.
+
 # Parts 82–87 (the letter ל), 23-Dec-2026
 
 Leaves 1744–1806 (vol. 5, pp. 1–63), 199 entries and the closing rhyme. Six makers and six full reviews, all Opus 5.6.
