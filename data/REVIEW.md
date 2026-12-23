@@ -545,3 +545,14 @@ Leaves 1546–1737 (the end of vol. 4), 426 entries and the closing rhyme. Seven
   It was found after most reviews: the other quotations of the order of Tohorot in כ are not yet compared with it.
 - **Open:** the readings of the Bavli manuscripts are not yet looked up for ט, י and כ; part 52 row 15 has הרדולים, perhaps הרדולוס (as in part 78 and in Sefaria's text).
 - **The rhyme** (part 81): two phrases are obscure; the translation is a proposal and the note says so.
+
+## Outside review of the English, batch 1 (Gemini, 22-Dec-2026; checked and applied 23-Dec-2026)
+
+Nineteen long paragraphs with Geonic passages (issue #8). Of 35 findings, 34 were used, some with other wording; the texts on disk were the test.
+
+- **Sense:** 10.17 (וי"א = "eleven"), 14.15 (*tevel* for *ḥallah*; נגהו), 12.4 (sprouted wheat), 09.8, 04.13 (*rakh* = king), 09.23, 17.13, 19.5
+  (Kohut's idiom ואפס קצהו תראה), 26.15 (King Shapur), 33.23, 32.13, 16.18. **Omission:** 13.19 (*assasiyot*).
+- **Hebrew:** 10.10, חוגא for חונא: ג and נ look alike on the scan, and Kohut's note 3 gives the Syriac word for "sacred dance".
+- **New notes:** 10 (⚠11, ⚠12), 14 (⚠2), 16 (⚠9), 17 (⚠7), 26 (⚠2).
+- **Not used:** 29.14, "[Italian]" stays: לשון לעז is usually Nathan's Italian vernacular (מורטרו, אגרו).
+- **Less certain:** 16.18 ("here it is said that one mentions it as it is written") and 32.13 ("the one formed in him").

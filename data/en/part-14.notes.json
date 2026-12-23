@@ -1,3 +1,10 @@
 {
-  "1": {"he": "ויש לו 「חציה חוכר」 『צ\"ל יציאה נקרא חוכר』", "note": "Nathan's text as printed, 'and he has half of it: a ḥokher', makes little sense; Kohut corrects it to 'and he has an outlay (yetzi'ah); he is called a ḥokher' (his note 3: the word נקרא stands out of place in the Venice print, and the printers wrote חציה for יציאה). The sense of the sentence stays uncertain."}
+  "1": {
+    "he": "ויש לו 「חציה חוכר」 『צ\"ל יציאה נקרא חוכר』",
+    "note": "Nathan's text as printed, 'and he has half of it: a ḥokher', makes little sense; Kohut corrects it to 'and he has an outlay (yetzi'ah); he is called a ḥokher' (his note 3: the word נקרא stands out of place in the Venice print, and the printers wrote חציה for יציאה). The sense of the sentence stays uncertain."
+  },
+  "2": {
+    "he": "כטומאת חולין נגהו",
+    "note": "The print has כטומאת חולין נגהו, which gives no sense. The Bavli (Niddah 6b) has תעשה בטומאה, חולין נינהו; Sefaria's Arukh has בטומאת חולין ננהו. Translated by the Bavli."
+  }
 }

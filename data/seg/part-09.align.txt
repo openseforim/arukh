@@ -1,7 +1,7 @@
-# Part 9: The letter Ḥet, first part (leaves 1161-1171). Rows left as one paragraph (one piece on a side): u4, u6, u7.
 u2: H1=E1 | H2=E2-3 | H3=E4 | H4=E5 | H5=E6-7 | H6=E8 | H7=E9 | H8=E10-13 | H9=E14 | H10=E15
 u3: H1=E1 | H2=E2 | H3=E3 | H4=E4-6 | H5=E7 | H6-7=E8-10 | H8-9=E11 | H10=E12 | H11-12=E13 | H13=E14 | H14=E15 | H15=E16 | H16=E17 | H17=E18-19 | H18=E20
 u5: H1-2=E1 | H3=E2 | H4=E3-4 | H5=E5 | H6=E6 | H7=E7
+u7: H1=E1-3
 u8: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7-8 | H7=E9 | H8=E10 | H9=E11 | H10=E12 | H11=E13 | H12=E14 | H13=E15 | H14=E16 | H15=E17 | H16=E18-19 | H17=E20-21 | H18=E22 | H19=E23 | H20=E24
 u9: H1=E1 | H2=E2
 u10: H1=E1 | H2=E2 | H3=E3
