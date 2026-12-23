@@ -574,3 +574,16 @@ texts on disk. Eleven findings were used as proposed or nearly so, five with oth
 - **One spelling in all parts:** Shmuel (was also Shemuel, 27 times), Yose (was also Yosei, 5 times).
 - **Small point 41.7** ("when they see"): right for Kohut's print, חזו; but Shabbat 66b in Sefaria's text has the singular חזי, not חזו as the report says.
 - **Searched in all parts, no other case:** "from upon", "According to whom? According to", פי' גאון before a name with ד.
+
+## Outside review of the English, batch 3 (Gemini; checked and applied 23-Dec-2026)
+
+Sixteen long paragraphs (issue #8). Fourteen findings and five small points; the quotations were compared with the texts on disk, and four
+readings with the scan (leaves 1124, 1228, 1665, 1677: the Hebrew is right in all four). All were used, five with other wording.
+
+- **As proposed, or nearly:** 13.6 (Rosh Hashanah 26a is "A sinner should not adorn himself"; the English had another maxim of the same page),
+  02.5 (*motir* is the thing that leaves over, not a person), 72.18 (Rav Pappa's objection), 19.14 (deleted words shown; "in Arabic"; "which you
+  caused him to lose"), 15.21 ([Ps 39:7]; the note on "and she had no water").
+- **New notes on the print:** 02 (⚠12), 04 (⚠5, ⚠6), 13 (⚠5), 15 (⚠10, ⚠11), 72 (⚠15), 74 (⚠20), 76 (⚠12), 77 (⚠10).
+- **With other wording:** 13.6, Keritot 6:5: "it is never eaten" stays, as printed, and the note says that the argument needs "it is always eaten";
+  04.22 (כאילו = "as if", with a note); 19.14 (the ending of the masculine form); 72.18; 74.20 (a shorter note).
+- **Left as it was:** the end of Rav Sherira's responsum (68.12) and ופרין (81.4), which the reviewer could not decide either.
