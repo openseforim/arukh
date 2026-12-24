@@ -870,3 +870,23 @@ Leaves 2970–3157 (vol. 8, pp. 1–188), 510 numbers in Sefaria's list. Fifteen
 
 - **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 74, 233, 250, 275, 301, 350, 364 and 437 (each inside another row), 510 (the closing line).
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`): read wrong at first and corrected: גריס (3021). Printed with a sure final mem and kept: שמכנים (3110).
+
+# Parts 218–226 (the letter ת), 24-Dec-2026
+
+Leaves 3158–3262 (vol. 8, pp. 189–293), 262 numbers in Sefaria's list. Nine makers and nine full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 218 | 3158–3170 | 26 and the heading | תא … תבר | Hebrew 1 (ולקרקססאיות), English 8 (*gappa*, axe), notes 4 | 34 |
+| 219 | 3171–3185 | 33 | תבר … תחר | headword points 1 (תָּוָוךְ), sense 7, references 3, form 1, notes 8 (Targum Sheni, Neofiti) | 31 |
+| 220 | 3186–3198 | 29 | תחש … תכתק | sense 4, form 2, notes 10 | 26 |
+| 221 | 3199–3206 | 17 | תל … תלע | Hebrew 1 (צומחות), sense and form 5, reference 1, notes 8 (Neofiti) | 28 |
+| 222 | 3207–3216 | 24 | תלף … תמר | sense 6, reference 1, form 7, notes 14 (Deut 8:8 is Neofiti) | 31 |
+| 223 | 3217–3228 | 30 | תמר … תפיני | reference 1 (Bava Metzia 3a), notes 8 | 25 |
+| 224 | 3229–3241 | 34 | תפס … תרבלא | sense 5 (שכינה as "used a euphemism"), form 4, notes 9 | 20 |
+| 225 | 3242–3251 | 35 | תוריבוס … תרנוס | sense 7, form 5, notes 5 | 19 |
+| 226 | 3252–3262 | 35 | תרניתא … תתר | Hebrew 1 (חננאל), sense 7, form 2, notes 5 | 16 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 149, 150 and 230 (each inside another row), 262 (a closing line that Kohut's print does not have).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`); between the two and decided by the sense: תכס (3196), תמליוס (3214), תחלס (3184).
+- **Another part:** part 198, *Rehat*: *gappa* is "axe" (Nathan's own entry גפא), not "ladder".

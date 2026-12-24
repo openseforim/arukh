@@ -244,3 +244,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Ketubot, Gittin, Sotah, Yevamot, Bekhorot, Chullin and Bava Batra, and on Bava Metzia 69a and 99b and Bava Kamma 67b–68a (no text there in our file); the commentary of Mainz and *Otzar ha-Geonim* on Berakhot (203); *Josippon* and *Ḥemdah genuzah* 75 (204); the Geonic responsum on שיכא (208); Rav Hai Gaon on Pesachim 68a (216).
 - **Not found:** Yelamdenu passages (203, row 32; 210, row 3; 211, row 4; 217); Genesis Rabbah on *Vayechi*, the three decrees (210, row 2); the end of the story of the gnat of Titus (206, row 13); Targum Esther 3:6 (207); the responsa on שברא and שיבתא (204, rows 12 and 20) and on שתות (217).
 - **Words whose sense is not certain:** דעדק (207), בצבוץ and עבין וקלין (208, rows 13 and 18), זולח and שמגז (210, rows 4 and 14), משתרגין (216, row 26).
+
+## Added from the letter ת, parts 218–226 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Sotah, Gittin, Ketubot, Yevamot, Chullin and Bava Batra; the Baraita of the Work of the Tabernacle (219); the *Meturgeman* of Elijah Levita (222).
+- **Not found:** Yelamdenu passages (219, on *Aḥarei mot*; 223, notes 8 and 11; 226, row 21); "read not *ha-atarim*" (220, row 9); תמה הוא עדבא (222, row 11); the responsa on *tuvalya* (218, row 21) and on תלא אילן (221, row 4).
+- **Not identified:** מאל"ו (225, note 15); the Gaon quoted in 219, row 13.

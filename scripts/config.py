@@ -50,6 +50,10 @@ VOLUMES = [
     # vol. 8 = ש (pp. 1-188), ת (pp. 189-293, leaf 3158) and Nathan's closing poems (from p. 295), checked 24-Dec-2026: the PDF
     # (printed page = PDF index - 1) on every 12th page, the archive.org leaves on every 10th leaf of 2979-3269. A new binding before p. 1.
     {"vol": 8, "pdf": 48236, "leaves": (2970, 3269), "index_offset": 2968, "page_offset": 2969},
+    # vol. 2 = ב (from p. 1, leaf 432) and ג; vol. 1 = א (from p. 1, leaf 84), checked 24-Dec-2026: the PDFs (printed page = PDF
+    # index - 4 and - 239) on every 14th-16th page, the archive.org leaves on ten leaves of 440-820 and seven of 100-420.
+    {"vol": 2, "pdf": 48230, "leaves": (432, 820), "index_offset": 427, "page_offset": 431},
+    {"vol": 1, "pdf": 48229, "leaves": (84, 427), "index_offset": -156, "page_offset": 83},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
@@ -149,6 +153,14 @@ PARTS = {
     # ת = pp. 189-293 of vol. 8 (leaves 3158-3262), 262 entries in Sefaria's list
     218: ("ת", 8, 3158), 219: ("ת", 8, 3170), 220: ("ת", 8, 3186), 221: ("ת", 8, 3198), 222: ("ת", 8, 3207), 223: ("ת", 8, 3217),
     224: ("ת", 8, 3229), 225: ("ת", 8, 3241), 226: ("ת", 8, 3251),
+    # ב = pp. 1-217 of vol. 2 (leaves 432-648), 462 entries in Sefaria's list
+    227: ("ב", 2, 432), 228: ("ב", 2, 445), 229: ("ב", 2, 458), 230: ("ב", 2, 468), 231: ("ב", 2, 481), 232: ("ב", 2, 497),
+    233: ("ב", 2, 522), 234: ("ב", 2, 533), 235: ("ב", 2, 542), 236: ("ב", 2, 560), 237: ("ב", 2, 572), 238: ("ב", 2, 589),
+    239: ("ב", 2, 597), 240: ("ב", 2, 609), 241: ("ב", 2, 617), 242: ("ב", 2, 623), 243: ("ב", 2, 636),
+    # ג = pp. 218-387 of vol. 2 (leaves 649-818), 416 entries in Sefaria's list
+    244: ("ג", 2, 649), 245: ("ג", 2, 657), 246: ("ג", 2, 665), 247: ("ג", 2, 673), 248: ("ג", 2, 683), 249: ("ג", 2, 692),
+    250: ("ג", 2, 698), 251: ("ג", 2, 709), 252: ("ג", 2, 719), 253: ("ג", 2, 728), 254: ("ג", 2, 737), 255: ("ג", 2, 748),
+    256: ("ג", 2, 758), 257: ("ג", 2, 768), 258: ("ג", 2, 779), 259: ("ג", 2, 788), 260: ("ג", 2, 798), 261: ("ג", 2, 806),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
