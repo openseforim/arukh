@@ -226,3 +226,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
   and 137a (174, row 13); the commentator on the Yerushalmi whom Mussafia quotes (172, row 26).
 - **Not found:** Yelamdenu passages (170, row 32; 172, row 36; 173, row 26; 175, on Exodus 10 and Deuteronomy 2); Mussafia's Targum on Esther 4:1 (175).
 - **Words whose sense is not certain:** *tzudnaita* (170, row 17), *plushtri* (172, row 11), סובלוני (174, row 9).
+
+## Added from the letter ק, parts 176–194 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Kiddushin (177, row 2; 186), on Bava Metzia 52b and Bava Kamma 61a (178), on Bava Kamma 55a and 119b (190, rows 28 and 23), on Yevamot (176, 178, 191), and on Berakhot, Chullin, Gittin and Bava Batra (191, 193); Rabbenu Gershom on Pesachim (188, row 14); Ra'avan on Pesachim (189, row 5); the commentary on the *She'iltot*, section 42 (179, row 5); *Panim Aḥerim* on Naso (179, row 29; 180); *Midrash ha-Gadol* on Genesis (181, row 7); responsa of Rav Sherira, Rav Sar Shalom and Rav Hai (185, rows 32, 35 and 36).
+- **Not found:** Yelamdenu passages (187, four; 189, rows 4, 13 and 18; 191, rows 28 and 41; 192, row 11; 193, row 26; 194, rows 39 and 41); a Pesikta passage of *Shuvah* (186); קופליות in the Pesikta (189, row 7).
+- **Words whose sense is not certain:** קנמיא (186, row 33), קוראפסה and דיוויו (193, rows 26 and 54), קתרין (194, row 41).

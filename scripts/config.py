@@ -46,11 +46,14 @@ VOLUMES = [
     {"vol": 6, "pdf": 48233, "leaves": (2570, 2637), "index_offset": 2060, "page_offset": 2169},
     # vol. 7 = צ (pp. 1-52), ק (pp. 53-230), ר (from p. 231, leaf 2872), checked 24-Dec-2026: the PDF (printed page = PDF index - 4) on every 12th page,
     # the archive.org leaves on 2642-2648 and on every 5th to 8th leaf to 2873. Check the leaves before the range is made longer.
-    {"vol": 7, "pdf": 48235, "leaves": (2642, 2871), "index_offset": 2637, "page_offset": 2641},
+    {"vol": 7, "pdf": 48235, "leaves": (2642, 2957), "index_offset": 2637, "page_offset": 2641},
+    # vol. 8 = ש (pp. 1-188), ת (pp. 189-293, leaf 3158) and Nathan's closing poems (from p. 295), checked 24-Dec-2026: the PDF
+    # (printed page = PDF index - 1) on every 12th page, the archive.org leaves on every 10th leaf of 2979-3269. A new binding before p. 1.
+    {"vol": 8, "pdf": 48236, "leaves": (2970, 3157), "index_offset": 2968, "page_offset": 2969},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
-NO_PAGE = {*range(1539, 1546), *range(1816, 1824), *range(2152, 2168), 2568, 2569, *range(2638, 2642)}
+NO_PAGE = {*range(1539, 1546), *range(1816, 1824), *range(2152, 2168), 2568, 2569, *range(2638, 2642), *range(2958, 2970)}
 
 
 def leaf_run(first, last):
@@ -132,10 +135,17 @@ PARTS = {
     # צ = pp. 1-52 of vol. 7 (leaves 2642-2693), 210 entries in Sefaria's list
     170: ("צ", 7, 2642), 171: ("צ", 7, 2651), 172: ("צ", 7, 2660), 173: ("צ", 7, 2668), 174: ("צ", 7, 2678), 175: ("צ", 7, 2684),
     # ק = pp. 53-230 of vol. 7 (leaves 2694-2871), 646 entries in Sefaria's list
-    176: ("ק", 7, 2694), 177: ("ק", 7, 2700), 178: ("ק", 7, 2706), 179: ("ק", 7, 2714), 180: ("ק", 7, 2722), 181: ("ק", 7, 2731),
-    182: ("ק", 7, 2737), 183: ("ק", 7, 2744), 184: ("ק", 7, 2751), 185: ("ק", 7, 2758), 186: ("ק", 7, 2770), 187: ("ק", 7, 2781),
+    176: ("ק", 7, 2694), 177: ("ק", 7, 2700), 178: ("ק", 7, 2706), 179: ("ק", 7, 2714), 180: ("ק", 7, 2722), 181: ("ק", 7, 2732),
+    182: ("ק", 7, 2737), 183: ("ק", 7, 2744), 184: ("ק", 7, 2751), 185: ("ק", 7, 2759), 186: ("ק", 7, 2770), 187: ("ק", 7, 2781),
     188: ("ק", 7, 2794), 189: ("ק", 7, 2803), 190: ("ק", 7, 2813), 191: ("ק", 7, 2823), 192: ("ק", 7, 2836), 193: ("ק", 7, 2846),
     194: ("ק", 7, 2859),
+    # ר = pp. 231-316 of vol. 7 (leaves 2872-2957), 253 entries in Sefaria's list
+    195: ("ר", 7, 2872), 196: ("ר", 7, 2880), 197: ("ר", 7, 2889), 198: ("ר", 7, 2898), 199: ("ר", 7, 2913), 200: ("ר", 7, 2926),
+    201: ("ר", 7, 2939), 202: ("ר", 7, 2946),
+    # ש = pp. 1-188 of vol. 8 (leaves 2970-3157), 510 entries in Sefaria's list
+    203: ("ש", 8, 2970), 204: ("ש", 8, 2983), 205: ("ש", 8, 2996), 206: ("ש", 8, 3010), 207: ("ש", 8, 3021), 208: ("ש", 8, 3033),
+    209: ("ש", 8, 3049), 210: ("ש", 8, 3059), 211: ("ש", 8, 3069), 212: ("ש", 8, 3081), 213: ("ש", 8, 3095), 214: ("ש", 8, 3106),
+    215: ("ש", 8, 3119), 216: ("ש", 8, 3133), 217: ("ש", 8, 3144),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.

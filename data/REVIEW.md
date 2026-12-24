@@ -797,3 +797,33 @@ Leaves 2642–2693 (vol. 7, pp. 1–52), 210 numbers in Sefaria's list. Six make
 - **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 14 (inside 13), 20 (inside 18), 56 (צטרא, a starred entry of Kohut), 60 (the second half of 59), 102 (inside row 29 of part 172), 210 (the closing line).
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`). גרים for גריס (2680) is printed with a sure final mem, and is kept with a note.
 - **The Geonic commentary on Tohorot** was compared in the reviews; note 9 of part 175 (והקרח, an old reading) comes from it.
+
+# Parts 176–194 (the letter ק), 24-Dec-2026
+
+Leaves 2694–2871 (vol. 7, pp. 53–230), 646 numbers in Sefaria's list. Nineteen makers and nineteen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 176 | 2694–2699 | 19 and the heading | קא … קבל | sense 7; two faults found when the references were read in their passage (a number that our Talmud has otherwise) | 23 |
+| 177 | 2700–2705 | 20 | קבנאה … קדח | sense 4 ("only when he scratched it with a bone") | 21 |
+| 178 | 2706–2714 | 29 | קדח … קוואי | sense 3 (Niddah 23a: objection and answer) | 24 |
+| 179 | 2715–2721 | 34 | קווסר … קטליזא | sense, among them the *katdikei* in the Midrash, who goes out to exact the fine; the lost Yelamdenu parable found in *Yalkut Shimoni* on the Prophets | 35 |
+| 180 | 2722–2732 | 38 | קטלפטא … קל | Hebrew and sense | 25 |
+| 181 | 2733–2736 | 11 | קל … קלב | sense (*mehalketin*, Mishnah Shabbat 24:3) | 20 |
+| 182 | 2737–2744 | 37 | קלב … קלן | sense 2 (Chullin 30b: the windpipe), a headword point | 38 |
+| 183 | 2745–2750 | 31 | קלן … קלף | sense (Bava Batra 20a, Chullin 102b), פורוס twice with ס | 27 |
+| 184 | 2751–2758 | 24 | קלף … קם | note on *kofla*; קלקנתוס with ס | 32 |
+| 185 | 2759–2770 | 37 | קמא … קן | Hebrew 2, sense 8 (בס"ג is the end, not the beginning, of the Gemara, three times), notes 7 | 40 |
+| 186 | 2771–2780 | 45 | קן … קנקן | Hebrew 2 (קנסודם is printed with a final mem), sense 6, references 2, a lost midrash found (*Yalkut* on the Prophets 277), notes 5 | 26 |
+| 187 | 2781–2793 | 48 | קנקן … קף | Hebrew 3 (קָסִיס, לליסטיס), English 14, notes 8 (Genesis Rabbah 18:2 found) | 26 |
+| 188 | 2794–2802 | 24 | קף … קפח | Hebrew 1 (תולעז, a misprint, noted), sense 7, form 8, notes | 32 |
+| 189 | 2803–2812 | 36 | קפח … קץ | sense 6 ("the *omer* permits"), reference 1, form 9, notes 12 | 23 |
+| 190 | 2813–2822 | 40 | קץ … קר | sense 5 (Yoma 17a, Avodah Zarah 61b), references 2, notes 4 | 26 |
+| 191 | 2823–2835 | 42 | קר … קרטם | Hebrew 4 (קורייס with ס, five times), English 12, notes 17 | 40 |
+| 192 | 2837–2845 | 36 | קרטמן … קרן | Hebrew 2, English 11, notes cut from 66 to 40 (a Targum passage found in Neofiti) | 40 |
+| 193 | 2846–2859 | 56 | קרון … קרקש | Hebrew 3 (Nathan's opening words of one entry were missing), sense 13, references 6 | 43 |
+| 194 | 2860–2871 | 45 and the closing line | קרקשיא … קתרוס | headword point 1, sense 4, references 2, form 4, notes 6 | 32 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 55 (inside row 15 of part 178), 201 and 202 (row 15 of part 183), 324 (row 3 of part 187), 386 (the end of row 18 of part 188), 443 (the second half of row 15 of part 190), 646 (the closing line).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`). Read wrong at first and corrected: דקדרוס, פורוס, קלקנתוס, קסיס, לליסטיס, קורייס. Printed with a sure final mem and kept: קנסודם (2779), מכם (2764).
+- **"Yelamdenu" passages:** those that are not in Tanḥuma were also searched in *Yalkut Shimoni*; two were found there (parts 179 and 186).
