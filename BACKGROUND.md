@@ -18,8 +18,9 @@ edition. Corrections are welcome on [GitHub](https://github.com/openseforim/aruk
 Nathan ben Jehiel (about 1035–1106) belonged to a family of scholars in Rome: his father Jehiel and his brothers
 Daniel and Abraham were rabbis there. He knew Arabic well and Greek less well. Rapoport counted among his teachers
 Rabbenu Gershom of Mainz, R. Moses ha-Darshan of Narbonne and R. Maẓliaḥ; later scholars doubt that he studied with
-Rabbenu Gershom himself. He finished the *Arukh*, by Rapoport's reckoning, on 15 Kislev 4861, at the end of the year
-1100. At the end of the letter Vav stands a short rhymed line that ends "may He help me, the arranger (*orekh*)",
+Rabbenu Gershom himself. He finished the *Arukh* in Adar 4861 (February 1101), as his own poem at the end
+of the book says ([the closing poems](part-298.html)); Rapoport's biography still has 15 Kislev, from a misunderstanding of the
+poem in an older chronicle. At the end of the letter Vav stands a short rhymed line that ends "may He help me, the arranger (*orekh*)",
 from the same root as *Arukh*.
 
 Much of what Nathan gives he took from older books, above all the commentaries of Rabbenu Ḥananel of Kairouan and

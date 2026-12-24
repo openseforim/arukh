@@ -158,6 +158,10 @@ def part_info(num):
     leaves = marks if TOK.match(entries[0].lstrip("☞ ")) else [first_leaf] + marks
     if leaves != C.leaf_run(first_leaf, leaves[-1]):
         sys.exit(f"part {num}: page marks {marks}; expected the leaves from {first_leaf} on, in order")
+    if letter == C.END:
+        INFO[num] = {"letter": letter, "vol": vol, "leaves": leaves, "first": "", "last": "", "seq": 1, "of": 1, "n_entries": 0,
+                     "title": "Nathan's closing poems", "subtitle": "The two poems that Nathan of Rome wrote at the end of his book"}
+        return INFO[num]
     heads = [bare(m.group(1)) for b in entries for m in [re.search(r"<<(.+?)>>", b)] if m]
     sibs = sorted(k for k, v in PARTS.items() if v[0] == letter)
     name = C.LETTER_NAME[letter]
@@ -180,6 +184,14 @@ def part_nav(num):
                        f'<a href="part-{k:02d}.html" title="{e(part_info(k)["first"])}–{e(part_info(k)["last"])}">'
                        f'{part_info(k)["seq"]}</a>' for k in sibs)
     return f'<p class="letter-parts">The letter {C.LETTER_NAME[info["letter"]]}, parts: {links}</p>'
+
+
+ABOUT_ENTRIES = """Kohut's edition, vol. {vol}, pp. {first}–{last}. One row is one entry of Nathan. The
+headword is in bold; <span class="musaf">Mussafia's additions</span> (<span lang="he" dir="rtl">א"ב</span>,
+"Benjamin says") are in their own colour, and a hand <span class="hand">☜</span> stands before an entry that is all
+his; Kohut's references to the sources are in small type in the Hebrew and in
+<span class="ref">[gray brackets]</span> in the English. Not given: the entries that Kohut added, his etymologies
+and his notes (see the scan)."""
 
 
 def part_page(num):
@@ -259,6 +271,8 @@ def part_page(num):
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{fmt_he(v["he"])}</span>'
                           f' — {cite.link(oslib.italics(e(v["note"], quote=False).replace("‹", "(").replace("›", ")")))}</li>' for k, v in warn.items())
     pages = [page_label(f"l{x}") for x in leaves]
+    about = (f"""Kohut's edition, vol. {vol}, pp. {pages[0]}–{pages[-1]}. One row is one verse. Not given: Kohut's notes on the
+readings of the manuscripts (see the scan).""" if info["letter"] == C.END else ABOUT_ENTRIES.format(vol=vol, first=pages[0], last=pages[-1]))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All letters</a> · {e(title)}</span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
@@ -266,12 +280,7 @@ def part_page(num):
 <p class="sub">{e(subtitle)}</p>
 {part_nav(num)}
 <details class="about"><summary>About this text</summary>
-<p class="meta">Kohut's edition, vol. {vol}, pp. {pages[0]}–{pages[-1]}. One row is one entry of Nathan. The
-headword is in bold; <span class="musaf">Mussafia's additions</span> (<span lang="he" dir="rtl">א"ב</span>,
-"Benjamin says") are in their own colour, and a hand <span class="hand">☜</span> stands before an entry that is all
-his; Kohut's references to the sources are in small type in the Hebrew and in
-<span class="ref">[gray brackets]</span> in the English. Not given: the entries that Kohut added, his etymologies
-and his notes (see the scan). Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
+<p class="meta">{about} Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
 {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows the page beside the text.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or reading. The Hebrew was read from the scan;
 spelling and abbreviations are as printed.</p>
@@ -332,7 +341,7 @@ def main():
         else:
             print(f"part {k}: no text yet, passed over")
     order = {h: i for i, (h, _, _) in enumerate(C.LETTERS)}
-    READY.sort(key=lambda k: (order[PARTS[k][0]], k))   # the order of the alphabet: entry addresses, contents, lists
+    READY.sort(key=lambda k: (order.get(PARTS[k][0], 99), k))   # the order of the alphabet: entry addresses, contents, lists
     for k in READY:
         part_page(k)
     groups, lists = [], []
@@ -352,6 +361,11 @@ def main():
                             f'<i>{e(t)}</i></a></li>' for p, sl, hw, t in ENTRIES if p in ks)
         lists.append(f'<details class="entry-list"><summary><span lang="he" dir="rtl">{h}</span> {name}: {n} entries</summary>\n'
                      f'<ul class="entries">\n{items}\n</ul></details>')
+    for k in (k for k in READY if PARTS[k][0] == C.END):
+        inf = part_info(k)
+        groups.append({"title": inf["title"], "open": True,
+                       "desc": f"Kohut, vol. {inf['vol']}, pp. {page_label('l%d' % inf['leaves'][0])}–{page_label('l%d' % inf['leaves'][-1])}",
+                       "sections": [{"label": "", "items": [{"href": f"part-{k:02d}.html", "n": 1, "title": "The two poems at the end of the work"}]}]})
     talmud_index.write(DOCS, HEAD, C)
     entries = ('<h2 id="entries">Entries</h2>\n<p><a href="talmud.html">Index by Talmud page →</a> which entries quote the page you study</p>\n' + FIND + "\n".join(lists)) if lists else ""
     from oskit import toc as toc_mod

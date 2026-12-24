@@ -997,3 +997,12 @@ Leaves 84–420 (vol. 1, pp. 1–337), 1,017 numbers in Sefaria's list. Thirty-s
 - **ס and final ם:** measured on all leaves, the doubtful words seen enlarged. Corrected from mem to samekh, among others: אנגרבטיס, ארגטיס (278), דקרטסיס (280), אפקיליס (288), בלוס (290).
 - **The page of the print with a hole:** vol. 1, p. 45 (leaf 128): the missing words come from Sefaria's text, and a note says so (part 268).
 - **References:** every one read in its passage.
+
+# Part 298 (Nathan's closing poems), 24-Dec-2026
+
+Leaves 3264–3271 (vol. 8, pp. 295–302), 16 and 69 verses. Maker and full review, Opus 5.6.
+
+- Hebrew: no correction; both acrostics confirmed letter by letter (I: נתן בירבי יחיאל חזק; II, verses 1–13: נתן בירבי יחיאל).
+- English: 14 verses corrected (five of sense), 12 notes. 94 references at the cited place.
+- Date: 4861 = 1033 after the Destruction [1100/1]. Kohut's "sixth day, nineteenth" of Adar does not fit the calendar (19 Adar 4861 was a Tuesday, 19-Feb-1101); a note says so. `BACKGROUND.md` had Rapoport's 15 Kislev: corrected to Adar.
+- Open, and the notes say so: I.11, II.6, II.23, II.35, II.47.

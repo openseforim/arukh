@@ -49,7 +49,7 @@ VOLUMES = [
     {"vol": 7, "pdf": 48235, "leaves": (2642, 2957), "index_offset": 2637, "page_offset": 2641},
     # vol. 8 = ש (pp. 1-188), ת (pp. 189-293, leaf 3158) and Nathan's closing poems (from p. 295), checked 24-Dec-2026: the PDF
     # (printed page = PDF index - 1) on every 12th page, the archive.org leaves on every 10th leaf of 2979-3269. A new binding before p. 1.
-    {"vol": 8, "pdf": 48236, "leaves": (2970, 3269), "index_offset": 2968, "page_offset": 2969},
+    {"vol": 8, "pdf": 48236, "leaves": (2970, 3271), "index_offset": 2968, "page_offset": 2969},
     # vol. 2 = ב (from p. 1, leaf 432) and ג; vol. 1 = א (from p. 1, leaf 84), checked 24-Dec-2026: the PDFs (printed page = PDF
     # index - 4 and - 239) on every 14th-16th page, the archive.org leaves on ten leaves of 440-820 and seven of 100-420.
     {"vol": 2, "pdf": 48230, "leaves": (432, 820), "index_offset": 427, "page_offset": 431},
@@ -79,6 +79,7 @@ LETTERS = [("א", "Alef", "Letter Alef"), ("ב", "Bet", "Letter Bet"), ("ג", "G
            ("ק", "Kof", "Letter Kof"), ("ר", "Resh", "Letter Resh"), ("ש", "Shin", "Letter Shin"),
            ("ת", "Tav", "Letter Tav")]
 LETTER_NAME = {h: n for h, n, _ in LETTERS}
+END = "END"      # the "letter" of a part that stands after the last letter: Nathan's closing poems
 
 # The parts, in the order in which they were made (the number is the address, part-NN.html, and does not change).
 # A part is a letter, or a run of pages of a long letter: number: (letter, volume of Kohut, first leaf).
@@ -168,6 +169,8 @@ PARTS = {
     280: ("א", 1, 232), 281: ("א", 1, 241), 282: ("א", 1, 251), 283: ("א", 1, 262), 284: ("א", 1, 270), 285: ("א", 1, 282),
     286: ("א", 1, 290), 287: ("א", 1, 299), 288: ("א", 1, 312), 289: ("א", 1, 323), 290: ("א", 1, 334), 291: ("א", 1, 343),
     292: ("א", 1, 352), 293: ("א", 1, 362), 294: ("א", 1, 374), 295: ("א", 1, 386), 296: ("א", 1, 393), 297: ("א", 1, 407),
+    # the two poems at the end of the work: vol. 8, pp. 295-302 (leaves 3264-3271); verse, no entries
+    298: ("END", 8, 3264),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.
