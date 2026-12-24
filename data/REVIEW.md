@@ -948,3 +948,52 @@ Leaves 648–818 (vol. 2, pp. 217–387, the end of the volume), 416 numbers in 
 - **Sefaria's numbers without a row, on purpose:** 1 and 416 (the title and the end of the letter); bare headwords, or text that stands inside another row: 41, 61, 69, 130, 274, 277, 278, 283, 300, 389.
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words seen enlarged: ומכניס (717), דסקוס (791), גרס and זומוס (794) are samekh; הגם (736) is a clear final mem and stays, with a note.
 - **References:** every one read in its passage; the reviewers of 247 and 256 did the last ones in a second round.
+
+# Parts 262–297 (the letter א), 24-Dec-2026
+
+Leaves 84–420 (vol. 1, pp. 1–337), 1,017 numbers in Sefaria's list. Thirty-six makers and thirty-six full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 262 | 84–88 | 17 | א א … אבדן | Hebrew 0; sense 6, reference 1, form 5, notes 15 (block 4: a passage printed twice, given once) | 25 |
+| 263 | 89–95 | 17 | אבדוקוס … אבל | Hebrew 1 (נ"ה), form 1, English 6 ("Ezra did not go up"), references 4, notes 12 | 32 |
+| 264 | 96–100 | 26 | אבלא … אבר | Hebrew 1 (דאין, broken dalet); sense 3, references 2, form 5, notes 4 (Yelamdenu found in Otzar Midrashim, Num 8:2) | 27 |
+| 265 | 101–107 | 36 | אבר … אגון | Hebrew 1 (לכם out); English 8, notes 9 (Midrash Tehillim 42; Aguz, ship's hook); Sefaria 63 (אבר, Targum) not in Kohut's print: no row | 36 |
+| 266 | 108–114 | 27 | אגן … איגרות שום ואיגרות מזון | Hebrew 1 (נשכרה restored), headword points 1; sense or form 7, references 5, notes 13 | 45 |
+| 267 | 115–122 | 43 | אגרת … אדרזדא | headword points 3; sense 7, references 3 (idi ve-idi, Pesachim 30b), notes 15 | 45 |
+| 268 | 123–130 | 30 | אדריינטיס … אוריא | Hebrew 4 (אדריינטיס; Song of Songs Rabbah 7:8), English 5, references 2 (Sukkah 25a), notes 6 | 39 |
+| 269 | 131–138 | 31 | אוורי … אח, אחות | Hebrew 2 (addresses, row 23); sense 6 (neck-opening and hem), form 2, notes 10 (Rabbenu Hananel on Sanhedrin 35a-b, unnamed) | 38 |
+| 270 | 139–145 | 34 | אח … אטמא | Hebrew 1 (איטוס), headword points 1; sense 8, notes 14 (Targum on Lam 4:22 lacks a place name) | 38 |
+| 271 | 146–159 | 46 | אטימטון … אכל『י』 | headword points 4 (אוכטו); form 1, sense 2, notes 6 (Geonic commentary p. 57: whorl of a spindle) | 25 |
+| 272 | 160–166 | 23 | אכלבאי … אכר | Hebrew 1 (omission in Kohut's correction, row 2); references 4 (Eruvin 25a), form 1, notes 9 | 28 |
+| 273 | 167–176 | 37 | אכרוע … אליירין | Hebrew 2 (one entry, אולוסריקון, taken out as Kohut's: not in the Rome incunable); English 23, notes 13 (Isa 19:18) | 37 |
+| 274 | 177–186 | 30 | אלית = אליית … אל"ף | Hebrew 0; sense 3 (Targum Job 13:4: heal), form 7, references 3, notes 41 with 2 new (coral, from the Rome incunable) | 41 |
+| 275 | 187–195 | 30 | אלף … אמבטי | Hebrew 1 (points of אולר); English 9, references 3, notes 14 (Tosefta Maasrot 1:3; Pesikta de-Rav Kahana 12:11; alkafta) | 37 |
+| 276 | 196–206 | 21 | אמבטיס … אמנה | headword points 2 (Ambuniya, Ameltra); form 4, notes 9 (Geonic commentary: Kelim 16:7, Uktzin 2:5) | 21 |
+| 277 | 207–213 | 26 | אמנה … אמת | Hebrew 1 (Pesikta leaf); English 8, notes 13 (Shabbat 92b; Esther Rabbah 1:5) | 37 |
+| 278 | 214–222 | 25 | אמיתא … אנגריא | Hebrew 3 (mem to samekh: angarbatis twice, argatis); sense 10, Kohut marks 9, references 6, notes 18 (Tanhuma Buber, Appendix to Korah 2) | 33 |
+| 279 | 223–231 | 27 | אנדכתרי … אניצי | Hebrew 1 (hamotah) + points 1; headword forms 15, sense/form 10, notes 14 | 33 |
+| 280 | 232–240 | 27 | אנייקי … אונקלי | Hebrew 2 (dekartesis: samekh); headword forms 13, sense 10, form 5, references 1, notes 20 (Menachot 85b; Neofiti Gen 38:25) | 20 |
+| 281 | 241–250 | 27 | אונקלי … אסטוה | Hebrew 0; headword forms 6, sense 1, form 2, notes 11 (Kelim 8:9) | 42 |
+| 282 | 251–261 | 28 | אסטטיבה … אסיא | Hebrew 2 (she-amar, ha-reihayim); headwords 7, sense 3, form 5, omissions 5, notes 16. 'Edomites' (Gen Rabbah 74:15) stays: biblical | 41 |
+| 283 | 262–270 | 26 | אסיא … אספטי | Hebrew 0; English 11, notes 11 (Nedarim, chapter Arba'ah nedarim; "tent" for "food", from the Rome incunable) | 27 |
+| 284 | 271–281 | 38 | אספטיה … אסקריטין | Hebrew 2 (Beitzah leaf; ט"ס); English 28 (23 chapter names), notes 9; ten entries of Mussafia confirmed | 44 |
+| 285 | 283–289 | 19 | אסקרטורי … אסתניס | Hebrew 0; English 16, notes 19 (Leave us, for I istanid; Lev 25:35) | 38 |
+| 286 | 290–299 | 33 | איסתונניסין … אפכי | Hebrew 1 (dagesh); English 10 (These are the Samaritans; sixty Persian ofei), notes 10 | 40 |
+| 287 | 300–312 | 37 | אפכיות … אפופסין | Hebrew 1 (holam); sense 3 (iron pegs), print and correction 5, references 1, notes 15. Row 8 Mussafia's; row 18 has the hand but stands in Rome | 49 |
+| 288 | 313–323 | 30 | אפץ … אפרכוס | Hebrew 1 (apekilis: samekh) + points 2, one entry in (Apikeros, Sefaria 761: starred by Kohut, but it stands in the Rome incunable); sense 4, notes 10 | 31 |
+| 289 | 324–334 | 22 | אפרכיא … אצווא | Hebrew 3 (aftarin taken out: not in the Rome incunable); English 6, notes 13 | 28 |
+| 290 | 335–343 | 35 | אצוותא … אקקיא | Hebrew 1 (balus: samekh) + headword points 3; English 7, notes 25 (three slips of the print, by the Rome incunable). Rows 25 and 32 Mussafia's, no hand in the print | 25 |
+| 291 | 344–351 | 20 | אקרא … ארבלא | Hebrew 1 (urda); references 1 (Yerushalmi Bava Batra 5:2), notes 6 | 26 |
+| 292 | 352–361 | 26 | ארבע … ארזף | headword points 1; English in 5 rows, notes 7 (Geonic commentary on Negaim 11:10). 'Hagar' (Gen 21:9) stays: biblical | 26 |
+| 293 | 363–373 | 24 | ארח … ארם | Hebrew 4 (mashgeh, leads astray); sense 11, form 2, references 2, notes 15. Row 22 probably Mussafia's, no hand in the print. 'Edom' (Lam 4:21) stays: biblical | 31 |
+| 294 | 375–385 | 29 | ארם … ארקל | Hebrew 2 (headword points); English 6, notes 8 (kissos: clear samekh). Row 4 stands in Rome; row 19 has the hand but stands in Rome | 29 |
+| 295 | 386–392 | 19 | ארקולס … אשחור | Hebrew 2; English 6, notes 7 (row 13: words dropped in the print, from the Rome incunable). אשגרת, אשיד out | 39 |
+| 296 | 393–406 | 28 | אשיות … אשר = אשור | Hebrew 2 (be-ashuna; heyyavin as printed); English 10 (Chullin 76a), notes 4 (Epstein: the sentence of the commentary is copied from the Arukh) | 17 |
+| 297 | 408–420 | 32 and the closing rhyme | אשר = אשור … אתתא | Hebrew 0; English 4 (Ha-gozel is a chapter name), notes 10 (Exod 16:31 found in the Fragment Targum). אתפח out | 19 |
+
+- **The Rome incunable** (Frankfurt copy) was compared at the doubtful places from part 268 on. An entry without a star that neither Rome nor Sefaria has is Kohut's own and stays out: אוכמתא (161), אימיקנטרון (153), אישר (156), אולוסריקון (273), אמתא (278), אנטיקירוס (279), איסרטיא (285), אפים (287), אפתרין (289), אקפדה and אוקצי (290), אשגרת and אשיד (295). אפיקרוס (288) has a star, but it stands in Rome, so it is in. An entry with the printed hand (☞) keeps the label "Mussafia's entry" also where Rome has it (287, row 18; 294, row 19); a note says so.
+- **Sefaria's numbers without a row, on purpose:** 1 and 2 (the title and a headword alone), 63 (אבר, Targum: not in Kohut's print), 305 (אכלסון: here only a starred entry of Kohut) and 1017 (the end of the letter); numbers that stand inside another row are given as `"also"` in `data/sefaria/part-NN.json`. The reports of the parts have the others.
+- **ס and final ם:** measured on all leaves, the doubtful words seen enlarged. Corrected from mem to samekh, among others: אנגרבטיס, ארגטיס (278), דקרטסיס (280), אפקיליס (288), בלוס (290).
+- **The page of the print with a hole:** vol. 1, p. 45 (leaf 128): the missing words come from Sefaria's text, and a note says so (part 268).
+- **References:** every one read in its passage.

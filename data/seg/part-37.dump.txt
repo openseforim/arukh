@@ -157,6 +157,6 @@ E2: And at the beginning of the Gemara of chapter *Ha-gozel u-ma'akhil* [Bava Ka
 E3: And in chapter *Ha-sholeaḥ get*, in the Gemara on "the witnesses sign" [Gittin 36a]: "At first, by what did they cancel them?
 E4: By letters (*deyasqei*)."
 E5: And in the last chapter of Gittin, [Kohut adds: in the Gemara on] "the witnesses (Kohut deletes: wrote; read: signed) at the top of the sheet" [Gittin 88a]: "Rather, Rav used to sign on letters (*be-deyasqei*)."
-E6: Explanation: Rav used to sign on letters at the side of the writing; and these are letters of authority, which are not for testimony as proof; but on other documents Rav used to sign under the writing, and not at the side.
+E6: Explanation: Rav used to sign on letters at the side of the writing; and these are optional letters, which are not for testimony as proof; but on other documents Rav used to sign under the writing, and not at the side.
 E7: Therefore any [signature] at the side, whether its top is toward the writing or its feet toward the writing, we do not take account of them; rather both are invalid.
 E8: And likewise the back of the bill, if it is a plain bill; and if the witnesses are read at the end of one of them that is not the end of the other, whether its top is toward the writing, it is valid.

@@ -5,8 +5,8 @@ Hebrew text with an English translation of the first great dictionary of the Tal
 
 ## Status
 
-In progress: the reader grows letter by letter. The first part made was the short letter ו (15-Dec-2026); the work
-goes on from ז to ת; ד and ה were made next, because their pages of volume 3 have our own OCR; א–ג come last. A long letter is in several parts of about ten pages of Kohut.
+All 22 letters are translated and reviewed (15-Dec-2026 to 24-Dec-2026). The work began with the short letter ו and went on
+from ז to ת, then ד and ה, and ב, ג and א last: so the part numbers do not follow the alphabet. A long letter is in several parts of about ten pages of Kohut.
 
 | Letter | Parts | Kohut | Status |
 |---|---|---|---|
@@ -31,7 +31,7 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ת | 218–226 | vol. 8, pp. 189–293 | Translated and reviewed (24-Dec-2026): 263 entries |
 | ב | 227–243 | vol. 2, pp. 1–216 | Translated and reviewed (24-Dec-2026): 464 entries and the closing rhyme |
 | ג | 244–261 | vol. 2, pp. 217–387 | Translated and reviewed (24-Dec-2026): 422 entries and the closing rhyme |
-| א | | vol. 1 | In work |
+| א | 262–297 | vol. 1, pp. 1–337 | Translated and reviewed (24-Dec-2026): 1026 entries and the closing rhyme |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader
 is in the order of the alphabet.

@@ -284,7 +284,8 @@ WORK = {"schema": 1, "slug": "arukh", "order": 40, "kind": "translation",
         "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
         "source_lang": "Hebrew and Aramaic",
         "status_label": (f"In progress · {len(_whole)} of 22 letters ({letter_runs(_whole)})"
-                         + (f", part of {letter_runs(list(PARTIAL))}" if PARTIAL else "") if (_rest or PARTIAL) else "Complete"),
+                         + (f", part of {letter_runs(list(PARTIAL))}" if PARTIAL else "") if (_rest or PARTIAL)
+                         else f"Complete · {len(_whole)} letters ({letter_runs(_whole)})"),
         "start": f"part-{_first:02d}.html", "start_label": f"The letter {LETTER_NAME[_done[0]]}",
         "summary": "The first great dictionary of the Talmud and the Midrash, in the text of Kohut's critical "
                    "edition, with an English translation.",
