@@ -780,3 +780,20 @@ Leaves 2452–2637 (vol. 6, pp. 285–468; the archive.org set has a blank page 
 - **Look-alike letters:** all leads looked at. The print really has הוטרא for חוטרא (2534) and והעוזררין (2619; Kohut's footnote gives והעוזרדין as another reading).
 - **The Geonic commentary on Tohorot** was compared on the scan in the reviews; it is Nathan's silent source in several entries (parts 157, 161, 165).
 - **Found on the way:** part 29, *Dubsak*: רבי at Shabbat 21a is the verb "it grows", not the name of a Sage (corrected).
+
+# Parts 170–175 (the letter צ), 24-Dec-2026
+
+Leaves 2642–2693 (vol. 7, pp. 1–52), 210 numbers in Sefaria's list. Six makers and six full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 170 | 2642–2650 | 31 and the heading | צא … צדק | sense 8, reference 1 (Deut 14:16), form 4, notes 4 | 25 |
+| 171 | 2651–2659 | 37 | צדק … צלח | Hebrew 1 (מיניה, set with a final mem), printed reference 1, sense 3 (Kiddushin 39a is a question; the old text said the opposite), form 5, notes 2 | 34 |
+| 172 | 2660–2667 | 36 | צלח … צמת | sense 7, references 2, form 5, notes 3 | 30 |
+| 173 | 2668–2677 | 41 | צן … צפר | Hebrew 1 (בשטוות), sense 3, form 1, notes 6 | 35 |
+| 174 | 2678–2684 | 24 | צפר … צר | sense 2, notes 5 (two sources found: Rabbenu Ḥananel on Yoma, and in *Or Zarua*) | 28 |
+| 175 | 2685–2693 | 38 and the closing line | צר … צתרי | Hebrew 1 (הזגדוס, ס by the measure), sense 8, form 2, reference 1, notes 3 | 31 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 14 (inside 13), 20 (inside 18), 56 (צטרא, a starred entry of Kohut), 60 (the second half of 59), 102 (inside row 29 of part 172), 210 (the closing line).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`). גרים for גריס (2680) is printed with a sure final mem, and is kept with a note.
+- **The Geonic commentary on Tohorot** was compared in the reviews; note 9 of part 175 (והקרח, an old reading) comes from it.

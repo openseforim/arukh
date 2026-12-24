@@ -219,3 +219,10 @@ states no terms for copying, so we read and cite single verses and do not copy t
   the Geonic responsum on Yevamot 115b (157); Rav Amram on Bava Metzia 117b (158, row 6).
 - **Not found:** Yelamdenu passages (151, row 8; 152, row 13; 158, rows 7 and 9; 159, row 22; 167, row 26); the "new version" of Genesis Rabbah on Gen 49 (167, row 26).
 - **Words not explained:** פלחיה (154, row 16), פרושת פירא (163, note 3), פרסטקולין (166, row 18).
+
+## Added from the letter צ, parts 170–175 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Kiddushin (170), Berakhot (171, row 29), Bava Batra (172, row 11), Niddah 23a (175); Rabbenu Gershom on Nedarim (171, rows 20 and 33); the Geonic responsa on Shabbat 21a (172, row 3)
+  and 137a (174, row 13); the commentator on the Yerushalmi whom Mussafia quotes (172, row 26).
+- **Not found:** Yelamdenu passages (170, row 32; 172, row 36; 173, row 26; 175, on Exodus 10 and Deuteronomy 2); Mussafia's Targum on Esther 4:1 (175).
+- **Words whose sense is not certain:** *tzudnaita* (170, row 17), *plushtri* (172, row 11), סובלוני (174, row 9).
