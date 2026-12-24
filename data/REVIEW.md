@@ -919,3 +919,32 @@ Leaves 432–647 (vol. 2, pp. 1–216), 462 numbers in Sefaria's list. Seventeen
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words seen enlarged. Changed after it: ולכרקוס (590), לסטיס and the like (544, 549), מבלי בוליוטים (528).
 - **ה that looks like ח in the print:** kept as printed, with a note, in part 237 (חיו, תכחו); read as a worn ה in part 238 (ליה, 591; בה, 596).
 - **Other parts:** part 08, *Zitos*: *mehalketin* is "one may put food in the mouth"; part 36, *Duminei*: the greeting is in Eikhah Rabbah 1:31 in a corrupt form.
+
+# Parts 244–261 (the letter ג), 24-Dec-2026
+
+Leaves 648–818 (vol. 2, pp. 217–387, the end of the volume), 416 numbers in Sefaria's list. Eighteen makers and eighteen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 244 | 648–656 | 30 and the heading | גא … גבל | Hebrew 1 (ס"ה), English 13, reference 1, notes 16 (Neofiti) | 32 |
+| 245 | 657–664 | 18 | גבל = גבול, גובל … גגית, גיגית | sense 3, form 1, notes 6 (איחבל, "was harmed") | 37 |
+| 246 | 665–673 | 19 | גגית … גדגדניות | English 6, notes 6 (Rabbi Nissim's Arabic plant name) | 24 |
+| 247 | 674–683 | 24 | גודיזין … גהץ | headword points 1 (גּדן), sense 5, references 2, form 1, notes 4 (Neofiti) | 25 |
+| 248 | 684–692 | 18 | גהץ … גז | Hebrew 1 (תהלי' כ"ה, as printed), sense 3, references 3, form 4, notes 8 | 32 |
+| 249 | 693–698 | 12 | גז … גוזמא | sense 3, references 2, form 5, notes 7 | 21 |
+| 250 | 699–709 | 28 | גזע … גל | sense 6, form 3, references 4, notes 8 (*getisha* in the Vatican Fragment Targum) | 24 |
+| 251 | 710–718 | 19 | גל … גלגל = גולגולת | sense 4, form 3, notes 2 | 27 |
+| 252 | 719–728 | 25 | גלגל, גלגוליון … גלם | headword points 1, form 1, references 3, notes 6 | 32 |
+| 253 | 729–736 | 23 | גלם = גלימא … גם = גמא | Hebrew 1 (גלימתא), English about 14, notes 10 (Yelamdenu = Midrash Aggadah on Gen 30:22) | 44 |
+| 254 | 737–748 | 40 | גם = גמא, גונא … גנג גניגי | Hebrew 2 (עריס), form 1, reference 1, notes 6 | 37 |
+| 255 | 749–758 | 26 | גנגידיון … גס = גסה | headword points 3, English in 10 rows, notes 9 | 30 |
+| 256 | 759–768 | 27 | גס … גף | sense 7, references 5, form 2, notes 7 (Neofiti, Gen 41:17 and Exod 25:25) | 17 |
+| 257 | 769–779 | 28 | גפא … גרב | headword 1 (גִּץ), sense 5, reference 1, form 3, notes 8; three double headwords, by the editor | 38 |
+| 258 | 780–788 | 21 | גרב … גרד | English 16, notes 8 | 19 |
+| 259 | 789–798 | 21 | גרד … גרם | English about 16, notes 10 | 32 |
+| 260 | 799–806 | 14 | גרם = גרומה … גרע | sense 3, notes 6 (Rabbenu Ḥananel in Shita Mekubetzet, Bava Metzia 104b) | 25 |
+| 261 | 807–818 | 29 and the closing rhyme | גרף … גית | Hebrew 4 (missing points), sense 4, form 2, notes 5; the closing rhyme translated again | 35 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 and 416 (the title and the end of the letter); bare headwords, or text that stands inside another row: 41, 61, 69, 130, 274, 277, 278, 283, 300, 389.
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words seen enlarged: ומכניס (717), דסקוס (791), גרס and זומוס (794) are samekh; הגם (736) is a clear final mem and stays, with a note.
+- **References:** every one read in its passage; the reviewers of 247 and 256 did the last ones in a second round.

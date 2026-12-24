@@ -256,3 +256,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Downloaded for this letter:** Radak on Ezekiel; Nahmanides, *Torat ha-Adam*.
 - **Not on the disk:** Rabbenu Ḥananel on Berakhot, Ketubot, Chullin, Bava Batra, and on Bava Metzia from leaf 100; *Sefer ha-Eshkol*; Ibn Ghiyyat, *Sha'arei Simḥah*; the Geonic responsa of part 236, rows 2 and 5.
 - **Not found:** Yelamdenu passages (227, row 11; 230, row 26; 234, rows 2 and 11; 240, row 15; 242, row 30); "baheret that precedes white hair" in Shevuot (228); "מי שנוצח נוטל ביין" (231, row 14).
+
+## Added from the letter ג, parts 244–261 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Berakhot, Gittin, Ketubot, Kiddushin, Niddah, Chullin, Bava Batra and on Bava Kamma chapter 7; Rabbenu Gershom on Niddah, Bava Metzia; Rashba on Shabbat (103a, for Rav Hai's words in part 245, row 13) and on Bava Kamma 81a, both in Sefaria's export; the Geonic responsa, ed. Lyck, nos. 26 and 98; Levita's *Meturgeman* (part 259, row 11).
+- **Found:** Yelamdenu on Gen 30:22 (253, row 13) in *Midrash Aggadah*; the sentence of 256, row 27, nearly the same in Yalkut Shimoni on Nach 988.
+- **Not found:** Yelamdenu passages (244, block 6; 250, *Kedoshim*; 251, row 3; 252, row 6; 254, row 35; 255, rows 22 and 23); *gayefa* (Targum, Lev 20:10; 250); "וגלימא דבוץ" (253, row 3); the last quotation of 248, row 16; the wording of Leviticus Rabbah 15 (256, row 10).
