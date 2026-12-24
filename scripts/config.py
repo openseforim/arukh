@@ -49,7 +49,7 @@ VOLUMES = [
     {"vol": 7, "pdf": 48235, "leaves": (2642, 2957), "index_offset": 2637, "page_offset": 2641},
     # vol. 8 = ש (pp. 1-188), ת (pp. 189-293, leaf 3158) and Nathan's closing poems (from p. 295), checked 24-Dec-2026: the PDF
     # (printed page = PDF index - 1) on every 12th page, the archive.org leaves on every 10th leaf of 2979-3269. A new binding before p. 1.
-    {"vol": 8, "pdf": 48236, "leaves": (2970, 3157), "index_offset": 2968, "page_offset": 2969},
+    {"vol": 8, "pdf": 48236, "leaves": (2970, 3269), "index_offset": 2968, "page_offset": 2969},
 ]
 
 # Leaves of the archive.org set that are no pages of Kohut's text: covers, a second title, a dedication.
@@ -146,6 +146,9 @@ PARTS = {
     203: ("ש", 8, 2970), 204: ("ש", 8, 2983), 205: ("ש", 8, 2996), 206: ("ש", 8, 3010), 207: ("ש", 8, 3021), 208: ("ש", 8, 3033),
     209: ("ש", 8, 3049), 210: ("ש", 8, 3059), 211: ("ש", 8, 3069), 212: ("ש", 8, 3081), 213: ("ש", 8, 3095), 214: ("ש", 8, 3106),
     215: ("ש", 8, 3119), 216: ("ש", 8, 3133), 217: ("ש", 8, 3144),
+    # ת = pp. 189-293 of vol. 8 (leaves 3158-3262), 262 entries in Sefaria's list
+    218: ("ת", 8, 3158), 219: ("ת", 8, 3170), 220: ("ת", 8, 3186), 221: ("ת", 8, 3198), 222: ("ת", 8, 3207), 223: ("ת", 8, 3217),
+    224: ("ת", 8, 3229), 225: ("ת", 8, 3241), 226: ("ת", 8, 3251),
 }
 # Letters of which only the first parts are published: letter -> (its last entry now, the words of Sefaria's text that the
 # parts cover: data/work/partial_words.py). Take a letter out when it is whole. A part in PARTS with no files is passed over.

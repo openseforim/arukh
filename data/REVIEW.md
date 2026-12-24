@@ -845,3 +845,28 @@ Leaves 2872–2957 (vol. 7, pp. 231–316), 253 numbers in Sefaria's list. Eight
 
 - **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 126, 156 and 185 (each inside another row), 253 (the closing line).
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`): every word agrees with its letter.
+
+# Parts 203–217 (the letter ש), 24-Dec-2026
+
+Leaves 2970–3157 (vol. 8, pp. 1–188), 510 numbers in Sefaria's list. Fifteen makers and fifteen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 203 | 2970–2982 | 40 and the heading | ש … שבל | Hebrew 2 (a headword's points), English 4, notes cut from 43 to 36 | 36 |
+| 204 | 2983–2995 | 29 | שבלול … שגם | Hebrew 1, sense 2, reference 1 (Seder Olam Rabbah 28 found), notes 9 | 30 |
+| 205 | 2996–3010 | 41 | שגר … שוולנאי | Hebrew 1 (כאן), English 18, notes cut from 47 to 37 | 37 |
+| 206 | 3011–3021 | 28 | שום … שחלים | sense 2, references 3 (Neofiti on Lev 8:21 and Exod 29:17), notes 9 | 31 |
+| 207 | 3022–3033 | 30 | שחלנית … שטח | Hebrew 2 (גריס with ס, read גרים at first), sense 5, reference 1, notes 11 | 31 |
+| 208 | 3034–3048 | 45 | שטח … שלח | Hebrew 1, sense 6, references 9 (three Targum passages found in Neofiti), notes 12 | 19 |
+| 209 | 3049–3059 | 32 | שלח … שלק | Hebrew 4 (וחחום as printed), English 15, notes 8 | 29 |
+| 210 | 3060–3069 | 17 | שלק … שמט | Hebrew 2, English 9, notes 5 | 25 |
+| 211 | 3070–3081 | 30 | שמט … שן | Hebrew 2, English 2, notes 11 (a Yelamdenu passage found in Tanḥuma, ed. Buber, Vayera 16) | 24 |
+| 212 | 3082–3094 | 38 | שן … שף | headword points 1, English 7, notes 10 (Nathan's *Shaf ve-Yativ* is in Rav Sherira's Epistle) | 35 |
+| 213 | 3095–3105 | 35 | שף … שפנין | sense 10, form 6, notes 3 | 13 |
+| 214 | 3106–3119 | 36 | שפנר … שקל | Hebrew 1 (שמכנים, a misprint, noted), sense 6, reference 1, notes 12 | 35 |
+| 215 | 3120–3133 | 36 | שקע … שרג | Hebrew 5 (four references with ח for ה), English 4, note 1 | 23 |
+| 216 | 3134–3143 | 32 | שרגש … שרשר | sense 10, form 6, notes 10 | 27 |
+| 217 | 3144–3157 | 41 and the closing line | שרתוע … שתות | sense 5 (Rav Kahana, not "the priest"), references 5, form 2, notes 8 | 15 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 74, 233, 250, 275, 301, 350, 364 and 437 (each inside another row), 510 (the closing line).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`): read wrong at first and corrected: גריס (3021). Printed with a sure final mem and kept: שמכנים (3110).

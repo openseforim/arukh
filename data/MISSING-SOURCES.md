@@ -238,3 +238,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Sotah, Ketubot, Yevamot, Kiddushin, Gittin, Chullin and Bava Batra, and on Sanhedrin 101a (a gap in our file); Rabbenu Gershom on Yevamot; Rabbenu Nissim on *merkav* and *moshav* (199, row 8); the responsum of the Rashba I 267 (196, row 14).
 - **Not found:** Yelamdenu passages (195, rows 5, 6 and 11; 198, rows 18 and 38; 199, rows 2 and 16); the *tarbukhot* that drowned the voices by day (196, row 12); the sentence on *ronkin* (199, row 41); the sentence on Shikmonah in Berakhot 40b (199, row 26); the saying of Rabbi Bena'ah, for which Kohut gives the Pesikta (202, row 33).
 - **Words whose sense is not certain:** אונא מאנו and ארד"ו (197, row 24), *printa* (198, row 49), *poltzraki* (199, row 26); the sense of the closing rhyme (202).
+
+## Added from the letter ש, parts 203–217 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Ketubot, Gittin, Sotah, Yevamot, Bekhorot, Chullin and Bava Batra, and on Bava Metzia 69a and 99b and Bava Kamma 67b–68a (no text there in our file); the commentary of Mainz and *Otzar ha-Geonim* on Berakhot (203); *Josippon* and *Ḥemdah genuzah* 75 (204); the Geonic responsum on שיכא (208); Rav Hai Gaon on Pesachim 68a (216).
+- **Not found:** Yelamdenu passages (203, row 32; 210, row 3; 211, row 4; 217); Genesis Rabbah on *Vayechi*, the three decrees (210, row 2); the end of the story of the gnat of Titus (206, row 13); Targum Esther 3:6 (207); the responsa on שברא and שיבתא (204, rows 12 and 20) and on שתות (217).
+- **Words whose sense is not certain:** דעדק (207), בצבוץ and עבין וקלין (208, rows 13 and 18), זולח and שמגז (210, rows 4 and 14), משתרגין (216, row 26).
