@@ -31,7 +31,7 @@ from oskit import cite, oslib, talmud_seg  # noqa: E402  (the shared build kit, 
 
 DOCS = ROOT / "docs"
 e = html.escape
-TOK = re.compile(r"\{page:(l\d{3,4})\}")     # the leaves of ד have three digits (834…): \d{4} left the marks in the text
+TOK = re.compile(r"\{page:(l\d+)\}")     # the leaf has two digits in vol. 1, three in vol. 2, four from vol. 3 on
 PARTS = C.PARTS
 PRINTED = json.loads((ROOT / "data" / "pages.json").read_text(encoding="utf-8")) if (ROOT / "data" / "pages.json").exists() else {}
 HEAD = oslib.HEAD_OWN_CSS
