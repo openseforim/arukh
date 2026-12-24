@@ -250,3 +250,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Sotah, Gittin, Ketubot, Yevamot, Chullin and Bava Batra; the Baraita of the Work of the Tabernacle (219); the *Meturgeman* of Elijah Levita (222).
 - **Not found:** Yelamdenu passages (219, on *Aḥarei mot*; 223, notes 8 and 11; 226, row 21); "read not *ha-atarim*" (220, row 9); תמה הוא עדבא (222, row 11); the responsa on *tuvalya* (218, row 21) and on תלא אילן (221, row 4).
 - **Not identified:** מאל"ו (225, note 15); the Gaon quoted in 219, row 13.
+
+## Added from the letter ב, parts 227–243 (24-Dec-2026)
+
+- **Downloaded for this letter:** Radak on Ezekiel; Nahmanides, *Torat ha-Adam*.
+- **Not on the disk:** Rabbenu Ḥananel on Berakhot, Ketubot, Chullin, Bava Batra, and on Bava Metzia from leaf 100; *Sefer ha-Eshkol*; Ibn Ghiyyat, *Sha'arei Simḥah*; the Geonic responsa of part 236, rows 2 and 5.
+- **Not found:** Yelamdenu passages (227, row 11; 230, row 26; 234, rows 2 and 11; 240, row 15; 242, row 30); "baheret that precedes white hair" in Shevuot (228); "מי שנוצח נוטל ביין" (231, row 14).

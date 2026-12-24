@@ -29,7 +29,8 @@ goes on from ז to ת; ד and ה were made next, because their pages of volume 3
 | ר | 195–202 | vol. 7, pp. 231–316 | Translated and reviewed (24-Dec-2026): 257 entries and the closing line |
 | ש | 203–217 | vol. 8, pp. 1–188 | Translated and reviewed (24-Dec-2026): 510 entries and the closing line |
 | ת | 218–226 | vol. 8, pp. 189–293 | Translated and reviewed (24-Dec-2026): 263 entries |
-| ב–ג | | vol. 2 | In work |
+| ב | 227–243 | vol. 2, pp. 1–216 | Translated and reviewed (24-Dec-2026): 464 entries and the closing rhyme |
+| ג | | vol. 2 | In work |
 | א | | vol. 1 | Not started |
 
 The part numbers are in the order of the work and are the addresses (`part-NN.html`); the contents list of the reader

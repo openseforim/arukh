@@ -890,3 +890,32 @@ Leaves 3158–3262 (vol. 8, pp. 189–293), 262 numbers in Sefaria's list. Nine 
 - **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 149, 150 and 230 (each inside another row), 262 (a closing line that Kohut's print does not have).
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`); between the two and decided by the sense: תכס (3196), תמליוס (3214), תחלס (3184).
 - **Another part:** part 198, *Rehat*: *gappa* is "axe" (Nathan's own entry גפא), not "ladder".
+
+# Parts 227–243 (the letter ב), 24-Dec-2026
+
+Leaves 432–647 (vol. 2, pp. 1–216), 462 numbers in Sefaria's list. Seventeen makers and seventeen full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 227 | 432–444 | 28 and the heading | בא … בד | sense and wording 7, form 5, references 2, notes 8 | 30 |
+| 228 | 445–457 | 25 | בד … בו ביום | Hebrew 2, sense 3, references 4, notes 6 (Neofiti, Gen 2:25) | 31 |
+| 229 | 458–467 | 27 | בואת … בחרת | sense 7 (ביניתא, "grain"), references 2, form 2, notes 8 | 30 |
+| 230 | 468–479 | 32 | בחש … בי דודי | sense 2 (*mehalketin*), form 5, notes 9 | 33 |
+| 231 | 480–496 | 28 | בי כווי … בית גליא | headword 1, reference 1, English about 10, notes 6 | 27 |
+| 232 | 497–521 | 30 | בית דבח = בית מדבח … בכאן, באכנא, בכנא, בוכנא | headword points 1 (צָבַע), sense 2, form 1, note 1 (Halakhot Gedolot) | 22 |
+| 233 | 522–533 | 31 | בכור … בלסטר[י] | Hebrew 2 (ונישא; בוליוטים, by the editor), sense 4, references 2, form 2, notes 7 | 36 |
+| 234 | 533–541 | 22 | בלסמון … בן, = בנה, בני | points 1, English 8, notes 7 (Geonic commentary, p. 39) | 34 |
+| 235 | 542–560 | 32 | בן אלמנה … בנות שוח = בנות שבע | Hebrew 4 (final ס: לסטיס, ליסטיס, אליסטיס, בליסטיס), sense 3, notes (Neofiti, Lev 1:13) | 25 |
+| 236 | 560–571 | 32 | בנות שקמה … בעל | English 10, notes 6 (the acrostic of *basar*) | 31 |
+| 237 | 572–588 | 34 | בעל … בק = בקא | Hebrew 6, English 13 (Rabbi Yoḥanan ben Nuri), notes 4 | 27 |
+| 238 | 589–597 | 18 | בקה … בר = בור | Hebrew 2 (ולכרקוס, circus), sense 4, references 2, form 5, notes 4 | 28 |
+| 239 | 598–608 | 17 | בר … בר לועא | Hebrew 5 (אסור), English 8, notes 6 | 34 |
+| 240 | 610–616 | 18 | בר מחים תנורי … ברדל | points 2, English 9, references 2, notes 5 | 16 |
+| 241 | 617–623 | 19 | ברדלס … ברך | headword points 1, sense 5, form 3, reference 1, notes 6 (Rabbenu Ḥananel in Or Zarua) | 36 |
+| 242 | 623–635 | 36 | ברך … ברתא | English 11, notes 5 (the older *Arukh*) | 26 |
+| 243 | 636–647 | 35 and the closing rhyme | ברית … בותרא | English 8 (the closing rhyme), references 2, notes 8 | 25 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 and 462 (the title and the end of the letter); bare headwords, or text that stands inside another row: 26, 27, 57, 172, 208–210, 214, 252, 282, 287–291, 307, 369, 433; 460 (Kohut's own, starred).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`), the doubtful words seen enlarged. Changed after it: ולכרקוס (590), לסטיס and the like (544, 549), מבלי בוליוטים (528).
+- **ה that looks like ח in the print:** kept as printed, with a note, in part 237 (חיו, תכחו); read as a worn ה in part 238 (ליה, 591; בה, 596).
+- **Other parts:** part 08, *Zitos*: *mehalketin* is "one may put food in the mouth"; part 36, *Duminei*: the greeting is in Eikhah Rabbah 1:31 in a corrupt form.
