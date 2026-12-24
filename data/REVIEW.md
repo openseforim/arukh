@@ -827,3 +827,21 @@ Leaves 2694–2871 (vol. 7, pp. 53–230), 646 numbers in Sefaria's list. Ninete
 - **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 55 (inside row 15 of part 178), 201 and 202 (row 15 of part 183), 324 (row 3 of part 187), 386 (the end of row 18 of part 188), 443 (the second half of row 15 of part 190), 646 (the closing line).
 - **ס and final ם:** measured on all leaves (`samekh_mem.py`). Read wrong at first and corrected: דקדרוס, פורוס, קלקנתוס, קסיס, לליסטיס, קורייס. Printed with a sure final mem and kept: קנסודם (2779), מכם (2764).
 - **"Yelamdenu" passages:** those that are not in Tanḥuma were also searched in *Yalkut Shimoni*; two were found there (parts 179 and 186).
+
+# Parts 195–202 (the letter ר), 24-Dec-2026
+
+Leaves 2872–2957 (vol. 7, pp. 231–316), 253 numbers in Sefaria's list. Eight makers and eight full reviews, all Opus 5.6.
+
+| Part | Leaves (page marks) | Rows | First … last | Main corrections of the reviewer | ⚠ left |
+|---|---|---|---|---|---|
+| 195 | 2872–2879 | 10 and the heading | ר … רב | sense 6 (Makkot 10b: "he speaks for himself"), notes 6; חמס with ס confirmed (Mishnah Oktzin 3:5) | 27 |
+| 196 | 2880–2888 | 14 | רב … רבע | sense 6, references 3 (Neofiti on Gen 24:16 found), form, notes 5 | 24 |
+| 197 | 2889–2897 | 25 | רבע … רד | sense 5, form 5, references 3, notes 5 | 19 |
+| 198 | 2898–2912 | 51 | רד … רטן | Hebrew 1 (בו for בי), reference 1, notes 6 | 23 |
+| 199 | 2913–2926 | 43 | רטן … רס | Hebrew 1, English 16 (the gourd cooked in ash is permitted, Mishnah Nedarim 6:1), notes 8 | 32 |
+| 200 | 2927–2938 | 57 | רס … רצע | Hebrew 1 (a reference), English 13, notes 16 | 25 |
+| 201 | 2939–2945 | 24 | רצע … רש | headword point 1 (רָצִיצָה), English 13 rows, notes 7 | 21 |
+| 202 | 2946–2957 | 33 and the closing line | רש … רתק | English 6, notes 12 (passages found in Neofiti, Exod 21:25 and Lev 6:14) | 37 |
+
+- **Sefaria's numbers without a row, on purpose:** 1 (the title of the letter), 126, 156 and 185 (each inside another row), 253 (the closing line).
+- **ס and final ם:** measured on all leaves (`samekh_mem.py`): every word agrees with its letter.

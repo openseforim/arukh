@@ -232,3 +232,9 @@ states no terms for copying, so we read and cite single verses and do not copy t
 - **Not on the disk:** Rabbenu Ḥananel on Kiddushin (177, row 2; 186), on Bava Metzia 52b and Bava Kamma 61a (178), on Bava Kamma 55a and 119b (190, rows 28 and 23), on Yevamot (176, 178, 191), and on Berakhot, Chullin, Gittin and Bava Batra (191, 193); Rabbenu Gershom on Pesachim (188, row 14); Ra'avan on Pesachim (189, row 5); the commentary on the *She'iltot*, section 42 (179, row 5); *Panim Aḥerim* on Naso (179, row 29; 180); *Midrash ha-Gadol* on Genesis (181, row 7); responsa of Rav Sherira, Rav Sar Shalom and Rav Hai (185, rows 32, 35 and 36).
 - **Not found:** Yelamdenu passages (187, four; 189, rows 4, 13 and 18; 191, rows 28 and 41; 192, row 11; 193, row 26; 194, rows 39 and 41); a Pesikta passage of *Shuvah* (186); קופליות in the Pesikta (189, row 7).
 - **Words whose sense is not certain:** קנמיא (186, row 33), קוראפסה and דיוויו (193, rows 26 and 54), קתרין (194, row 41).
+
+## Added from the letter ר, parts 195–202 (24-Dec-2026)
+
+- **Not on the disk:** Rabbenu Ḥananel on Berakhot, Niddah, Sotah, Ketubot, Yevamot, Kiddushin, Gittin, Chullin and Bava Batra, and on Sanhedrin 101a (a gap in our file); Rabbenu Gershom on Yevamot; Rabbenu Nissim on *merkav* and *moshav* (199, row 8); the responsum of the Rashba I 267 (196, row 14).
+- **Not found:** Yelamdenu passages (195, rows 5, 6 and 11; 198, rows 18 and 38; 199, rows 2 and 16); the *tarbukhot* that drowned the voices by day (196, row 12); the sentence on *ronkin* (199, row 41); the sentence on Shikmonah in Berakhot 40b (199, row 26); the saying of Rabbi Bena'ah, for which Kohut gives the Pesikta (202, row 33).
+- **Words whose sense is not certain:** אונא מאנו and ארד"ו (197, row 24), *printa* (198, row 49), *poltzraki* (199, row 26); the sense of the closing rhyme (202).
