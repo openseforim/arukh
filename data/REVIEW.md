@@ -1006,3 +1006,9 @@ Leaves 3264–3271 (vol. 8, pp. 295–302), 16 and 69 verses. Maker and full rev
 - English: 14 verses corrected (five of sense), 12 notes. 94 references at the cited place.
 - Date: 4861 = 1033 after the Destruction [1100/1]. Kohut's "sixth day, nineteenth" of Adar does not fit the calendar (19 Adar 4861 was a Tuesday, 19-Feb-1101); a note says so. `BACKGROUND.md` had Rapoport's 15 Kislev: corrected to Adar.
 - Open, and the notes say so: I.11, II.6, II.23, II.35, II.47.
+
+## The "not found" notes, searched again (27-Dec-2026)
+
+GPT pointed out that the proverb of part 23, note 9 (חציפא נצח לבישא) is in Pesikta de-Rav Kahana 24:11, spelled with a final ה. So the 187 notes that say "not found" were searched again,
+three words at a time, with a final א and ה exchanged. Corrected: 23.9 (Pesikta), 267.38 (Targum Sheni on Esther 7:9), 179.32 (Neofiti on Numbers 31:50), 47.5 (Rabbenu Baḥya on Genesis 28:17).
+For a "not found" note, search with short pieces of the quotation and with both spellings of the ending first.
